@@ -1,0 +1,87 @@
+{
+  "slug": "demo-spiti-4-days",
+  "pillar": "itinerary",
+  "hook": "4 days in Spiti for under 12k",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "4 days in Spiti for under ₹12,000",
+      "body": "Shimla side, shared taxis, homestays. Real numbers inside.",
+      "bullets": [],
+      "tag": null
+    },
+    {
+      "kind": "content",
+      "title": "Shimla → Reckong Peo",
+      "body": null,
+      "bullets": [
+        "HRTC bus 6 am, ~₹450",
+        "9-10 hours, sit left side",
+        "Stay: Kalpa, ₹800 homestay"
+      ],
+      "tag": "DAY 1"
+    },
+    {
+      "kind": "content",
+      "title": "Kalpa → Nako → Tabo",
+      "body": null,
+      "bullets": [
+        "Shared taxi ₹600-800",
+        "Nako lake stop, 30 min",
+        "Tabo monastery, 1,000+ years old"
+      ],
+      "tag": "DAY 2"
+    },
+    {
+      "kind": "content",
+      "title": "Tabo → Dhankar → Kaza",
+      "body": "Dhankar fort monastery is the best 1-hour stop on the route. Kaza homestays ₹700-1,200.",
+      "bullets": [],
+      "tag": "DAY 3"
+    },
+    {
+      "kind": "content",
+      "title": "Where the ₹12k goes",
+      "body": null,
+      "bullets": [
+        "Transport ₹3,800",
+        "Stay 3 nights ₹2,700",
+        "Food ₹2,400",
+        "Permits + buffer ₹1,500"
+      ],
+      "tag": "COST"
+    },
+    {
+      "kind": "content",
+      "title": "June to September only",
+      "body": "Shimla side opens around May. October onwards buses get cancelled without notice.",
+      "bullets": [],
+      "tag": "WHEN"
+    },
+    {
+      "kind": "cta",
+      "title": "Save this for your Spiti plan",
+      "body": "Which side would you enter from: Shimla or Manali? Tell me below.",
+      "bullets": [],
+      "tag": null
+    }
+  ],
+  "caption": "4 days in Spiti for under ₹12,000.\n\nThe Shimla side is slower but cheaper and you acclimatise properly...\n\nSave this, you will not find the bus timings when you need them.",
+  "hashtags": [
+    "#indiatravel",
+    "#incredibleindia",
+    "#travelindia",
+    "#spiti",
+    "#spitivalley",
+    "#himachal",
+    "#kaza",
+    "#budgettravelindia",
+    "#kinnaur",
+    "#tabo",
+    "#himalayas",
+    "#roadtripindia"
+  ],
+  "alt_text": "Carousel with a 4-day budget itinerary for Spiti Valley from Shimla.",
+  "photo_query": "Spiti valley monastery",
+  "fact_check_notes": "Bus fare and permit costs are 2025 estimates."
+}

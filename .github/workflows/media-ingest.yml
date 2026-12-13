@@ -1,0 +1,57 @@
+name: Ingest media
+
+# Pulls your own photos/videos from media/inbox (repo upload) and the Google Drive folder
+# into media/library. Videos' originals go to the "media-library" release (inbox) or stay in Drive.
+# The next Monday routine looks at the thumbnails and describes each item.
+on:
+  push:
+    branches: [main]
+    paths: ["media/inbox/**"]
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST daily, picks up new Drive files
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: media-ingest
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ingest
+        run: python run.py media-ingest
+      - name: Upload video originals to the "media-library" release
+        run: |
+          if [ -s media/.to_upload ]; then
+            gh release view media-library >/dev/null 2>&1 || \
+              gh release create media-library --prerelease --title "Media library" --notes "Original video files."
+            while read -r f; do gh release upload media-library "$f" --clobber; done < media/.to_upload
+            rm media/.to_upload
+          fi
+      - name: Commit library
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "ig-bot@users.noreply.github.com"
+          git add -A media/inbox media/library
+          git diff --cached --quiet || git commit -m "media: ingest $(date -u +%F)"
+          git pull --rebase && git push
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python run.py notify "FAILED: media ingest. Open the run to see why." --with-run

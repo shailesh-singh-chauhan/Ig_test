@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --accent: {{ theme.accent }};
+    --text: {{ theme.text }};
+    --from: {{ theme.bg_from }};
+    --to: {{ theme.bg_to }};
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body { font-family: {{ theme.font | safe }}; color: var(--text); position: relative; }
+
+  /* full-frame layer: shade + progress + handle + headline (kept clear of the Shorts UI on the right and bottom) */
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,0) 32%, rgba(0,0,0,0) 52%, rgba(0,0,0,.55) 78%, rgba(0,0,0,.7) 100%); }
+  .bar { position: absolute; left: 0; right: 0; top: 0; height: 10px; background: rgba(255,255,255,.2); }
+  .bar > div { height: 100%; width: {{ progress }}%; background: var(--accent); }
+  .handle { position: absolute; left: 72px; top: 150px; font-size: 30px; font-weight: 700; letter-spacing: .02em;
+    text-shadow: 0 2px 10px rgba(0,0,0,.7); }
+  .head { position: absolute; left: 72px; right: 170px; top: 220px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+  .tag { background: var(--accent); color: #111; font-weight: 800; font-size: 34px; letter-spacing: .12em;
+    padding: 10px 22px; border-radius: 12px; }
+  .onscreen { font-size: 80px; line-height: 1.04; font-weight: 900; letter-spacing: -.01em; text-wrap: balance;
+    text-shadow: 0 4px 28px rgba(0,0,0,.65); }
+
+  /* caption layer: the words being spoken, big, centre-left of the safe area */
+  .cap { position: absolute; left: 64px; right: 170px; top: 1060px; text-align: center;
+    font-size: 86px; line-height: 1.08; font-weight: 900; text-wrap: balance;
+    text-shadow: 0 0 6px #000, 5px 5px 0 #000, -5px -5px 0 #000, 5px -5px 0 #000, -5px 5px 0 #000,
+                 0 5px 0 #000, 0 -5px 0 #000, 5px 0 0 #000, -5px 0 0 #000, 0 10px 24px rgba(0,0,0,.6); }
+  .cap .hl { color: var(--accent); }
+
+  /* fallback background card (no stock video available) */
+  .bg { position: absolute; inset: 0; background: linear-gradient(160deg, var(--from), var(--to)); overflow: hidden; }
+  .bg .photo { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .bg .ghost { position: absolute; left: 56px; right: 56px; bottom: 460px; font-size: 230px; line-height: .9; font-weight: 900;
+    color: var(--text); opacity: .07; word-break: break-word; }
+  .bg .ring { position: absolute; right: -260px; top: 520px; width: 760px; height: 760px; border-radius: 50%;
+    border: 70px solid var(--accent); opacity: .08; }
+</style>
+</head>
+<body>
+{% if mode == 'bg' %}
+  <div class="bg">
+    {% if photo %}<div class="photo" style="background-image:url('{{ photo }}')"></div>{% endif %}
+    <div class="ring"></div>
+    <div class="ghost">{{ ghost }}</div>
+  </div>
+{% elif mode == 'frame' %}
+  <div class="shade"></div>
+  <div class="bar"><div></div></div>
+  <div class="handle">{{ handle }}</div>
+  {% if ai_badge %}<div style="position:absolute;left:72px;top:200px;background:rgba(0,0,0,.55);color:#f8fafc;font-size:24px;font-weight:700;letter-spacing:.08em;padding:6px 14px;border-radius:8px">AI ILLUSTRATION</div>{% endif %}
+  <div class="head">
+    {% if tag %}<div class="tag">{{ tag }}</div>{% endif %}
+    {% if onscreen %}<div class="onscreen">{{ onscreen }}</div>{% endif %}
+  </div>
+{% else %}
+  <div class="cap">{% for w, hl in words %}{% if hl %}<span class="hl">{{ w }}</span>{% else %}{{ w }}{% endif %} {% endfor %}</div>
+{% endif %}
+</body>
+</html>

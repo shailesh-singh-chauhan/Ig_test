@@ -1,0 +1,226 @@
+# Everything Claude needs to know about the account. Edit freely.
+
+handle: "@atlas.in.hand"         # shown on every slide footer
+name: "Atlas in Hand"
+niche: "Offbeat and practical India travel for Indian and international travellers"
+
+audience: >
+  Indians aged 22-38 planning weekend trips and 5-10 day holidays inside India,
+  plus first-time foreign visitors. They want real costs, exact routes, timing,
+  and places that aren't on every list.
+
+voice: >
+  Direct, warm, specific. Sounds like a well-travelled friend, not a tourism board.
+  Uses real numbers (INR costs, km, hours, months). Short sentences. No clichés
+  like "hidden gem", "paradise", "breathtaking", "bucket list". Light humour OK.
+  Indian English spelling. Never invents facts: if unsure of a price, give a range.
+
+# Content pillars with target share of weekly posts (must sum to ~1.0)
+pillars:
+  - key: itinerary
+    weight: 0.30
+    description: "Day-by-day plans with route, stay area, costs. e.g. '4 days in Spiti on 12k'"
+  - key: offbeat
+    weight: 0.25
+    description: "Lesser-known places as alternatives to crowded ones. e.g. 'Skip Manali, go to Jibhi'"
+  - key: costs_hacks
+    weight: 0.20
+    description: "Budgets, bookings, train/flight tricks, timing. e.g. 'Tatkal that actually works'"
+  - key: seasonal
+    weight: 0.15
+    description: "What's best THIS month / next month. Festivals, weather windows, snow, monsoon."
+  - key: mistakes
+    weight: 0.10
+    description: "Mistakes first-timers make at a destination and the fix."
+
+# Posting schedule (IST). Carousels only in Phase 1.
+posting:
+  posts_per_week: 5
+  days: [Mon, Tue, Thu, Fri, Sun]
+  time_ist: "18:30"
+
+carousel:
+  min_slides: 6
+  max_slides: 9
+  width: 1080
+  height: 1350
+  theme:
+    bg_from: "#0f172a"
+    bg_to: "#1e293b"
+    accent: "#f59e0b"
+    text: "#f8fafc"
+    muted: "#cbd5e1"
+    font: "'Segoe UI', Inter, 'Noto Sans', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif"
+
+# Shorts / Reels (Phase 2). Scripts are written by the Monday routine, rendered by GitHub Actions.
+shorts:
+  per_week: 7
+  posting:
+    days: [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
+  max_seconds: 55
+  min_words: 60
+  max_words: 140
+  words_per_second: 2.6        # only for the silent preview and estimates
+  voice:
+    model: eleven_multilingual_v2   # handles Indian place names well
+    stability: 0.45
+    similarity_boost: 0.8
+    style: 0.15
+  youtube:
+    category_id: "19"          # Travel & Events
+    language: en
+    made_for_kids: false
+    synthetic_media: true      # cloned voice -> YouTube asks you to disclose it
+  to_instagram: true           # also post each Short as an Instagram Reel
+
+# Long YouTube videos (16:9, 6-12 min) from the story engine
+long_video:
+  per_week: 1
+  posting:
+    days: [Sat]
+  # Shorts are what get discovered; long videos are what earn watch hours and most ad revenue.
+
+# Finishing for story videos (pipeline/finish.py). Each part can be switched off.
+video_style:
+  grade: warm            # warm | neutral | off  (per-clip correction + one channel look)
+  vignette: true
+  transitions: true      # zoom/whip on fast Short beats, flash on reveals, crossfades on calm long-form beats
+  sfx: true              # synthesised whooshes, pops, hits and map ticks under the voice
+  sfx_volume: 0.55
+  # Everything below is optional fine-tuning (defaults shown).
+  # looks:                 # override or add looks; select one with `grade:`
+  #   warm: {curves: "0/0.025 0.25/0.21 0.5/0.5 0.75/0.79 1/0.975", colorbalance: "rs=-0.03:bs=0.045:rh=0.045:bh=-0.04", saturation: 1.1}
+  transition_seconds: {fade: 0.4, zoom: 0.3, whip: 0.24, flash: 0.22}
+  sfx_gain: {whoosh: 0.5, hit: 0.7, pop: 0.35, tick: 0.3}
+  route_seconds: {short: 3.6, long: 5.0}     # how long a route map stays on screen
+  pacing:                                   # target shot length in seconds per beat role
+    short: {target: {hook: 1.3, cta: 2.4, default: 2.1}, min: 0.55, max: 1.9}
+    long: {target: {hook: 2.6, promise: 3.4, recap: 3.2, cta: 4.0, default: 4.6}, min: 0.5, max: 1.8}
+
+# Your own photos/videos and AI illustrations
+media:
+  photo_max_px: 2160          # long edge kept in the library (EXIF and GPS are stripped)
+  prefer_own_media: true
+  ai_image:
+    model: gemini-2.5-flash-image
+    # Appended to every AI prompt so the result is clearly an illustration, never a fake photo
+    style: >
+      Flat editorial illustration with clean vector shapes and soft grain, palette of deep navy,
+      slate and warm amber. Clearly stylised, not a photograph, no photorealism. No text, no logos,
+      no real or identifiable people.
+
+# Cross-links between the two channels (used in captions and descriptions)
+links:
+  instagram: "https://instagram.com/atlas.in.hand"
+  youtube: "https://youtube.com/@atlas.in.hand"   # update if your YouTube handle differs
+
+# Affiliate links (your first income). Paste YOUR tracking links in `url`; empty ones are skipped.
+# A link goes into a YouTube description when one of its keywords appears in that video's
+# text, or always if `always: true`. Sign-ups: Travelpayouts (one account for Booking.com,
+# Agoda, Klook, Airalo and more), Amazon Associates India, GetYourGuide Partners.
+affiliate:
+  heading: "Plan this trip (links I use)"
+  disclosure: "Some links above are affiliate links: I may earn a small commission at no extra cost to you."
+  max_links: 4
+  # Instagram captions can't hold clickable links: point to a link-in-bio page instead (or leave empty)
+  instagram_line: ""            # e.g. "Hotel, train and gear links: link in bio"
+  links:
+    - label: "Hotels and homestays"
+      url: ""
+      keywords: [hotel, homestay, stay, hostel, resort, camp, accommodation, room]
+    - label: "Tours and activities"
+      url: ""
+      keywords: [tour, trek, safari, rafting, activity, ticket, cruise, houseboat, paragliding]
+    - label: "Flights and trains"
+      url: ""
+      keywords: [flight, train, irctc, tatkal, bus, airport]
+    - label: "Travel insurance"
+      url: ""
+      keywords: [insurance, trek, ladakh, spiti, international, foreigner]
+    - label: "eSIM for foreign visitors"
+      url: ""
+      keywords: [foreigner, foreign visitor, sim, international, first-time visitor]
+    - label: "Travel gear I recommend"
+      url: ""
+      keywords: [packing, gear, jacket, shoes, backpack, power bank, camera]
+    - label: "Free trip planner (my itinerary PDFs)"
+      url: ""
+      always: true
+
+hashtags:
+  always: ["#indiatravel", "#incredibleindia", "#travelindia"]
+  pool_size: 18          # total hashtags per caption incl. 'always'
+
+# Who writes plans, carousels, video scripts, the calendar and the weekly summary when they
+# are written on GitHub Actions (weekly-plan.yml). The WRITER repo variable overrides this.
+#   gemini: free tier, key from aistudio.google.com  ->  secret GEMINI_API_KEY
+#   claude: Anthropic API                              ->  secret ANTHROPIC_API_KEY
+#   auto:   whichever key is set
+# (With a Claude Code routine instead, leave WRITER unset: the routine writes, Actions only render.)
+writer:
+  provider: auto
+  gemini_models: ["gemini-2.5-flash", "gemini-2.5-flash-lite"]   # first available is used; check AI Studio for newer free models
+  min_seconds_between_calls: 7      # free tier allows ~10 requests a minute
+
+# Where the audience is: used for search suggestions, YouTube research and map lookups.
+region:
+  country_code: in        # search suggestions + place lookups limited to this country
+  country_name: india
+  youtube_region: IN
+  language: en
+
+# How trend research picks what to look up (pipeline/trends.py). Patterns are probed per place;
+# pillars that perform better on our channel get their patterns probed first.
+trend_research:
+  max_places: 8               # places probed per scan
+  performer_places: 3         # of which: places from our best-performing content
+  patterns_per_place: 3
+  pillar_patterns:
+    itinerary: ["itinerary", "trip plan", "in 3 days"]
+    offbeat: ["offbeat places", "places near", "alternative"]
+    costs_hacks: ["budget", "trip cost", "how to reach"]
+    seasonal: ["best time to visit", "in {month}"]
+    mistakes: ["tips", "things to know"]
+  youtube_queries: ["india travel", "india trip budget"]
+  # month-level queries used when refreshing the seasonal calendar
+  season_discovery_patterns:
+    - "places to visit in {month} in {country}"
+    - "best places to visit in {country} in {month}"
+    - "{month} trip {country}"
+    - "festivals in {month} {country}"
+  # autocomplete results containing these are dropped (other meanings, other-language channels, news)
+  noise: ["tripura", "tripathi", "tripadvisor", "psc", " live", "song", "malayalam", "tamil", "telugu",
+          "kannada", "highlights", "collection", "tmkoc", "dress", "budget 20", "vlog"]
+
+# External services (free/public). Change if you self-host or they change.
+services:
+  graph_api_version: v21.0
+  nominatim_url: "https://nominatim.openstreetmap.org/search"
+  osrm_url: "https://router.project-osrm.org"
+
+# Extra font files (TTF) to try first for map labels; the defaults cover Linux, Windows, macOS.
+fonts: []
+
+# The learned calendar (config/seasons.json) is refreshed by the Monday routine when older than this.
+seasons_refresh_days: 30
+
+# Seasonal calendar SEED: only the starting point. The monthly refresh writes config/seasons.json
+# from search data, our performance and verified dates; that learned list is used first.
+seasons:
+  Jan: ["Rann of Kutch (Rann Utsav)", "Jaisalmer", "Hampi", "Kerala backwaters", "Andaman", "Rajasthan forts"]
+  Feb: ["Goa (shoulder)", "Kaziranga", "Khajuraho dance festival", "Varanasi", "Meghalaya", "Tadoba safari"]
+  Mar: ["Holi in Mathura/Vrindavan", "Sikkim rhododendrons", "Gokarna", "Coorg", "Bandhavgarh"]
+  Apr: ["Auli (late snow)", "Kashmir tulips", "Munnar", "Kodaikanal", "Ooty", "Pangong opens"]
+  May: ["Ladakh road trips", "Spiti via Shimla", "Tirthan/Jibhi", "Kasol", "Dalhousie", "Coonoor"]
+  Jun: ["Ladakh", "Spiti", "Valley of Flowers opens (late Jun)", "Lahaul", "Chopta"]
+  Jul: ["Valley of Flowers", "Meghalaya waterfalls", "Lonavala/Malshej monsoon", "Agumbe", "Coorg monsoon"]
+  Aug: ["Valley of Flowers", "Ladakh", "Spiti", "Chikmagalur monsoon", "Dudhsagar", "Independence Day long weekend"]
+  Sep: ["Ladakh last window", "Spiti", "Kaas plateau flowers", "Meghalaya", "Ziro festival"]
+  Oct: ["Rajasthan season opens", "Kashmir autumn", "Dussehra Mysuru", "Pushkar fair (Oct/Nov)", "Hampi", "Goa season"]
+  Nov: ["Pushkar fair", "Kerala", "Andaman", "Rann Utsav starts", "Hornbill festival (Dec)", "Diwali trips", "Jaisalmer"]
+  Dec: ["Hornbill festival Nagaland", "Goa", "Rann Utsav", "Gulmarg snow", "Auli skiing", "Kerala", "Christmas-NY planning"]
+
+# Reddit communities the trend scanner reads (public JSON, no login)
+trend_sources:
+  subreddits: ["indiatravel", "IncredibleIndia", "solotravel_india", "india_tourism"]
+  google_trends_geo: "IN"

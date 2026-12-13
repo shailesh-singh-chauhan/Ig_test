@@ -1,0 +1,51 @@
+name: Weekly insights (collect)
+
+on:
+  schedule:
+    - cron: "0 1 * * 0"   # Sunday 06:30 IST; the summary routine runs at 08:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check the Instagram token (alerts before it expires)
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python run.py ig-token-check
+      - name: Pull insights + summary (with WRITER set; otherwise a Claude Code routine writes the summary)
+        env:
+          WRITER: ${{ vars.WRITER }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/content
+        run: python run.py analytics --auto
+      - name: Commit analytics
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "ig-bot@users.noreply.github.com"
+          git add content/analytics
+          git diff --cached --quiet || git commit -m "analytics: $(date -u +%F)"
+          git pull --rebase && git push
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python run.py notify "FAILED: weekly insights / Instagram token check. Open the run to see why." --with-run

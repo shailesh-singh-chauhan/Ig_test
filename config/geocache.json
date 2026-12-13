@@ -1,0 +1,11 @@
+{
+ "chandigarh": {"lat": 30.7333, "lon": 76.7794, "source": "seed"},
+ "delhi": {"lat": 28.6139, "lon": 77.209, "source": "seed"},
+ "kaza": {"lat": 32.2276, "lon": 78.071, "source": "seed"},
+ "manali": {"lat": 32.2432, "lon": 77.1892, "source": "seed"},
+ "nako": {"lat": 31.8799, "lon": 78.6277, "source": "seed"},
+ "narkanda": {"lat": 31.2588, "lon": 77.4586, "source": "seed"},
+ "reckong peo": {"lat": 31.5384, "lon": 78.2709, "source": "seed"},
+ "shimla": {"lat": 31.1048, "lon": 77.1734, "source": "seed"},
+ "tabo": {"lat": 32.0937, "lon": 78.3866, "source": "seed"}
+}

@@ -1,0 +1,24 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+# downloaded stock photos are re-fetched; rendered slides ARE committed (Instagram pulls them from the repo)
+content/posts/*/photo_*.jpg
+content/trends/raw_*.json
+# Shorts: rendered videos live in the "shorts-media" GitHub release, not in git
+content/shorts/*/*.mp4
+content/shorts/*/_build/
+content/shorts/.rendered
+# Media library: originals of videos live in Drive or the "media-library" release
+media/cache/
+media/.to_upload
+# Story videos: MP4s and build files are regenerated; story.json, edl.json, srt, description are kept
+content/videos/*/*.mp4
+content/videos/*/_build/
+content/videos/*/edl.rendered.json
+content/videos/.rendered
+# local demos and test runs: never commit them (the daily publisher would post them)
+content/videos/demo-*/
+content/videos/zz-*/
+content/shorts/demo-*/

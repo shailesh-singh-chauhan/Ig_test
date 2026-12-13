@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --accent: {{ theme.accent }}; --text: {{ theme.text }}; --from: {{ theme.bg_from }}; --to: {{ theme.bg_to }}; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: {{ W }}px; height: {{ H }}px; overflow: hidden; background: transparent; }
+  body { font-family: {{ theme.font | safe }}; color: var(--text); position: relative; }
+  .outline { text-shadow: 0 0 6px #000, 4px 4px 0 #000, -4px -4px 0 #000, 4px -4px 0 #000, -4px 4px 0 #000,
+                          0 4px 0 #000, 0 -4px 0 #000, 4px 0 0 #000, -4px 0 0 #000, 0 10px 24px rgba(0,0,0,.6); }
+  .hl { color: var(--accent); }
+  .pill { display: inline-block; background: var(--accent); color: #111; font-weight: 800; letter-spacing: .12em; border-radius: 12px; }
+
+  /* ---------- Short (1080x1920): headline frame + captions, clear of the Shorts UI (right 170px, bottom) */
+  .s-shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,0) 32%, rgba(0,0,0,0) 52%, rgba(0,0,0,.55) 78%, rgba(0,0,0,.7) 100%); }
+  .s-bar { position: absolute; left: 0; right: 0; top: 0; height: 10px; background: rgba(255,255,255,.2); }
+  .s-bar > div { height: 100%; background: var(--accent); }
+  .s-handle { position: absolute; left: 72px; top: 150px; font-size: 30px; font-weight: 700; text-shadow: 0 2px 10px rgba(0,0,0,.7); }
+  .s-head { position: absolute; left: 72px; right: 170px; top: 220px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+  .s-head .pill { font-size: 34px; padding: 10px 22px; }
+  .s-on { font-size: 80px; line-height: 1.04; font-weight: 900; text-wrap: balance; text-shadow: 0 4px 28px rgba(0,0,0,.65); }
+  .s-cap { position: absolute; left: 64px; right: 170px; top: 1060px; text-align: center;
+    font-size: 86px; line-height: 1.08; font-weight: 900; text-wrap: balance; }
+
+  /* ---------- Long (1920x1080): lower third, watermark */
+  .l-lower { position: absolute; left: 96px; bottom: 110px; max-width: 1100px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .l-lower .pill { font-size: 24px; padding: 8px 16px; border-radius: 8px; }
+  .l-lower .box { background: rgba(10,15,30,.78); border-left: 8px solid var(--accent); padding: 18px 30px 20px;
+    font-size: 52px; font-weight: 800; line-height: 1.1; border-radius: 0 12px 12px 0; }
+  .l-mark { position: absolute; right: 56px; top: 44px; font-size: 26px; font-weight: 700; opacity: .7; text-shadow: 0 2px 10px rgba(0,0,0,.7); }
+
+  /* ---------- full cards (opaque): chapter card, fallback background card */
+  .card { position: absolute; inset: 0; background: linear-gradient(160deg, var(--from), var(--to)); overflow: hidden; }
+  .card .ring { position: absolute; border-radius: 50%; border: solid var(--accent); opacity: .09; }
+  .card .ghost { position: absolute; font-weight: 900; color: var(--text); opacity: .07; line-height: .9; word-break: break-word; }
+  .chap { position: absolute; display: flex; flex-direction: column; justify-content: center; }
+  .chap .num { color: var(--accent); font-weight: 800; letter-spacing: .2em; }
+  .chap .title { font-weight: 900; line-height: 1.02; text-wrap: balance; }
+
+  .ai { position: absolute; background: rgba(0,0,0,.55); color: #f8fafc; font-weight: 700; letter-spacing: .08em; border-radius: 8px; }
+</style>
+</head>
+<body>
+{% set short = W < H %}
+{% if mode == 'frame' %}
+  <div class="s-shade"></div>
+  <div class="s-bar"><div style="width: {{ progress }}%"></div></div>
+  <div class="s-handle">{{ handle }}</div>
+  <div class="s-head">
+    {% if tag %}<div class="pill">{{ tag }}</div>{% endif %}
+    {% if onscreen %}<div class="s-on">{{ onscreen }}</div>{% endif %}
+  </div>
+{% elif mode == 'caption' %}
+  <div class="s-cap outline">{% for w, hl in words %}{% if hl %}<span class="hl">{{ w }}</span>{% else %}{{ w }}{% endif %} {% endfor %}</div>
+{% elif mode == 'lower' %}
+  <div class="l-lower">
+    {% if tag %}<div class="pill">{{ tag }}</div>{% endif %}
+    <div class="box">{{ onscreen }}</div>
+  </div>
+{% elif mode == 'watermark' %}
+  <div class="l-mark">{{ handle }}</div>
+{% elif mode == 'chapter' %}
+  <div class="card">
+    <div class="ring" style="{% if short %}right:-260px;top:520px;width:760px;height:760px;border-width:70px{% else %}right:-200px;top:-180px;width:720px;height:720px;border-width:64px{% endif %}"></div>
+  </div>
+  <div class="chap" style="{% if short %}left:80px;right:120px;top:0;bottom:0{% else %}left:140px;right:500px;top:0;bottom:0{% endif %}">
+    <div class="num" style="font-size: {{ 34 if short else 30 }}px; margin-bottom: 22px">CHAPTER {{ num }}</div>
+    <div class="title" style="font-size: {{ 110 if short else 104 }}px">{{ title }}</div>
+  </div>
+{% elif mode == 'card' %}
+  <div class="card">
+    <div class="ring" style="{% if short %}right:-260px;top:520px;width:760px;height:760px;border-width:70px{% else %}right:-200px;top:-180px;width:720px;height:720px;border-width:64px{% endif %}"></div>
+    <div class="ghost" style="{% if short %}left:56px;right:56px;bottom:460px;font-size:230px{% else %}left:120px;right:520px;top:150px;font-size:200px{% endif %}">{{ ghost }}</div>
+  </div>
+{% elif mode == 'thumb' %}
+  <div style="position:absolute;inset:0;background:linear-gradient(160deg,var(--from),var(--to))"></div>
+  {% if photo %}<div style="position:absolute;inset:0;background:url('{{ photo }}') center/cover"></div>{% endif %}
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,0) 80%)"></div>
+  <div style="position:absolute;left:64px;top:0;bottom:0;width:760px;display:flex;flex-direction:column;justify-content:center;gap:22px">
+    {% if tag %}<div class="pill" style="align-self:flex-start;font-size:30px;padding:8px 18px">{{ tag }}</div>{% endif %}
+    <div class="outline" style="font-size:112px;line-height:.98;font-weight:900;text-transform:uppercase;text-wrap:balance">{% for w, hl in words %}{% if hl %}<span class="hl">{{ w }}</span>{% else %}{{ w }}{% endif %} {% endfor %}</div>
+  </div>
+{% elif mode == 'ai' %}
+  <div class="ai" style="{% if short %}left:72px;top:200px;font-size:24px;padding:6px 14px{% else %}left:56px;top:44px;font-size:22px;padding:6px 14px{% endif %}">AI ILLUSTRATION</div>
+{% endif %}
+</body>
+</html>
