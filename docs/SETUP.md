@@ -63,6 +63,38 @@ In the Sheet you can change **Status** (pending / approved / rejected), **Post d
    private and you press Publish in YouTube Studio. After approval add the variable
    `YT_PRIVACY` = `public` (Settings → Secrets and variables → Actions → Variables).
 
+### Step 3b: Your personal Google account for Drive + the Sheet (optional)
+
+If your photos and the Sheet live in a different Google account from the YouTube channel, give
+that account its own **read-only** login:
+
+1. Same OAuth Playground, same Client ID/secret, but paste only these scopes:
+   ```
+   https://www.googleapis.com/auth/drive.readonly https://www.googleapis.com/auth/spreadsheets
+   ```
+2. **Authorize APIs** → sign in with your **personal** account. Google may say the app isn't
+   verified: it's your own app, so click **Advanced → Go to chalain-ghoomne**.
+3. Exchange for tokens → copy the **Refresh token** → secret `DRIVE_REFRESH_TOKEN`.
+
+The pipeline then reads Drive and writes the Sheet as your personal account, and uploads to
+YouTube as the channel account. Drive access is read-only: nothing in your Drive can be changed or
+deleted, and only the two folders in `DRIVE_FOLDER_ID` / `DRIVE_AI_CLIPS_FOLDER_ID` are ever opened.
+(The Sheet scope can edit Google Sheets in that account; the pipeline only touches `SHEET_ID`.)
+
+## Keeping the accounts safe
+
+- **2-Step Verification on everything:** both Google accounts, GitHub, Instagram/Facebook,
+  ElevenLabs. (Google: myaccount.google.com → Security. GitHub: Settings → Password and authentication.)
+- **Keys only in GitHub secrets.** They're encrypted, hidden in logs, and never in the code. Never
+  paste them in chats, emails or files.
+- **The repo is public, the secrets are not.** Nobody else can push to it or run its workflows
+  with your secrets; don't add collaborators you don't fully trust.
+- **Check and revoke access any time:** myaccount.google.com/permissions (Google logins),
+  github.com/settings/installations (Claude GitHub app). If a key may have leaked, revoke it there
+  and create a new one.
+- **Watch for alerts:** Google emails you on new sign-ins and new app access. If you get one you
+  didn't expect, revoke access first and ask questions later.
+
 ## Step 4: The voice (free Google TTS now, your own voice later)
 
 **Now, free:** aistudio.google.com → sign in → **Get API key** → Create API key (no card needed).
@@ -99,7 +131,7 @@ clouds and water, natural colours, no people, smooth camera"* → 9:16, 5 s → 
 ## Checklist of secrets
 
 `SHEET_ID`, `DRIVE_FOLDER_ID`, `DRIVE_AI_CLIPS_FOLDER_ID`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`,
-`YT_REFRESH_TOKEN`, `GEMINI_API_KEY`, `IG_USER_ID`, `IG_ACCESS_TOKEN`,
+`YT_REFRESH_TOKEN`, (`DRIVE_REFRESH_TOKEN` if Drive is another account), `GEMINI_API_KEY`, `IG_USER_ID`, `IG_ACCESS_TOKEN`,
 `PEXELS_API_KEY`, `PIXABAY_API_KEY` (+ later `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`; optional `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`).
 
 *(Running it on a computer with Docker instead is described in [SETUP_MAC.md](SETUP_MAC.md); it
