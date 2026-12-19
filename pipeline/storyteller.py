@@ -452,6 +452,13 @@ def plan(s: Story, sid: str, allow_silent: bool = False, offline: bool = False) 
     beats, chapters, voice_wav, total, silent = narrate(s, build, allow_silent)
     track = music.pick(s.music, sid)
     grid = music.beat_grid(track, total) if track else None
+    if track is None and load_brand().get("music", {}).get("generate", True):
+        from . import musicgen
+        mood = "calm" if s.format == "long" else "upbeat"
+        track = build / f"music_{mood}.wav"
+        info = musicgen.generate(track, sid, mood)
+        grid = musicgen.grid(info["bpm"], total)
+        print(f"  music: generated {info['mood']} loop in {info['key']}, {info['bpm']:.0f} BPM")
 
     caster = Caster(s, offline)
     shots, overlays = [], []

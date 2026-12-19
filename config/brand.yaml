@@ -128,6 +128,11 @@ drive:
 # Google account and fills this in. (SHEET_ID secret overrides it.)
 sheet_id: "1M4ljPa7UXkfgOZcpKWYWS4_aJUO1QcmjcVOyZrJmfeM"
 
+# Background music. Tracks from your Drive "Music" folder are used first; with none, a soft
+# royalty-free loop is generated for each video (upbeat for Shorts, calm for long videos).
+music:
+  generate: true
+
 # Your own photos/videos and AI illustrations
 media:
   photo_max_px: 2160          # long edge kept in the library (EXIF and GPS are stripped)
