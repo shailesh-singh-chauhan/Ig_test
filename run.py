@@ -332,6 +332,7 @@ def cmd_media_pending(_a):
         print("nothing to describe"); return
     for it in items:
         extra = f" {it['duration']} s, thumbs at {it['thumb_times']} s" if it["kind"] == "video" else ""
+        extra += "  AI CLIP" if it.get("ai_generated") else ""
         print(f"{it['id']}  {it['kind']} {it['orientation']} {it['width']}x{it['height']}{extra}  "
               f"file={it.get('filename')} taken={it.get('taken')}")
         for t in it["thumbs"]:
@@ -349,7 +350,8 @@ def cmd_media_list(_a):
     from pipeline import library
     for it in library.load_catalog():
         print(f"{it['id']}  {it['status']:5} {it['kind']:5} {it.get('orientation',''):9} q{it.get('quality','-')} "
-              f"used {len(it['used_in'])}x  {it.get('location') or it.get('filename','')}")
+              f"used {len(it['used_in'])}x  {it.get('location') or it.get('filename','')}"
+              f"{'  [AI clip]' if it.get('ai_generated') else ''}")
 
 
 # ------------------------------------------------------------------ Shorts
@@ -454,7 +456,8 @@ def _story_texts(sid):
     yt = (d / "description.txt").read_text(encoding="utf-8") if (d / "description.txt").exists() else description(s, edl)
     from pipeline.affiliate import add_to_description, instagram_line
     yt = add_to_description(yt, _story_text_for_links(s))
-    ai = "\n\nSome visuals are AI-generated illustrations." if edl.get("ai_used") else ""
+    from pipeline.storyteller import ai_note
+    ai = f"\n\n{ai_note(edl)}" if ai_note(edl) else ""
     bio = f"\n\n{instagram_line()}" if instagram_line() else ""
     ig = (f"{(s.ig_caption or s.logline).strip()}{ai}{bio}\n\nWatch more on YouTube: {brand.get('links', {}).get('youtube', '')}"
           f"\n.\n.\n{' '.join(dict.fromkeys([*s.hashtags, *brand['hashtags']['always']]))}")
@@ -540,6 +543,7 @@ def cmd_long_approve(a):
 def cmd_long_publish(a):
     """Next approved long video due today -> YouTube, with subtitles and custom thumbnail."""
     from pipeline import youtube
+    from pipeline.settings import load_brand
     from pipeline.storyteller import story_dir
     row = approval.LONG.due_for_publish()
     if not row:
@@ -555,7 +559,10 @@ def cmd_long_publish(a):
     print(f"YouTube: https://youtu.be/{vid}")
     approval.LONG.mark_published(sid, yt_video_id=vid)
     d = story_dir(sid)
-    for what, fn in (("subtitles", lambda: youtube.upload_captions(vid, d / f"{sid}.srt")),
+    for what, fn in (("subtitles", lambda: youtube.upload_captions(
+                         vid, d / f"{sid}.srt",
+                         language=load_brand().get("shorts", {}).get("youtube", {}).get("caption_language", "en"),
+                         name=load_brand().get("shorts", {}).get("youtube", {}).get("caption_name", "English"))),
                      ("thumbnail", lambda: youtube.set_thumbnail(vid, d / f"{sid}_thumb.jpg"))):
         try:
             fn(); print(f"  {what} added")

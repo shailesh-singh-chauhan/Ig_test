@@ -1,4 +1,6 @@
-# India Travel IG – Phase 1 (carousels)
+# Chalain Ghoomne – India travel pipeline (Instagram + YouTube)
+
+**Running it on your Mac with n8n:** see [docs/SETUP_MAC.md](docs/SETUP_MAC.md).
 
 An automated Instagram content pipeline for an India-travel Creator account.
 

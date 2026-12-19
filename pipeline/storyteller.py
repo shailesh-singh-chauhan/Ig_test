@@ -273,6 +273,7 @@ class Caster:
         self.used: dict[str, int] = {}
         self.credits: dict[str, str] = {}
         self.ai_used = False
+        self.ai_video_used = False   # AI clips from the library (e.g. made in Kling)
         self.motion_i = 0
 
     def _motion(self, energy: str) -> str:
@@ -317,6 +318,9 @@ class Caster:
         key = f"own:{mid}"
         self._note(key)
         base = {"path": str(path), "key": key, "fit": self._fit(it["width"], it["height"]), "credit": None}
+        if it.get("ai_generated"):
+            self.ai_video_used = True
+            base["ai_clip"] = True
         if it["kind"] == "photo":
             return {**base, "type": "still", "motion": self._motion(energy)}
         start, speed, loop = self._video_in(it["duration"], L, k, it.get("best_segments"))
@@ -548,6 +552,7 @@ def plan(s: Story, sid: str, allow_silent: bool = False, offline: bool = False) 
         "music": relpath(track) if track else None, "bpm": grid["bpm"] if grid else None,
         "shots": shots, "overlays": overlays, "chapters": chapters,
         "credits": sorted(set(caster.credits.values())), "ai_used": caster.ai_used,
+        "ai_video_used": caster.ai_video_used,
     }
     d = story_dir(sid)
     (d / "edl.json").write_text(json.dumps(edl, indent=1, ensure_ascii=False), encoding="utf-8")
@@ -557,13 +562,26 @@ def plan(s: Story, sid: str, allow_silent: bool = False, offline: bool = False) 
     return edl
 
 
+def ai_note(edl: dict) -> str:
+    """Disclosure line for captions/descriptions ('' if no AI visuals were used)."""
+    clips, ill = edl.get("ai_video_used"), edl.get("ai_used")
+    if clips and ill:
+        return "Some clips and illustrations in this video are AI-generated."
+    if clips:
+        return "Some clips in this video are AI-generated."
+    if ill:
+        return "Some visuals are AI-generated illustrations."
+    return ""
+
+
 def description(s: Story, edl: dict) -> str:
     links = load_brand().get("links", {})
     parts = [s.yt_description.strip()]
     if s.format == "long" and len(edl["chapters"]) >= 3:
         parts.append("Chapters\n" + chapter_text(edl["chapters"]))
-    if edl["ai_used"]:
-        parts.append("Some visuals are AI-generated illustrations.")
+    note = ai_note(edl)
+    if note:
+        parts.append(note)
     if links.get("instagram"):
         parts.append(f"Plans, costs and maps on Instagram: {links['instagram']}")
     if edl["credits"]:
