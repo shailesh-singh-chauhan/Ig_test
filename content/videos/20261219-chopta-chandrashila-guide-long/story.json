@@ -1,0 +1,327 @@
+{
+  "slug": "20261219-chopta-chandrashila-guide-long",
+  "format": "long",
+  "title": "Chopta Tungnath Chandrashila Trek: Delhi se 3 din, poora plan aur kharcha (Winter Guide)",
+  "logline": "Pehli baar Himalayan trek plan karne waalon ke liye: Delhi se Chopta ka raasta, trek ka asli level, winter ke rules aur ₹6,000-10,000 ka budget, humari apni footage ke saath.",
+  "beats": [
+    {
+      "role": "hook",
+      "narration": "Subah ke chhe baje, haath thande, saans phooli hui, aur saamne Himalaya ki choti pe pehli dhoop. Ye Chandrashila hai, lagbhag 4,000 metre upar. Aur sun ke hairaan hoge: yahan tak pahunchne ke liye bas 5 kilometre chalna padta hai.",
+      "onscreen": "Chandrashila, ~4,000 m",
+      "emphasis": ["Chandrashila", "4,000", "5"],
+      "visuals": [
+        {"media_id": "m_1c0fca365a", "prefer": "video"},
+        {"media_id": "m_a77a4c0144", "prefer": "video", "anchor": "pehli dhoop"},
+        {"media_id": "m_ea9f2a1559", "anchor": "5 kilometre"}
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "promise",
+      "narration": "Is video ke end tak aapko pata hoga: Delhi se Chopta kaise pahunchna hai, trek kitna mushkil hai, winter mein kya badal jaata hai, aur poora trip kitne mein hota hai. Aur ek sawaal jo sab poochte hain: kya beginner ye trek kar sakta hai? Uska seedha jawab end mein milega.",
+      "onscreen": "Raasta, trek, winter, kharcha",
+      "emphasis": ["Chopta", "beginner"],
+      "visuals": [
+        {"media_id": "m_c86c48f6c0"},
+        {"media_id": "m_148158ac04", "anchor": "beginner"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "setup",
+      "chapter": "Chopta kya hai, kab jaayein",
+      "narration": "Chopta Uttarakhand ke Rudraprayag district mein ek chhota sa meadow hai, lagbhag 2,600 metre pe. Yahan se do cheezein milti hain. Pehli, Tungnath: Panch Kedar ka hissa aur duniya ka sabse ooncha Shiv mandir. Doosri, uske upar Chandrashila peak, jahan se poori Himalayan range ek line mein dikhti hai.",
+      "onscreen": "Chopta, Rudraprayag",
+      "tag": "BASICS",
+      "emphasis": ["Tungnath", "Chandrashila"],
+      "visuals": [
+        {"media_id": "m_08070920ac", "prefer": "video"},
+        {"media_id": "m_9d4c466da2", "anchor": "Tungnath"},
+        {"media_id": "m_99f424d9f2", "anchor": "Chandrashila peak"}
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "detail",
+      "chapter": "Chopta kya hai, kab jaayein",
+      "narration": "Kab jaayein? Do season hain. October aur November mein sky sabse clear hota hai, views best, snow nahi. Mid-December se February tak ye snow trek ban jaata hai: thand zyada, maza bhi zyada. Humari footage September end ki hai, monsoon ke turant baad, isliye sab kuch itna hara hai.",
+      "onscreen": "Oct-Nov clear | Dec-Feb snow",
+      "tag": "WHEN",
+      "emphasis": ["October", "February", "September"],
+      "visuals": [
+        {"media_id": "m_1b40fb4ef2"},
+        {"query": "Tungnath snow trail winter", "anchor": "snow trek"},
+        {"media_id": "m_cbb964614d", "anchor": "September end"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "tension",
+      "chapter": "Chopta kya hai, kab jaayein",
+      "narration": "Ek baat pehle hi clear kar doon. Winter mein Tungnath mandir ke kapaat band rehte hain, aur Baba ki doli neeche Makkumath chali jaati hai. Trek khula rehta hai, upar tak ja sakte ho, par darshan nahi honge. Agar darshan hi plan hai, toh garmiyon ya October mein jao.",
+      "onscreen": "Winter: kapaat band, trek khula",
+      "tag": "NOTE",
+      "emphasis": ["kapaat", "Makkumath"],
+      "visuals": [
+        {"media_id": "m_60ed93a7b3"},
+        {"media_id": "m_00797f9584", "anchor": "Trek khula"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "journey",
+      "chapter": "Delhi se Chopta: raasta",
+      "narration": "Ab raasta. Delhi se Rishikesh lagbhag 240 kilometre hai. Raat ki bus pakdo, subah Rishikesh. Wahan se Chopta lagbhag 200 kilometre aur, Devprayag, Rudraprayag aur Ukhimath hote hue. Map pe ye chhota lagta hai, par pahadi road pe 7 se 8 ghante aaram se lag jaate hain.",
+      "onscreen": "Delhi to Chopta: ~440 km",
+      "tag": "ROUTE",
+      "emphasis": ["240", "200", "7 se 8 ghante"],
+      "visuals": [
+        {"route": ["Delhi", "Rishikesh", "Devprayag", "Rudraprayag", "Ukhimath", "Chopta, Uttarakhand"], "route_mode": "road", "query": "Rishikesh Badrinath highway mountain road"},
+        {"media_id": "m_9484ef7180", "prefer": "video", "anchor": "pahadi road"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": "Delhi se Chopta: raasta",
+      "narration": "Devprayag pe Alaknanda aur Bhagirathi milke Ganga banti hain. Raaste mein paanch minute ke liye ruk jaana, ye sangam dekhne layak hai. Uske baad Rudraprayag, phir Ukhimath se road jungle mein ghus jaati hai aur Chopta tak chadhai shuru.",
+      "onscreen": "Devprayag: Ganga yahan banti hai",
+      "emphasis": ["Devprayag", "Ganga", "Ukhimath"],
+      "visuals": [
+        {"query": "Devprayag confluence Alaknanda Bhagirathi", "prefer": "any"},
+        {"media_id": "m_aaa53a1771", "prefer": "video", "anchor": "Rudraprayag"},
+        {"media_id": "m_4eb14d9db0", "prefer": "video", "anchor": "jungle mein"}
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "detail",
+      "chapter": "Delhi se Chopta: raasta",
+      "narration": "Rishikesh se aage do tareeke hain. Sasta tareeka: bus ya shared jeep se Ukhimath, phir local taxi. Aasaan tareeka: poori private cab. Agar aap chaar log ho, toh cab hi sabse sensible hai, kyunki kharcha baant jaata hai aur raaste mein jahan mann kare ruk sakte ho.",
+      "onscreen": "4 log? Cab share karo",
+      "tag": "TRANSPORT",
+      "emphasis": ["Ukhimath", "chaar log"],
+      "visuals": [
+        {"media_id": "m_d4cc3bb258", "prefer": "video"},
+        {"query": "shared jeep Uttarakhand mountain road", "anchor": "shared jeep"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "tension",
+      "chapter": "Delhi se Chopta: raasta",
+      "narration": "Aur ye road landslides ke liye bhi jaani jaati hai. Wapsi mein humne khud dekha: poori pahadi khisak ke road pe aayi hui thi, aur JCB raasta saaf kar rahi thi. Isliye plan mein hamesha ek buffer din rakho, khaaskar monsoon ke baad aur heavy snow ke time.",
+      "onscreen": "Ek buffer din zaroor rakho",
+      "tag": "WARNING",
+      "emphasis": ["landslides", "buffer din"],
+      "visuals": [
+        {"media_id": "m_76b44ca067", "prefer": "video"},
+        {"media_id": "m_c096c58e2c", "prefer": "video", "anchor": "JCB"}
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "payoff",
+      "chapter": "Delhi se Chopta: raasta",
+      "narration": "Rukna kahan hai? Chopta mein stay limited hai, isliye Duggalbitta aur Baniyakund ke camps aur guesthouses bhi dekho. Roughly ek hazaar se dhai hazaar rupaye per room milta hai. Winter mein book karte waqt pooch lo ki heater ya extra rajai milegi ya nahi.",
+      "onscreen": "Stay: ₹1,000-2,500 per room",
+      "tag": "STAY",
+      "emphasis": ["Duggalbitta", "Baniyakund"],
+      "visuals": [
+        {"query": "Chopta camp guesthouse Uttarakhand", "prefer": "any"},
+        {"query": "mountain guesthouse wooden room winter", "anchor": "heater"}
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "setup",
+      "chapter": "Trek: Chopta se Tungnath",
+      "narration": "Ab trek. Ye Chopta ke gate se shuru hota hai, aur poora raasta patthar ka bana hua pakka trail hai, khona mushkil hai. Chopta se Tungnath lagbhag 3.5 kilometre, aur Tungnath se Chandrashila 1.5 kilometre aur.",
+      "onscreen": "3.5 km + 1.5 km",
+      "tag": "TREK",
+      "emphasis": ["3.5", "1.5"],
+      "visuals": [
+        {"media_id": "m_f764fd86db", "prefer": "video"},
+        {"ai_image_prompt": "Simple flat illustrated trail profile diagram: a line climbing from a meadow labelled Chopta to a small stone temple labelled Tungnath and then a steeper final rise to a peak with flags labelled Chandrashila, distance markers 3.5 km and 1.5 km, muted green and blue palette, no people", "anchor": "Tungnath se Chandrashila"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "journey",
+      "chapter": "Trek: Chopta se Tungnath",
+      "narration": "Pehla hissa jungle mein hai, buraansh aur oak ke pedon ke beech. Phir achanak jungle khatam, aur khule bugyal shuru, matlab pahadi meadows. Yahin se pehli baar snow peaks dikhti hain, aur yahin se log har dus kadam pe photo ke liye rukne lagte hain.",
+      "onscreen": "Jungle se bugyal tak",
+      "emphasis": ["bugyal", "snow peaks"],
+      "visuals": [
+        {"query": "rhododendron oak forest trail Uttarakhand", "prefer": "video"},
+        {"media_id": "m_08070920ac", "prefer": "video", "anchor": "bugyal"},
+        {"media_id": "m_71a8fc563b", "anchor": "snow peaks"}
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "detail",
+      "chapter": "Trek: Chopta se Tungnath",
+      "narration": "Normal fitness wale log Tungnath tak 2 se 3 ghante mein pahunch jaate hain. Chadhai lagatar hai, par technical bilkul nahi. Saans phoolegi, toh apni speed pe chalo, beech beech mein ruko, aur har bees minute pe thoda paani piyo.",
+      "onscreen": "Tungnath: 2-3 ghante",
+      "tag": "LEVEL",
+      "emphasis": ["2 se 3 ghante", "technical"],
+      "visuals": [
+        {"media_id": "m_6178a6866e"},
+        {"media_id": "m_b8e7b0f6b9", "anchor": "apni speed"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "payoff",
+      "chapter": "Trek: Chopta se Tungnath",
+      "narration": "Aur phir aata hai Tungnath. Patthar ka chhota sa mandir, lagbhag 3,680 metre pe, Panch Kedar mein sabse ooncha. Kehte hain iski kahani Pandavon tak jaati hai. Upar se dekho toh neeche laal tin ki chhatein, aur peeche barf wali choti.",
+      "onscreen": "Tungnath, ~3,680 m",
+      "tag": "TUNGNATH",
+      "emphasis": ["Tungnath", "3,680"],
+      "visuals": [
+        {"media_id": "m_898657c2b0", "prefer": "video"},
+        {"media_id": "m_9d4c466da2", "anchor": "3,680 metre"},
+        {"media_id": "m_f584747cec", "anchor": "laal tin"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "setup",
+      "chapter": "Chandrashila sunrise",
+      "narration": "Asli game ab shuru hota hai. Tungnath se Chandrashila sirf 1.5 kilometre hai, par steep hai, kahin kahin patthar pe haath lagana padta hai. Isme 45 minute se ek ghanta lagta hai.",
+      "onscreen": "Last 1.5 km: steep",
+      "tag": "SUMMIT",
+      "emphasis": ["Chandrashila", "45 minute"],
+      "visuals": [
+        {"media_id": "m_7a0e4ca29f", "prefer": "video"},
+        {"media_id": "m_4d99d28aba", "anchor": "steep"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "tension",
+      "chapter": "Chandrashila sunrise",
+      "narration": "Sunrise pakadna hai toh Chopta se subah 4 baje nikalna padega, head torch ke saath. Late December mein sooraj lagbhag 7 baje nikalta hai. Aur winter mein ye poora raasta snow aur ice se dhaka hota hai, toh microspikes zaroori hain. Bina microspikes ke mat jaana, seriously.",
+      "onscreen": "4 baje start + microspikes",
+      "tag": "WINTER",
+      "emphasis": ["4 baje", "7 baje", "microspikes"],
+      "visuals": [
+        {"query": "trekker headlamp night snow trail", "prefer": "video"},
+        {"ai_image_prompt": "Clean flat-lay illustration of winter trekking gear on a dark background: microspikes, gaiters, head torch, down jacket, gloves, wool cap, thermos and power bank, no people, no brand logos", "anchor": "microspikes"}
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "payoff",
+      "chapter": "Chandrashila sunrise",
+      "narration": "Aur phir top. Chhota sa mandir, hawa mein jhande, aur saamne puri Himalayan range. Clear subah ho toh Chaukhamba, Kedarnath wali choti, Nanda Devi aur Trishul, sab ek hi line mein dikhte hain. Yahi woh moment hai jiske liye 4 baje uthe the.",
+      "onscreen": "Chaukhamba se Nanda Devi tak",
+      "tag": "TOP",
+      "emphasis": ["Chaukhamba", "Nanda Devi"],
+      "visuals": [
+        {"media_id": "m_eb0b391f7b", "prefer": "video"},
+        {"media_id": "m_c86c48f6c0", "anchor": "Chaukhamba"},
+        {"media_id": "m_b81d8bdc24", "anchor": "Nanda Devi"},
+        {"media_id": "m_a77a4c0144", "prefer": "video", "anchor": "Yahi woh moment"}
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "detail",
+      "chapter": "Chandrashila sunrise",
+      "narration": "Humari subah September end mein thi. Sooraj nikla, aur neeche ki saari ghaatiyan dhund se bhari hui thi, jaise baadal ka samundar. Wahan ek safed pahadi kutta bhi tha, jo pura time hamare saath baith ke yahi nazara dekhta raha.",
+      "onscreen": "Humari subah, Sept 2026",
+      "emphasis": ["September", "kutta"],
+      "visuals": [
+        {"media_id": "m_69aae39e83", "prefer": "video"},
+        {"media_id": "m_ea13f11456", "anchor": "baadal ka samundar"},
+        {"media_id": "m_a5f1b7af07", "prefer": "video", "anchor": "pahadi kutta"}
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "tip",
+      "chapter": "Chandrashila sunrise",
+      "narration": "Ek tip: top pe zyada der mat ruko. Hawa bahut tez hoti hai, aur utarna chadhne se zyada ghutno pe padta hai. Trekking pole ho toh zaroor le jao, aur utarte waqt chhote kadam rakho.",
+      "onscreen": "Utarte waqt chhote kadam",
+      "tag": "TIP",
+      "emphasis": ["ghutno", "Trekking pole"],
+      "visuals": [
+        {"media_id": "m_9540078e0c", "prefer": "video"},
+        {"query": "trekking poles descending mountain trail", "anchor": "Trekking pole"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": "Budget aur packing",
+      "narration": "Ab paisa. Per person, agar chaar log share karein: Delhi se Rishikesh bus aana-jaana 1,000 se 1,800. Rishikesh se Chopta cab ka share 2,500 se 3,500. Do raat ka stay 1,000 se 2,500. Khana, guide aur buffer 1,500 se 2,500. Total roughly 6,000 se 10,000 rupaye.",
+      "onscreen": "Total: ₹6,000-10,000 per person",
+      "tag": "COST",
+      "emphasis": ["6,000", "10,000"],
+      "visuals": [
+        {"ai_image_prompt": "Clean flat infographic illustration of a trip budget split into four blocks: bus, shared cab, stay, food and guide, with simple icons and a rupee symbol, total band labelled 6,000-10,000, muted earthy palette, no people"},
+        {"media_id": "m_d9dc5de5df", "anchor": "Total roughly"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "tip",
+      "chapter": "Budget aur packing",
+      "narration": "Winter packing simple rakho: thermal, fleece, down jacket, gloves, topi, waterproof shoes, microspikes, head torch aur power bank. Thand mein phone ki battery bahut jaldi girti hai. Aur cash le ke chalo, Chopta mein network aur ATM dono pe bharosa mat karna.",
+      "onscreen": "Cash + power bank rakho",
+      "tag": "PACKING",
+      "emphasis": ["down jacket", "power bank", "cash"],
+      "visuals": [
+        {"query": "winter trekking gear packing flat lay", "prefer": "photo"},
+        {"media_id": "m_773a3a42c4", "anchor": "cash"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "payoff",
+      "chapter": "Beginner kar sakta hai?",
+      "narration": "Ab wo sawaal jo shuru mein poocha tha: kya beginner ye trek kar sakta hai? October-November mein, haan, agar aap ek ghanta lagatar bina ruke chal sakte ho. Winter mein bhi ho sakta hai, par pehli baar ho toh local guide ke saath jao. Aur agar mausam bigde, toh Tungnath se hi wapas aane mein koi sharm nahi. Pahad kahin nahi ja rahe.",
+      "onscreen": "Beginner? Haan, smartly",
+      "tag": "ANSWER",
+      "emphasis": ["beginner", "guide", "Tungnath"],
+      "visuals": [
+        {"media_id": "m_d0aca19d9e"},
+        {"media_id": "m_1738dc4941", "anchor": "Pahad kahin nahi"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "recap",
+      "chapter": "Beginner kar sakta hai?",
+      "narration": "Toh recap: Delhi se raat ki bus Rishikesh, wahan se Chopta, subah 4 baje start, 5 kilometre ki chadhai, aur Chandrashila pe sunrise. Teen din, aur 6 se 10 hazaar rupaye.",
+      "onscreen": "3 din | 5 km | ₹6-10k",
+      "emphasis": ["Teen din", "5 kilometre"],
+      "visuals": [
+        {"route": ["Delhi", "Rishikesh", "Chopta, Uttarakhand"], "route_mode": "road", "query": "Himalaya sunrise ridge"},
+        {"media_id": "m_924f34b237", "anchor": "Chandrashila pe sunrise"}
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "cta",
+      "chapter": "Beginner kar sakta hai?",
+      "narration": "Plan kaam ka laga toh save karo, aur us dost ko bhejo jo har baar bolta hai 'is baar pakka'. Comment mein batao: aap snow wala Chandrashila choose karoge ya clear sky wala October? Aur agli video Kalka-Shimla toy train pe hai, subscribe kar lo.",
+      "onscreen": "Snow ya clear sky? Comment karo",
+      "emphasis": ["save", "October"],
+      "visuals": [
+        {"media_id": "m_1c0fca365a", "prefer": "video"},
+        {"media_id": "m_99f424d9f2", "anchor": "Comment mein"}
+      ],
+      "energy": "mid"
+    }
+  ],
+  "yt_description": "Chopta - Tungnath - Chandrashila trek ka poora plan, Delhi se 3 din mein. Humne ye trek September 2026 mein kiya tha, aur is video mein sab kuch hai jo pehli baar jaane se pehle pata hona chahiye.\n\nIs video mein:\n- Kab jaayein: Oct-Nov (clear sky) vs Dec-Feb (snow)\n- Delhi > Rishikesh > Devprayag > Rudraprayag > Ukhimath > Chopta: distance aur realistic time\n- Trek: Chopta se Tungnath ~3.5 km, Tungnath se Chandrashila ~1.5 km\n- Winter mein kya badalta hai: Tungnath ke kapaat band, microspikes zaroori\n- Budget: ~₹6,000-10,000 per person (4 log, cab share)\n- Kya beginner kar sakta hai?\n\nNote: Distances, times aur prices approximate hain. Jaane se pehle road aur weather update zaroor check karein.\n\nCarousel version Instagram pe: @chalain.ghoomne",
+  "tags": ["chopta", "tungnath", "chandrashila", "chopta tungnath chandrashila trek", "tungnath trek", "chopta winter", "chandrashila sunrise", "uttarakhand trek", "delhi to chopta", "chopta budget", "panch kedar", "beginner himalayan trek", "snow trek india", "hinglish travel"],
+  "hashtags": ["#Chopta", "#Tungnath", "#Chandrashila", "#UttarakhandTrek", "#IndiaTravel"],
+  "ig_caption": "Chandrashila sunrise, Delhi se sirf 3 din. Poora plan, raasta, winter rules aur ₹6,000-10,000 ka budget. Full video YouTube pe: Chalain Ghoomne.",
+  "thumbnail_text": "SUNRISE @ 4,000M",
+  "fact_check_notes": "Altitudes: Chopta ~2,600-2,700 m, Tungnath ~3,680 m, Chandrashila ~3,690-4,000 m (sources differ; narration says 'lagbhag 4,000'). Distances Delhi-Rishikesh ~240 km, Rishikesh-Chopta ~200 km, trek 3.5 + 1.5 km: approximate. Winter closure of Tungnath and doli at Makkumath: confirm for 2026-27. Late-Dec sunrise ~7 AM is an estimate. Stay ₹1,000-2,500 and per-person cost ranges are not quotes. 'Story goes back to the Pandavas' is legend, framed as 'kehte hain'. Landslide clips are the owner's own footage from the Sept 2026 drive back (location shown generically). Devprayag visual is stock; the owner's river/confluence shots are not labelled as Devprayag. Two AI illustrations (trail profile, gear flat-lay) and one AI budget infographic.",
+  "related_post": "20261220-chopta-chandrashila-winter-plan"
+}

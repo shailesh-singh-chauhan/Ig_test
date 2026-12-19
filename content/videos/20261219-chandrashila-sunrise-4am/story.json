@@ -1,0 +1,137 @@
+{
+ "slug": "20261219-chandrashila-sunrise-4am",
+ "format": "short",
+ "title": "5 km chalo, 4,000 m pe sunrise: Chandrashila, Delhi se 3 din #Shorts",
+ "logline": "Weekend trekkers ke liye: Chandrashila sunrise ka seedha formula aur winter ka ek zaroori rule.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "5 km chalo, 4,000 metre pe sunrise. Delhi se sirf 3 din.",
+   "onscreen": "Sunrise @ ~4,000 m",
+   "emphasis": [
+    "5 km",
+    "4,000",
+    "3 din"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_ea9f2a1559"
+    },
+    {
+     "media_id": "m_1c0fca365a",
+     "prefer": "video"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "Ye Chandrashila hai, Uttarakhand mein. Chopta se Tungnath 3.5 km, phir 1.5 km aur upar.",
+   "onscreen": "Chopta > Tungnath > Chandrashila",
+   "emphasis": [
+    "Chandrashila",
+    "3.5",
+    "1.5"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_eb0b391f7b",
+     "prefer": "video"
+    },
+    {
+     "media_id": "m_9d4c466da2",
+     "anchor": "Tungnath"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tension",
+   "narration": "Sunrise chahiye toh subah 4 baje nikalna padega, head torch ke saath.",
+   "onscreen": "Start: subah 4 baje",
+   "emphasis": [
+    "4 baje"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_7a0e4ca29f",
+     "prefer": "video"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "payoff",
+   "narration": "Aur top pe? Chaukhamba se Nanda Devi tak poori range, ek hi line mein.",
+   "onscreen": "Chaukhamba se Nanda Devi",
+   "emphasis": [
+    "Chaukhamba",
+    "Nanda Devi"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_79f9d08623",
+     "prefer": "video"
+    },
+    {
+     "media_id": "m_307b4b54b5",
+     "anchor": "Nanda Devi"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "tip",
+   "narration": "Winter mein Tungnath ke kapaat band rehte hain, par trek khula. Microspikes zaroor le jaana.",
+   "onscreen": "Winter: microspikes zaroori",
+   "emphasis": [
+    "Microspikes"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_cf44771111"
+    },
+    {
+     "query": "microspikes snow trail",
+     "anchor": "Microspikes"
+    }
+   ],
+   "energy": "mid",
+   "tag": "WINTER"
+  },
+  {
+   "role": "cta",
+   "narration": "Raasta, stay aur poora kharcha full video mein hai. Tum snow mein jaoge ya October mein?",
+   "onscreen": "Full video channel pe",
+   "emphasis": [
+    "full video",
+    "October"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_a5f1b7af07",
+     "prefer": "video"
+    }
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Chandrashila sunrise: Chopta se Tungnath ~3.5 km, phir ~1.5 km aur. Subah 4 baje start, top pe Chaukhamba se Nanda Devi tak ki range. Winter mein Tungnath ke kapaat band, trek khula; microspikes zaroori. Humari footage Sept 2026 ki hai. Poora plan: full video channel pe.",
+ "tags": [
+  "chandrashila",
+  "tungnath",
+  "chopta",
+  "uttarakhand trek",
+  "sunrise trek",
+  "winter trek india"
+ ],
+ "hashtags": [
+  "#Chandrashila",
+  "#Chopta",
+  "#Uttarakhand",
+  "#Shorts"
+ ],
+ "ig_caption": "5 km chalo, 4,000 m pe sunrise. Chopta-Tungnath-Chandrashila, Delhi se 3 din. Poora plan humari YouTube video mein, aur carousel profile pe.",
+ "fact_check_notes": "Distances approximate. Chandrashila altitude quoted as ~4,000 m (sources vary 3,690-4,000 m). Tungnath winter closure: confirm. Footage is from Sept 2026, no snow.",
+ "related_post": "20261220-chopta-chandrashila-winter-plan"
+}

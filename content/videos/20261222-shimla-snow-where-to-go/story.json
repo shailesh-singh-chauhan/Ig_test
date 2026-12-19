@@ -1,0 +1,144 @@
+{
+ "slug": "20261222-shimla-snow-where-to-go",
+ "format": "short",
+ "title": "Shimla mein snow aa gayi: kahan milegi aur jaane se pehle kya check karein #Shorts",
+ "logline": "Is hafte snow dekhne Shimla jaane walon ke liye: kaunse points, kitni doori, aur road ka risk.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "Shimla side snow shuru ho gayi. Par Mall Road pe dhoondhoge toh nahi milegi.",
+   "onscreen": "Snow aa gayi, par kahan?",
+   "emphasis": [
+    "snow",
+    "Mall Road"
+   ],
+   "visuals": [
+    {
+     "query": "Shimla snowfall Mall Road",
+     "prefer": "video"
+    },
+    {
+     "media_id": "m_a3b6d72cbe",
+     "anchor": "Mall Road"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "17 December ko Kufri mein 2 cm fresh snow, aur Jakhoo pe pehle snowflakes.",
+   "onscreen": "17 Dec: Kufri 2 cm",
+   "emphasis": [
+    "Kufri",
+    "2 cm",
+    "Jakhoo"
+   ],
+   "visuals": [
+    {
+     "query": "Kufri snow",
+     "prefer": "any"
+    },
+    {
+     "query": "Jakhoo temple Shimla",
+     "anchor": "Jakhoo"
+    }
+   ],
+   "energy": "mid",
+   "tag": "UPDATE"
+  },
+  {
+   "role": "journey",
+   "narration": "Kufri Shimla se 16 km hai. Zyada pakki snow chahiye toh 60 km aage Narkanda, aur wahan se Hatu Peak.",
+   "onscreen": "Kufri 16 km | Narkanda ~60 km",
+   "emphasis": [
+    "16 km",
+    "Narkanda",
+    "Hatu Peak"
+   ],
+   "visuals": [
+    {
+     "route": [
+      "Shimla",
+      "Kufri",
+      "Narkanda"
+     ],
+     "route_mode": "road",
+     "query": "Narkanda snow road"
+    },
+    {
+     "query": "Hatu Peak snow",
+     "anchor": "Hatu Peak"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tension",
+   "narration": "Par dhyan do: usi din Himachal mein 92 roads band thi. Snow ke baad pehle road update check karo.",
+   "onscreen": "Pehle road update check",
+   "emphasis": [
+    "92 roads"
+   ],
+   "visuals": [
+    {
+     "query": "snow covered road Himachal traffic",
+     "prefer": "video"
+    }
+   ],
+   "energy": "high",
+   "tag": "WARNING"
+  },
+  {
+   "role": "tip",
+   "narration": "Apni gaadi mein snow driving nahi aati, toh local taxi lo. Gumboots wahin kiraye pe mil jaate hain.",
+   "onscreen": "Local taxi > apni gaadi",
+   "emphasis": [
+    "local taxi",
+    "Gumboots"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_27114c8782"
+    },
+    {
+     "media_id": "m_0c800081b4",
+     "anchor": "Gumboots"
+    }
+   ],
+   "energy": "mid",
+   "tag": "TIP"
+  },
+  {
+   "role": "cta",
+   "narration": "Ye photos humari 2019 wali trip ki hain. Is baar tum Kufri jaoge ya Narkanda?",
+   "onscreen": "Kufri ya Narkanda?",
+   "emphasis": [
+    "Kufri",
+    "Narkanda"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_2c7e2d70e9"
+    }
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Shimla side season ki pehli snow: 17 Dec 2026 ko Kufri mein 2 cm, Jakhoo pe snowflakes (PTI). Kufri Shimla se ~16 km, Narkanda ~60 km, Hatu Peak Narkanda ke paas. Usi din Himachal mein 92 roads band thi, toh jaane se pehle road aur weather update check karo. Snow photos humari 2019 trip ke hain.",
+ "tags": [
+  "shimla snowfall",
+  "kufri snow",
+  "narkanda snow",
+  "hatu peak",
+  "shimla december",
+  "himachal snow update"
+ ],
+ "hashtags": [
+  "#ShimlaSnow",
+  "#Kufri",
+  "#Narkanda",
+  "#Shorts"
+ ],
+ "ig_caption": "Shimla side snow shuru, par Mall Road pe nahi milegi. Kufri 16 km, Narkanda ~60 km. Jaane se pehle road update zaroor check karo.",
+ "fact_check_notes": "Snow figures (Kufri 2 cm, Jakhoo flakes, 92 roads closed) from PTI report on ThePrint, 17 Dec 2026; update if newer spells have come by 22 Dec. Kufri ~16 km and Narkanda ~60 km from Shimla are approximate. Gumboot rental is common at snow points, not guaranteed. Own snow photos are from 2019 and the narration says so."
+}

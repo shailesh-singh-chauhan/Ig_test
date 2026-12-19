@@ -1,0 +1,135 @@
+{
+ "slug": "20261223-rann-utsav-full-moon",
+ "format": "short",
+ "title": "White Rann full moon: 1 chhutti, 5 din Kutch (Jan 2027 leave hack) #Shorts",
+ "logline": "Long weekend planners ke liye: Rann Utsav ka January full moon aur Republic Day ka leave hack.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "Sirf 1 chhutti lo, aur White Rann ka full moon dekho, 5 din ke liye.",
+   "onscreen": "1 chhutti = 5 din",
+   "emphasis": [
+    "1 chhutti",
+    "5 din"
+   ],
+   "visuals": [
+    {
+     "query": "White Rann of Kutch full moon night",
+     "prefer": "video"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "Rann Utsav Dhordo mein 7 March 2027 tak chal raha hai.",
+   "onscreen": "Rann Utsav: 7 Mar 2027 tak",
+   "emphasis": [
+    "7 March"
+   ],
+   "visuals": [
+    {
+     "query": "Rann Utsav tent city Dhordo",
+     "prefer": "any"
+    }
+   ],
+   "energy": "mid",
+   "tag": "DATES"
+  },
+  {
+   "role": "payoff",
+   "narration": "January ka full moon Friday 22 ko hai. Phir weekend, aur Tuesday 26 January ki chhutti. Bas Monday ki leave lo.",
+   "onscreen": "Fri 22 - Tue 26 Jan",
+   "emphasis": [
+    "22",
+    "26 January",
+    "Monday"
+   ],
+   "visuals": [
+    {
+     "ai_image_prompt": "Simple flat calendar illustration for 22-26 January 2027: Fri 22 with a full moon icon, Sat 23 and Sun 24 weekend, Mon 25 marked as one leave day, Tue 26 marked holiday, warm sand and indigo palette, no people"
+    },
+    {
+     "query": "white salt desert moonrise",
+     "anchor": "Monday ki leave"
+    }
+   ],
+   "energy": "high",
+   "tag": "HACK"
+  },
+  {
+   "role": "journey",
+   "narration": "Bhuj tak flight ya train, phir 85 km road se Dhordo, lagbhag 2 ghante.",
+   "onscreen": "Bhuj > Dhordo ~85 km",
+   "emphasis": [
+    "Bhuj",
+    "Dhordo"
+   ],
+   "visuals": [
+    {
+     "route": [
+      "Bhuj",
+      "Dhordo"
+     ],
+     "route_mode": "road",
+     "query": "Kutch desert road"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "Tent city mehenga lage toh Bhuj mein ruko aur day trip karo. Permit pehle le lena.",
+   "onscreen": "Budget: Bhuj se day trip",
+   "emphasis": [
+    "Bhuj",
+    "Permit"
+   ],
+   "visuals": [
+    {
+     "query": "Bhuj city Gujarat",
+     "prefer": "any"
+    },
+    {
+     "query": "Kutch white desert sunset",
+     "anchor": "Permit"
+    }
+   ],
+   "energy": "mid",
+   "tag": "BUDGET"
+  },
+  {
+   "role": "cta",
+   "narration": "Poora plan carousel mein. Tent city ya Bhuj, tum kya choose karoge?",
+   "onscreen": "Tent ya Bhuj? Comment karo",
+   "emphasis": [
+    "Tent city"
+   ],
+   "visuals": [
+    {
+     "query": "Kutch embroidery handicraft",
+     "prefer": "any"
+    }
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Rann Utsav 2026-27 (Dhordo, Kutch) 1 Nov 2026 se 7 Mar 2027 tak. January full moon window 21-23 Jan 2027; Fri 22 Jan se Tue 26 Jan (Republic Day) tak sirf Monday ki leave. Bhuj se Dhordo ~85 km. Budget option: Bhuj stay + day trip. White Rann permit pehle le lo.",
+ "tags": [
+  "rann utsav 2027",
+  "white rann full moon",
+  "rann of kutch",
+  "republic day long weekend",
+  "bhuj",
+  "dhordo tent city"
+ ],
+ "hashtags": [
+  "#RannUtsav",
+  "#RannOfKutch",
+  "#LongWeekend",
+  "#Shorts"
+ ],
+ "ig_caption": "1 chhutti, 5 din Kutch: January full moon + Republic Day weekend. Poora plan carousel mein.",
+ "fact_check_notes": "Rann Utsav end date (7 Mar 2027) and full-moon window from Outlook Traveller 2026-27 guide; confirm on official site. Bhuj-Dhordo ~85 km, ~2 h is approximate (one source says ~3 h). One AI calendar illustration.",
+ "related_post": "20261222-rann-utsav-full-moon-january"
+}

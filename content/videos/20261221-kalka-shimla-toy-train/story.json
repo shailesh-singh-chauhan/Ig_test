@@ -1,0 +1,157 @@
+{
+ "slug": "20261221-kalka-shimla-toy-train",
+ "format": "short",
+ "title": "Shimla sirf 96 km, par train 102 tunnels se jaati hai: Kalka-Shimla toy train #Shorts",
+ "logline": "Shimla trip plan karne walon ke liye: toy train ka Delhi se same-day connection aur time bachane ka tareeka.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "Shimla sirf 96 km door hai, par ye train 102 tunnels se le jaati hai.",
+   "onscreen": "96 km, 102 tunnels",
+   "emphasis": [
+    "96 km",
+    "102 tunnels"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_9923c16ba9"
+    },
+    {
+     "media_id": "m_3580700cb3",
+     "anchor": "102 tunnels"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "1903 se chal rahi hai, UNESCO heritage line hai, aur poora safar 5 se 6 ghante ka.",
+   "onscreen": "UNESCO line, 5-6 ghante",
+   "emphasis": [
+    "1903",
+    "UNESCO"
+   ],
+   "visuals": [
+    {
+     "route": [
+      "Kalka",
+      "Barog",
+      "Shimla"
+     ],
+     "route_mode": "train",
+     "query": "Kalka Shimla railway"
+    },
+    {
+     "media_id": "m_02fbf5d71e",
+     "anchor": "5 se 6 ghante"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "Hack: subah Delhi se Kalka Shatabdi, aur Kalka pe Himalayan Queen connect karti hai. Shaam tak Shimla.",
+   "onscreen": "Shatabdi + Himalayan Queen",
+   "emphasis": [
+    "Kalka Shatabdi",
+    "Himalayan Queen"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_b1c8c5095d"
+    },
+    {
+     "media_id": "m_2ddd9255e2",
+     "anchor": "Himalayan Queen"
+    }
+   ],
+   "energy": "high",
+   "tag": "HACK"
+  },
+  {
+   "role": "detail",
+   "narration": "2019 mein humne yahi kiya tha. Chhote stations pe ruk-ruk ke, chai aur photo.",
+   "onscreen": "Humari 2019 trip",
+   "emphasis": [
+    "2019"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_394ec7d3a6"
+    },
+    {
+     "media_id": "m_4e949138f7",
+     "anchor": "chai"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "Time kam hai? Upar train se, wapas road se: 3 se 4 ghante mein Kalka.",
+   "onscreen": "Wapsi road se: 3-4 ghante",
+   "emphasis": [
+    "3 se 4 ghante"
+   ],
+   "visuals": [
+    {
+     "query": "Shimla hill road car",
+     "prefer": "video"
+    }
+   ],
+   "energy": "mid",
+   "tag": "TIME"
+  },
+  {
+   "role": "detail",
+   "narration": "17 December ko Kufri mein season ki pehli snow aayi. New Year ke liye 30 din pehle book karo.",
+   "onscreen": "Kufri: pehli snow, 17 Dec",
+   "emphasis": [
+    "Kufri",
+    "30 din"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_0c800081b4"
+    },
+    {
+     "media_id": "m_8f4c72b99d",
+     "anchor": "New Year"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "cta",
+   "narration": "Poori guide carousel mein. Tum train se jaoge ya cab se?",
+   "onscreen": "Train ya cab? Comment karo",
+   "emphasis": [
+    "train"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_42c88dc7a4"
+    }
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Kalka-Shimla toy train: 96 km, 102 tunnels, 1903 se, UNESCO World Heritage. Delhi se same day: Kalka Shatabdi + Himalayan Queen (timings IRCTC pe check karo). Wapsi road se 3-4 ghante. Kufri mein 17 Dec 2026 ko season ki pehli snow. Footage: humari 2019 trip.",
+ "tags": [
+  "kalka shimla toy train",
+  "shimla toy train",
+  "himalayan queen",
+  "shimla trip",
+  "shimla snow",
+  "indian railways heritage"
+ ],
+ "hashtags": [
+  "#Shimla",
+  "#ToyTrain",
+  "#IndianRailways",
+  "#Shorts"
+ ],
+ "ig_caption": "Shimla sirf 96 km, par toy train 102 tunnels se jaati hai. Delhi se same-day hack aur booking tip. Poori guide carousel mein.",
+ "fact_check_notes": "96 km, 102 tunnels, 1903, UNESCO: widely published, confirm. Shatabdi-Himalayan Queen connection: check current IRCTC timings. Road Shimla-Kalka 3-4 h approximate. Kufri 2 cm snow on 17 Dec 2026 per PTI/ThePrint. Snow photo is from the owner's 2019 trip, not this season.",
+ "related_post": "20261221-kalka-shimla-toy-train-guide"
+}

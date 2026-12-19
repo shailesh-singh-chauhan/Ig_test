@@ -1,0 +1,46 @@
+{
+  "week_of": "2026-12-14",
+  "summary": "No Reddit, autocomplete or YouTube trend data came through this run (network blocked) and we have no published analytics yet, so the mix follows the refreshed seasonal calendar and news: first snow near Shimla on 17 Dec, the Rann Utsav full-moon windows, the Christmas-New Year Goa rush (with 2026 reports of high taxi and hotel prices), and winter snow treks. Two posts are built on the owner's own trips (Chopta-Chandrashila Sept 2026, Kalka-Shimla toy train 2019) and one on the Goa trip (Mar 2026); Rann and Gokarna use text slides and stock.",
+  "topics": [
+    {
+      "slug": "chopta-chandrashila-winter-plan",
+      "title": "Chopta-Tungnath-Chandrashila: 3 din ka winter plan, Delhi se",
+      "pillar": "itinerary",
+      "why_now": "Snow season on the Chopta trail runs mid-Dec to Feb and New Year long weekends are being planned now.",
+      "angle": "Built on our own Sept 2026 trek photos; exact km, start times for sunrise, what changes in winter (temple closed, road can block), real cost range.",
+      "photo_query": "Chandrashila summit Himalaya"
+    },
+    {
+      "slug": "kalka-shimla-toy-train-guide",
+      "title": "Kalka-Shimla toy train: kaunsi train, kaise book, kya expect karein",
+      "pillar": "costs_hacks",
+      "why_now": "Shimla and Kufri got the season's first snow on 17 Dec 2026, so Shimla searches spike before New Year.",
+      "angle": "Delhi Shatabdi + Kalka toy train connection we actually did, 96 km in 5-6 hours, 102 tunnels, when to take the road instead.",
+      "photo_query": "Kalka Shimla toy train"
+    },
+    {
+      "slug": "rann-utsav-full-moon-january",
+      "title": "Rann Utsav ka full moon: 22-24 Jan 2027, sirf 1 chhutti mein 5 din",
+      "pillar": "seasonal",
+      "why_now": "Rann Utsav runs till 7 Mar 2027 and the Jan full moon lines up with the Republic Day weekend, so tents fill up weeks ahead.",
+      "angle": "Leave-hack date math plus a cheaper Bhuj/homestay option instead of only tent-city packages.",
+      "photo_query": "White Rann of Kutch full moon"
+    },
+    {
+      "slug": "goa-new-year-mistakes",
+      "title": "Goa New Year: 6 galtiyan jo paisa aur mood dono kharab karti hain",
+      "pillar": "mistakes",
+      "why_now": "Christmas-New Year week is peak Goa; 2026 news is full of taxi-fare and pricing complaints.",
+      "angle": "Practical fixes: right airport (Mopa vs Dabolim), app/prepaid taxis, North vs South Goa, check-in dates, using our own Goa photos.",
+      "photo_query": "Goa beach sunset palms"
+    },
+    {
+      "slug": "gokarna-instead-of-goa",
+      "title": "Goa bhara hua hai? Gokarna chalo: 2 din ka plan",
+      "pillar": "offbeat",
+      "why_now": "Goa is expensive over New Year; Gokarna is 3-4 hours south with the same beach season.",
+      "angle": "Beach-hopping trek Kudle to Om to Half Moon, how to reach from Goa, realistic stay ranges.",
+      "photo_query": "Gokarna Om beach"
+    }
+  ]
+}

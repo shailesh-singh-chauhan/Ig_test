@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-19",
+  "months": {
+    "Dec": [
+      {"place": "Rann of Kutch (Rann Utsav, Dhordo)", "why": "Rann Utsav tent city is running; the full-moon nights on the white salt desert are the main draw", "window": "Rann Utsav 1 Nov 2026 - 7 Mar 2027; full moon 22-24 Dec 2026", "kind": "festival", "confidence": "high"},
+      {"place": "Shimla, Kufri and Narkanda (snow)", "why": "First snow of the season fell on 17 Dec 2026 (Kufri 2 cm, flakes on Jakhoo); more spells typical late Dec-Jan; Kalka-Shimla toy train is the classic way up", "window": "late Dec 2026 - Feb 2027, spell by spell", "kind": "snow", "confidence": "medium"},
+      {"place": "Chopta - Tungnath - Chandrashila (Uttarakhand)", "why": "Winter snow trek season; short 3.5-5 km climb to a sunrise summit facing Chaukhamba and Nanda Devi; Tungnath temple itself is closed for winter", "window": "snow usually mid-Dec to Feb", "kind": "snow", "confidence": "medium"},
+      {"place": "Goa (Christmas - New Year)", "why": "Peak season; 2026 news reports a quieter December with high taxi and hotel prices, so South Goa and weekday plans make sense", "window": "20 Dec 2026 - 2 Jan 2027", "kind": "event", "confidence": "medium"},
+      {"place": "Gulmarg (snow, Gondola)", "why": "Reliable snow cover starts building; Gondola Phase 1 and 2 run in clear weather", "window": "late Dec - Mar", "kind": "snow", "confidence": "medium"},
+      {"place": "Kerala backwaters (Alappuzha, Kumarakom)", "why": "Post-monsoon dry, pleasant weather; houseboat peak season (book ahead around Christmas)", "window": "Dec - Feb", "kind": "weather", "confidence": "medium"},
+      {"place": "Hampi", "why": "Cool dry winter, best months to cycle the ruins and boulders before the March heat", "window": "Nov - Feb", "kind": "weather", "confidence": "medium"},
+      {"place": "Jaisalmer and the Thar dunes", "why": "Cold nights, warm days; desert camps fully open", "window": "Nov - Feb", "kind": "weather", "confidence": "medium"},
+      {"place": "Gokarna and Varkala (Goa alternatives)", "why": "Same beach season, calmer and usually cheaper than Goa over New Year", "window": "Dec - Feb", "kind": "weather", "confidence": "medium"}
+    ],
+    "Jan": [
+      {"place": "Rann of Kutch (Rann Utsav, Dhordo)", "why": "Tent city still running; January full moon is a peak weekend, so book early", "window": "full moon 21-23 Jan 2027", "kind": "festival", "confidence": "high"},
+      {"place": "Uttarayan / International Kite Festival, Ahmedabad", "why": "Makar Sankranti rooftops full of kites in the old city pols", "window": "around 14 Jan 2027 (festival usually a few days before)", "kind": "festival", "confidence": "low"},
+      {"place": "Bikaner Camel Festival", "why": "Camel parade, decoration contests, folk events at Junagarh Fort and Ladhera dunes", "window": "expected 2nd week of Jan 2027 (not officially announced as of 19 Dec 2026)", "kind": "festival", "confidence": "low"},
+      {"place": "Gulmarg skiing", "why": "Deepest snow and ski season peak", "window": "Jan - Mar", "kind": "snow", "confidence": "medium"},
+      {"place": "Auli skiing", "why": "Snow usually settles by January; slopes and ropeway depend on snowfall", "window": "Jan - Mar (snow dependent)", "kind": "snow", "confidence": "low"},
+      {"place": "Chopta - Chandrashila snow trek", "why": "Most reliable snow month on the trail; road up to Chopta can close after heavy spells", "window": "Jan", "kind": "snow", "confidence": "medium"},
+      {"place": "Shimla - Narkanda (snow)", "why": "January is the most likely month for snow in and above Shimla", "window": "Jan", "kind": "snow", "confidence": "medium"},
+      {"place": "Jaisalmer", "why": "Peak desert season, clear skies for dune camps and fort walks", "window": "Jan", "kind": "weather", "confidence": "medium"},
+      {"place": "Hampi", "why": "Cool, dry, easy cycling weather", "window": "Jan", "kind": "weather", "confidence": "medium"},
+      {"place": "Andaman (Havelock, Neil)", "why": "Dry season with calm seas for snorkelling and diving", "window": "Dec - Apr", "kind": "weather", "confidence": "medium"},
+      {"place": "Kerala backwaters", "why": "Dry, pleasant; fewer crowds than Christmas week", "window": "Jan", "kind": "weather", "confidence": "medium"}
+    ],
+    "Feb": [
+      {"place": "Jaisalmer Desert Festival", "why": "Mr Desert, camel races and folk music on the Sam dunes around Magh Purnima", "window": "expected 18-20 Feb 2027 (not yet officially confirmed)", "kind": "festival", "confidence": "low"},
+      {"place": "Rann of Kutch (last full moon of the season)", "why": "Final full-moon window before the tent city winds down", "window": "full moon 19-21 Feb 2027; Rann Utsav ends 7 Mar 2027", "kind": "festival", "confidence": "high"},
+      {"place": "Khajuraho Dance Festival", "why": "Week of classical dance against the temples; usually late February", "window": "usually 20-26 Feb (2027 dates not announced)", "kind": "festival", "confidence": "low"},
+      {"place": "Goa (shoulder season, Carnival)", "why": "Prices drop after New Year; Goa Carnival is held just before Lent", "window": "Carnival likely early Feb 2027 (Lent begins 10 Feb 2027)", "kind": "festival", "confidence": "low"},
+      {"place": "Kaziranga", "why": "Short grass after burning, best rhino sightings on jeep safaris", "window": "Feb - Apr", "kind": "wildlife", "confidence": "medium"},
+      {"place": "Varanasi", "why": "Mild weather for ghats and early-morning boat rides", "window": "Feb", "kind": "weather", "confidence": "medium"},
+      {"place": "Meghalaya (Shillong, Sohra, Dawki)", "why": "Dry season, clear water at Dawki/Umngot", "window": "Nov - Mar", "kind": "weather", "confidence": "medium"},
+      {"place": "Tadoba tiger safari", "why": "Pleasant mornings; sightings improve as it gets drier", "window": "Feb - May", "kind": "wildlife", "confidence": "medium"},
+      {"place": "Gulmarg and Auli", "why": "Snow still deep, ski courses running", "window": "Feb", "kind": "snow", "confidence": "medium"}
+    ]
+  },
+  "notes": "First learned refresh (seed list only before). Added verified Rann Utsav 2026-27 dates and full-moon windows, the 17 Dec 2026 first snow at Kufri/Shimla, Chopta-Chandrashila winter trek (we have our own photos from there), Gokarna/Varkala as calmer Goa alternatives given reports of a quieter, pricier Goa December, and Uttarayan, Bikaner Camel Festival, Jaisalmer Desert Festival and Goa Carnival with low confidence until officially announced. Dropped 'Hornbill festival' (ended 10 Dec) and 'Christmas-NY planning' (not a place). No search-autocomplete or analytics data was available this run (network blocked, no published posts yet)."
+}

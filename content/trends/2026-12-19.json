@@ -1,0 +1,68 @@
+{
+  "collected_on": "2026-12-19",
+  "seasonal": {
+    "this_month": {
+      "Dec": [
+        "Rann of Kutch (Rann Utsav, Dhordo)",
+        "Shimla, Kufri and Narkanda (snow)",
+        "Chopta - Tungnath - Chandrashila (Uttarakhand)",
+        "Goa (Christmas - New Year)",
+        "Gulmarg (snow, Gondola)",
+        "Kerala backwaters (Alappuzha, Kumarakom)",
+        "Hampi",
+        "Jaisalmer and the Thar dunes",
+        "Gokarna and Varkala (Goa alternatives)",
+        "Hornbill festival Nagaland",
+        "Goa",
+        "Rann Utsav",
+        "Gulmarg snow",
+        "Auli skiing",
+        "Kerala",
+        "Christmas-NY planning"
+      ]
+    },
+    "next_month": {
+      "Jan": [
+        "Rann of Kutch (Rann Utsav, Dhordo)",
+        "Uttarayan / International Kite Festival, Ahmedabad",
+        "Bikaner Camel Festival",
+        "Gulmarg skiing",
+        "Auli skiing",
+        "Chopta - Chandrashila snow trek",
+        "Shimla - Narkanda (snow)",
+        "Jaisalmer",
+        "Hampi",
+        "Andaman (Havelock, Neil)",
+        "Kerala backwaters",
+        "Rann of Kutch (Rann Utsav)",
+        "Andaman",
+        "Rajasthan forts"
+      ]
+    }
+  },
+  "reddit": [],
+  "searches": [],
+  "youtube_top": [],
+  "google_trends": [],
+  "errors": [
+    "reddit indiatravel: No module named 'feedparser'",
+    "reddit IncredibleIndia: No module named 'feedparser'",
+    "reddit solotravel_india: No module named 'feedparser'",
+    "reddit india_tourism: No module named 'feedparser'",
+    "search suggestions: no results (network blocked?)",
+    "google_trends: No module named 'feedparser'"
+  ],
+  "own_analytics_summary": "# Analytics 2026-12-19\n\nNo published posts with insights yet.\n",
+  "performance": {
+    "pillar_weights": {
+      "itinerary": 0.5,
+      "offbeat": 0.5,
+      "costs_hacks": 0.5,
+      "seasonal": 0.5,
+      "mistakes": 0.5
+    },
+    "top_places": [],
+    "calendar_last_updated": "2026-12-19",
+    "calendar_refresh_due": false
+  }
+}

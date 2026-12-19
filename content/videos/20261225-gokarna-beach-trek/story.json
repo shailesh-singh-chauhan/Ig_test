@@ -1,0 +1,129 @@
+{
+ "slug": "20261225-gokarna-beach-trek",
+ "format": "short",
+ "title": "Ek subah, teen beaches: Gokarna ka cliff trail (Goa se 140 km) #Shorts",
+ "logline": "Goa ki bheed se bachna chahne walon ke liye: Gokarna ka Kudle-Om-Half Moon beach trail ek subah mein.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "Ek subah, teen beaches, zero entry fee. Gokarna ka cliff trail.",
+   "onscreen": "1 subah, 3 beaches",
+   "emphasis": [
+    "teen beaches",
+    "Gokarna"
+   ],
+   "visuals": [
+    {
+     "query": "Gokarna Om beach aerial",
+     "prefer": "video"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "Gokarna Karnataka mein hai, Goa se lagbhag 140 km south. Madgaon se train bhi jaati hai.",
+   "onscreen": "Goa se ~140 km",
+   "emphasis": [
+    "140 km",
+    "Madgaon"
+   ],
+   "visuals": [
+    {
+     "route": [
+      "Madgaon",
+      "Gokarna"
+     ],
+     "route_mode": "train",
+     "query": "Konkan railway train coast"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "journey",
+   "narration": "Subah 7 baje Kudle beach se shuru karo, aur cliff ke upar se Om beach tak chalo.",
+   "onscreen": "Kudle > Om",
+   "emphasis": [
+    "Kudle",
+    "Om beach"
+   ],
+   "visuals": [
+    {
+     "query": "Kudle beach Gokarna",
+     "prefer": "any"
+    },
+    {
+     "query": "Om beach Gokarna cliff path",
+     "anchor": "Om beach"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "journey",
+   "narration": "Om se Half Moon beach: jungle wala trail, 30 se 45 minute.",
+   "onscreen": "Om > Half Moon: 30-45 min",
+   "emphasis": [
+    "Half Moon",
+    "30 se 45"
+   ],
+   "visuals": [
+    {
+     "query": "Half Moon beach Gokarna",
+     "prefer": "any"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "Wapas boat se ya paidal. Chappal nahi, sneakers pehno, aur current tez ho toh paani mein mat utro.",
+   "onscreen": "Sneakers pehno",
+   "emphasis": [
+    "sneakers"
+   ],
+   "visuals": [
+    {
+     "query": "fishing boat Karnataka beach",
+     "prefer": "video"
+    }
+   ],
+   "energy": "mid",
+   "tag": "TIP"
+  },
+  {
+   "role": "cta",
+   "narration": "Poora 2 din ka plan carousel mein. New Year pe Goa ya Gokarna?",
+   "onscreen": "Goa ya Gokarna?",
+   "emphasis": [
+    "Gokarna"
+   ],
+   "visuals": [
+    {
+     "query": "Gokarna sunset beach",
+     "prefer": "video"
+    }
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Gokarna (Karnataka), Goa se ~140 km south. Kudle beach se cliff trail pe Om beach, phir jungle trail se Half Moon (~30-45 min). Wapas boat ya paidal. Sneakers pehno aur current ka dhyan rakho. Timings approximate.",
+ "tags": [
+  "gokarna",
+  "gokarna beach trek",
+  "om beach",
+  "kudle beach",
+  "half moon beach",
+  "goa alternative"
+ ],
+ "hashtags": [
+  "#Gokarna",
+  "#BeachTrek",
+  "#Karnataka",
+  "#Shorts"
+ ],
+ "ig_caption": "Ek subah, teen beaches: Kudle, Om, Half Moon. Gokarna, Goa se ~140 km. 2 din ka plan carousel mein.",
+ "fact_check_notes": "Distances and trail times approximate. No own media for Gokarna; all stock. Did not name the beach after Half Moon (its name is a banned word).",
+ "related_post": "20261225-gokarna-instead-of-goa"
+}

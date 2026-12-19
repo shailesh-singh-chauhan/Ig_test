@@ -1,0 +1,136 @@
+{
+ "slug": "20261224-goa-airport-mistake",
+ "format": "short",
+ "title": "Goa ki sabse mehengi galti: galat airport book karna #Shorts",
+ "logline": "Goa New Year jaane walon ke liye: Mopa vs Dabolim, aur 2.5-3 ghante ki cab ride se kaise bachein.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "Goa ki sabse mehengi galti? Galat airport book karna.",
+   "onscreen": "Goa: 2 airports",
+   "emphasis": [
+    "Galat airport"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_1ae8f1cc37",
+     "prefer": "video"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "Goa mein do airports hain. Mopa ekdum North mein, aur Dabolim beech mein, Vasco ke paas.",
+   "onscreen": "Mopa = North | Dabolim = Centre",
+   "emphasis": [
+    "Mopa",
+    "Dabolim"
+   ],
+   "visuals": [
+    {
+     "query": "Goa airport terminal",
+     "prefer": "any"
+    },
+    {
+     "query": "airplane landing coast India",
+     "anchor": "Dabolim"
+    }
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tension",
+   "narration": "Stay South Goa mein hai aur Mopa utre, toh Palolem tak 2.5 se 3 ghante sirf cab mein.",
+   "onscreen": "Mopa > Palolem: 2.5-3 ghante",
+   "emphasis": [
+    "2.5 se 3 ghante"
+   ],
+   "visuals": [
+    {
+     "route": [
+      "Mopa Airport, Goa",
+      "Palolem, Goa"
+     ],
+     "route_mode": "road",
+     "query": "Goa highway traffic"
+    },
+    {
+     "media_id": "m_e50bc945b4",
+     "prefer": "video",
+     "anchor": "Palolem"
+    }
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "tip",
+   "narration": "Simple rule: Anjuna, Arambol ki taraf ruk rahe ho toh Mopa. Agonda, Palolem ke liye Dabolim.",
+   "onscreen": "North = Mopa | South = Dabolim",
+   "emphasis": [
+    "Mopa",
+    "Dabolim"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_e25effde7b"
+    },
+    {
+     "media_id": "m_71f443091e",
+     "anchor": "Dabolim"
+    }
+   ],
+   "energy": "mid",
+   "tag": "RULE"
+  },
+  {
+   "role": "tip",
+   "narration": "Aur taxi mein baithne se pehle rate fix karo, ya airport ka prepaid counter use karo.",
+   "onscreen": "Rate pehle fix",
+   "emphasis": [
+    "prepaid counter"
+   ],
+   "visuals": [
+    {
+     "query": "Goa taxi road",
+     "prefer": "video"
+    }
+   ],
+   "energy": "mid",
+   "tag": "TAXI"
+  },
+  {
+   "role": "cta",
+   "narration": "Baaki 5 galtiyan carousel mein. Tum North wale ho ya South wale?",
+   "onscreen": "North ya South?",
+   "emphasis": [
+    "North",
+    "South"
+   ],
+   "visuals": [
+    {
+     "media_id": "m_9d8091ef2c"
+    }
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Goa mein 2 airports: Mopa (North) aur Dabolim (Vasco ke paas). South Goa stay ke saath Mopa utre toh Palolem tak ~2.5-3 ghante. Rule: North stay = Mopa, South = Dabolim. Taxi ka rate pehle fix karo ya prepaid counter lo. Goa clips humari March 2026 trip ke hain.",
+ "tags": [
+  "goa airport",
+  "mopa vs dabolim",
+  "goa new year",
+  "south goa",
+  "goa travel tips",
+  "goa taxi"
+ ],
+ "hashtags": [
+  "#Goa",
+  "#GoaNewYear",
+  "#TravelTips",
+  "#Shorts"
+ ],
+ "ig_caption": "Goa ki sabse mehengi galti: galat airport. Mopa North ke liye, Dabolim South ke liye. Baaki 5 galtiyan carousel mein.",
+ "fact_check_notes": "Mopa-Palolem 2.5-3 h by road is approximate; check map times. Clips are the owner's own Goa footage (Mar 2026); exact beach not identified.",
+ "related_post": "20261224-goa-new-year-mistakes"
+}
