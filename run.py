@@ -836,6 +836,13 @@ def cmd_story_render(a):
         s, edl = res
         if edl["silent"]:
             continue  # previews never enter the queue
+        if s.format == "short":
+            from pipeline.settings import load_brand
+            limit = float(load_brand().get("shorts", {}).get("max_seconds", 55))
+            if edl["total"] > limit * 1.15:
+                print(f"FAILED {sid}: rendered {edl['total']:.0f} s, over the {limit:.0f} s Short limit; not queued "
+                      "(shorten the narration, or check the voice for spoken stage directions)")
+                failed += 1; continue
         q = approval.LONG if s.format == "long" else approval.SHORTS
         when = q.next_slots(1)[0]
         q.add(sid, s.format, s.title, len(edl["shots"]), when,

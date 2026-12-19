@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: ["content/posts/*/post.json", "content/shorts/*/short.json", "content/videos/*/story.json"]
   schedule:
-    - cron: "20 1 * * *"   # 06:50 IST daily: renders anything left over (e.g. free voice quota ran out)
+    - cron: "20 8 * * *"   # 13:50 IST daily, just after the free Gemini quota resets (midnight Pacific): renders anything left over
   workflow_dispatch:
 
 permissions:

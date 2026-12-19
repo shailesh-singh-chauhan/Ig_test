@@ -58,19 +58,31 @@ def gemini_tts(text: str, out_wav: Path) -> None:
     g = _vcfg().get("gemini", {})
     models = [env("GEMINI_TTS_MODEL")] if env("GEMINI_TTS_MODEL") else g.get(
         "models", ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"])
-    style = g.get("style", "Read this naturally, like a friendly Indian travel vlogger.")
-    body = {
-        "contents": [{"parts": [{"text": f"{style}\n\n{text}"}]}],
-        "generationConfig": {
-            "responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g.get("voice", "Kore")}}},
-        },
-    }
+    style = " ".join(str(g.get("style", "Say this like a friendly Indian travel vlogger")).split()).rstrip(" :.")
+
+    def body_for(styled: bool) -> dict:
+        # Gemini TTS takes delivery directions as a short "Say ...: <text>" prefix. A separate
+        # instruction paragraph gets read out loud (seen in the first renders), so keep it one line.
+        prompt = f"{style}: {text}" if styled and style else text
+        return {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "responseModalities": ["AUDIO"],
+                "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g.get("voice", "Kore")}}},
+            },
+        }
+
+    def too_long(secs: float) -> bool:
+        """Far longer than the words need -> the direction was probably spoken too."""
+        wps = float(load_brand().get("shorts", {}).get("words_per_second", 2.6))
+        return secs > 1.8 * len(text.split()) / wps + 2.0
+
     last = ""
+    styled = True
     for model in models:
         for attempt in range(5):
             r = requests.post(GEMINI_API.format(model=model), headers={"x-goog-api-key": env("GEMINI_API_KEY")},
-                              json=body, timeout=180)
+                              json=body_for(styled), timeout=180)
             if r.status_code == 429 or r.status_code >= 500:
                 last = f"{model}: {r.status_code} {r.text[:200]}"
                 if "PerDay" in r.text or "per day" in r.text.lower():
@@ -95,6 +107,15 @@ def gemini_tts(text: str, out_wav: Path) -> None:
             run_ffmpeg(["-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", str(raw), "-af", trim,
                         "-ar", "44100", "-ac", "1", "-sample_fmt", "s16", str(out_wav)])
             raw.unlink(missing_ok=True)
+            secs = wav_duration(out_wav)
+            if too_long(secs):
+                if styled:
+                    print(f"  TTS ran long ({secs:.1f} s for {len(text.split())} words): retrying without the style direction")
+                    styled = False
+                    continue
+                out_wav.unlink(missing_ok=True)
+                raise RuntimeError(f"Gemini TTS audio is {secs:.1f} s for {len(text.split())} words even without "
+                                   "a style direction; refusing to use it")
             return
     raise RuntimeError(f"Gemini TTS failed ({last}). Free-tier limits reset daily; re-run the render later.")
 
