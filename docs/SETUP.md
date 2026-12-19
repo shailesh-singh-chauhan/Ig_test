@@ -1,6 +1,6 @@
 # Chalain Ghoomne: setup (everything runs on GitHub, laptop can stay off)
 
-GitHub's free servers do all the work on a schedule: writing scripts, Hinglish voice-over,
+GitHub's free servers (and a weekly Claude task) do all the work on a schedule: writing scripts, Hinglish voice-over,
 editing, rendering and posting to YouTube and Instagram. You only:
 
 1. drop photos/videos into Google Drive (your own trips, plus clips you make in Kling),
@@ -63,11 +63,18 @@ In the Sheet you can change **Status** (pending / approved / rejected), **Post d
    private and you press Publish in YouTube Studio. After approval add the variable
    `YT_PRIVACY` = `public` (Settings → Secrets and variables → Actions → Variables).
 
-## Step 4: Your voice (ElevenLabs Starter, ~$6/month)
+## Step 4: The voice (free Google TTS now, your own voice later)
 
-1. Record 2-3 minutes of yourself speaking Hinglish naturally (quiet room, phone close).
-2. elevenlabs.io → Starter → Voices → **Instant Voice Clone** → upload → test a Hinglish line.
-3. Secrets: `ELEVENLABS_API_KEY` (profile → API keys), `ELEVENLABS_VOICE_ID` (your voice's page).
+**Now, free:** aistudio.google.com → sign in → **Get API key** → Create API key (no card needed).
+Add it as the secret `GEMINI_API_KEY`. Videos are narrated in Hinglish by Google's Gemini voice
+"Kore". To hear other voices, try AI Studio's speech page; the voice name goes in
+`config/brand.yaml` → `shorts.voice.gemini.voice`. The free tier has daily limits: anything not
+voiced in time is picked up by the next morning's render.
+
+**Later, your own voice (ElevenLabs Starter, about $6/month):** record 2-3 minutes of yourself
+speaking Hinglish, elevenlabs.io → Voices → Instant Voice Clone, then add the secrets
+`ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`. From then on your cloned voice is used
+automatically.
 
 ## Step 5: Instagram
 
@@ -92,8 +99,8 @@ clouds and water, natural colours, no people, smooth camera"* → 9:16, 5 s → 
 ## Checklist of secrets
 
 `SHEET_ID`, `DRIVE_FOLDER_ID`, `DRIVE_AI_CLIPS_FOLDER_ID`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`,
-`YT_REFRESH_TOKEN`, `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`, `IG_USER_ID`, `IG_ACCESS_TOKEN`,
-`PEXELS_API_KEY`, `PIXABAY_API_KEY` (+ optional `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`).
+`YT_REFRESH_TOKEN`, `GEMINI_API_KEY`, `IG_USER_ID`, `IG_ACCESS_TOKEN`,
+`PEXELS_API_KEY`, `PIXABAY_API_KEY` (+ later `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`; optional `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`).
 
 *(Running it on a computer with Docker instead is described in [SETUP_MAC.md](SETUP_MAC.md); it
 needs macOS 14 or newer for current Docker Desktop, so it isn't used on the 2015 MacBook Air.)*
