@@ -1,6 +1,6 @@
 # Everything Claude needs to know about the account. Edit freely.
 
-handle: "@chalainghoomne"        # shown on every slide footer: CHECK this matches your Instagram handle
+handle: "@chalain.ghoomne"       # shown on every slide footer (Instagram handle)
 name: "Chalain Ghoomne"
 niche: "Offbeat and practical India travel for Indian and international travellers"
 
@@ -147,7 +147,7 @@ media:
 
 # Cross-links between the two channels (used in captions and descriptions)
 links:
-  instagram: "https://instagram.com/chalainghoomne"   # CHECK: your Instagram handle
+  instagram: "https://instagram.com/chalain.ghoomne"
   youtube: "https://youtube.com/@chalainghoomne"      # CHECK: your YouTube handle
 
 # Affiliate links (your first income). Paste YOUR tracking links in `url`; empty ones are skipped.
