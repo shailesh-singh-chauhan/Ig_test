@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-20",
+  "timezone": "Asia/Kolkata",
+  "followers": 0,
+  "sources": [
+    "assumption"
+  ],
+  "days": {
+    "Mon": {
+      "carousel": "20:30",
+      "reel": "18:30",
+      "long": "22:30"
+    },
+    "Tue": {
+      "carousel": "20:30",
+      "reel": "18:30",
+      "long": "22:30"
+    },
+    "Wed": {
+      "carousel": "20:30",
+      "reel": "18:30",
+      "long": "22:30"
+    },
+    "Thu": {
+      "carousel": "20:30",
+      "reel": "18:30",
+      "long": "22:30"
+    },
+    "Fri": {
+      "carousel": "20:30",
+      "reel": "18:30",
+      "long": "22:30"
+    },
+    "Sat": {
+      "carousel": "20:30",
+      "reel": "11:00",
+      "long": "18:30"
+    },
+    "Sun": {
+      "carousel": "20:30",
+      "reel": "11:00",
+      "long": "18:30"
+    }
+  },
+  "weights": {
+    "carousel": {
+      "online_followers": 0.0,
+      "own_posts": 0.0,
+      "assumption": 1.0,
+      "posts_used": 0
+    },
+    "reel": {
+      "online_followers": 0.0,
+      "own_posts": 0.0,
+      "assumption": 1.0,
+      "posts_used": 0
+    },
+    "long": {
+      "online_followers": 0.0,
+      "own_posts": 0.0,
+      "assumption": 1.0,
+      "posts_used": 0
+    }
+  },
+  "notes": [
+    "Starting assumption for a new account (Indian evening peak, weekend late morning). The Sunday run replaces it with real data as it comes in.",
+    "Times are when posting starts; GitHub may run up to ~30 min late."
+  ]
+}

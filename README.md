@@ -28,13 +28,32 @@ trends + seasons ─────────────────────
 | Mon 07:51 | Claude scheduled task | Describes new media, reads trends, writes the plan, 5 carousels, 7 Shorts and 1 long video in Hinglish (`CLAUDE.md`), pushes to `main` |
 | On push + daily 13:50 | Action *Render content* | Slides, Story frames, voice-over, music, video edit; queues everything as `pending` |
 | Every 3 h | Action *Sheet sync* | Your Sheet edits (status, date, notes) → queue CSVs; new items → Sheet |
-| Daily 18:30 | Action *Daily publish* | Posts whatever is approved and due: carousel + Story, Short → YouTube + Reel, long video → YouTube |
-| Sun 06:30 | Action *Weekly insights* | Collects Instagram/YouTube stats, checks the Instagram token |
+| Every 30 min, 07:00–23:30 | Action *Daily publish* | At each format's slot from the posting schedule: carousel + Story, Short → YouTube + Reel, long video → YouTube (approved and due only) |
+| Sun 06:30 | Action *Weekly insights* | Collects Instagram/YouTube stats, checks the Instagram token, then the **best-time agent** updates the posting schedule |
 | Sun 07:48 | Claude scheduled task | Writes `content/analytics/summary_<date>.md`, which shapes next week |
 
 **Your part:** open the [approval Sheet](https://docs.google.com/spreadsheets/d/1M4ljPa7UXkfgOZcpKWYWS4_aJUO1QcmjcVOyZrJmfeM)
 (Queue tab), watch/look via **Preview**, read **Your notes** (fact-check flags), set **Status** to
 `approved` or `rejected`, change **Post date** if you like. Nothing is posted without approval.
+Approve before the day's slot; a manual **Run workflow** on *Daily publish* posts approved items
+right away.
+
+## Posting times: the best-time agent
+
+[`agents/best_time/`](agents/best_time/README.md) works out the best time to post for each
+weekday, separately for carousels, Reels and long videos, and writes
+`config/posting_schedule.json`. It runs every Sunday and blends: when your followers are online
+(Instagram gives this from 100 followers), how your own posts did by posting hour, and a starting
+assumption for an Indian audience (evening peak) that fades out as real data arrives. Current
+schedule: `python run.py schedule`. Claude Code sub-agent for reviewing/explaining it:
+`.claude/agents/best-time-planner.md`.
+
+Starting schedule (IST, assumption until data comes in):
+
+| | Carousel | Reel / Short | Long video |
+|---|---|---|---|
+| Mon–Fri | 20:30 | 18:30 | (22:30) |
+| Sat–Sun | 20:30 | 11:00 | 18:30 (Sat) |
 
 ## What gets made
 
@@ -104,6 +123,9 @@ shots 5+ s, name files by place (`kaza-monastery.jpg`), turn off camera watermar
 | `CLAUDE.md` | Instructions the Monday/Sunday Claude tasks follow |
 | `config/brand.yaml` | Name, handle, Hinglish voice, pillars, slots, theme, music, Drive folders, Sheet id |
 | `config/seasons.json` | Seasonal calendar, refreshed monthly |
+| `config/posting_schedule.json` | Posting time per weekday and format (written by the best-time agent) |
+| `agents/best_time/` | Best-time-to-post agent ([README](agents/best_time/README.md)) |
+| `.claude/agents/` | Claude Code sub-agents (`best-time-planner`) |
 | `content/posts/<id>/` | `post.json`, `slide_NN.png`, `story.png`, `caption.txt` |
 | `content/videos/<id>/` | `story.json` (+ renders in the `shorts-media` / `video-media` releases) |
 | `content/queue.csv`, `content/shorts/queue.csv`, `content/videos/long_queue.csv` | Approval queues (mirrored in the Sheet) |
@@ -130,5 +152,7 @@ The free Gemini voice quota covers a few videos a day, so a full week may take 2
 ## Known limits / next steps
 
 - YouTube uploads stay private until Google approves the API audit.
-- One publisher run at a time: don't start *Daily publish* twice at once (it can double-post).
+- Only one *Daily publish* runs at a time (a second one waits), and each format posts at most once
+  per day on the schedule.
+- GitHub can start scheduled runs 5–30 minutes late.
 - Planned: comment-reply drafts, fact-checker and Hinglish-editor sub-agents.

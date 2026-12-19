@@ -66,7 +66,7 @@ import sys
 from datetime import date
 
 from pipeline import approval
-from pipeline.settings import POSTS_DIR, env_bool
+from pipeline.settings import POSTS_DIR, cfg, env_bool
 
 
 def cmd_plan(_a):
@@ -134,6 +134,33 @@ def cmd_approve(a):
 
 def cmd_reject(a):
     print("rejected" if approval.set_status(a.id, "rejected", notes=a.note or "") else "not found")
+
+
+def cmd_publish_window(a):
+    """Which formats should go out now (per config/posting_schedule.json). Writes GitHub step outputs."""
+    import os
+    from pipeline import schedule
+    res = {f: (True if a.all else schedule.due_now(f)) for f in schedule.FORMATS}
+    res["any"] = any(res.values())
+    lines = [f"{k}={'true' if v else 'false'}" for k, v in res.items()]
+    print("\n".join(lines))
+    if os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+            fh.write("\n".join(lines) + "\n")
+
+
+def cmd_schedule(_a):
+    from datetime import datetime
+    from pipeline import schedule
+    s = schedule.load()
+    if not s:
+        print(f"No posting schedule yet: everything posts at {cfg('posting.time_ist', '18:30')} IST. "
+              "Run: python agents/best_time/agent.py")
+        return
+    print(f"Posting schedule (IST), updated {s.get('updated')}, from: {', '.join(s.get('sources', []))}")
+    today = schedule.DAYS[datetime.now(schedule.IST).weekday()]
+    for d, v in s["days"].items():
+        print(f"  {d}{' (today)' if d == today else '':9} carousel {v['carousel']}  reel {v['reel']}  long {v['long']}")
 
 
 def cmd_publish(a):
@@ -995,6 +1022,9 @@ def main():
     sub.add_parser("ig-token-check").set_defaults(fn=cmd_ig_token_check)
     nt = sub.add_parser("notify"); nt.add_argument("text"); nt.add_argument("--with-run", action="store_true"); nt.set_defaults(fn=cmd_notify)
     st = sub.add_parser("status"); st.add_argument("--notify", action="store_true"); st.set_defaults(fn=cmd_status)
+    pw = sub.add_parser("publish-window"); pw.add_argument("--all", action="store_true", help="treat every format as due (manual run)")
+    pw.set_defaults(fn=cmd_publish_window)
+    sub.add_parser("schedule").set_defaults(fn=cmd_schedule)
     rd = sub.add_parser("render"); rd.add_argument("id"); rd.set_defaults(fn=cmd_render)
     sub.add_parser("demo").set_defaults(fn=cmd_demo)
     ss = sub.add_parser("stock-search"); ss.add_argument("query"); ss.add_argument("--kind", default="video", choices=["video", "photo"])
