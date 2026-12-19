@@ -37,14 +37,50 @@ def configured() -> bool:
     return bool(env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("YT_REFRESH_TOKEN"))
 
 
+def personal_refresh_tokens() -> list[str]:
+    """Logins of your personal Google account(s) for Drive and the Sheet, in order:
+    DRIVE_REFRESH_TOKEN, then DRIVE_REFRESH_TOKEN_1 ... DRIVE_REFRESH_TOKEN_9."""
+    names = ["DRIVE_REFRESH_TOKEN"] + [f"DRIVE_REFRESH_TOKEN_{i}" for i in range(1, 10)]
+    out = []
+    for n in names:
+        t = env(n).strip()
+        if t and t not in out:
+            out.append(t)
+    return out
+
+
 def personal_configured() -> bool:
-    """A second Google login for your personal account (Drive + Sheet), separate from the channel."""
-    return bool(env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("DRIVE_REFRESH_TOKEN"))
+    """At least one personal Google login (Drive + Sheet), separate from the channel's."""
+    return bool(env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and personal_refresh_tokens())
+
+
+_TOKENS: dict[str, tuple[str, float]] = {}
+
+
+def token_for(refresh_token: str | None) -> str:
+    """Access token for a refresh token (cached ~50 minutes). None -> the channel's login."""
+    import time
+    key = refresh_token or "__channel__"
+    tok, exp = _TOKENS.get(key, ("", 0.0))
+    if tok and time.time() < exp:
+        return tok
+    tok = access_token(refresh_token)
+    _TOKENS[key] = (tok, time.time() + 3000)
+    return tok
+
+
+def drive_logins() -> list[str | None]:
+    """Refresh tokens to try for Drive, personal ones first; None = the channel's login."""
+    logins: list[str | None] = list(personal_refresh_tokens())
+    if configured():
+        logins.append(None)
+    return logins
 
 
 def personal_access_token() -> str:
-    """Token for Drive and the Sheet: the personal login (DRIVE_REFRESH_TOKEN) if set, else the channel's."""
-    return access_token(env("DRIVE_REFRESH_TOKEN") or None)
+    """Token for the Sheet: the first personal login if set, else the channel's."""
+    toks = personal_refresh_tokens()
+    return token_for(toks[0] if toks else None)
 
 
 def access_token(refresh_token: str | None = None) -> str:
