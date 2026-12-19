@@ -22,3 +22,6 @@ content/videos/.rendered
 content/videos/demo-*/
 content/videos/zz-*/
 content/shorts/demo-*/
+# background music comes from your Drive music folder at render time (licences: never commit)
+media/music/*
+!media/music/README.txt

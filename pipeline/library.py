@@ -178,9 +178,8 @@ def ingest(local_only: bool = False) -> list[str]:
     if not local_only:
         from . import gdrive
         if gdrive.configured():
-            folders = [(None, False)]
-            if env("DRIVE_AI_CLIPS_FOLDER_ID"):
-                folders.append((env("DRIVE_AI_CLIPS_FOLDER_ID"), True))
+            roles = gdrive.folders_by_role()
+            folders = [(fid, False) for fid in roles["media"]] + [(fid, True) for fid in roles["ai"]]
             files = [(f, ai) for fid, ai in folders for f in gdrive.list_folder(fid)]
             for f, ai in files:
                 if f["id"] in known_drive:
@@ -202,7 +201,7 @@ def ingest(local_only: bool = False) -> list[str]:
                     tmp.replace(dest)
                     add(ingest_video(dest, mid, {**src, "asset": dest.name}))
         else:
-            print("  (Drive not configured: DRIVE_FOLDER_ID / Google OAuth missing; inbox only)")
+            print("  (Drive not configured: drive.folders in brand.yaml / Google login missing; inbox only)")
     save_catalog(items)
     return new
 

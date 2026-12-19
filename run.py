@@ -608,8 +608,9 @@ def cmd_status(a):
         approved_ahead = [r for r in rows if r["status"] == "approved" and r["scheduled_for"] >= today.isoformat()]
         overdue = [r for r in rows if r["status"] == "pending" and r["scheduled_for"] < today.isoformat()]
         lines.append(f"{name}: {len(pending)} waiting for approval, {len(approved_ahead)} approved and scheduled")
-        if pending and os.getenv("SHEET_ID"):
-            lines.append(f"  approve in your Sheet: https://docs.google.com/spreadsheets/d/{os.getenv('SHEET_ID')}")
+        from pipeline.sheet import _sheet_id_or_empty
+        if pending and _sheet_id_or_empty():
+            lines.append(f"  approve in your Sheet: https://docs.google.com/spreadsheets/d/{_sheet_id_or_empty()}")
         elif pending:
             link = repo_url(f"edit/main/{path}")
             lines.append(f"  approve: {link}" if link else f"  approve: edit {path}")
@@ -630,6 +631,16 @@ def cmd_status(a):
 def cmd_sheet_setup(_a):
     from pipeline import sheet
     print("Sheet ready:", sheet.setup())
+
+
+def cmd_music_sync(_a):
+    """Download new tracks from your Drive music folder into media/music (used by the editor)."""
+    from pipeline import gdrive
+    from pipeline.music import MUSIC_DIR
+    if not gdrive.configured():
+        print("Drive not configured: skipped"); return
+    got = gdrive.sync_music(MUSIC_DIR)
+    print(f"{len(got)} new track(s)" + (": " + ", ".join(got) if got else ""))
 
 
 def cmd_sheet_sync(_a):
@@ -920,6 +931,7 @@ def main():
     sub.add_parser("media-list").set_defaults(fn=cmd_media_list)
     sub.add_parser("sheet-setup").set_defaults(fn=cmd_sheet_setup)
     sub.add_parser("sheet-sync").set_defaults(fn=cmd_sheet_sync)
+    sub.add_parser("music-sync").set_defaults(fn=cmd_music_sync)
     sv = sub.add_parser("short-validate"); sv.add_argument("id"); sv.set_defaults(fn=cmd_short_validate)
     sr = sub.add_parser("short-render"); sr.add_argument("id"); sr.add_argument("--allow-silent", action="store_true"); sr.set_defaults(fn=cmd_short_render)
     sub.add_parser("short-review").set_defaults(fn=cmd_short_review)
