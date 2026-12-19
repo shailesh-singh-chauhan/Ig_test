@@ -493,6 +493,27 @@ def cmd_short_publish(a):
     return _publish_short(a, sid, s.title, yt_desc, ig_caption, s.tags, brand)
 
 
+def _publish_reel_with_music(ig, sid, mp4, caption, brand):
+    """Reel with a song from Instagram's own library (the copy without our background music), else
+    the normal video with our generated music. Never fails the post over music."""
+    m = brand.get("instagram_music", {})
+    if m.get("enabled", True):
+        try:
+            voice = _ensure_video(sid, extra=(f"{sid}_voice.mp4",)).with_name(f"{sid}_voice.mp4")
+            from pipeline.media import media_duration
+            track = ig.pick_music(media_duration(voice), sid)
+            if track:
+                audio = {"audio_id": str(track["audio_id"]), "audio_volume": int(m.get("music_volume", 25)),
+                         "video_volume": 100}
+                rid = ig.publish_reel(voice, caption, audio=audio)
+                print(f"  music: {track.get('title')} - {track.get('display_artist', '')}")
+                return rid
+            print("  no fitting Instagram music found; using our own background music")
+        except Exception as e:  # noqa: BLE001
+            print(f"  Instagram music skipped ({str(e)[:200]}); using our own background music")
+    return ig.publish_reel(mp4, caption)
+
+
 def _publish_short(a, sid, title, yt_desc, ig_caption, tags, brand):
     from pipeline import youtube
     if a.dry_run:
@@ -513,7 +534,8 @@ def _publish_short(a, sid, title, yt_desc, ig_caption, tags, brand):
     if brand["shorts"].get("to_instagram", True):
         try:
             from pipeline.publish import IG
-            ids["ig_media_id"] = IG().publish_reel(mp4, ig_caption)
+            ig = IG()
+            ids["ig_media_id"] = _publish_reel_with_music(ig, sid, mp4, ig_caption, brand)
             print(f"Instagram Reel: {ids['ig_media_id']}")
         except (Exception, SystemExit) as e:  # noqa: BLE001
             errors.append(f"Instagram: {e}")

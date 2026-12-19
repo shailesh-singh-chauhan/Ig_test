@@ -195,6 +195,15 @@ def render(edl: dict, out_mp4: Path, progress: bool = True) -> Path:
                 "-ar", "44100", "-ac", "2", str(audio)])
     run_ffmpeg(["-i", str(joined), "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                 "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out_mp4)])
+    if edl.get("format") == "short" and track:
+        # Instagram copy without our background music: Instagram adds a song from its own library on top
+        ins2, graph2 = music.mix_args(Path(A(edl["voice"])), None, edl["total"], sfx)
+        audio2 = build / "mix_voice.wav"
+        run_ffmpeg([*ins2, "-filter_complex", graph2, "-map", "[aout]", "-t", f"{edl['frames'] / edl['fps']:.3f}",
+                    "-ar", "44100", "-ac", "2", str(audio2)])
+        run_ffmpeg(["-i", str(joined), "-i", str(audio2), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
+                    str(out_mp4.with_name(out_mp4.stem + "_voice.mp4"))])
     (out_mp4.parent / "edl.rendered.json").write_text(json.dumps(edl, indent=1, ensure_ascii=False), encoding="utf-8")
     return out_mp4
 
