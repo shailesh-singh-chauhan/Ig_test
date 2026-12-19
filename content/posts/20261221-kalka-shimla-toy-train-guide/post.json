@@ -9,7 +9,8 @@
       "body": "96 km, 102 tunnels, 5-6 ghante. Kaunsi train, kaise book karein.",
       "bullets": [],
       "tag": "TRAIN HACK",
-      "photo_id": "m_9923c16ba9"
+      "photo_id": "m_9923c16ba9",
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -21,21 +22,27 @@
         "Narrow gauge, speed slow: poora safar 5-6 ghante",
         "Sabse lamba tunnel Barog pe, ~1 km se zyada"
       ],
-      "tag": "FACTS"
+      "tag": "FACTS",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "photo",
       "title": "Kalka station se shuru",
       "body": "2019 mein humne yahi kiya tha: Delhi se Shatabdi, Kalka pe utar ke seedha toy train.",
+      "bullets": [],
       "tag": "KALKA",
-      "photo_id": "m_b1c8c5095d"
+      "photo_id": "m_b1c8c5095d",
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
       "title": "Delhi se ek din mein Shimla",
       "body": "Subah New Delhi se Kalka Shatabdi, Kalka pe Himalayan Queen connect karti hai. Shaam tak Shimla. Timings IRCTC pe check karo, badalte rehte hain.",
       "bullets": [],
-      "tag": "ROUTE"
+      "tag": "ROUTE",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -47,14 +54,18 @@
         "Kalka-Shimla Express / passenger: sasti, bheed zyada",
         "Rail Motor Car: chhoti glass-window coach, seats kam"
       ],
-      "tag": "TRAINS"
+      "tag": "TRAINS",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "photo",
       "title": "Har chhote station pe ruk-ruk ke",
       "body": "Dharampur jaise stations pe 2-5 min ke stops. Chai, photo, stretch.",
+      "bullets": [],
       "tag": "EN ROUTE",
-      "photo_id": "m_394ec7d3a6"
+      "photo_id": "m_394ec7d3a6",
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -66,7 +77,9 @@
         "Unreserved sasta, par winter weekends pe khade rahoge",
         "Snow days pe delay normal hai, buffer rakho"
       ],
-      "tag": "TIPS"
+      "tag": "TIPS",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "cta",
@@ -74,7 +87,8 @@
       "body": "17 Dec ko Kufri mein season ki pehli snow. Save karo aur batao: train se jaoge ya cab se?",
       "bullets": [],
       "tag": null,
-      "photo_id": "m_8f4c72b99d"
+      "photo_id": "m_8f4c72b99d",
+      "ai_image_prompt": null
     }
   ],
   "caption": "Shimla jao toy train se, road se nahi.\n\nKalka se Shimla 96 km hai, par ye 96 km 102 tunnels aur 800 se zyada bridges se hoke jaate hain. Train 1903 se chal rahi hai aur UNESCO World Heritage line hai. 5-6 ghante lagte hain, aur honestly wahi point hai.\n\nHumne 2019 mein ye combo kiya tha: subah Delhi se Kalka Shatabdi, Kalka pe Himalayan Queen, aur shaam tak Shimla. Time bachana ho toh wapas road se aao, 3-4 ghante mein Kalka.\n\nAur abhi kyun? 17 December ko Kufri mein season ki pehli snow aayi aur Jakhoo pe snowflakes gire. New Year ke aas-paas trains full ho jaati hain, toh abhi IRCTC check karo.\n\nSave karo, Shimla plan karte waqt kaam aayega.",

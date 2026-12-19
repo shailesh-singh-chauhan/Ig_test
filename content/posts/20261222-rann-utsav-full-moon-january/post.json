@@ -8,7 +8,9 @@
       "title": "White Rann full moon: 1 chhutti, 5 din",
       "body": "Rann Utsav 2026-27 ki dates, leave hack aur sasta stay option.",
       "bullets": [],
-      "tag": "SEASONAL"
+      "tag": "SEASONAL",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -19,7 +21,9 @@
         "21-23 Jan 2027",
         "19-21 Feb 2027 (season ka last)"
       ],
-      "tag": "DATES"
+      "tag": "DATES",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -31,13 +35,17 @@
         "Sirf Monday 25 ki leave lo: 5 din ka trip",
         "Isi wajah se tents jaldi full hote hain"
       ],
-      "tag": "LEAVE HACK"
+      "tag": "LEAVE HACK",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "photo",
       "title": "Bhuj se Dhordo: ~85 km",
       "body": "Bhuj tak flight ya train, phir 1.5-2 ghante road. Raaste mein Kala Dungar ka detour.",
+      "bullets": [],
       "tag": "ROUTE",
+      "photo_id": null,
       "ai_image_prompt": "Clean flat illustrated route map of Kutch, Gujarat: a dotted road line from Bhuj north to Dhordo and the White Rann, with a short branch to Kala Dungar hill; simple icons for a plane and train at Bhuj, a tent at Dhordo, a crescent-to-full moon symbol over a white salt flat; muted sand and off-white palette, no people, no text other than the place names Bhuj, Dhordo, Kala Dungar"
     },
     {
@@ -49,7 +57,9 @@
         "Dhordo/Hodka village bhunga homestays: beech ka budget",
         "Bhuj hotel + day trip: sabse sasta, 1.5-2 ghante drive"
       ],
-      "tag": "STAY"
+      "tag": "STAY",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -61,7 +71,9 @@
         "Bhujodi, Hodka: Kutchi embroidery aur weaving",
         "Bhuj mein Aaina Mahal, Prag Mahal: aadha din kaafi"
       ],
-      "tag": "PLAN"
+      "tag": "PLAN",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -73,14 +85,18 @@
         "Salt pe din mein glare tez hai: sunglasses",
         "Amavasya ke aas-paas gaye toh moonlight nahi milegi"
       ],
-      "tag": "TIPS"
+      "tag": "TIPS",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "cta",
       "title": "Save karo, Jan ka plan abhi lock karo",
       "body": "Tent city ya Bhuj se day trip? Comment mein batao, kaunsa option chunoge.",
       "bullets": [],
-      "tag": null
+      "tag": null,
+      "photo_id": null,
+      "ai_image_prompt": null
     }
   ],
   "caption": "White Rann full moon: 1 chhutti, 5 din Kutch.\n\nRann Utsav 2026-27 Dhordo mein 1 November 2026 se 7 March 2027 tak chal raha hai. Asli magic full moon pe hai, jab safed namak ka registan chaandni mein chamakta hai.\n\nJanuary ka full moon Friday 22 Jan ko hai. Uske baad weekend, aur Tuesday 26 Jan Republic Day. Matlab sirf Monday 25 ki leave aur 5 din ka Kutch trip.\n\nBudget tight hai? Tent city ki jagah Bhuj mein ruko aur Dhordo day trip karo, ~85 km, 1.5-2 ghante. Ya beech ka option: village bhunga homestay.\n\nPermit pehle le lena, aur raat ke liye jacket. Save karo aur trip wale group mein bhej do.",

@@ -8,14 +8,18 @@
       "title": "Goa bhara hua hai? Gokarna chalo",
       "body": "Same beach season, aadhi bheed. 2 din ka plan, reach se stay tak.",
       "bullets": [],
-      "tag": "OFFBEAT"
+      "tag": "OFFBEAT",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
       "title": "Gokarna kya hai, kahan hai",
       "body": "Karnataka ka temple town, Goa se ~140 km south. Ek taraf Mahabaleshwar mandir, doosri taraf cliffs ke beech chhote-chhote beaches.",
       "bullets": [],
-      "tag": "BASICS"
+      "tag": "BASICS",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -27,7 +31,9 @@
         "Road se Goa se ~140 km, 3-4 ghante",
         "Flight: Dabolim sabse paas, phir road"
       ],
-      "tag": "REACH"
+      "tag": "REACH",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -38,7 +44,9 @@
         "Dopahar aaram, shaam ko Kudle sunset",
         "Raat ko beach cafe, party scene halka sa"
       ],
-      "tag": "DAY 1"
+      "tag": "DAY 1",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -50,7 +58,9 @@
         "Wapas boat se ya usi raaste paidal",
         "Shaam: Mahabaleshwar mandir aur Car Street"
       ],
-      "tag": "DAY 2"
+      "tag": "DAY 2",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -61,7 +71,9 @@
         "Beach guesthouse room: ₹1,000-3,000",
         "Shack khana: ₹250-500 per meal"
       ],
-      "tag": "COST"
+      "tag": "COST",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "content",
@@ -73,13 +85,18 @@
         "Mandir mein shalin kapde, beach wear nahi",
         "Gokarna nahi? Option: Varkala ya Tarkarli"
       ],
-      "tag": "TIPS"
+      "tag": "TIPS",
+      "photo_id": null,
+      "ai_image_prompt": null
     },
     {
       "kind": "cta",
       "title": "Save karo, New Year backup plan",
       "body": "Goa ya Gokarna: tum kaunsa choose karoge? Comment mein batao.",
-      "bullets": []
+      "bullets": [],
+      "tag": null,
+      "photo_id": null,
+      "ai_image_prompt": null
     }
   ],
   "caption": "Goa bhara hua hai? Gokarna chalo.\n\nGokarna Goa se ~140 km south hai, Karnataka mein. Same beach season, par bheed aur kharcha dono kam. Madgaon se Konkan Railway pe Gokarna Road ~2.5-3.5 ghante, phir ~10 km auto.\n\n2 din ka simple plan:\nDay 1: Kudle beach pe stay, shaam ko sunset.\nDay 2: subah cliff trail pe Kudle se Om beach, phir Half Moon. Wapas boat se. Shaam ko Mahabaleshwar mandir aur Car Street.\n\nStay ₹500 ke dorm se ₹3,000 ke room tak mil jaata hai, New Year week mein thoda upar.\n\nBas sneakers pehen ke trail karna, aur samundar mein current ko halke mein mat lena.\n\nSave karo, New Year ka backup plan ready.",
