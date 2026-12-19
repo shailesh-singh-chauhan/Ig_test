@@ -38,11 +38,18 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/content
         run: python run.py analytics --auto
+      - name: Best time to post (agents/best_time) -> config/posting_schedule.json
+        if: success() || failure()
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python agents/best_time/agent.py
       - name: Commit analytics
+        if: success() || failure()
         run: |
           git config user.name "ig-bot"
           git config user.email "ig-bot@users.noreply.github.com"
-          git add content/analytics
+          git add content/analytics config/posting_schedule.json
           git diff --cached --quiet || git commit -m "analytics: $(date -u +%F)"
           git pull --rebase && git push
       - name: Alert on failure

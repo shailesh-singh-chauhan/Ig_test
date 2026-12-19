@@ -44,7 +44,17 @@ pillars:
 posting:
   posts_per_week: 5
   days: [Mon, Tue, Thu, Fri, Sun]
-  time_ist: "18:30"
+  time_ist: "18:30"            # fallback only: real times come from config/posting_schedule.json
+
+# Best-time agent (agents/best_time): every Sunday it picks each weekday's posting time per format
+# from Instagram data and writes config/posting_schedule.json; Daily publish posts at those times.
+best_time:
+  earliest: "08:00"
+  latest: "22:30"
+  min_gap_minutes: 120         # carousel and Reel on the same day stay this far apart
+  min_posts_for_full_weight: 20
+  online_followers_tz: "America/Los_Angeles"
+  lookback_days: 60
 
 carousel:
   min_slides: 6
