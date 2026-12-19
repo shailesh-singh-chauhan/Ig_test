@@ -29,7 +29,7 @@ QUEUES = (("Carousel", approval.CAROUSELS), ("Short/Reel", approval.SHORTS), ("L
 
 
 def configured() -> bool:
-    return youtube.configured() and bool(env("SHEET_ID"))
+    return (youtube.configured() or youtube.personal_configured()) and bool(env("SHEET_ID"))
 
 
 def _repo() -> str:
@@ -52,7 +52,7 @@ def preview_link(kind: str, pid: str) -> str:
 
 
 def _req(method: str, url: str, **kw) -> dict:
-    r = requests.request(method, url, headers={"Authorization": f"Bearer {youtube.access_token()}"},
+    r = requests.request(method, url, headers={"Authorization": f"Bearer {youtube.personal_access_token()}"},
                          timeout=60, **kw)
     if r.status_code >= 400:
         hint = ""

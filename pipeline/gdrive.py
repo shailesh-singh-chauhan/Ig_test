@@ -1,5 +1,7 @@
-"""Google Drive: read the media inbox folder you drop phone photos/videos into.
-Uses the same OAuth client and refresh token as YouTube (scope drive.readonly)."""
+"""Google Drive: read the media inbox folders you drop phone photos/videos into.
+Read-only (scope drive.readonly): the pipeline can never change or delete anything in your Drive.
+Uses DRIVE_REFRESH_TOKEN (a login of your personal Google account) when set, else the YouTube login.
+Only the folders in DRIVE_FOLDER_ID / DRIVE_AI_CLIPS_FOLDER_ID are ever listed or downloaded."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -13,12 +15,12 @@ API = "https://www.googleapis.com/drive/v3"
 
 
 def configured() -> bool:
-    return youtube.configured() and bool(env("DRIVE_FOLDER_ID"))
+    return (youtube.configured() or youtube.personal_configured()) and bool(env("DRIVE_FOLDER_ID"))
 
 
 def list_folder(folder_id: str | None = None) -> list[dict]:
     folder_id = folder_id or env("DRIVE_FOLDER_ID", required=True)
-    tok = youtube.access_token()
+    tok = youtube.personal_access_token()
     out, page = [], None
     while True:
         params = {
@@ -39,7 +41,7 @@ def list_folder(folder_id: str | None = None) -> list[dict]:
 
 
 def download(file_id: str, dest: Path) -> Path:
-    tok = youtube.access_token()
+    tok = youtube.personal_access_token()
     dest.parent.mkdir(parents=True, exist_ok=True)
     with requests.get(f"{API}/files/{file_id}", params={"alt": "media"},
                       headers={"Authorization": f"Bearer {tok}"}, stream=True, timeout=600) as r:
