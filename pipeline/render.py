@@ -129,6 +129,9 @@ def render_pngs(car: Carousel, pid: str) -> list[Path]:
         browser.close()
     for h in htmls:  # keep repo small; HTML can be regenerated
         h.unlink(missing_ok=True)
+    if pngs:  # 9:16 version of slide 1 for the Instagram Story
+        from . import storyframe
+        storyframe.make(pngs[0], storyframe.path_for(pngs[0].parent))
     from . import library
     library.mark_used([s.photo_id for s in car.slides], f"post:{pid}")
     return pngs

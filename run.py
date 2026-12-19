@@ -159,7 +159,7 @@ def cmd_publish(a):
     print(f"published {pid} -> media {media_id}")
     if story_repost_enabled():
         try:
-            sid = ig.publish_story_image(ig.slide_url(pid, 1))
+            sid = ig.publish_story_image(ig.story_url(pid))
             print(f"story posted -> {sid}")
         except Exception as e:  # noqa: BLE001
             print(f"story repost failed (post itself is live): {e}")
