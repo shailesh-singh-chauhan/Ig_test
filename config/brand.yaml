@@ -126,7 +126,7 @@ drive:
 
 # The approval Google Sheet. Leave empty: the "Set up approval Sheet" workflow creates one in your
 # Google account and fills this in. (SHEET_ID secret overrides it.)
-sheet_id: ""
+sheet_id: "1M4ljPa7UXkfgOZcpKWYWS4_aJUO1QcmjcVOyZrJmfeM"
 
 # Your own photos/videos and AI illustrations
 media:
