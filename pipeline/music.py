@@ -1,7 +1,8 @@
 """Background music: beat grid detection (for cutting on the beat) and the ducked mix.
 
 Use only tracks you have the rights to (YouTube Audio Library, Pixabay Music, a paid
-licence). Put them in media/music/. Commercial chart songs get Content ID claims.
+licence): put them in your Drive "Music" folder (or media/music/). Commercial chart songs get
+Content ID claims. Without any track, pipeline/musicgen.py makes a royalty-free loop per video.
 """
 from __future__ import annotations
 
@@ -101,7 +102,7 @@ def mix_args(voice_wav: Path, track: Path | None, seconds: float, sfx: Path | No
     if track:
         ins += ["-stream_loop", "-1", "-i", str(track)]
     if sfx:
-        sfx_in = len(ins) // 2
+        sfx_in = ins.count("-i")          # index of the next input (-stream_loop args don't count)
         ins += ["-i", str(sfx)]
     if not track:
         if sfx_in is None:
