@@ -30,7 +30,9 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}          # Google OAuth, also used to fetch Drive originals
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal account: Drive + Sheet (read-only Drive)
+      DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
+      DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
+      DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
       DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
       DRIVE_AI_CLIPS_FOLDER_ID: ${{ secrets.DRIVE_AI_CLIPS_FOLDER_ID }}
       SHEET_ID: ${{ secrets.SHEET_ID }}

@@ -7,8 +7,8 @@ type a note or a new date. GitHub Actions runs `sheet-sync`:
   1. reads your changes from the Sheet into the queue CSVs (the CSVs in git stay the record),
   2. rewrites the Sheet from the CSVs, so new items, published links and dates show up.
 
-Published rows can't be changed from the Sheet. Uses the same Google login as YouTube and Drive
-(scope spreadsheets); the Sheet id is the long part of its URL, in the SHEET_ID secret.
+Published rows can't be changed from the Sheet. Uses your first personal Google login
+(DRIVE_REFRESH_TOKEN or DRIVE_REFRESH_TOKEN_1), else the channel's; the Sheet is created there.
 """
 from __future__ import annotations
 

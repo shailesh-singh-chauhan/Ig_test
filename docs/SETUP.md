@@ -68,7 +68,10 @@ that account its own **read-only** login:
    ```
 2. **Authorize APIs** → sign in with your **personal** account. Google may say the app isn't
    verified: it's your own app, so click **Advanced → Go to chalain-ghoomne**.
-3. Exchange for tokens → copy the **Refresh token** → secret `DRIVE_REFRESH_TOKEN`.
+3. Exchange for tokens → copy the **Refresh token** → secret `DRIVE_REFRESH_TOKEN_1`.
+   Folders in a second personal account? Repeat with that account → `DRIVE_REFRESH_TOKEN_2`.
+   The pipeline works out which account can open each folder. The approval Sheet is created in
+   the `_1` account.
 
 The pipeline then reads Drive and writes the Sheet as your personal account, and uploads to
 YouTube as the channel account. Drive access is read-only: nothing in your Drive can be changed or
@@ -125,7 +128,7 @@ clouds and water, natural colours, no people, smooth camera"* → 9:16, 5 s → 
 ## Checklist of secrets
 
 `YT_CLIENT_ID`, `YT_CLIENT_SECRET`,
-`YT_REFRESH_TOKEN`, (`DRIVE_REFRESH_TOKEN` if Drive is another account), `GEMINI_API_KEY`, `IG_USER_ID`, `IG_ACCESS_TOKEN`,
+`YT_REFRESH_TOKEN`, (`DRIVE_REFRESH_TOKEN_1`, `_2` for personal Drive accounts), `GEMINI_API_KEY`, `IG_USER_ID`, `IG_ACCESS_TOKEN`,
 `PEXELS_API_KEY`, `PIXABAY_API_KEY` (+ later `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`; optional `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`).
 
 *(Running it on a computer with Docker instead is described in [SETUP_MAC.md](SETUP_MAC.md); it

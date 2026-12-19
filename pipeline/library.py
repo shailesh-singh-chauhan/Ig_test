@@ -185,7 +185,7 @@ def ingest(local_only: bool = False) -> list[str]:
                 if f["id"] in known_drive:
                     continue
                 ext = Path(f["name"]).suffix.lower() or (".jpg" if f["mimeType"].startswith("image/") else ".mp4")
-                tmp = gdrive.download(f["id"], CACHE / f"drive_{f['id']}{ext}")
+                tmp = gdrive.download(f["id"], CACHE / f"drive_{f['id']}{ext}", f.get("login"))
                 mid = file_id(tmp)
                 if mid in known:
                     tmp.unlink()
