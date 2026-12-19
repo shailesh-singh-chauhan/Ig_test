@@ -63,6 +63,13 @@ class IG:
             raise SystemExit("MEDIA_BASE_URL is not set (see .env.example)")
         return f"{self.media_base}/posts/{pid}/slide_{i:02d}.png"
 
+    def story_url(self, pid: str) -> str:
+        """The 9:16 story frame if one was rendered, else slide 1 (Instagram crops it)."""
+        from .settings import CONTENT_DIR
+        if (CONTENT_DIR / "posts" / pid / "story.png").exists():
+            return f"{self.media_base}/posts/{pid}/story.png"
+        return self.slide_url(pid, 1)
+
     def verify_media_public(self, pid: str, n: int) -> None:
         for i in range(1, n + 1):
             url = self.slide_url(pid, i)

@@ -5,7 +5,7 @@ name: Render content
 on:
   push:
     branches: [main]
-    paths: ["content/posts/*/post.json", "content/shorts/*/short.json", "content/videos/*/story.json"]
+    paths: ["content/posts/*/post.json", "content/posts/*/.rerender", "content/shorts/*/short.json", "content/videos/*/story.json"]
   schedule:
     - cron: "20 8 * * *"   # 13:50 IST daily, just after the free Gemini quota resets (midnight Pacific): renders anything left over
   workflow_dispatch:

@@ -148,7 +148,14 @@ def cmd_publish(a):
     from pipeline.render import ai_disclosure, uses_ai
     from pipeline.affiliate import instagram_line
     bio = instagram_line()
-    caption = (car.caption.strip() + (f"\n\n{ai_disclosure()}" if uses_ai(car) else "") + (f"\n\n{bio}" if bio else "")
+    from pipeline.settings import POSTS_DIR
+    cf = POSTS_DIR / pid / "photo_credit.txt"
+    credits = ""
+    if cf.exists():   # licensed stock (e.g. CC BY) must be credited
+        lines = [ln.split(" http")[0].strip() for ln in cf.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        credits = "Photo credits: " + "; ".join(lines) if lines else ""
+    caption = (car.caption.strip() + (f"\n\n{ai_disclosure()}" if uses_ai(car) else "")
+               + (f"\n\n{credits}" if credits else "") + (f"\n\n{bio}" if bio else "")
                + "\n.\n.\n.\n" + " ".join(car.hashtags))
     if a.dry_run:
         print(f"DRY RUN would publish {pid}\n--- caption ---\n{caption}")
@@ -159,7 +166,7 @@ def cmd_publish(a):
     print(f"published {pid} -> media {media_id}")
     if story_repost_enabled():
         try:
-            sid = ig.publish_story_image(ig.slide_url(pid, 1))
+            sid = ig.publish_story_image(ig.story_url(pid))
             print(f"story posted -> {sid}")
         except Exception as e:  # noqa: BLE001
             print(f"story repost failed (post itself is live): {e}")
@@ -306,6 +313,18 @@ def cmd_enqueue(_a):
     from pipeline.generate import load_carousel, save_carousel
     from pipeline.render import render_pngs
     auto = env_bool("AUTO_APPROVE", False)
+    # posts marked with a .rerender file get fresh slides (e.g. after a design change), keeping their queue row
+    for d in sorted(POSTS_DIR.glob("*/.rerender")):
+        pid = d.parent.name
+        row = next((r for r in approval.CAROUSELS.all_rows() if r["id"] == pid), None)
+        if row and row["status"] == "published":
+            d.unlink(); continue
+        pngs = render_pngs(load_carousel(pid), pid)
+        for old in d.parent.glob("slide_*.png"):
+            if old not in pngs:
+                old.unlink()
+        d.unlink()
+        print(f"{pid}: re-rendered {len(pngs)} slides")
     todo = sorted(d for d in POSTS_DIR.iterdir() if (d / "post.json").exists() and not list(d.glob("slide_*.png")))
     if not todo:
         print("nothing to enqueue"); return
