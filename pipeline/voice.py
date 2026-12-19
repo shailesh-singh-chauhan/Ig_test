@@ -1,4 +1,9 @@
-"""Narration with ElevenLabs (your cloned voice).
+"""Narration: ElevenLabs (your cloned voice) or Google Gemini TTS (free tier, AI Studio key).
+
+Which one is used: brand.yaml shorts.voice.provider = auto | elevenlabs | gemini.
+auto = ElevenLabs when ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID are set, else Gemini when
+GEMINI_API_KEY is set. Gemini gives no word timestamps, so caption timing is estimated from
+the trimmed audio (close, not frame-exact).
 
 One request per scene, so scene timing is exact. Results are cached next to
 the WAV (same text -> no second request), which saves characters on re-renders.
@@ -22,7 +27,76 @@ class VoiceNotConfigured(RuntimeError):
 
 
 def configured() -> bool:
+    """ElevenLabs keys are present."""
     return bool(env("ELEVENLABS_API_KEY") and env("ELEVENLABS_VOICE_ID"))
+
+
+def _vcfg() -> dict:
+    return load_brand().get("shorts", {}).get("voice", {})
+
+
+def provider() -> str | None:
+    """'elevenlabs', 'gemini' or None (nothing configured)."""
+    want = (env("VOICE_PROVIDER") or _vcfg().get("provider", "auto")).lower()
+    if want == "elevenlabs":
+        return "elevenlabs" if configured() else None
+    if want == "gemini":
+        return "gemini" if env("GEMINI_API_KEY") else None
+    if configured():
+        return "elevenlabs"
+    return "gemini" if env("GEMINI_API_KEY") else None
+
+
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+def gemini_tts(text: str, out_wav: Path) -> None:
+    """Gemini TTS -> 44.1 kHz mono 16-bit WAV, leading/trailing silence trimmed.
+    Tries each model in shorts.voice.gemini.models; retries rate limits with back-off."""
+    import base64
+    import time
+    g = _vcfg().get("gemini", {})
+    models = [env("GEMINI_TTS_MODEL")] if env("GEMINI_TTS_MODEL") else g.get(
+        "models", ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"])
+    style = g.get("style", "Read this naturally, like a friendly Indian travel vlogger.")
+    body = {
+        "contents": [{"parts": [{"text": f"{style}\n\n{text}"}]}],
+        "generationConfig": {
+            "responseModalities": ["AUDIO"],
+            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g.get("voice", "Kore")}}},
+        },
+    }
+    last = ""
+    for model in models:
+        for attempt in range(5):
+            r = requests.post(GEMINI_API.format(model=model), headers={"x-goog-api-key": env("GEMINI_API_KEY")},
+                              json=body, timeout=180)
+            if r.status_code == 429 or r.status_code >= 500:
+                last = f"{model}: {r.status_code} {r.text[:200]}"
+                if "PerDay" in r.text or "per day" in r.text.lower():
+                    break  # daily quota gone: try the next model
+                time.sleep(min(60, 8 * (attempt + 1)))
+                continue
+            if r.status_code >= 400:
+                last = f"{model}: {r.status_code} {r.text[:300]}"
+                break
+            parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            audio = next((pt["inlineData"] for pt in parts if pt.get("inlineData")), None)
+            if not audio:
+                last = f"{model}: no audio in the response"
+                break
+            rate = 24000
+            if "rate=" in audio.get("mimeType", ""):
+                rate = int(audio["mimeType"].split("rate=")[1].split(";")[0])
+            raw = out_wav.with_suffix(".pcm")
+            raw.write_bytes(base64.b64decode(audio["data"]))
+            trim = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,"
+                    "areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.1,areverse")
+            run_ffmpeg(["-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", str(raw), "-af", trim,
+                        "-ar", "44100", "-ac", "1", "-sample_fmt", "s16", str(out_wav)])
+            raw.unlink(missing_ok=True)
+            return
+    raise RuntimeError(f"Gemini TTS failed ({last}). Free-tier limits reset daily; re-run the render later.")
 
 
 def synthesize(text: str, out_wav: Path, allow_silent: bool = False) -> tuple[float, bool]:
@@ -32,7 +106,7 @@ def synthesize(text: str, out_wav: Path, allow_silent: bool = False) -> tuple[fl
         return wav_duration(out_wav), False
 
     cfg = load_brand().get("shorts", {})
-    if configured():
+    if provider() == "elevenlabs":
         v = cfg.get("voice", {})
         r = requests.post(
             f"{API}/text-to-speech/{env('ELEVENLABS_VOICE_ID')}",
@@ -58,9 +132,15 @@ def synthesize(text: str, out_wav: Path, allow_silent: bool = False) -> tuple[fl
         cache.write_text(text, encoding="utf-8")
         return wav_duration(out_wav), False
 
+    if provider() == "gemini":
+        gemini_tts(text, out_wav)
+        cache.write_text(text, encoding="utf-8")
+        return wav_duration(out_wav), False
+
     if not allow_silent:
         raise VoiceNotConfigured(
-            "ELEVENLABS_API_KEY / ELEVENLABS_VOICE_ID are not set. Add them (GitHub secrets for Actions, "
+            "No voice configured: set GEMINI_API_KEY (free Google TTS) or ELEVENLABS_API_KEY + "
+            "ELEVENLABS_VOICE_ID. Add them (GitHub secrets for Actions, "
             ".env locally), or pass --allow-silent for a silent layout preview."
         )
     seconds = max(1.4, len(text.split()) / float(cfg.get("words_per_second", 2.6)))
@@ -113,7 +193,7 @@ def synthesize_timed(text: str, out_wav: Path, allow_silent: bool = False) -> tu
         d = json.loads(side.read_text(encoding="utf-8"))
         if d.get("text") == text:
             return wav_duration(out_wav), [tuple(w) for w in d["words"]], d.get("silent", False)
-    if configured():
+    if provider() == "elevenlabs":
         v = load_brand().get("shorts", {}).get("voice", {})
         r = requests.post(
             f"{API}/text-to-speech/{env('ELEVENLABS_VOICE_ID')}/with-timestamps",
@@ -133,12 +213,17 @@ def synthesize_timed(text: str, out_wav: Path, allow_silent: bool = False) -> tu
         secs = wav_duration(out_wav)
         words = words if words and len(words) == len(text.split()) else _estimate_words(text, secs)
         silent = False
+    elif provider() == "gemini":
+        gemini_tts(text, out_wav)
+        secs = wav_duration(out_wav)
+        words, silent = _estimate_words(text, secs), False
     elif allow_silent:
         cfg = load_brand().get("shorts", {})
         secs = max(1.2, len(text.split()) / float(cfg.get("words_per_second", 2.6)))
         write_silence(out_wav, secs)
         words, silent = _estimate_words(text, secs), True
     else:
-        raise VoiceNotConfigured("ELEVENLABS_API_KEY / ELEVENLABS_VOICE_ID not set (use --allow-silent for a preview)")
+        raise VoiceNotConfigured("No voice configured: set GEMINI_API_KEY (free Google TTS) or "
+                                 "ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID (use --allow-silent for a preview)")
     side.write_text(json.dumps({"text": text, "words": words, "silent": silent}), encoding="utf-8")
     return secs, words, silent

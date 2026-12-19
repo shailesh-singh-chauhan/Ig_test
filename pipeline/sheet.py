@@ -19,7 +19,7 @@ from datetime import date
 import requests
 
 from . import approval, youtube
-from .settings import env
+from .settings import CONFIG_DIR, cfg, env
 
 API = "https://sheets.googleapis.com/v4/spreadsheets"
 TAB = "Queue"
@@ -29,7 +29,11 @@ QUEUES = (("Carousel", approval.CAROUSELS), ("Short/Reel", approval.SHORTS), ("L
 
 
 def configured() -> bool:
-    return youtube.configured() and bool(env("SHEET_ID"))
+    return (youtube.configured() or youtube.personal_configured()) and bool(_sheet_id_or_empty())
+
+
+def _sheet_id_or_empty() -> str:
+    return env("SHEET_ID") or str(cfg("sheet_id", "") or "").strip()
 
 
 def _repo() -> str:
@@ -52,7 +56,7 @@ def preview_link(kind: str, pid: str) -> str:
 
 
 def _req(method: str, url: str, **kw) -> dict:
-    r = requests.request(method, url, headers={"Authorization": f"Bearer {youtube.access_token()}"},
+    r = requests.request(method, url, headers={"Authorization": f"Bearer {youtube.personal_access_token()}"},
                          timeout=60, **kw)
     if r.status_code >= 400:
         hint = ""
@@ -64,7 +68,23 @@ def _req(method: str, url: str, **kw) -> dict:
 
 
 def _sheet_id() -> str:
-    return env("SHEET_ID", required=True)
+    sid = _sheet_id_or_empty()
+    if not sid:
+        raise SystemExit("No approval Sheet yet: run `python run.py sheet-setup` (or the 'Set up approval Sheet' workflow).")
+    return sid
+
+
+def create_sheet(title: str = "Chalain Ghoomne – Content") -> str:
+    """Create the Sheet in the signed-in Google account and save its id in config/brand.yaml."""
+    res = _req("POST", API, json={"properties": {"title": title}, "sheets": [{"properties": {"title": TAB}}]})
+    sid = res["spreadsheetId"]
+    path = CONFIG_DIR / "brand.yaml"
+    text = path.read_text(encoding="utf-8")
+    new = re.sub(r'^sheet_id:.*$', f'sheet_id: "{sid}"', text, count=1, flags=re.M)
+    if new == text:
+        new = text.rstrip() + f'\nsheet_id: "{sid}"\n'
+    path.write_text(new, encoding="utf-8")
+    return sid
 
 
 def _tab_id() -> int | None:
@@ -77,6 +97,8 @@ def _tab_id() -> int | None:
 
 def setup() -> str:
     """Create the Queue tab with headers, a status dropdown and a frozen header row. Safe to repeat."""
+    if not _sheet_id_or_empty():
+        create_sheet()
     sid = _sheet_id()
     tab = _tab_id()
     if tab is None:

@@ -37,11 +37,21 @@ def configured() -> bool:
     return bool(env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("YT_REFRESH_TOKEN"))
 
 
-def access_token() -> str:
+def personal_configured() -> bool:
+    """A second Google login for your personal account (Drive + Sheet), separate from the channel."""
+    return bool(env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("DRIVE_REFRESH_TOKEN"))
+
+
+def personal_access_token() -> str:
+    """Token for Drive and the Sheet: the personal login (DRIVE_REFRESH_TOKEN) if set, else the channel's."""
+    return access_token(env("DRIVE_REFRESH_TOKEN") or None)
+
+
+def access_token(refresh_token: str | None = None) -> str:
     r = requests.post(TOKEN_URL, data={
         "client_id": env("YT_CLIENT_ID", required=True),
         "client_secret": env("YT_CLIENT_SECRET", required=True),
-        "refresh_token": env("YT_REFRESH_TOKEN", required=True),
+        "refresh_token": refresh_token or env("YT_REFRESH_TOKEN", required=True),
         "grant_type": "refresh_token",
     }, timeout=30)
     if r.status_code >= 400:

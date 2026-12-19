@@ -69,7 +69,15 @@ shorts:
   max_words: 140
   words_per_second: 2.6        # only for the silent preview and estimates
   voice:
-    model: eleven_multilingual_v2   # reads Roman-script Hinglish and Indian place names well
+    # auto = ElevenLabs (your cloned voice) if its keys are set, else free Google Gemini TTS
+    provider: auto
+    gemini:                          # free tier with a GEMINI_API_KEY from aistudio.google.com
+      models: ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]   # first that works is used
+      voice: Kore                    # try others in AI Studio's speech page (Puck, Charon, Aoede, ...)
+      style: >-
+        Read this in natural Hinglish, like a warm, upbeat young Indian travel vlogger talking to a
+        friend: Indian accent, conversational pace, clear numbers and place names. Read only the text below.
+    model: eleven_multilingual_v2   # ElevenLabs: reads Roman-script Hinglish and Indian place names well
     stability: 0.45
     similarity_boost: 0.8
     style: 0.15
@@ -79,7 +87,7 @@ shorts:
     caption_language: hi-Latn  # subtitles: Hindi in Roman script (Hinglish)
     caption_name: Hinglish
     made_for_kids: false
-    synthetic_media: true      # cloned voice -> YouTube asks you to disclose it
+    synthetic_media: true      # AI voice (Gemini TTS / cloned voice) -> YouTube asks you to disclose it
   to_instagram: true           # also post each Short as an Instagram Reel
 
 # Long YouTube videos (16:9, 6-12 min) from the story engine
@@ -105,6 +113,20 @@ video_style:
   pacing:                                   # target shot length in seconds per beat role
     short: {target: {hook: 1.3, cta: 2.4, default: 2.1}, min: 0.55, max: 1.9}
     long: {target: {hook: 2.6, promise: 3.4, recap: 3.2, cta: 4.0, default: 4.6}, min: 0.5, max: 1.8}
+
+# Google Drive folders the pipeline reads (read-only). Paste folder links or ids; the role of each
+# comes from its name: "...Music..." = background music, "...AI..."/"...Kling..." = AI clips,
+# anything else = your own photos and videos. Only these folders are ever opened.
+drive:
+  folders:
+    - 1tuTuwIxAhGifumAV303Nx9QqRQ0AB-wB
+    - 1_urfF9wiuctSgSJgakTcJTEY5IUALuOL
+    - 1OTbwD1iy9zXEEKcK0yQC7_PQTyWOGE0e
+    - 1m6qpjnNDKR_sZOI8Ap5xWbB8Xi2uUK1L
+
+# The approval Google Sheet. Leave empty: the "Set up approval Sheet" workflow creates one in your
+# Google account and fills this in. (SHEET_ID secret overrides it.)
+sheet_id: ""
 
 # Your own photos/videos and AI illustrations
 media:
