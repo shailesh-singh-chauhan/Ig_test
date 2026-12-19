@@ -28,6 +28,7 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.readonly",
     "https://www.googleapis.com/auth/youtube.force-ssl",  # caption (subtitle) upload
     "https://www.googleapis.com/auth/drive.readonly",  # your media inbox folder in Google Drive
+    "https://www.googleapis.com/auth/spreadsheets",    # the approval Sheet (SHEET_ID)
 ]
 
 

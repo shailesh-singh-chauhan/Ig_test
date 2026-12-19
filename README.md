@@ -1,4 +1,7 @@
-# India Travel IG – Phase 1 (carousels)
+# Chalain Ghoomne – India travel pipeline (Instagram + YouTube)
+
+**Setup (everything on GitHub, approvals in a Google Sheet):** see [docs/SETUP.md](docs/SETUP.md).
+Optional local Docker + n8n setup: [docs/SETUP_MAC.md](docs/SETUP_MAC.md).
 
 An automated Instagram content pipeline for an India-travel Creator account.
 

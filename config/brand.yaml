@@ -1,7 +1,7 @@
 # Everything Claude needs to know about the account. Edit freely.
 
-handle: "@atlas.in.hand"         # shown on every slide footer
-name: "Atlas in Hand"
+handle: "@chalainghoomne"        # shown on every slide footer: CHECK this matches your Instagram handle
+name: "Chalain Ghoomne"
 niche: "Offbeat and practical India travel for Indian and international travellers"
 
 audience: >
@@ -9,11 +9,18 @@ audience: >
   plus first-time foreign visitors. They want real costs, exact routes, timing,
   and places that aren't on every list.
 
+# Language of everything the audience reads or hears.
+language: hinglish
+
 voice: >
-  Direct, warm, specific. Sounds like a well-travelled friend, not a tourism board.
+  Hinglish: natural Hindi-English mix the way young Indians actually talk, written in Roman
+  script (no Devanagari), e.g. "Spiti jaana hai? Toh suno, 12,000 mein poora trip ho jaayega."
+  Hindi for the feel and connecting words, English for travel terms, numbers and place names.
+  Direct, warm, specific. Sounds like a well-travelled dost, not a tourism board.
   Uses real numbers (INR costs, km, hours, months). Short sentences. No clichés
   like "hidden gem", "paradise", "breathtaking", "bucket list". Light humour OK.
-  Indian English spelling. Never invents facts: if unsure of a price, give a range.
+  Never invents facts: if unsure of a price, give a range. Titles and on-screen text in
+  simple Hinglish too; stock-search queries stay in plain English.
 
 # Content pillars with target share of weekly posts (must sum to ~1.0)
 pillars:
@@ -62,13 +69,15 @@ shorts:
   max_words: 140
   words_per_second: 2.6        # only for the silent preview and estimates
   voice:
-    model: eleven_multilingual_v2   # handles Indian place names well
+    model: eleven_multilingual_v2   # reads Roman-script Hinglish and Indian place names well
     stability: 0.45
     similarity_boost: 0.8
     style: 0.15
   youtube:
     category_id: "19"          # Travel & Events
-    language: en
+    language: hi               # Hinglish videos are listed as Hindi
+    caption_language: hi-Latn  # subtitles: Hindi in Roman script (Hinglish)
+    caption_name: Hinglish
     made_for_kids: false
     synthetic_media: true      # cloned voice -> YouTube asks you to disclose it
   to_instagram: true           # also post each Short as an Instagram Reel
@@ -111,8 +120,8 @@ media:
 
 # Cross-links between the two channels (used in captions and descriptions)
 links:
-  instagram: "https://instagram.com/atlas.in.hand"
-  youtube: "https://youtube.com/@atlas.in.hand"   # update if your YouTube handle differs
+  instagram: "https://instagram.com/chalainghoomne"   # CHECK: your Instagram handle
+  youtube: "https://youtube.com/@chalainghoomne"      # CHECK: your YouTube handle
 
 # Affiliate links (your first income). Paste YOUR tracking links in `url`; empty ones are skipped.
 # A link goes into a YouTube description when one of its keywords appears in that video's

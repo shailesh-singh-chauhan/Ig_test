@@ -1,6 +1,8 @@
 """Your own photos and videos.
 
   media/inbox/                 drop files here (or into the Google Drive folder DRIVE_FOLDER_ID)
+  media/inbox/ai/              AI clips you made (e.g. in Kling), or the Drive folder DRIVE_AI_CLIPS_FOLDER_ID:
+                               they are marked ai_generated and every video using one gets an AI disclosure
   media/library/catalog.json   one entry per item: what it shows, where, quality, best video segments
   media/library/photos/<id>.jpg  photos, resized to brand.media.photo_max_px, EXIF/GPS stripped
   media/library/thumbs/        small previews (videos get 4 keyframes) that Claude looks at
@@ -20,7 +22,7 @@ from datetime import date
 from pathlib import Path
 
 from .media import ffmpeg_exe, media_duration, run_ffmpeg
-from .settings import ROOT, load_brand
+from .settings import ROOT, env, load_brand
 
 MEDIA_DIR = ROOT / "media"
 INBOX = MEDIA_DIR / "inbox"
@@ -36,7 +38,9 @@ RELEASE = "media-library"
 PHOTO_EXT = {".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp"}
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".avi", ".mkv", ".3gp"}
 
-for _d in (INBOX, PHOTOS, THUMBS, CACHE, GENERATED):
+INBOX_AI = INBOX / "ai"
+
+for _d in (INBOX, INBOX_AI, PHOTOS, THUMBS, CACHE, GENERATED):
     _d.mkdir(parents=True, exist_ok=True)
 
 
@@ -149,30 +153,36 @@ def ingest(local_only: bool = False) -> list[str]:
         new.append(item["id"])
         print(f"  + {item['id']} {item['kind']} {item.get('filename', '')}")
 
-    # 1. repo inbox
-    for p in sorted(INBOX.iterdir()):
-        ext = p.suffix.lower()
-        if not p.is_file() or ext not in PHOTO_EXT | VIDEO_EXT:
-            continue
-        mid = file_id(p)
-        if mid in known:
-            p.unlink()
-            continue
-        if ext in PHOTO_EXT:
-            add(ingest_photo(p, mid, {"source": "inbox", "filename": p.name}))
-            p.unlink()
-        else:
-            dest = CACHE / f"{mid}{ext}"
-            shutil.move(str(p), dest)
-            add(ingest_video(dest, mid, {"source": "release", "filename": p.name, "asset": dest.name}))
-            with open(TO_UPLOAD, "a", encoding="utf-8") as fh:
-                fh.write(rel(dest) + "\n")
+    # 1. repo inbox (media/inbox = own media, media/inbox/ai = AI clips)
+    for folder, ai in ((INBOX, False), (INBOX_AI, True)):
+        for p in sorted(folder.iterdir()):
+            ext = p.suffix.lower()
+            if not p.is_file() or ext not in PHOTO_EXT | VIDEO_EXT:
+                continue
+            mid = file_id(p)
+            if mid in known:
+                p.unlink()
+                continue
+            flag = {"ai_generated": True} if ai else {}
+            if ext in PHOTO_EXT:
+                add(ingest_photo(p, mid, {"source": "inbox", "filename": p.name, **flag}))
+                p.unlink()
+            else:
+                dest = CACHE / f"{mid}{ext}"
+                shutil.move(str(p), dest)
+                add(ingest_video(dest, mid, {"source": "release", "filename": p.name, "asset": dest.name, **flag}))
+                with open(TO_UPLOAD, "a", encoding="utf-8") as fh:
+                    fh.write(rel(dest) + "\n")
 
     # 2. Google Drive folder
     if not local_only:
         from . import gdrive
         if gdrive.configured():
-            for f in gdrive.list_folder():
+            folders = [(None, False)]
+            if env("DRIVE_AI_CLIPS_FOLDER_ID"):
+                folders.append((env("DRIVE_AI_CLIPS_FOLDER_ID"), True))
+            files = [(f, ai) for fid, ai in folders for f in gdrive.list_folder(fid)]
+            for f, ai in files:
                 if f["id"] in known_drive:
                     continue
                 ext = Path(f["name"]).suffix.lower() or (".jpg" if f["mimeType"].startswith("image/") else ".mp4")
@@ -182,6 +192,8 @@ def ingest(local_only: bool = False) -> list[str]:
                     tmp.unlink()
                     continue
                 src = {"source": "drive", "drive_file_id": f["id"], "filename": f["name"]}
+                if ai:
+                    src["ai_generated"] = True
                 if f["mimeType"].startswith("image/"):
                     add(ingest_photo(tmp, mid, src))
                     tmp.unlink()
@@ -256,6 +268,7 @@ def summary() -> list[dict]:
         if i["status"] != "ready":
             continue
         out.append({k: i.get(k) for k in ("id", "kind", "orientation", "duration", "location", "quality",
-                                           "tags", "description", "best_segments", "has_people", "taken")
+                                           "tags", "description", "best_segments", "has_people", "taken",
+                                           "ai_generated")
                     if i.get(k) not in (None, [], "")} | {"times_used": len(i["used_in"])})
     return out

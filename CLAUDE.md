@@ -87,6 +87,10 @@ How to write one:
   know...") -> 3+ chapters (`chapter` on each beat), each a mini-arc: setup -> journey/detail ->
   payoff -> recap -> cta. Open a question early and answer it late. 800-1900 words.
 - `emphasis`: 1-3 words per beat (numbers, places): cuts land on them and captions highlight them.
+- **AI clips** (library items with `ai_generated: true`, made in Kling from a photo): use them
+  for hooks and scenery shots only (mist, water, clouds, slow camera moves), at most 1-2 per Short.
+  Never present one as real footage of a specific day, event or crowd, and never as the owner's
+  own trip. The AI disclosure is added to the caption and description automatically.
 - `visuals`: 1-4 per beat, in story order. Own media first (`media_id`), then a concrete
   stock `query` ("Kaza monastery snow", never "beautiful view"), `ai_image_prompt` only for maps
   or concepts. Use `anchor` (exact words from the narration) when a visual must appear as

@@ -60,6 +60,7 @@ Your own photos and videos:
 from __future__ import annotations
 
 import argparse
+import os
 from pathlib import Path
 import sys
 from datetime import date
@@ -332,6 +333,7 @@ def cmd_media_pending(_a):
         print("nothing to describe"); return
     for it in items:
         extra = f" {it['duration']} s, thumbs at {it['thumb_times']} s" if it["kind"] == "video" else ""
+        extra += "  AI CLIP" if it.get("ai_generated") else ""
         print(f"{it['id']}  {it['kind']} {it['orientation']} {it['width']}x{it['height']}{extra}  "
               f"file={it.get('filename')} taken={it.get('taken')}")
         for t in it["thumbs"]:
@@ -349,7 +351,8 @@ def cmd_media_list(_a):
     from pipeline import library
     for it in library.load_catalog():
         print(f"{it['id']}  {it['status']:5} {it['kind']:5} {it.get('orientation',''):9} q{it.get('quality','-')} "
-              f"used {len(it['used_in'])}x  {it.get('location') or it.get('filename','')}")
+              f"used {len(it['used_in'])}x  {it.get('location') or it.get('filename','')}"
+              f"{'  [AI clip]' if it.get('ai_generated') else ''}")
 
 
 # ------------------------------------------------------------------ Shorts
@@ -454,7 +457,8 @@ def _story_texts(sid):
     yt = (d / "description.txt").read_text(encoding="utf-8") if (d / "description.txt").exists() else description(s, edl)
     from pipeline.affiliate import add_to_description, instagram_line
     yt = add_to_description(yt, _story_text_for_links(s))
-    ai = "\n\nSome visuals are AI-generated illustrations." if edl.get("ai_used") else ""
+    from pipeline.storyteller import ai_note
+    ai = f"\n\n{ai_note(edl)}" if ai_note(edl) else ""
     bio = f"\n\n{instagram_line()}" if instagram_line() else ""
     ig = (f"{(s.ig_caption or s.logline).strip()}{ai}{bio}\n\nWatch more on YouTube: {brand.get('links', {}).get('youtube', '')}"
           f"\n.\n.\n{' '.join(dict.fromkeys([*s.hashtags, *brand['hashtags']['always']]))}")
@@ -540,6 +544,7 @@ def cmd_long_approve(a):
 def cmd_long_publish(a):
     """Next approved long video due today -> YouTube, with subtitles and custom thumbnail."""
     from pipeline import youtube
+    from pipeline.settings import load_brand
     from pipeline.storyteller import story_dir
     row = approval.LONG.due_for_publish()
     if not row:
@@ -555,7 +560,10 @@ def cmd_long_publish(a):
     print(f"YouTube: https://youtu.be/{vid}")
     approval.LONG.mark_published(sid, yt_video_id=vid)
     d = story_dir(sid)
-    for what, fn in (("subtitles", lambda: youtube.upload_captions(vid, d / f"{sid}.srt")),
+    for what, fn in (("subtitles", lambda: youtube.upload_captions(
+                         vid, d / f"{sid}.srt",
+                         language=load_brand().get("shorts", {}).get("youtube", {}).get("caption_language", "en"),
+                         name=load_brand().get("shorts", {}).get("youtube", {}).get("caption_name", "English"))),
                      ("thumbnail", lambda: youtube.set_thumbnail(vid, d / f"{sid}_thumb.jpg"))):
         try:
             fn(); print(f"  {what} added")
@@ -600,7 +608,9 @@ def cmd_status(a):
         approved_ahead = [r for r in rows if r["status"] == "approved" and r["scheduled_for"] >= today.isoformat()]
         overdue = [r for r in rows if r["status"] == "pending" and r["scheduled_for"] < today.isoformat()]
         lines.append(f"{name}: {len(pending)} waiting for approval, {len(approved_ahead)} approved and scheduled")
-        if pending:
+        if pending and os.getenv("SHEET_ID"):
+            lines.append(f"  approve in your Sheet: https://docs.google.com/spreadsheets/d/{os.getenv('SHEET_ID')}")
+        elif pending:
             link = repo_url(f"edit/main/{path}")
             lines.append(f"  approve: {link}" if link else f"  approve: edit {path}")
         if overdue:
@@ -614,7 +624,21 @@ def cmd_status(a):
     text = "\n".join(lines + ([""] + ["Needs you:"] + [f"- {w}" for w in warn] if warn else []))
     print(text)
     if a.notify and (warn or any("waiting" in l and not l.split(": ")[1].startswith("0 ") for l in lines)):
-        send("India Travel pipeline\n" + text)
+        send("Chalain Ghoomne pipeline\n" + text)
+
+
+def cmd_sheet_setup(_a):
+    from pipeline import sheet
+    print("Sheet ready:", sheet.setup())
+
+
+def cmd_sheet_sync(_a):
+    """Approvals from the Google Sheet -> queue CSVs, then the Sheet is refreshed from the CSVs."""
+    from pipeline import sheet
+    if not sheet.configured():
+        print("Sheet not configured (SHEET_ID / Google login missing): skipped"); return
+    log = sheet.sync()
+    print("\n".join(log) if log else "no changes from the Sheet")
 
 
 def cmd_stories(_a):
@@ -894,6 +918,8 @@ def main():
     sub.add_parser("media-pending").set_defaults(fn=cmd_media_pending)
     md = sub.add_parser("media-describe"); md.add_argument("id"); md.add_argument("json"); md.set_defaults(fn=cmd_media_describe)
     sub.add_parser("media-list").set_defaults(fn=cmd_media_list)
+    sub.add_parser("sheet-setup").set_defaults(fn=cmd_sheet_setup)
+    sub.add_parser("sheet-sync").set_defaults(fn=cmd_sheet_sync)
     sv = sub.add_parser("short-validate"); sv.add_argument("id"); sv.set_defaults(fn=cmd_short_validate)
     sr = sub.add_parser("short-render"); sr.add_argument("id"); sr.add_argument("--allow-silent", action="store_true"); sr.set_defaults(fn=cmd_short_render)
     sub.add_parser("short-review").set_defaults(fn=cmd_short_review)

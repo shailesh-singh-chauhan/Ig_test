@@ -1,0 +1,40 @@
+# Chalain Ghoomne on your Mac: n8n (schedules, Google Sheet, publishing) + studio (renders videos).
+#   start:   docker compose up -d --build
+#   stop:    docker compose down
+#   logs:    docker compose logs -f studio
+# n8n opens at http://localhost:5678 . Both restart by themselves when Docker Desktop starts.
+# Settings come from the .env file next to this one (copy .env.example to .env first).
+
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5678:5678"          # only reachable from this Mac
+    environment:
+      - GENERIC_TIMEZONE=Asia/Kolkata
+      - TZ=Asia/Kolkata
+      - N8N_DIAGNOSTICS_ENABLED=false
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false   # lets workflows read STUDIO_URL / STUDIO_TOKEN
+      - STUDIO_URL=http://studio:8765
+      - STUDIO_TOKEN=${STUDIO_TOKEN}
+    volumes:
+      - n8n_data:/home/node/.n8n
+    depends_on:
+      - studio
+
+  studio:
+    build:
+      context: .
+      dockerfile: studio/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - STUDIO_TOKEN=${STUDIO_TOKEN}
+    ports:
+      - "127.0.0.1:8765:8765"          # only reachable from this Mac (for testing with curl)
+    volumes:
+      - ./:/app                        # the repo: code, content, media library
+
+volumes:
+  n8n_data:
