@@ -55,6 +55,33 @@ def _data_uri(path: Path | None) -> str | None:
     return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
 
 
+def background_pool(car: Carousel, d: Path, limit: int = 6) -> tuple[list[Path], list[str]]:
+    """Photos for slides that have none: more of the owner's shots of the same places, else licensed
+    stock for the post's photo_query (keyless sources work too). Returns (paths, credit lines)."""
+    from . import library, stock
+    used = {s.photo_id for s in car.slides if s.photo_id}
+    places = {(library.get(i) or {}).get("location", "") for i in used} - {"", "unknown"}
+    own = [it for it in library.load_catalog()
+           if it.get("kind") == "photo" and it.get("status") == "ready" and it["id"] not in used
+           and it.get("location") in places and (it.get("quality") or 0) >= 3]
+    own.sort(key=lambda it: (len(it.get("used_in") or []), -(it.get("quality") or 0)))
+    paths = [library.ROOT / it["file"] for it in own[:limit] if (library.ROOT / it["file"]).exists()]
+    if paths or not car.photo_query:
+        return paths, []
+    credits = []
+    try:
+        for a in stock.search(car.photo_query, kind="photo", orientation="portrait",
+                              sources=stock.configured_sources(), long_edge=1350)[:limit]:
+            try:
+                paths.append(stock.download(a))
+                credits.append(a.credit())
+            except Exception as e:  # noqa: BLE001
+                print(f"  stock photo skipped: {e}")
+    except Exception as e:  # noqa: BLE001
+        print(f"  stock search failed: {e}")
+    return paths, credits
+
+
 def slide_image(slide, cover_photo: Path | None) -> tuple[Path | None, bool]:
     """Background for one slide -> (path, is_ai). Order: own photo > AI illustration > stock (cover/cta)."""
     from . import aiimage, library
@@ -88,11 +115,21 @@ def render_html(car: Carousel, pid: str) -> list[Path]:
     d.mkdir(parents=True, exist_ok=True)
     needs_stock = any(s.kind in ("cover", "cta") and not s.photo_id and not s.ai_image_prompt for s in car.slides)
     photo = fetch_pexels_photo(car.photo_query, d / "photo_cover.jpg") if needs_stock else None
+    # every slide gets a picture: text slides show a dimmed photo of the same place behind the words
+    pool, credits = background_pool(car, d) if c.get("photo_on_every_slide", True) else ([], [])
+    if photo is None and needs_stock and credits:
+        photo = pool[0]   # cover/cta: best licensed stock photo
+    if credits:
+        (d / "photo_credit.txt").write_text("\n".join(dict.fromkeys(credits)) + "\n", encoding="utf-8")
+    nxt = 1 if photo is not None and pool and photo == pool[0] else 0
     tpl = _env.get_template("carousel.html")
     total = len(car.slides)
     paths = []
     for i, slide in enumerate(car.slides, start=1):
         img, is_ai = slide_image(slide, photo)
+        if img is None and pool:
+            img = pool[nxt % len(pool)]
+            nxt += 1
         html = tpl.render(
             slide=slide,
             index=i,

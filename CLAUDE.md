@@ -54,6 +54,9 @@ Setup in any fresh checkout:
      cost breakdown illustration. Never a realistic view of a real place, never people. At most
      2 per carousel. They get an "AI ILLUSTRATION" badge and a caption disclosure automatically.
    - Otherwise leave it: cover/cta fall back to a licensed stock photo (`photo_query`).
+   - Text slides automatically get a dimmed photo behind the words: more of the owner's shots of the
+     same places, else licensed stock for `photo_query` (credited in the caption). So always give a
+     concrete `photo_query` for the post's main place.
 5. Do NOT render. GitHub Actions renders the slides and queues them as `pending` after your push.
 5b. **Videos (story engine; see "Story videos" below).** Write them as
    `content/videos/<YYYYMMDD>-<slug>/story.json` (Story schema), YYYYMMDD = the slot:

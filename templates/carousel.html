@@ -26,6 +26,10 @@
     position: absolute; inset: 0;
     background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.88) 100%);
   }
+  .dim {   /* text slides: the photo stays visible but the words stay readable */
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,15,30,.52) 0%, rgba(10,15,30,.70) 50%, rgba(10,15,30,.84) 100%);
+  }
   .frame {
     position: absolute; inset: 0;
     padding: 84px 80px 110px;
@@ -83,7 +87,7 @@
 </head>
 <body>
   {% if photo_data_uri %}<div class="photo" style="background-image:url('{{ photo_data_uri }}')"></div>
-  <div class="{{ 'photo-shade' if slide.kind == 'photo' else 'shade' }}"></div>{% endif %}
+  <div class="{{ 'photo-shade' if slide.kind == 'photo' else ('shade' if slide.kind in ('cover', 'cta') else 'dim') }}"></div>{% endif %}
   {% if ai_badge %}<div class="ai-badge">AI ILLUSTRATION</div>{% endif %}
   <div class="bar"><div></div></div>
 
