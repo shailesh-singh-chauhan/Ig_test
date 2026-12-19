@@ -3,17 +3,115 @@
   "pillar": "itinerary",
   "hook": "Shimla winter: 2 din ka simple plan",
   "slides": [
-    {"kind": "cover", "title": "Shimla winter: 2 din ka simple plan", "body": "Ridge, Christ Church, snow point aur sunset cafe. Bina bhaag-daud ke.", "bullets": [], "tag": "ITINERARY", "photo_id": "m_9a988ee65e", "ai_image_prompt": null},
-    {"kind": "content", "title": "Abhi kyun jaana", "body": null, "bullets": ["17 Dec ko Kufri mein season ki pehli snow aayi", "December-February: din thande, raatein zero ke aas-paas", "Christmas aur New Year pe crowd sabse zyada", "Snow guaranteed nahi: niklne se pehle forecast dekho"], "tag": "WHY NOW", "photo_id": null, "ai_image_prompt": null},
-    {"kind": "content", "title": "Day 1: Mall Road aur Ridge", "body": null, "bullets": ["Mall Road pe zyada tar paidal hi chalna hai", "Ridge pe Christ Church, 1857 mein bani", "Gaiety Theatre aur Scandal Point paas-paas hain", "Shaam ko Ridge ki lights: photo ka best time"], "tag": "DAY 1", "photo_id": null, "ai_image_prompt": null},
-    {"kind": "photo", "title": "Ridge, raat ko", "body": "Lights jalti hain toh Shimla alag dikhta hai. Jacket aur gloves saath rakho.", "bullets": [], "tag": "THE RIDGE", "photo_id": "m_310f676027", "ai_image_prompt": null},
-    {"kind": "content", "title": "Day 2: snow point", "body": null, "bullets": ["Kufri Shimla se lagbhag 16 km, traffic pe 45 min se 1 ghanta", "Subah jaldi niklo: snow wale din jam lagta hai", "Snow mein apni gaadi atak sakti hai, local taxi better", "Horse ya yak ride ka rate pehle hi tay kar lo"], "tag": "DAY 2", "photo_id": null, "ai_image_prompt": null},
-    {"kind": "photo", "title": "Shimla ke paas snow point", "body": "Fresh snow pe chalna alag hi maza hai. Waterproof joote zaroor le jaana.", "bullets": [], "tag": "SNOW", "photo_id": "m_0c800081b4", "ai_image_prompt": null},
-    {"kind": "photo", "title": "Din khatam karo sunset cafe pe", "body": "Sardi mein sunset 5 baje ke aas-paas ho jaata hai, terrace table pehle pakdo.", "bullets": [], "tag": "SUNSET", "photo_id": "m_c9ba1fe0cd", "ai_image_prompt": null},
-    {"kind": "cta", "title": "Kal: Shimla tak toy train se", "body": "Kal ki post mein Kalka-Shimla toy train ka poora plan. Save karo aur batao: snow ke liye kab jaoge?", "bullets": [], "tag": null, "photo_id": "m_42c88dc7a4", "ai_image_prompt": null}
+    {
+      "kind": "cover",
+      "title": "Shimla winter: 2 din ka simple plan",
+      "body": "Ridge, Christ Church, snow point aur sunset cafe. Bina bhaag-daud ke.",
+      "bullets": [],
+      "tag": "ITINERARY",
+      "photo_id": "m_9a988ee65e",
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "content",
+      "title": "Abhi kyun jaana",
+      "body": null,
+      "bullets": [
+        "17 Dec ko Kufri mein season ki pehli snow aayi",
+        "December-February: din thande, raatein zero ke aas-paas",
+        "Christmas aur New Year pe crowd sabse zyada",
+        "Snow guaranteed nahi: niklne se pehle forecast dekho"
+      ],
+      "tag": "WHY NOW",
+      "photo_id": null,
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "content",
+      "title": "Day 1: Mall Road aur Ridge",
+      "body": null,
+      "bullets": [
+        "Mall Road pe zyada tar paidal hi chalna hai",
+        "Ridge pe Christ Church, 1857 mein bani",
+        "Gaiety Theatre aur Scandal Point paas-paas hain",
+        "Shaam ko Ridge ki lights: photo ka best time"
+      ],
+      "tag": "DAY 1",
+      "photo_id": null,
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "photo",
+      "title": "Ridge, raat ko",
+      "body": "Lights jalti hain toh Shimla alag dikhta hai. Jacket aur gloves saath rakho.",
+      "bullets": [],
+      "tag": "THE RIDGE",
+      "photo_id": "m_310f676027",
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "content",
+      "title": "Day 2: snow point",
+      "body": null,
+      "bullets": [
+        "Kufri Shimla se lagbhag 16 km, traffic pe 45 min se 1 ghanta",
+        "Subah jaldi niklo: snow wale din jam lagta hai",
+        "Snow mein apni gaadi atak sakti hai, local taxi better",
+        "Horse ya yak ride ka rate pehle hi tay kar lo"
+      ],
+      "tag": "DAY 2",
+      "photo_id": null,
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "photo",
+      "title": "Shimla ke paas snow point",
+      "body": "Fresh snow pe chalna alag hi maza hai. Waterproof joote zaroor le jaana.",
+      "bullets": [],
+      "tag": "SNOW",
+      "photo_id": "m_0c800081b4",
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "photo",
+      "title": "Din khatam karo sunset cafe pe",
+      "body": "Sardi mein sunset 5 baje ke aas-paas ho jaata hai, terrace table pehle pakdo.",
+      "bullets": [],
+      "tag": "SUNSET",
+      "photo_id": "m_c9ba1fe0cd",
+      "ai_image_prompt": null
+    },
+    {
+      "kind": "cta",
+      "title": "Kal: Shimla tak toy train se",
+      "body": "Kal ki post mein Kalka-Shimla toy train ka poora plan. Save karo aur batao: snow ke liye kab jaoge?",
+      "bullets": [],
+      "tag": null,
+      "photo_id": "m_42c88dc7a4",
+      "ai_image_prompt": null
+    }
   ],
   "caption": "Shimla winter ka 2 din ka simple plan, bina bhaag-daud ke.\n\nDay 1 poora Mall Road aur Ridge pe: paidal ghoomo, Christ Church dekho (1857 ki hai), aur shaam ko Ridge ki lights ke saath chai. Raat ko thand zero ke aas-paas jaati hai, toh layers pehen ke niklo.\n\nDay 2 snow point ke naam: Kufri Shimla se lagbhag 16 km hai. Subah jaldi niklo, kyunki snow wale din pe traffic jam lagta hai, aur snow mein apni gaadi ki jagah local taxi lena better hai. Shaam ko wapas aake kisi terrace cafe pe sunset pakdo, sardi mein ye 5 baje ke aas-paas ho jaata hai.\n\nIs saal 17 December ko Kufri mein season ki pehli snow aa chuki hai. Par snow kabhi guaranteed nahi hoti, toh niklne se pehle forecast zaroor dekho.\n\nKal ki post: Shimla tak toy train se kaise jaayein. Save karo, plan karte waqt kaam aayega.",
-  "hashtags": ["#indiatravel", "#incredibleindia", "#travelindia", "#shimla", "#shimladiaries", "#shimlasnow", "#kufri", "#himachal", "#himachalpradesh", "#theridgeshimla", "#mallroadshimla", "#christchurchshimla", "#wintertravel", "#snowtrip", "#weekendgetaway", "#hillstation", "#travelguide", "#chalainghoomne"],
+  "hashtags": [
+    "#indiatravel",
+    "#incredibleindia",
+    "#travelindia",
+    "#shimla",
+    "#shimladiaries",
+    "#shimlasnow",
+    "#kufri",
+    "#himachal",
+    "#himachalpradesh",
+    "#theridgeshimla",
+    "#mallroadshimla",
+    "#christchurchshimla",
+    "#wintertravel",
+    "#snowtrip",
+    "#weekendgetaway",
+    "#hillstation",
+    "#travelguide",
+    "#chalainghoomne"
+  ],
   "alt_text": "Carousel with the owner's photos of Shimla: Christ Church on the Ridge, the Ridge lit at night, a snowfield near Shimla, a sunset terrace cafe and a sunset over the ridges, plus a two-day winter plan.",
   "photo_query": "Shimla Ridge Christ Church winter",
   "fact_check_notes": "Christ Church built 1857 (Incredible India); called second-oldest church in North India by several sources, worded loosely on purpose. Kufri ~13-16 km from Shimla, 45 min-1 h is approximate. First snow 17 Dec 2026 at Kufri from last week's research (PTI via ThePrint). Mall Road vehicle restrictions: mostly pedestrian, confirm current rules. Snow photo is labelled 'near Shimla', not claimed as Kufri. No prices quoted."
