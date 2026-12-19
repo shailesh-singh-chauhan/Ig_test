@@ -1,7 +1,7 @@
 name: Ingest media
 
 # Pulls your own photos/videos from media/inbox (repo upload) and the Google Drive folder
-# into media/library. Videos' originals go to the "media-library" release (inbox) or stay in Drive.
+# into media/library (AI clips from the DRIVE_AI_CLIPS_FOLDER_ID folder are marked ai_generated). Videos' originals go to the "media-library" release (inbox) or stay in Drive.
 # The next Monday routine looks at the thumbnails and describes each item.
 on:
   push:
@@ -25,6 +25,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+      DRIVE_AI_CLIPS_FOLDER_ID: ${{ secrets.DRIVE_AI_CLIPS_FOLDER_ID }}   # Kling clips: marked AI-generated
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:

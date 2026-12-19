@@ -1,6 +1,7 @@
 # Chalain Ghoomne – India travel pipeline (Instagram + YouTube)
 
-**Running it on your Mac with n8n:** see [docs/SETUP_MAC.md](docs/SETUP_MAC.md).
+**Setup (everything on GitHub, approvals in a Google Sheet):** see [docs/SETUP.md](docs/SETUP.md).
+Optional local Docker + n8n setup: [docs/SETUP_MAC.md](docs/SETUP_MAC.md).
 
 An automated Instagram content pipeline for an India-travel Creator account.
 

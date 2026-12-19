@@ -29,6 +29,8 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+      DRIVE_AI_CLIPS_FOLDER_ID: ${{ secrets.DRIVE_AI_CLIPS_FOLDER_ID }}
+      SHEET_ID: ${{ secrets.SHEET_ID }}
       AUTO_APPROVE: ${{ vars.AUTO_APPROVE }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -55,7 +57,7 @@ jobs:
           if [ -s content/videos/.rendered ]; then
             for rel in shorts-media video-media; do
               gh release view $rel >/dev/null 2>&1 || gh release create $rel --prerelease --title "$rel" \
-                --notes "Rendered videos. Watch them here, then approve them in the queue CSV."
+                --notes "Rendered videos. Watch them here, then approve them in your Google Sheet."
             done
             while read -r id fmt; do
               d="content/videos/$id"
@@ -72,11 +74,14 @@ jobs:
           if [ -s content/shorts/.rendered ]; then
             gh release view shorts-media >/dev/null 2>&1 || \
               gh release create shorts-media --prerelease --title "Shorts media" \
-                --notes "Rendered Shorts. Watch them here, then set status to approved in content/shorts/queue.csv."
+                --notes "Rendered Shorts. Watch them here, then approve them in your Google Sheet."
             while read -r id; do
               gh release upload shorts-media "content/shorts/$id/$id.mp4" --clobber
             done < content/shorts/.rendered
           fi
+      - name: Show new items in the Google Sheet (and pick up any approvals made there)
+        if: success() || failure()
+        run: python run.py sheet-sync
       - name: Commit slides, queues and media usage
         if: success() || failure()
         run: |

@@ -60,6 +60,7 @@ Your own photos and videos:
 from __future__ import annotations
 
 import argparse
+import os
 from pathlib import Path
 import sys
 from datetime import date
@@ -607,7 +608,9 @@ def cmd_status(a):
         approved_ahead = [r for r in rows if r["status"] == "approved" and r["scheduled_for"] >= today.isoformat()]
         overdue = [r for r in rows if r["status"] == "pending" and r["scheduled_for"] < today.isoformat()]
         lines.append(f"{name}: {len(pending)} waiting for approval, {len(approved_ahead)} approved and scheduled")
-        if pending:
+        if pending and os.getenv("SHEET_ID"):
+            lines.append(f"  approve in your Sheet: https://docs.google.com/spreadsheets/d/{os.getenv('SHEET_ID')}")
+        elif pending:
             link = repo_url(f"edit/main/{path}")
             lines.append(f"  approve: {link}" if link else f"  approve: edit {path}")
         if overdue:
@@ -621,7 +624,21 @@ def cmd_status(a):
     text = "\n".join(lines + ([""] + ["Needs you:"] + [f"- {w}" for w in warn] if warn else []))
     print(text)
     if a.notify and (warn or any("waiting" in l and not l.split(": ")[1].startswith("0 ") for l in lines)):
-        send("India Travel pipeline\n" + text)
+        send("Chalain Ghoomne pipeline\n" + text)
+
+
+def cmd_sheet_setup(_a):
+    from pipeline import sheet
+    print("Sheet ready:", sheet.setup())
+
+
+def cmd_sheet_sync(_a):
+    """Approvals from the Google Sheet -> queue CSVs, then the Sheet is refreshed from the CSVs."""
+    from pipeline import sheet
+    if not sheet.configured():
+        print("Sheet not configured (SHEET_ID / Google login missing): skipped"); return
+    log = sheet.sync()
+    print("\n".join(log) if log else "no changes from the Sheet")
 
 
 def cmd_stories(_a):
@@ -901,6 +918,8 @@ def main():
     sub.add_parser("media-pending").set_defaults(fn=cmd_media_pending)
     md = sub.add_parser("media-describe"); md.add_argument("id"); md.add_argument("json"); md.set_defaults(fn=cmd_media_describe)
     sub.add_parser("media-list").set_defaults(fn=cmd_media_list)
+    sub.add_parser("sheet-setup").set_defaults(fn=cmd_sheet_setup)
+    sub.add_parser("sheet-sync").set_defaults(fn=cmd_sheet_sync)
     sv = sub.add_parser("short-validate"); sv.add_argument("id"); sv.set_defaults(fn=cmd_short_validate)
     sr = sub.add_parser("short-render"); sr.add_argument("id"); sr.add_argument("--allow-silent", action="store_true"); sr.set_defaults(fn=cmd_short_render)
     sub.add_parser("short-review").set_defaults(fn=cmd_short_review)
