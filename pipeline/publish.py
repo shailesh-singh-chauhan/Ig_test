@@ -13,12 +13,13 @@ Carousel images must be publicly reachable: MEDIA_BASE_URL/posts/<id>/slide_01.p
 """
 from __future__ import annotations
 
+import json
 import time
 from pathlib import Path
 
 import requests
 
-from .settings import cfg, POSTS_DIR, env, env_bool
+from .settings import cfg, POSTS_DIR, env, env_bool, load_brand
 
 GRAPH = "https://graph.facebook.com"
 
@@ -97,11 +98,39 @@ class IG:
         self._wait_ready(carousel)
         return self._post(f"{self.user_id}/media_publish", creation_id=carousel)["id"]
 
-    def publish_reel(self, video: Path, caption: str) -> str:
-        """Upload a local MP4 as a Reel (also shown in the feed) and publish it."""
+    def search_music(self, query: str = "") -> list[dict]:
+        """Instagram Audio API: music licensed for third-party use (trending when query is empty)."""
+        params = {"audio_type": "music", "user_id": self.user_id}
+        if query:
+            params["search_query"] = query
+        return self._get("ig_audio", **params).get("audio", [])
+
+    def pick_music(self, seconds: float, seed: str) -> dict | None:
+        """A track from Instagram's library that fits the Reel: travel-mood searches first, then
+        trending; long enough to cover the video; varied between Reels (seeded by the video id)."""
+        import hashlib
+        cfg = load_brand().get("instagram_music", {})
+        queries = list(cfg.get("search", [])) + ([""] if cfg.get("allow_trending", True) else [])
+        h = int(hashlib.sha1(seed.encode()).hexdigest(), 16)
+        for q in queries[h % max(1, len(queries)):] + queries[:h % max(1, len(queries))]:
+            try:
+                found = [a for a in self.search_music(q)
+                         if a.get("audio_id") and (a.get("duration_in_ms") or 0) >= seconds * 1000]
+            except Exception as e:  # noqa: BLE001
+                print(f"  music search '{q}' failed: {e}")
+                continue
+            if found:
+                top = found[: max(1, int(cfg.get("pick_from_top", 5)))]
+                return top[h % len(top)]
+        return None
+
+    def publish_reel(self, video: Path, caption: str, audio: dict | None = None) -> str:
+        """Upload a local MP4 as a Reel (also shown in the feed) and publish it. `audio` =
+        {"audio_id", "audio_volume", "video_volume"} attaches a track from Instagram's library."""
         size = video.stat().st_size
+        extra = {"audio_configuration": json.dumps(audio)} if audio else {}
         cid = self._post(f"{self.user_id}/media", media_type="REELS", upload_type="resumable",
-                         caption=caption[:2200], share_to_feed="true")["id"]
+                         caption=caption[:2200], share_to_feed="true", **extra)["id"]
         with open(video, "rb") as fh:
             r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{self.ver}/{cid}",
                               headers={"Authorization": f"OAuth {self.token}", "offset": "0",

@@ -73,6 +73,7 @@ jobs:
                 gh release upload video-media "$d/$id.mp4" "$d/$id.srt" "$d/${id}_thumb.jpg" --clobber
               else
                 gh release upload shorts-media "$d/$id.mp4" --clobber
+                if [ -f "$d/${id}_voice.mp4" ]; then gh release upload shorts-media "$d/${id}_voice.mp4" --clobber; fi
               fi
             done < content/videos/.rendered
           fi

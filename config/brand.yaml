@@ -89,6 +89,17 @@ shorts:
     synthetic_media: true      # AI voice (Gemini TTS / cloned voice) -> YouTube asks you to disclose it
   to_instagram: true           # also post each Short as an Instagram Reel
 
+# Reels get a song from Instagram's own music library (only tracks Instagram licenses for apps;
+# big Bollywood hits are usually NOT in it). The Reel then uses the video without our background
+# music, with the song mixed under the voice-over. If nothing fits, our own music is kept.
+# Carousels and Stories can't get Instagram music through the API.
+instagram_music:
+  enabled: true
+  search: ["travel", "road trip", "mountains", "indian", "hindi", "lofi", "acoustic"]
+  allow_trending: true         # also try Instagram's trending music list
+  pick_from_top: 5             # vary between the top results so Reels don't all sound the same
+  music_volume: 25             # 0-100; the voice-over stays at 100
+
 # Long YouTube videos (16:9, 6-12 min) from the story engine
 long_video:
   per_week: 1
