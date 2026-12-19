@@ -148,7 +148,7 @@ media:
 # Cross-links between the two channels (used in captions and descriptions)
 links:
   instagram: "https://instagram.com/chalain.ghoomne"
-  youtube: "https://youtube.com/@chalainghoomne"      # CHECK: your YouTube handle
+  youtube: "https://youtube.com/@ChalainGhoomne"
 
 # Affiliate links (your first income). Paste YOUR tracking links in `url`; empty ones are skipped.
 # A link goes into a YouTube description when one of its keywords appears in that video's
