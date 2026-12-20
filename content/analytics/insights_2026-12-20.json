@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-20",
+  "account": {
+    "reach_daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "id": "17841480897228432",
+    "followers_count": 2,
+    "media_count": 1,
+    "username": "chalain.ghoomne"
+  },
+  "posts": [
+    {
+      "id": "20261220-chopta-chandrashila-winter-plan",
+      "pillar": "itinerary",
+      "hook": "Chandrashila sunrise: Delhi se sirf 3 din",
+      "published_at": "2026-12-19T17:29",
+      "metrics": {
+        "error": "Graph API error 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18025494089981286' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"ASmCvN8GgvnN3CKJvNc5cZ2\"}}"
+      }
+    }
+  ],
+  "shorts": [],
+  "long_videos": []
+}

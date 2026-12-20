@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-20",
   "timezone": "Asia/Kolkata",
-  "followers": 0,
+  "followers": 2,
   "sources": [
     "assumption"
   ],
@@ -63,7 +63,7 @@
     }
   },
   "notes": [
-    "Starting assumption for a new account (Indian evening peak, weekend late morning). The Sunday run replaces it with real data as it comes in.",
+    "2 followers: Instagram shares 'when followers are online' only from 100.",
     "Times are when posting starts; GitHub may run up to ~30 min late."
   ]
 }
