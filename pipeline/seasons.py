@@ -102,13 +102,18 @@ def context(today: date | None = None) -> dict:
     from . import performance
     today = today or date.today()
     cal = learned()
+    discovery = discovery_signals(today)
+    if not discovery:  # blocked network: use what the "Collect trends" GitHub Action stored
+        from .trends import _latest_external
+        prev = _latest_external(today) or {}
+        discovery = prev.get("season_discovery", [])
     return {
         "today": today.isoformat(),
         "refresh_due": due(today),
         "last_updated": cal.updated if cal else None,
         "months_to_refresh": upcoming(today),
         "current_calendar": {m: entries_for(m) for m in upcoming(today)},
-        "what_people_search_by_month": discovery_signals(today),
+        "what_people_search_by_month": discovery,
         "our_best_places": performance.top_places(8),
         "schema": SeasonCalendar.model_json_schema(),
     }

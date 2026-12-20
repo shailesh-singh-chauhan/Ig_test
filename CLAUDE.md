@@ -22,6 +22,9 @@ Setup in any fresh checkout:
 1. `python run.py trends` then `python run.py context` — read ALL of it: brand voice, pillars,
    seasonal calendar, Reddit, search-autocomplete, YouTube and Google Trends signals, our latest analytics summary, recently covered
    slugs, the next posting slots, and the two JSON schemas.
+   The external signals are collected on Sundays by the "Collect trends" GitHub Action (the cloud
+   routine's network blocks those sites); `trends` reuses that file, so "network blocked" errors
+   are expected. If the context shows no Reddit/search data at all, say so in the report.
 1b. **Seasonal calendar (monthly).** If `python run.py seasons-due` prints DUE: run
    `python run.py seasons-context` and refresh `config/seasons.json` (SeasonCalendar schema in that
    output) for the months it lists: 6-12 entries per month that are genuinely good that month THIS

@@ -231,9 +231,50 @@ def collect(today: date | None = None) -> dict:
         g for g in signals["google_trends"] if any(k in g["title"].lower() for k in kw)
     ]
 
+    # Seasonal discovery autocomplete (used by the monthly calendar refresh), stored so a run
+    # without open internet (the Claude Code cloud routine) can still read it.
+    try:
+        from . import seasons
+        signals["season_discovery"] = seasons.discovery_signals(today)
+    except Exception as e:  # noqa: BLE001
+        signals["season_discovery"] = []
+        signals["errors"].append(f"season discovery: {e}")
+
+    external = ("reddit", "searches", "youtube_top", "google_trends", "season_discovery")
+    if any(signals.get(k) for k in external):
+        signals["external_collected_on"] = today.isoformat()
+    else:
+        # Nothing reachable (blocked network). Keep the last real collection (normally made by the
+        # "Collect trends" GitHub Action) if it is recent, instead of overwriting it with nothing.
+        prev = _latest_external(today)
+        if prev:
+            for k in external:
+                signals[k] = prev.get(k, [])
+            signals["external_collected_on"] = prev["external_collected_on"]
+            signals["errors"].append(f"network blocked here: reused signals collected on "
+                                     f"{prev['external_collected_on']} (GitHub Actions)")
+
     out = TRENDS_DIR / f"{today.isoformat()}.json"
     out.write_text(json.dumps(signals, indent=2, ensure_ascii=False), encoding="utf-8")
     return signals
+
+
+def _latest_external(today: date, max_age_days: int = 8) -> dict | None:
+    """Newest trends file that holds real external signals, if not older than max_age_days."""
+    for f in sorted(TRENDS_DIR.glob("20*.json"), reverse=True):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        got = d.get("external_collected_on") or (f.stem if any(
+            d.get(k) for k in ("reddit", "searches", "youtube_top", "google_trends")) else None)
+        if not got:
+            continue
+        if today - date.fromisoformat(got) > timedelta(days=max_age_days):
+            return None
+        d["external_collected_on"] = got
+        return d
+    return None
 
 
 def load_latest(max_age_days: int = 7) -> dict | None:

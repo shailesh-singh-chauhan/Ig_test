@@ -1,0 +1,45 @@
+name: Collect trends
+
+# Reddit, Google/YouTube autocomplete, YouTube top videos and Google Trends are blocked in the
+# Claude Code cloud environment, so they are collected here (open internet) and committed as
+# content/trends/<date>.json. The Monday routine's `run.py trends` / `context` reuse this file
+# when it is at most 8 days old.
+on:
+  schedule:
+    - cron: "40 1 * * 0"   # Sunday 07:10 IST, after the insights run, before the Monday routine
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: trends-collect
+
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Collect trend signals
+        run: python run.py trends
+      - name: Commit trends
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "ig-bot@users.noreply.github.com"
+          git add content/trends
+          git diff --cached --quiet || git commit -m "trends: $(date -u +%F)"
+          git pull --rebase && git push
+      - name: Alert on failure
+        if: failure()
+        run: python run.py notify "FAILED: collecting trends. Open the run to see why." --with-run
