@@ -6,11 +6,11 @@
  "beats": [
   {
    "role": "hook",
-   "narration": "Shimla side snow shuru ho gayi. Par Mall Road pe dhoondhoge toh nahi milegi.",
-   "onscreen": "Snow aa gayi, par kahan?",
+   "narration": "शिमला की तरफ़ बर्फ़ आ गई है। पर मॉल रोड पर नहीं मिलेगी।",
+   "onscreen": "बर्फ़ आ गई, पर कहाँ?",
    "emphasis": [
-    "snow",
-    "Mall Road"
+    "बर्फ़",
+    "मॉल रोड"
    ],
    "visuals": [
     {
@@ -19,19 +19,19 @@
     },
     {
      "media_id": "m_a3b6d72cbe",
-     "anchor": "Mall Road"
+     "anchor": "मॉल रोड"
     }
    ],
    "energy": "high"
   },
   {
    "role": "detail",
-   "narration": "17 December ko Kufri mein 2 cm fresh snow, aur Jakhoo pe pehle snowflakes.",
-   "onscreen": "17 Dec: Kufri 2 cm",
+   "narration": "17 दिसंबर को कुफ़री में 2 सेंटीमीटर ताज़ा बर्फ़, और जाखू पर पहली बार बर्फ़ के फाहे।",
+   "onscreen": "17 दिसंबर: कुफ़री 2 सेमी",
    "emphasis": [
-    "Kufri",
-    "2 cm",
-    "Jakhoo"
+    "कुफ़री",
+    "2 सेंटीमीटर",
+    "जाखू"
    ],
    "visuals": [
     {
@@ -40,7 +40,7 @@
     },
     {
      "query": "Jakhoo temple Shimla",
-     "anchor": "Jakhoo"
+     "anchor": "जाखू"
     }
    ],
    "energy": "mid",
@@ -48,12 +48,12 @@
   },
   {
    "role": "journey",
-   "narration": "Kufri Shimla se 16 km hai. Zyada pakki snow chahiye toh 60 km aage Narkanda, aur wahan se Hatu Peak.",
-   "onscreen": "Kufri 16 km | Narkanda ~60 km",
+   "narration": "कुफ़री शिमला से 16 किलोमीटर है। पक्की बर्फ़ चाहिए, तो 60 किलोमीटर आगे नारकंडा, और वहाँ से हाटू पीक।",
+   "onscreen": "कुफ़री 16 किमी | नारकंडा ~60 किमी",
    "emphasis": [
-    "16 km",
-    "Narkanda",
-    "Hatu Peak"
+    "16 किलोमीटर",
+    "नारकंडा",
+    "हाटू पीक"
    ],
    "visuals": [
     {
@@ -67,17 +67,17 @@
     },
     {
      "query": "Hatu Peak snow",
-     "anchor": "Hatu Peak"
+     "anchor": "हाटू पीक"
     }
    ],
    "energy": "mid"
   },
   {
    "role": "tension",
-   "narration": "Par dhyan do: usi din Himachal mein 92 roads band thi. Snow ke baad pehle road update check karo.",
-   "onscreen": "Pehle road update check",
+   "narration": "पर ध्यान दो: उसी दिन हिमाचल में 92 सड़कें बंद थीं। बर्फ़ के बाद पहले रोड अपडेट चेक करो।",
+   "onscreen": "पहले रोड अपडेट चेक करो",
    "emphasis": [
-    "92 roads"
+    "92 सड़कें"
    ],
    "visuals": [
     {
@@ -90,11 +90,11 @@
   },
   {
    "role": "tip",
-   "narration": "Apni gaadi mein snow driving nahi aati, toh local taxi lo. Gumboots wahin kiraye pe mil jaate hain.",
-   "onscreen": "Local taxi > apni gaadi",
+   "narration": "अपनी गाड़ी में बर्फ़ पर ड्राइविंग नहीं आती, तो लोकल टैक्सी लो। गमबूट वहीं किराए पर मिल जाते हैं।",
+   "onscreen": "लोकल टैक्सी > अपनी गाड़ी",
    "emphasis": [
-    "local taxi",
-    "Gumboots"
+    "लोकल टैक्सी",
+    "गमबूट"
    ],
    "visuals": [
     {
@@ -102,7 +102,7 @@
     },
     {
      "media_id": "m_0c800081b4",
-     "anchor": "Gumboots"
+     "anchor": "गमबूट"
     }
    ],
    "energy": "mid",
@@ -110,11 +110,11 @@
   },
   {
    "role": "cta",
-   "narration": "Ye photos humari 2019 wali trip ki hain. Is baar tum Kufri jaoge ya Narkanda?",
-   "onscreen": "Kufri ya Narkanda?",
+   "narration": "ये फ़ोटो हमारी 2019 वाली ट्रिप की हैं। इस बार तुम कुफ़री जाओगे या नारकंडा?",
+   "onscreen": "कुफ़री या नारकंडा?",
    "emphasis": [
-    "Kufri",
-    "Narkanda"
+    "कुफ़री",
+    "नारकंडा"
    ],
    "visuals": [
     {

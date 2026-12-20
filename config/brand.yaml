@@ -9,8 +9,19 @@ audience: >
   plus first-time foreign visitors. They want real costs, exact routes, timing,
   and places that aren't on every list.
 
-# Language of everything the audience reads or hears.
+# Language of everything the audience reads or hears: carousels, captions, titles and
+# descriptions are Hinglish; spoken video narration and on-screen video text are Hindi (video_language).
 language: hinglish
+video_language: hindi
+
+video_voice: >
+  Videos (narration, onscreen, emphasis, anchors) are spoken Hindi in Devanagari script, the way
+  people actually talk: simple everyday Hindi, keeping the common English words Indians use
+  (ट्रेन, बजट, होटल, बुकिंग, टिकट) but written in Devanagari too. Numbers as digits (96 किलोमीटर,
+  ₹2,000). Place and train names in Devanagari (शिमला, कालका, हिमालयन क्वीन). Short sentences
+  ending in "।" or "?". Same personality as `voice`: warm, direct, specific, no clichés.
+  Video titles, descriptions and Reel captions stay Hinglish in Roman script (for search);
+  stock queries and route stops stay in English.
 
 voice: >
   Hinglish: natural Hindi-English mix the way young Indians actually talk, written in Roman
@@ -67,7 +78,7 @@ carousel:
     accent: "#f59e0b"
     text: "#f8fafc"
     muted: "#cbd5e1"
-    font: "'Segoe UI', Inter, 'Noto Sans', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif"
+    font: "'Segoe UI', Inter, 'Noto Sans', 'Noto Sans Devanagari', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif"
 
 # Shorts / Reels (Phase 2). Scripts are written by the Monday routine, rendered by GitHub Actions.
 shorts:
@@ -85,16 +96,16 @@ shorts:
       models: ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]   # first that works is used
       voice: Kore                    # try others in AI Studio's speech page (Puck, Charon, Aoede, ...)
       # one short "Say ..." direction; it is sent as "<style>: <narration>" (longer text gets read aloud)
-      style: Say this in warm, upbeat Hinglish like a young Indian travel vlogger, at a brisk conversational pace
-    model: eleven_multilingual_v2   # ElevenLabs: reads Roman-script Hinglish and Indian place names well
+      style: Say this in warm, natural Hindi like a young Indian travel vlogger, at a brisk conversational pace
+    model: eleven_multilingual_v2   # ElevenLabs: reads Hindi (Devanagari) and Indian place names well
     stability: 0.45
     similarity_boost: 0.8
     style: 0.15
   youtube:
     category_id: "19"          # Travel & Events
-    language: hi               # Hinglish videos are listed as Hindi
-    caption_language: hi-Latn  # subtitles: Hindi in Roman script (Hinglish)
-    caption_name: Hinglish
+    language: hi               # videos are spoken in Hindi
+    caption_language: hi       # subtitles: Hindi (Devanagari)
+    caption_name: Hindi
     made_for_kids: false
     synthetic_media: true      # AI voice (Gemini TTS / cloned voice) -> YouTube asks you to disclose it
   to_instagram: true           # also post each Short as an Instagram Reel

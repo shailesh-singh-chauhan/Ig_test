@@ -174,16 +174,21 @@ def _estimate_words(text: str, seconds: float) -> list[tuple[str, float, float]]
     """Spread words over `seconds` by syllable weight, with pauses at punctuation."""
     import re
     words = text.split()
+    def pause(w: str) -> float:
+        return 1.6 if w[-1] in ".!?।" else 0.8 if w[-1] in ",;:" else 0
     def syl(w: str) -> float:
+        dev = re.findall(r"[\u0904-\u0914]|[\u0915-\u0939\u0958-\u095f](?!\u094d)", w)
+        if dev:   # Hindi: one syllable per independent vowel or consonant not joined by a virama
+            return max(1, len(dev))
         w = re.sub(r"[^a-z0-9]", "", w.lower())
         if w.isdigit():
             return 1.0 + 0.8 * len(w)
         return max(1, len(re.findall(r"[aeiouy]+", w)))
-    weights = [syl(w) + (1.6 if w[-1] in ".!?" else 0.8 if w[-1] in ",;:" else 0) for w in words]
+    weights = [syl(w) + pause(w) for w in words]
     unit = seconds / max(sum(weights), 1e-6)
     out, t = [], 0.0
     for w, wt in zip(words, weights):
-        speak = (wt - (1.6 if w[-1] in ".!?" else 0.8 if w[-1] in ",;:" else 0)) * unit
+        speak = (wt - pause(w)) * unit
         out.append((w, round(t, 3), round(t + speak, 3)))
         t += wt * unit
     return out

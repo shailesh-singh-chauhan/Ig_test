@@ -60,6 +60,7 @@ Your own photos and videos:
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from pathlib import Path
 import sys
@@ -265,7 +266,7 @@ def cmd_context(_a):
     signals = load_latest() or collect()
     print("=== WEEK OF ===", week_start(date.today()).isoformat())
     print("=== BRAND (config/brand.yaml) ===")
-    print(json.dumps({k: brand[k] for k in ("handle", "name", "niche", "audience", "voice", "pillars", "posting", "hashtags")}, indent=1, ensure_ascii=False))
+    print(json.dumps({k: brand[k] for k in ("handle", "name", "niche", "audience", "voice", "video_language", "video_voice", "pillars", "posting", "hashtags") if k in brand}, indent=1, ensure_ascii=False))
     print("=== SEASONAL ===", json.dumps(signals["seasonal"], ensure_ascii=False))
     print("=== REDDIT TOP THIS WEEK ===")
     for r in sorted(signals["reddit"], key=lambda x: -x["score"])[:40]:
@@ -891,6 +892,9 @@ def cmd_story_render(a):
     listing.write_text("", encoding="utf-8")
     ids = sorted(d.name for d in VIDEOS_DIR.iterdir() if (d / "story.json").exists() and not d.name.startswith("demo-")
                  and not approval.SHORTS.has(d.name) and not approval.LONG.has(d.name))
+    # Shorts first (soonest first), long videos last: a free voice quota then goes to the next posts
+    ids.sort(key=lambda i: ("-long" in i or json.loads((VIDEOS_DIR / i / "story.json").read_text(encoding="utf-8"))
+                            .get("format") == "long", i))
     if not ids:
         print("no new story videos to render"); return
     failed = 0
@@ -898,7 +902,10 @@ def cmd_story_render(a):
         try:
             res = _render_one_story(sid, a.allow_silent, a.offline, quiet=True)
         except Exception as e:  # noqa: BLE001 - one bad story must not block the rest
-            print(f"FAILED {sid}: {e}"); failed += 1; continue
+            print(f"FAILED {sid}: {e}"); failed += 1
+            if "429" in str(e) or "quota" in str(e).lower():
+                print("voice quota used up for today: the rest render on the next run"); break
+            continue
         if not res:
             failed += 1; continue
         s, edl = res

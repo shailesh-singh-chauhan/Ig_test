@@ -6,11 +6,11 @@
  "beats": [
   {
    "role": "hook",
-   "narration": "Shimla sirf 96 km door hai, par ye train 102 tunnels se le jaati hai.",
-   "onscreen": "96 km, 102 tunnels",
+   "narration": "शिमला सिर्फ़ 96 किलोमीटर दूर है, पर ये ट्रेन 102 टनल से होकर जाती है।",
+   "onscreen": "96 किलोमीटर, 102 टनल",
    "emphasis": [
-    "96 km",
-    "102 tunnels"
+    "96 किलोमीटर",
+    "102 टनल"
    ],
    "visuals": [
     {
@@ -18,18 +18,18 @@
     },
     {
      "media_id": "m_3580700cb3",
-     "anchor": "102 tunnels"
+     "anchor": "102 टनल"
     }
    ],
    "energy": "high"
   },
   {
    "role": "detail",
-   "narration": "1903 se chal rahi hai, UNESCO heritage line hai, aur poora safar 5 se 6 ghante ka.",
-   "onscreen": "UNESCO line, 5-6 ghante",
+   "narration": "1903 से चल रही है, यूनेस्को हेरिटेज लाइन है, और पूरा सफ़र 5 से 6 घंटे का।",
+   "onscreen": "यूनेस्को लाइन, 5-6 घंटे",
    "emphasis": [
     "1903",
-    "UNESCO"
+    "यूनेस्को"
    ],
    "visuals": [
     {
@@ -43,18 +43,18 @@
     },
     {
      "media_id": "m_02fbf5d71e",
-     "anchor": "5 se 6 ghante"
+     "anchor": "5 से 6 घंटे"
     }
    ],
    "energy": "mid"
   },
   {
    "role": "tip",
-   "narration": "Hack: subah Delhi se Kalka Shatabdi, aur Kalka pe Himalayan Queen connect karti hai. Shaam tak Shimla.",
-   "onscreen": "Shatabdi + Himalayan Queen",
+   "narration": "हैक: सुबह दिल्ली से कालका शताब्दी, और कालका पर हिमालयन क्वीन मिल जाती है। शाम तक शिमला।",
+   "onscreen": "शताब्दी + हिमालयन क्वीन",
    "emphasis": [
-    "Kalka Shatabdi",
-    "Himalayan Queen"
+    "कालका शताब्दी",
+    "हिमालयन क्वीन"
    ],
    "visuals": [
     {
@@ -62,7 +62,7 @@
     },
     {
      "media_id": "m_2ddd9255e2",
-     "anchor": "Himalayan Queen"
+     "anchor": "हिमालयन क्वीन"
     }
    ],
    "energy": "high",
@@ -70,8 +70,8 @@
   },
   {
    "role": "detail",
-   "narration": "2019 mein humne yahi kiya tha. Chhote stations pe ruk-ruk ke, chai aur photo.",
-   "onscreen": "Humari 2019 trip",
+   "narration": "2019 में हमने यही किया था। छोटे स्टेशनों पर रुक-रुक के, चाय और फ़ोटो।",
+   "onscreen": "हमारी 2019 की ट्रिप",
    "emphasis": [
     "2019"
    ],
@@ -81,17 +81,17 @@
     },
     {
      "media_id": "m_4e949138f7",
-     "anchor": "chai"
+     "anchor": "चाय"
     }
    ],
    "energy": "mid"
   },
   {
    "role": "tip",
-   "narration": "Time kam hai? Upar train se, wapas road se: 3 se 4 ghante mein Kalka.",
-   "onscreen": "Wapsi road se: 3-4 ghante",
+   "narration": "टाइम कम है? ऊपर ट्रेन से, वापस रोड से: 3 से 4 घंटे में कालका।",
+   "onscreen": "वापसी रोड से: 3-4 घंटे",
    "emphasis": [
-    "3 se 4 ghante"
+    "3 से 4 घंटे"
    ],
    "visuals": [
     {
@@ -104,11 +104,11 @@
   },
   {
    "role": "detail",
-   "narration": "17 December ko Kufri mein season ki pehli snow aayi. New Year ke liye 30 din pehle book karo.",
-   "onscreen": "Kufri: pehli snow, 17 Dec",
+   "narration": "17 दिसंबर को कुफ़री में सीज़न की पहली बर्फ़ पड़ी। न्यू ईयर के लिए 30 दिन पहले बुक करो।",
+   "onscreen": "कुफ़री: पहली बर्फ़, 17 दिसंबर",
    "emphasis": [
-    "Kufri",
-    "30 din"
+    "कुफ़री",
+    "30 दिन"
    ],
    "visuals": [
     {
@@ -116,17 +116,17 @@
     },
     {
      "media_id": "m_8f4c72b99d",
-     "anchor": "New Year"
+     "anchor": "न्यू ईयर"
     }
    ],
    "energy": "high"
   },
   {
    "role": "cta",
-   "narration": "Poori guide carousel mein. Tum train se jaoge ya cab se?",
-   "onscreen": "Train ya cab? Comment karo",
+   "narration": "पूरी गाइड कैरोसेल में है। तुम ट्रेन से जाओगे या कैब से?",
+   "onscreen": "ट्रेन या कैब? कमेंट करो",
    "emphasis": [
-    "train"
+    "ट्रेन"
    ],
    "visuals": [
     {

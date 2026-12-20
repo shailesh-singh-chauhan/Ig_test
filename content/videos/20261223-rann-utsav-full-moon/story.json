@@ -6,11 +6,11 @@
  "beats": [
   {
    "role": "hook",
-   "narration": "Sirf 1 chhutti lo, aur White Rann ka full moon dekho, 5 din ke liye.",
-   "onscreen": "1 chhutti = 5 din",
+   "narration": "सिर्फ़ 1 छुट्टी लो, और सफ़ेद रण की पूर्णिमा देखो, 5 दिन के लिए।",
+   "onscreen": "1 छुट्टी = 5 दिन",
    "emphasis": [
-    "1 chhutti",
-    "5 din"
+    "1 छुट्टी",
+    "5 दिन"
    ],
    "visuals": [
     {
@@ -22,10 +22,10 @@
   },
   {
    "role": "detail",
-   "narration": "Rann Utsav Dhordo mein 7 March 2027 tak chal raha hai.",
-   "onscreen": "Rann Utsav: 7 Mar 2027 tak",
+   "narration": "रण उत्सव धोरडो में 7 मार्च 2027 तक चल रहा है।",
+   "onscreen": "रण उत्सव: 7 मार्च 2027 तक",
    "emphasis": [
-    "7 March"
+    "7 मार्च"
    ],
    "visuals": [
     {
@@ -38,12 +38,12 @@
   },
   {
    "role": "payoff",
-   "narration": "January ka full moon Friday 22 ko hai. Phir weekend, aur Tuesday 26 January ki chhutti. Bas Monday ki leave lo.",
-   "onscreen": "Fri 22 - Tue 26 Jan",
+   "narration": "जनवरी की पूर्णिमा शुक्रवार 22 को है। फिर वीकेंड, और मंगलवार 26 जनवरी की छुट्टी। बस सोमवार की छुट्टी लो।",
+   "onscreen": "शुक्र 22 - मंगल 26 जनवरी",
    "emphasis": [
     "22",
-    "26 January",
-    "Monday"
+    "26 जनवरी",
+    "सोमवार"
    ],
    "visuals": [
     {
@@ -51,7 +51,7 @@
     },
     {
      "query": "white salt desert moonrise",
-     "anchor": "Monday ki leave"
+     "anchor": "सोमवार की छुट्टी"
     }
    ],
    "energy": "high",
@@ -59,11 +59,11 @@
   },
   {
    "role": "journey",
-   "narration": "Bhuj tak flight ya train, phir 85 km road se Dhordo, lagbhag 2 ghante.",
-   "onscreen": "Bhuj > Dhordo ~85 km",
+   "narration": "भुज तक फ़्लाइट या ट्रेन, फिर 85 किलोमीटर रोड से धोरडो, लगभग 2 घंटे।",
+   "onscreen": "भुज > धोरडो ~85 किमी",
    "emphasis": [
-    "Bhuj",
-    "Dhordo"
+    "भुज",
+    "धोरडो"
    ],
    "visuals": [
     {
@@ -79,11 +79,11 @@
   },
   {
    "role": "tip",
-   "narration": "Tent city mehenga lage toh Bhuj mein ruko aur day trip karo. Permit pehle le lena.",
-   "onscreen": "Budget: Bhuj se day trip",
+   "narration": "टेंट सिटी महँगी लगे, तो भुज में रुको और डे ट्रिप करो। परमिट पहले ले लेना।",
+   "onscreen": "बजट: भुज से डे ट्रिप",
    "emphasis": [
-    "Bhuj",
-    "Permit"
+    "भुज",
+    "परमिट"
    ],
    "visuals": [
     {
@@ -92,7 +92,7 @@
     },
     {
      "query": "Kutch white desert sunset",
-     "anchor": "Permit"
+     "anchor": "परमिट"
     }
    ],
    "energy": "mid",
@@ -100,10 +100,10 @@
   },
   {
    "role": "cta",
-   "narration": "Poora plan carousel mein. Tent city ya Bhuj, tum kya choose karoge?",
-   "onscreen": "Tent ya Bhuj? Comment karo",
+   "narration": "पूरा प्लान कैरोसेल में है। टेंट सिटी या भुज, तुम क्या चुनोगे?",
+   "onscreen": "टेंट या भुज? कमेंट करो",
    "emphasis": [
-    "Tent city"
+    "टेंट सिटी"
    ],
    "visuals": [
     {
