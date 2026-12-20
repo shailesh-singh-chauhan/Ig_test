@@ -42,4 +42,5 @@ jobs:
           git pull --rebase && git push
       - name: Alert on failure
         if: failure()
-        run: python run.py notify "FAILED: collecting trends. Open the run to see why." --with-run
+        run: |
+          python run.py notify "FAILED: collecting trends. Open the run to see why." --with-run
