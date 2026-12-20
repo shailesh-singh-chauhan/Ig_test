@@ -28,7 +28,7 @@ from .settings import cfg, env, load_brand
 
 T = TypeVar("T", bound=BaseModel)
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-DEFAULT_GEMINI_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
+DEFAULT_GEMINI_MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
 _last_call = 0.0
 
 
