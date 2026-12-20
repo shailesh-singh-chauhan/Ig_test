@@ -86,6 +86,12 @@ narrates them, cuts on natural speech points (and on the music beat), picks and 
 visuals, and `pipeline/editor.py` renders. Check with `python run.py story-validate <id>`;
 preview the edit with `python run.py story-plan <id> --allow-silent`.
 
+**Language:** narration, `onscreen`, `emphasis` and `anchor` are spoken Hindi in Devanagari script
+(`video_voice` in config/brand.yaml): everyday Hindi, common English words written in Devanagari
+(ट्रेन, बजट), numbers as digits, sentences ending in "।" or "?". `title`, `logline`,
+`description`, `thumbnail_text` and Reel captions stay Hinglish in Roman script; visual `query`
+and `route` stops stay English. Anchors and emphasis must be copied exactly from the narration.
+
 How to write one:
 - **Short:** hook (<= 15 words, a specific promise; no greeting, no channel name) -> 3-7 beats, one fact each -> cta with a
   question. 60-150 spoken words.

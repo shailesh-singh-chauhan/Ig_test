@@ -6,11 +6,11 @@
  "beats": [
   {
    "role": "hook",
-   "narration": "Ek subah, teen beaches, zero entry fee. Gokarna ka cliff trail.",
-   "onscreen": "1 subah, 3 beaches",
+   "narration": "एक सुबह, तीन बीच, ज़ीरो एंट्री फ़ीस। गोकर्ण का क्लिफ़ ट्रेल।",
+   "onscreen": "1 सुबह, 3 बीच",
    "emphasis": [
-    "teen beaches",
-    "Gokarna"
+    "तीन बीच",
+    "गोकर्ण"
    ],
    "visuals": [
     {
@@ -22,11 +22,11 @@
   },
   {
    "role": "detail",
-   "narration": "Gokarna Karnataka mein hai, Goa se lagbhag 140 km south. Madgaon se train bhi jaati hai.",
-   "onscreen": "Goa se ~140 km",
+   "narration": "गोकर्ण कर्नाटक में है, गोवा से लगभग 140 किलोमीटर दक्षिण। मडगाँव से ट्रेन भी जाती है।",
+   "onscreen": "गोवा से ~140 किमी",
    "emphasis": [
-    "140 km",
-    "Madgaon"
+    "140 किलोमीटर",
+    "मडगाँव"
    ],
    "visuals": [
     {
@@ -42,11 +42,11 @@
   },
   {
    "role": "journey",
-   "narration": "Subah 7 baje Kudle beach se shuru karo, aur cliff ke upar se Om beach tak chalo.",
-   "onscreen": "Kudle > Om",
+   "narration": "सुबह 7 बजे कुडले बीच से शुरू करो, और क्लिफ़ के ऊपर से ओम बीच तक चलो।",
+   "onscreen": "कुडले > ओम",
    "emphasis": [
-    "Kudle",
-    "Om beach"
+    "कुडले",
+    "ओम बीच"
    ],
    "visuals": [
     {
@@ -55,18 +55,18 @@
     },
     {
      "query": "Om beach Gokarna cliff path",
-     "anchor": "Om beach"
+     "anchor": "ओम बीच"
     }
    ],
    "energy": "mid"
   },
   {
    "role": "journey",
-   "narration": "Om se Half Moon beach: jungle wala trail, 30 se 45 minute.",
-   "onscreen": "Om > Half Moon: 30-45 min",
+   "narration": "ओम से हाफ़ मून बीच: जंगल वाला ट्रेल, 30 से 45 मिनट।",
+   "onscreen": "ओम > हाफ़ मून: 30-45 मिनट",
    "emphasis": [
-    "Half Moon",
-    "30 se 45"
+    "हाफ़ मून",
+    "30 से 45"
    ],
    "visuals": [
     {
@@ -78,10 +78,10 @@
   },
   {
    "role": "tip",
-   "narration": "Wapas boat se ya paidal. Chappal nahi, sneakers pehno, aur current tez ho toh paani mein mat utro.",
-   "onscreen": "Sneakers pehno",
+   "narration": "वापस बोट से या पैदल। चप्पल नहीं, स्नीकर्स पहनो, और करंट तेज़ हो तो पानी में मत उतरो।",
+   "onscreen": "स्नीकर्स पहनो",
    "emphasis": [
-    "sneakers"
+    "स्नीकर्स"
    ],
    "visuals": [
     {
@@ -94,10 +94,10 @@
   },
   {
    "role": "cta",
-   "narration": "Poora 2 din ka plan carousel mein. New Year pe Goa ya Gokarna?",
-   "onscreen": "Goa ya Gokarna?",
+   "narration": "पूरा 2 दिन का प्लान कैरोसेल में है। न्यू ईयर पर गोवा या गोकर्ण?",
+   "onscreen": "गोवा या गोकर्ण?",
    "emphasis": [
-    "Gokarna"
+    "गोकर्ण"
    ],
    "visuals": [
     {

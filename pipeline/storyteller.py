@@ -88,7 +88,8 @@ def relpath(p) -> str:
 
 
 def norm(w: str) -> str:
-    return re.sub(r"[^a-z0-9₹]", "", w.lower())
+    """Comparable form of a word: Latin letters, digits, ₹ and Devanagari (Hindi) letters/matras."""
+    return re.sub(r"[^a-z0-9₹\u0900-\u0963\u0966-\u097f]", "", w.lower())
 
 
 def story_dir(sid: str) -> Path:

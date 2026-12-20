@@ -6,10 +6,10 @@
  "beats": [
   {
    "role": "hook",
-   "narration": "Chopta snow trip, Delhi se: poora kharcha sirf 6 se 10 hazaar.",
-   "onscreen": "₹6,000-10,000 per person",
+   "narration": "चोपता स्नो ट्रिप, दिल्ली से: पूरा खर्चा सिर्फ़ 6 से 10 हज़ार।",
+   "onscreen": "₹6,000-10,000 प्रति व्यक्ति",
    "emphasis": [
-    "6 se 10 hazaar"
+    "6 से 10 हज़ार"
    ],
    "visuals": [
     {
@@ -24,10 +24,10 @@
   },
   {
    "role": "detail",
-   "narration": "Delhi se Rishikesh raat ki bus, aana-jaana: 1,000 se 1,800.",
-   "onscreen": "Bus: ₹1,000-1,800",
+   "narration": "दिल्ली से ऋषिकेश रात की बस, आना-जाना: 1,000 से 1,800।",
+   "onscreen": "बस: ₹1,000-1,800",
    "emphasis": [
-    "1,000 se 1,800"
+    "1,000 से 1,800"
    ],
    "visuals": [
     {
@@ -40,11 +40,11 @@
   },
   {
    "role": "journey",
-   "narration": "Rishikesh se Chopta 200 km ki cab, chaar log share karo toh 2,500 se 3,500 each.",
-   "onscreen": "Cab share: ₹2,500-3,500",
+   "narration": "ऋषिकेश से चोपता 200 किलोमीटर की कैब। चार लोग शेयर करो, तो 2,500 से 3,500 हर एक का।",
+   "onscreen": "कैब शेयर: ₹2,500-3,500",
    "emphasis": [
-    "200 km",
-    "2,500 se 3,500"
+    "200 किलोमीटर",
+    "2,500 से 3,500"
    ],
    "visuals": [
     {
@@ -60,7 +60,7 @@
     {
      "media_id": "m_4eb14d9db0",
      "prefer": "video",
-     "anchor": "chaar log"
+     "anchor": "चार लोग"
     }
    ],
    "energy": "mid",
@@ -68,10 +68,10 @@
   },
   {
    "role": "detail",
-   "narration": "Do raat ka stay 1,000 se 2,500. Khana, guide aur buffer: 1,500 se 2,500.",
-   "onscreen": "Stay + khana: ₹2,500-5,000",
+   "narration": "दो रात का स्टे 1,000 से 2,500। खाना, गाइड और बफ़र: 1,500 से 2,500।",
+   "onscreen": "स्टे + खाना: ₹2,500-5,000",
    "emphasis": [
-    "1,000 se 2,500"
+    "1,000 से 2,500"
    ],
    "visuals": [
     {
@@ -80,7 +80,7 @@
     },
     {
      "media_id": "m_00797f9584",
-     "anchor": "Khana"
+     "anchor": "खाना"
     }
    ],
    "energy": "mid",
@@ -88,11 +88,11 @@
   },
   {
    "role": "tip",
-   "narration": "Aur sasta chahiye? Ukhimath tak bus, aage local taxi. Cash saath rakho, upar ATM nahi milega.",
-   "onscreen": "Ukhimath tak bus = sasta",
+   "narration": "और सस्ता चाहिए? ऊखीमठ तक बस, आगे लोकल टैक्सी। कैश साथ रखो, ऊपर ATM नहीं मिलेगा।",
+   "onscreen": "ऊखीमठ तक बस = सस्ता",
    "emphasis": [
-    "Ukhimath",
-    "Cash"
+    "ऊखीमठ",
+    "कैश"
    ],
    "visuals": [
     {
@@ -101,7 +101,7 @@
     },
     {
      "query": "Indian rupee cash wallet",
-     "anchor": "Cash"
+     "anchor": "कैश"
     }
    ],
    "energy": "mid",
@@ -109,10 +109,10 @@
   },
   {
    "role": "cta",
-   "narration": "Poora plan full video mein hai. Tumhari team mein kitne log hain?",
-   "onscreen": "Kitne log ho? Comment karo",
+   "narration": "पूरा प्लान फ़ुल वीडियो में है। तुम्हारी टीम में कितने लोग हैं?",
+   "onscreen": "कितने लोग हो? कमेंट करो",
    "emphasis": [
-    "full video"
+    "फ़ुल वीडियो"
    ],
    "visuals": [
     {

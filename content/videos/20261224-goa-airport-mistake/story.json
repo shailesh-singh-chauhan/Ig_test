@@ -6,10 +6,10 @@
  "beats": [
   {
    "role": "hook",
-   "narration": "Goa ki sabse mehengi galti? Galat airport book karna.",
-   "onscreen": "Goa: 2 airports",
+   "narration": "गोवा की सबसे महँगी गलती? गलत एयरपोर्ट बुक करना।",
+   "onscreen": "गोवा: 2 एयरपोर्ट",
    "emphasis": [
-    "Galat airport"
+    "गलत एयरपोर्ट"
    ],
    "visuals": [
     {
@@ -21,11 +21,11 @@
   },
   {
    "role": "detail",
-   "narration": "Goa mein do airports hain. Mopa ekdum North mein, aur Dabolim beech mein, Vasco ke paas.",
-   "onscreen": "Mopa = North | Dabolim = Centre",
+   "narration": "गोवा में दो एयरपोर्ट हैं। मोपा एकदम नॉर्थ में, और डाबोलिम बीच में, वास्को के पास।",
+   "onscreen": "मोपा = नॉर्थ | डाबोलिम = बीच में",
    "emphasis": [
-    "Mopa",
-    "Dabolim"
+    "मोपा",
+    "डाबोलिम"
    ],
    "visuals": [
     {
@@ -34,17 +34,17 @@
     },
     {
      "query": "airplane landing coast India",
-     "anchor": "Dabolim"
+     "anchor": "डाबोलिम"
     }
    ],
    "energy": "mid"
   },
   {
    "role": "tension",
-   "narration": "Stay South Goa mein hai aur Mopa utre, toh Palolem tak 2.5 se 3 ghante sirf cab mein.",
-   "onscreen": "Mopa > Palolem: 2.5-3 ghante",
+   "narration": "स्टे साउथ गोवा में है और मोपा उतरे, तो पालोलेम तक ढाई से 3 घंटे सिर्फ़ कैब में।",
+   "onscreen": "मोपा > पालोलेम: 2.5-3 घंटे",
    "emphasis": [
-    "2.5 se 3 ghante"
+    "ढाई से 3 घंटे"
    ],
    "visuals": [
     {
@@ -58,18 +58,18 @@
     {
      "media_id": "m_e50bc945b4",
      "prefer": "video",
-     "anchor": "Palolem"
+     "anchor": "पालोलेम"
     }
    ],
    "energy": "high"
   },
   {
    "role": "tip",
-   "narration": "Simple rule: Anjuna, Arambol ki taraf ruk rahe ho toh Mopa. Agonda, Palolem ke liye Dabolim.",
-   "onscreen": "North = Mopa | South = Dabolim",
+   "narration": "सिंपल रूल: अंजुना, अरम्बोल की तरफ़ रुक रहे हो, तो मोपा। अगोंडा, पालोलेम के लिए डाबोलिम।",
+   "onscreen": "नॉर्थ = मोपा | साउथ = डाबोलिम",
    "emphasis": [
-    "Mopa",
-    "Dabolim"
+    "मोपा",
+    "डाबोलिम"
    ],
    "visuals": [
     {
@@ -77,7 +77,7 @@
     },
     {
      "media_id": "m_71f443091e",
-     "anchor": "Dabolim"
+     "anchor": "डाबोलिम"
     }
    ],
    "energy": "mid",
@@ -85,10 +85,10 @@
   },
   {
    "role": "tip",
-   "narration": "Aur taxi mein baithne se pehle rate fix karo, ya airport ka prepaid counter use karo.",
-   "onscreen": "Rate pehle fix",
+   "narration": "और टैक्सी में बैठने से पहले रेट फ़िक्स करो, या एयरपोर्ट का प्रीपेड काउंटर यूज़ करो।",
+   "onscreen": "रेट पहले फ़िक्स करो",
    "emphasis": [
-    "prepaid counter"
+    "प्रीपेड काउंटर"
    ],
    "visuals": [
     {
@@ -101,11 +101,11 @@
   },
   {
    "role": "cta",
-   "narration": "Baaki 5 galtiyan carousel mein. Tum North wale ho ya South wale?",
-   "onscreen": "North ya South?",
+   "narration": "बाकी 5 गलतियाँ कैरोसेल में हैं। तुम नॉर्थ वाले हो या साउथ वाले?",
+   "onscreen": "नॉर्थ या साउथ?",
    "emphasis": [
-    "North",
-    "South"
+    "नॉर्थ",
+    "साउथ"
    ],
    "visuals": [
     {
