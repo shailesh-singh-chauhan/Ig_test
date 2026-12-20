@@ -7,8 +7,8 @@
       0,
       0,
       0,
-      0,
-      5
+      6,
+      0
     ],
     "id": "17841480897228432",
     "followers_count": 2,
@@ -22,10 +22,25 @@
       "hook": "Chandrashila sunrise: Delhi se sirf 3 din",
       "published_at": "2026-12-19T17:29",
       "metrics": {
-        "error": "Graph API error 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18025494089981286' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"ASmCvN8GgvnN3CKJvNc5cZ2\"}}"
+        "error": "Graph API error 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18025494089981286' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"ANzzabd1PZtmWUDWCEGKuxI\"}}"
       }
     }
   ],
-  "shorts": [],
+  "shorts": [
+    {
+      "id": "20261219-chandrashila-sunrise-4am",
+      "pillar": "short",
+      "hook": "5 km chalo, 4,000 m pe sunrise: Chandrashila, Delhi se 3 din #Shorts",
+      "published_at": "2026-12-20T16:43",
+      "yt_video_id": "aYR-D2M41HM",
+      "ig_media_id": null,
+      "youtube": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "privacy": "public"
+      }
+    }
+  ],
   "long_videos": []
 }
