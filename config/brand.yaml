@@ -92,6 +92,8 @@ shorts:
   voice:
     # auto = ElevenLabs (your cloned voice) if its keys are set, else free Google Gemini TTS
     provider: auto
+    long_provider: gemini            # long videos: free Gemini voice, so ElevenLabs credits go to Shorts
+                                     # (set to auto once you have enough ElevenLabs credits, e.g. Creator plan)
     gemini:                          # free tier with a GEMINI_API_KEY from aistudio.google.com
       models: ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]   # first that works is used
       voice: Kore                    # try others in AI Studio's speech page (Puck, Charon, Aoede, ...)

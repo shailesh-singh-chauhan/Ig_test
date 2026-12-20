@@ -180,6 +180,7 @@ def narrate(s: Story, build: Path, allow_silent: bool) -> tuple[list[dict], list
     f = fmt(s.format)
     beats, chapters, wavs, pads, silent = [], [], [], [], False
     t, prev_ch = 0.0, None
+    voice.use_format(s.format)
     for i, b in enumerate(s.beats):
         ch_gap = 0.0
         if s.format == "long" and b.chapter and b.chapter != prev_ch:
