@@ -226,7 +226,7 @@ hashtags:
 # (With a Claude Code routine instead, leave WRITER unset: the routine writes, Actions only render.)
 writer:
   provider: auto
-  gemini_models: ["gemini-2.5-flash", "gemini-2.5-flash-lite"]   # first available is used; check AI Studio for newer free models
+  gemini_models: ["gemini-3.5-flash", "gemini-3.5-flash-lite"]   # first available is used; check AI Studio for newer free models
   min_seconds_between_calls: 7      # free tier allows ~10 requests a minute
 
 # Where the audience is: used for search suggestions, YouTube research and map lookups.
