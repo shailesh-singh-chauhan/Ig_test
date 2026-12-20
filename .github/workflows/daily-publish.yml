@@ -3,7 +3,7 @@ name: Daily publish
 on:
   schedule:
     # every 30 min from 07:00 to 23:30 IST; each item goes out at its slot from config/posting_schedule.json
-    - cron: "*/30 1-18 * * *"
+    - cron: "7,37 1-18 * * *"   # :07/:37 instead of :00/:30 -- GitHub drops fewer runs off the hour
   workflow_dispatch:      # manual run = post everything approved and due now, whatever the time
 
 permissions:
