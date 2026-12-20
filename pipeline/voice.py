@@ -35,9 +35,27 @@ def _vcfg() -> dict:
     return load_brand().get("shorts", {}).get("voice", {})
 
 
+_FORMAT: str | None = None      # "short" / "long": set per video by the storyteller
+_DONE = 0                       # beats voiced so far in the current video
+_ELEVEN_OFF: str = ""           # why ElevenLabs stopped working in this run (plan, quota, key)
+
+
+def use_format(fmt: str | None) -> None:
+    """Called at the start of each video: picks the provider for that format, resets the counter."""
+    global _FORMAT, _DONE
+    _FORMAT, _DONE = fmt, 0
+
+
 def provider() -> str | None:
-    """'elevenlabs', 'gemini' or None (nothing configured)."""
-    want = (env("VOICE_PROVIDER") or _vcfg().get("provider", "auto")).lower()
+    """'elevenlabs', 'gemini' or None (nothing configured). Long videos use
+    shorts.voice.long_provider when set (e.g. gemini, to keep ElevenLabs credits for Shorts).
+    If ElevenLabs refused this run (free plan, quota, bad key), Gemini takes over."""
+    cfg = _vcfg()
+    want = (env("VOICE_PROVIDER")
+            or (cfg.get("long_provider") if _FORMAT == "long" else None)
+            or cfg.get("provider", "auto")).lower()
+    if _ELEVEN_OFF and want in ("auto", "elevenlabs") and env("GEMINI_API_KEY"):
+        return "gemini"
     if want == "elevenlabs":
         return "elevenlabs" if configured() else None
     if want == "gemini":
@@ -146,6 +164,8 @@ def synthesize(text: str, out_wav: Path, allow_silent: bool = False) -> tuple[fl
             timeout=120,
         )
         if r.status_code >= 400:
+            if _eleven_refused(r):
+                return synthesize(text, out_wav, allow_silent)
             raise RuntimeError(f"ElevenLabs error {r.status_code}: {r.text[:300]}")
         mp3 = out_wav.with_suffix(".mp3")
         mp3.write_bytes(r.content)
@@ -210,6 +230,16 @@ def _alignment_words(text: str, al: dict) -> list[tuple[str, float, float]]:
     return [(w, round(a, 3), round(b, 3)) for w, a, b in out]
 
 
+def _eleven_refused(r) -> bool:
+    """A plan/quota/key problem (not a one-off): switch this run to Gemini if a video hasn't started."""
+    global _ELEVEN_OFF
+    if r.status_code in (401, 402, 403, 429) or "quota" in r.text.lower():
+        _ELEVEN_OFF = f"ElevenLabs {r.status_code}: {r.text[:160]}"
+        print(f"  {_ELEVEN_OFF}\n  -> using the free Gemini voice instead for the rest of this run")
+        return _DONE == 0 and bool(env("GEMINI_API_KEY"))
+    return False
+
+
 def synthesize_timed(text: str, out_wav: Path, allow_silent: bool = False) -> tuple[float, list, bool]:
     """Narration plus per-word (word, start, end) timings. Uses ElevenLabs' with-timestamps
     endpoint when configured; otherwise silent audio and estimated timings (preview only)."""
@@ -230,6 +260,8 @@ def synthesize_timed(text: str, out_wav: Path, allow_silent: bool = False) -> tu
                                      "style": v.get("style", 0.15), "use_speaker_boost": True}},
             timeout=180)
         if r.status_code >= 400:
+            if _eleven_refused(r):
+                return synthesize_timed(text, out_wav, allow_silent)
             raise RuntimeError(f"ElevenLabs error {r.status_code}: {r.text[:300]}")
         j = r.json()
         mp3 = out_wav.with_suffix(".mp3")
@@ -252,4 +284,6 @@ def synthesize_timed(text: str, out_wav: Path, allow_silent: bool = False) -> tu
         raise VoiceNotConfigured("No voice configured: set GEMINI_API_KEY (free Google TTS) or "
                                  "ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID (use --allow-silent for a preview)")
     side.write_text(json.dumps({"text": text, "words": words, "silent": silent}), encoding="utf-8")
+    global _DONE
+    _DONE += 1
     return secs, words, silent
