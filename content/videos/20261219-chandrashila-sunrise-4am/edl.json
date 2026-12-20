@@ -1,0 +1,1190 @@
+{
+ "id": "20261219-chandrashila-sunrise-4am",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 53.221,
+ "frames": 1597,
+ "voice": "content/videos/20261219-chandrashila-sunrise-4am/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261219-chandrashila-sunrise-4am/_build/music_upbeat.wav",
+ "bpm": 103.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.01,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_ea9f2a1559.jpg",
+   "key": "own:m_ea9f2a1559",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 30
+  },
+  {
+   "start": 1.01,
+   "end": 1.748,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 2.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 30,
+   "f1": 52
+  },
+  {
+   "start": 1.748,
+   "end": 2.33,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_ea9f2a1559.jpg",
+   "key": "own:m_ea9f2a1559",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 52,
+   "f1": 70
+  },
+  {
+   "start": 2.33,
+   "end": 3.242,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 14.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 70,
+   "f1": 97
+  },
+  {
+   "start": 3.242,
+   "end": 4.078,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_ea9f2a1559.jpg",
+   "key": "own:m_ea9f2a1559",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 97,
+   "f1": 122
+  },
+  {
+   "start": 4.078,
+   "end": 5.002,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 2.92,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 122,
+   "f1": 150
+  },
+  {
+   "start": 5.002,
+   "end": 6.565,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_eb0b391f7b.mov",
+   "key": "own:m_eb0b391f7b",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.5,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 150,
+   "f1": 197
+  },
+  {
+   "start": 6.565,
+   "end": 8.893,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_eb0b391f7b.mov",
+   "key": "own:m_eb0b391f7b",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 7.83,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 197,
+   "f1": 267
+  },
+  {
+   "start": 8.893,
+   "end": 10.648,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_9d4c466da2.jpg",
+   "key": "own:m_9d4c466da2",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 267,
+   "f1": 319
+  },
+  {
+   "start": 10.648,
+   "end": 12.714,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_9d4c466da2.jpg",
+   "key": "own:m_9d4c466da2",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 319,
+   "f1": 381
+  },
+  {
+   "start": 12.714,
+   "end": 14.563,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_7a0e4ca29f.mov",
+   "key": "own:m_7a0e4ca29f",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 14.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 381,
+   "f1": 437
+  },
+  {
+   "start": 14.563,
+   "end": 16.311,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_7a0e4ca29f.mov",
+   "key": "own:m_7a0e4ca29f",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 15.75,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 437,
+   "f1": 489
+  },
+  {
+   "start": 16.311,
+   "end": 17.475,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_7a0e4ca29f.mov",
+   "key": "own:m_7a0e4ca29f",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 16.33,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 489,
+   "f1": 524
+  },
+  {
+   "start": 17.475,
+   "end": 19.506,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/m_79f9d08623.mov",
+   "key": "own:m_79f9d08623",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 4.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 524,
+   "f1": 585
+  },
+  {
+   "start": 19.506,
+   "end": 21.366,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/m_79f9d08623.mov",
+   "key": "own:m_79f9d08623",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.86,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 585,
+   "f1": 641
+  },
+  {
+   "start": 21.366,
+   "end": 22.271,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_307b4b54b5.jpg",
+   "key": "own:m_307b4b54b5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 641,
+   "f1": 668
+  },
+  {
+   "start": 22.271,
+   "end": 23.176,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_307b4b54b5.jpg",
+   "key": "own:m_307b4b54b5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 668,
+   "f1": 695
+  },
+  {
+   "start": 23.176,
+   "end": 24.466,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_307b4b54b5.jpg",
+   "key": "own:m_307b4b54b5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 695,
+   "f1": 734
+  },
+  {
+   "start": 24.466,
+   "end": 25.631,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_307b4b54b5.jpg",
+   "key": "own:m_307b4b54b5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 734,
+   "f1": 769
+  },
+  {
+   "start": 25.631,
+   "end": 26.796,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_307b4b54b5.jpg",
+   "key": "own:m_307b4b54b5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 769,
+   "f1": 804
+  },
+  {
+   "start": 26.796,
+   "end": 28.907,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_307b4b54b5.jpg",
+   "key": "own:m_307b4b54b5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 804,
+   "f1": 867
+  },
+  {
+   "start": 28.907,
+   "end": 30.874,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_cf44771111.jpg",
+   "key": "own:m_cf44771111",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 867,
+   "f1": 926
+  },
+  {
+   "start": 30.874,
+   "end": 32.621,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_cf44771111.jpg",
+   "key": "own:m_cf44771111",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 926,
+   "f1": 979
+  },
+  {
+   "start": 32.621,
+   "end": 34.11,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_cf44771111.jpg",
+   "key": "own:m_cf44771111",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 979,
+   "f1": 1023
+  },
+  {
+   "start": 34.11,
+   "end": 36.408,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_cf44771111.jpg",
+   "key": "own:m_cf44771111",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1023,
+   "f1": 1092
+  },
+  {
+   "start": 36.408,
+   "end": 39.029,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "WINTER",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1092,
+   "f1": 1171
+  },
+  {
+   "start": 39.029,
+   "end": 40.929,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "WINTER",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1171,
+   "f1": 1228
+  },
+  {
+   "start": 40.929,
+   "end": 43.107,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/m_a5f1b7af07.mov",
+   "key": "own:m_a5f1b7af07",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.5,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1228,
+   "f1": 1293
+  },
+  {
+   "start": 43.107,
+   "end": 44.854,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/m_a5f1b7af07.mov",
+   "key": "own:m_a5f1b7af07",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 4.25,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1293,
+   "f1": 1346
+  },
+  {
+   "start": 44.854,
+   "end": 47.767,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/m_a5f1b7af07.mov",
+   "key": "own:m_a5f1b7af07",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.28,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1346,
+   "f1": 1433
+  },
+  {
+   "start": 47.767,
+   "end": 50.394,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/m_a5f1b7af07.mov",
+   "key": "own:m_a5f1b7af07",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.15,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1433,
+   "f1": 1512
+  },
+  {
+   "start": 50.394,
+   "end": 53.22061224489796,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/m_a5f1b7af07.mov",
+   "key": "own:m_a5f1b7af07",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.62,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1512,
+   "f1": 1597
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 5.001768707482993,
+   "tag": null,
+   "onscreen": "Sunrise @ ~4,000 m",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.06,
+   "words": [
+    [
+     "5",
+     true
+    ],
+    [
+     "km",
+     true
+    ],
+    [
+     "chalo,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.06,
+   "end": 2.422,
+   "words": [
+    [
+     "4,000",
+     true
+    ],
+    [
+     "metre",
+     false
+    ],
+    [
+     "pe",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.422,
+   "end": 3.292,
+   "words": [
+    [
+     "sunrise.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.292,
+   "end": 4.049,
+   "words": [
+    [
+     "Delhi",
+     false
+    ],
+    [
+     "se",
+     false
+    ],
+    [
+     "sirf",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.049,
+   "end": 4.879,
+   "words": [
+    [
+     "3",
+     true
+    ],
+    [
+     "din.",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 5.001768707482993,
+   "end": 12.713537414965986,
+   "tag": null,
+   "onscreen": "Chopta > Tungnath > Chandrashila",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 5.002,
+   "end": 6.615,
+   "words": [
+    [
+     "Ye",
+     false
+    ],
+    [
+     "Chandrashila",
+     true
+    ],
+    [
+     "hai,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.615,
+   "end": 8.181,
+   "words": [
+    [
+     "Uttarakhand",
+     false
+    ],
+    [
+     "mein.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 8.181,
+   "end": 9.367,
+   "words": [
+    [
+     "Chopta",
+     false
+    ],
+    [
+     "se",
+     false
+    ],
+    [
+     "Tungnath",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.367,
+   "end": 10.411,
+   "words": [
+    [
+     "3.5",
+     true
+    ],
+    [
+     "km,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.411,
+   "end": 11.502,
+   "words": [
+    [
+     "phir",
+     false
+    ],
+    [
+     "1.5",
+     true
+    ],
+    [
+     "km",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.502,
+   "end": 12.514,
+   "words": [
+    [
+     "aur",
+     false
+    ],
+    [
+     "upar.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 12.713537414965987,
+   "end": 17.47530612244898,
+   "tag": null,
+   "onscreen": "Start: subah 4 baje",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 12.714,
+   "end": 13.865,
+   "words": [
+    [
+     "Sunrise",
+     false
+    ],
+    [
+     "chahiye",
+     false
+    ],
+    [
+     "toh",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.865,
+   "end": 14.977,
+   "words": [
+    [
+     "subah",
+     false
+    ],
+    [
+     "4",
+     true
+    ],
+    [
+     "baje",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.977,
+   "end": 16.282,
+   "words": [
+    [
+     "nikalna",
+     false
+    ],
+    [
+     "padega,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.282,
+   "end": 16.857,
+   "words": [
+    [
+     "head",
+     false
+    ],
+    [
+     "torch",
+     false
+    ],
+    [
+     "ke",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.857,
+   "end": 17.349,
+   "words": [
+    [
+     "saath.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 17.47530612244898,
+   "end": 28.907074829931975,
+   "tag": null,
+   "onscreen": "Chaukhamba se Nanda Devi",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 17.475,
+   "end": 19.556,
+   "words": [
+    [
+     "Aur",
+     false
+    ],
+    [
+     "top",
+     false
+    ],
+    [
+     "pe?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.556,
+   "end": 22.271,
+   "words": [
+    [
+     "Chaukhamba",
+     true
+    ],
+    [
+     "se",
+     false
+    ],
+    [
+     "Nanda",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.271,
+   "end": 24.534,
+   "words": [
+    [
+     "Devi",
+     true
+    ],
+    [
+     "tak",
+     false
+    ],
+    [
+     "poori",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.534,
+   "end": 25.8,
+   "words": [
+    [
+     "range,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.8,
+   "end": 27.61,
+   "words": [
+    [
+     "ek",
+     false
+    ],
+    [
+     "hi",
+     false
+    ],
+    [
+     "line",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.61,
+   "end": 28.363,
+   "words": [
+    [
+     "mein.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 28.90707482993197,
+   "end": 40.92884353741496,
+   "tag": "WINTER",
+   "onscreen": "Winter: microspikes zaroori",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 28.907,
+   "end": 30.959,
+   "words": [
+    [
+     "Winter",
+     false
+    ],
+    [
+     "mein",
+     false
+    ],
+    [
+     "Tungnath",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.959,
+   "end": 32.601,
+   "words": [
+    [
+     "ke",
+     false
+    ],
+    [
+     "kapaat",
+     false
+    ],
+    [
+     "band",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.601,
+   "end": 34.16,
+   "words": [
+    [
+     "rehte",
+     false
+    ],
+    [
+     "hain,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.16,
+   "end": 36.458,
+   "words": [
+    [
+     "par",
+     false
+    ],
+    [
+     "trek",
+     false
+    ],
+    [
+     "khula.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.458,
+   "end": 39.331,
+   "words": [
+    [
+     "Microspikes",
+     true
+    ],
+    [
+     "zaroor",
+     false
+    ],
+    [
+     "le",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.331,
+   "end": 40.452,
+   "words": [
+    [
+     "jaana.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 40.92884353741496,
+   "end": 53.22061224489796,
+   "tag": null,
+   "onscreen": "Full video channel pe",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 40.929,
+   "end": 42.167,
+   "words": [
+    [
+     "Raasta,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.167,
+   "end": 43.937,
+   "words": [
+    [
+     "stay",
+     false
+    ],
+    [
+     "aur",
+     false
+    ],
+    [
+     "poora",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 43.937,
+   "end": 46.148,
+   "words": [
+    [
+     "kharcha",
+     false
+    ],
+    [
+     "full",
+     true
+    ],
+    [
+     "video",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.148,
+   "end": 47.74,
+   "words": [
+    [
+     "mein",
+     false
+    ],
+    [
+     "hai.",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 47.74,
+   "end": 49.067,
+   "words": [
+    [
+     "Tum",
+     false
+    ],
+    [
+     "snow",
+     false
+    ],
+    [
+     "mein",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.067,
+   "end": 51.721,
+   "words": [
+    [
+     "jaoge",
+     false
+    ],
+    [
+     "ya",
+     false
+    ],
+    [
+     "October",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.721,
+   "end": 52.463,
+   "words": [
+    [
+     "mein?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [],
+ "ai_used": false,
+ "ai_video_used": false
+}
