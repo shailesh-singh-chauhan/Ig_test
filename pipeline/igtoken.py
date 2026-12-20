@@ -90,8 +90,12 @@ def check(warn_days: int = 10) -> list[str]:
     if info["data_access_days_left"] is not None and info["data_access_days_left"] < warn_days:
         problems.append(f"Instagram data access expires in {info['data_access_days_left']} days: "
                         "open the Graph API Explorer once and re-grant the app's permissions.")
-    missing = {"instagram_content_publish", "instagram_basic"} - set(info["scopes"])
-    if info["valid"] and missing:
-        problems.append(f"Instagram token is missing permissions: {', '.join(sorted(missing))}")
+    # The Page permissions matter too: without them Meta refuses the Page token with
+    # "must be granted before impersonating a user's page" and publishing stops.
+    needed = {"instagram_content_publish", "instagram_basic", "pages_show_list", "pages_read_engagement"}
+    missing = needed - set(info["scopes"])
+    if info["valid"] and info["scopes"] and missing:
+        problems.append(f"Instagram token is missing permissions: {', '.join(sorted(missing))}. In Graph API "
+                        "Explorer re-grant them, then run `python run.py ig-token-setup` and update IG_ACCESS_TOKEN.")
     print(f"Instagram token: valid={info['valid']} type={info['type']} expires={info['expires']}")
     return problems
