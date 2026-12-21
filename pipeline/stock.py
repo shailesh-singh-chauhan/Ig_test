@@ -142,6 +142,7 @@ def openverse(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
         return []
     j = _get("https://api.openverse.org/v1/images/", params={
         "q": q, "license": "cc0,pdm,by", "page_size": n, "mature": "false",
+        "excluded_source": "flickr",          # Flickr's image servers refuse downloads from GitHub's runners (403)
         "aspect_ratio": "tall" if orientation == "portrait" else "wide"})
     out = []
     for r in j.get("results", []):
