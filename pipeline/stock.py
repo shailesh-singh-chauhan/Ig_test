@@ -24,7 +24,7 @@ import requests
 from .settings import ROOT, env
 
 CACHE = ROOT / "media" / "cache" / "stock"
-UA = {"User-Agent": "india-travel-ig/1.0 (personal travel channel; licensed-media search)"}
+UA = {"User-Agent": "ChalainGhoomneBot/1.0 (https://github.com/shailesh-singh-chauhan/Ig_test; licensed-media search)"}
 OK_CC = re.compile(r"^(cc0|cc[- ]?zero|public domain|pdm|pd|cc[- ]by(?![- ]?(sa|nc|nd))[- ]?[\d.]*)$", re.I)
 PRIORITY = {"pexels": 1.0, "pixabay": 0.9, "unsplash": 0.85, "wikimedia": 0.7, "openverse": 0.65}
 
@@ -61,7 +61,16 @@ class Asset:
 
 
 def _get(url: str, **kw) -> dict:
-    r = requests.get(url, headers={**UA, **kw.pop("headers", {})}, timeout=(10, 20), **kw)
+    """GET JSON; waits and retries when a free API rate-limits us (429/503)."""
+    import time
+    headers = {**UA, **kw.pop("headers", {})}
+    for attempt in range(4):
+        r = requests.get(url, headers=headers, timeout=(10, 20), **kw)
+        if r.status_code in (429, 503) and attempt < 3:
+            time.sleep(min(float(r.headers.get("Retry-After") or 0) or 4 * (attempt + 1), 20))
+            continue
+        r.raise_for_status()
+        return r.json()
     r.raise_for_status()
     return r.json()
 
@@ -150,7 +159,7 @@ def wikimedia(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
     j = _get("https://commons.wikimedia.org/w/api.php", params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": n,
         "gsrsearch": f"{q} filetype:{ft}", "prop": "imageinfo",
-        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 2400})
+        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920})   # a standard Wikimedia thumbnail size
     out = []
     for page in (j.get("query", {}).get("pages", {}) or {}).values():
         ii = (page.get("imageinfo") or [{}])[0]
@@ -229,12 +238,12 @@ def download(a: Asset) -> Path:
             pass
     import time
     tmp = dest.with_suffix(dest.suffix + ".part")
-    for attempt in range(3):
+    for attempt in range(4):
         if a.provider == "wikimedia":
-            time.sleep(1.0)                       # Wikimedia rate-limits bursts of downloads
+            time.sleep(1.5)                       # Wikimedia rate-limits bursts of downloads
         with requests.get(a.url, headers=UA, stream=True, timeout=(10, 30)) as r:   # never hang a render
-            if r.status_code in (429, 503) and attempt < 2:
-                time.sleep(min(float(r.headers.get("Retry-After") or 0) or 2 * (attempt + 1), 5))
+            if r.status_code in (429, 503) and attempt < 3:
+                time.sleep(min(float(r.headers.get("Retry-After") or 0) or 4 * (attempt + 1), 15))
                 continue
             r.raise_for_status()
             with open(tmp, "wb") as fh:
