@@ -1,0 +1,18 @@
+{
+  "slug": "snow-cinema",
+  "name": "Snow cinema",
+  "summary": "Bright, cool winter look: poster headline on a snowy full-bleed cover, then clean full-bleed snow photos with a small top-left label.",
+  "why_trending": "Winter/snow posts peak in late December-January searches in India (Shimla, Manali, Gulmarg); bright cool grading makes snow read clean white instead of grey.",
+  "sources": [],
+  "updated": "2026-12-21",
+  "grade": "cool_blue_hour",
+  "grade_overrides": {"gamma": 0.95, "sat": 0.85, "lift": 0.04, "contrast": 1.06, "vignette": 0.18, "grain": 0.008},
+  "palette": {"brightness": [0.45, 0.85], "saturation": [0.05, 0.4], "warmth": [-0.15, 0.08], "contrast": [0.15, 0.32]},
+  "prefer_light": ["snow", "winter", "frost", "white", "train", "railway"],
+  "fonts": {"title": "Anton-Regular.ttf", "label": "Poppins-Regular.ttf", "body": "Lora-Italic.ttf"},
+  "colors": {"bg": "#0b0d12", "text": "#ffffff", "ink": "#16181d", "accent": "#bfe3ff"},
+  "cover": "title_overlay", "slide": "full_bleed", "cta": "photo_line", "label": "top_left",
+  "min_slides": 6, "max_slides": 9,
+  "use_for": "Snow destinations and winter journeys (toy trains, hill towns, passes).",
+  "avoid": "Night photos and posts without real snow photos."
+}

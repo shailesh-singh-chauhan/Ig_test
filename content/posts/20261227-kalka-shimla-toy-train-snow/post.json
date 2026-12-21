@@ -1,0 +1,74 @@
+{
+ "slug": "kalka-shimla-toy-train-snow",
+ "pillar": "destination",
+ "hook": "Barf mein Kalka-Shimla toy train",
+ "layout": "styled",
+ "style": "snow-cinema",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Toy train, jab barf girti hai",
+   "body": "Kalka-Shimla · winter",
+   "stock_query": "Kalka Shimla railway snow"
+  },
+  {
+   "kind": "photo",
+   "title": "Kalka-Shimla line",
+   "stock_query": "Kalka Shimla toy train snow"
+  },
+  {
+   "kind": "photo",
+   "title": "Shimla mein barf",
+   "stock_query": "Shimla snowfall"
+  },
+  {
+   "kind": "photo",
+   "title": "Shimla railway station",
+   "stock_query": "Shimla railway station"
+  },
+  {
+   "kind": "photo",
+   "title": "Pahadon ki patri",
+   "stock_query": "Kalka Shimla Railway"
+  },
+  {
+   "kind": "photo",
+   "title": "Shimla, winter",
+   "stock_query": "Shimla snow winter"
+  },
+  {
+   "kind": "photo",
+   "title": "Mall Road, Shimla",
+   "stock_query": "Mall Road Shimla snow"
+  },
+  {
+   "kind": "cta",
+   "title": "Is sardi, toy train se Shimla",
+   "stock_query": "Shimla snow mountains"
+  }
+ ],
+ "caption": "Barf ke mausam mein Kalka-Shimla toy train ka safar kuch aur hi lagta hai.\n\nYe line 1903 se chal rahi hai aur UNESCO World Heritage ka hissa hai. 96 km mein 100 se zyada tunnels aur sau se zyada pul, aur poora safar lagbhag 5 se 6 ghante ka.\n\nSnow ka chance: Shimla mein barf aam taur par late December se February ke beech padti hai, par guaranteed nahi hoti. Is saal 17 December ko Kufri mein season ki pehli barf aayi thi.\n\nTips:\n- Winter mein seats jaldi bharti hain, IRCTC pe pehle book karo.\n- Bhaari barf ke baad trains late ya cancel ho sakti hain, niklne se pehle status dekh lo.\n- Window seat lo, aur garam kapde haath mein rakho.\n\nPhotos: licensed open-source images (credits neeche). Save karo apni winter trip ke liye.",
+ "hashtags": [
+  "#indiatravel",
+  "#incredibleindia",
+  "#travelindia",
+  "#shimla",
+  "#kalkashimla",
+  "#toytrain",
+  "#kalkashimlarailway",
+  "#shimlasnow",
+  "#snowfall",
+  "#himachal",
+  "#himachalpradesh",
+  "#winterinindia",
+  "#trainjourney",
+  "#heritagerailway",
+  "#unescoworldheritage",
+  "#hillstation",
+  "#travelguide",
+  "#chalainghoomne"
+ ],
+ "alt_text": "Winter carousel of the Kalka-Shimla toy train and snowy Shimla, using licensed open-source photos.",
+ "photo_query": "Kalka Shimla railway snow",
+ "fact_check_notes": "Stock photos picked automatically by colour fit; check each one actually shows the labelled place (snow vs no snow). Line opened 1903, UNESCO since 2008. Tunnel/bridge counts worded loosely. 17 Dec 2026 Kufri first snow from last week's research."
+}
