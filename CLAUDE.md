@@ -60,6 +60,13 @@ Setup in any fresh checkout:
    - Text slides automatically get a dimmed photo behind the words: more of the owner's shots of the
      same places, else licensed stock for `photo_query` (credited in the caption). So always give a
      concrete `photo_query` for the post's main place.
+   **Layouts** (`layout` in post.json): `guide` (default: text slides with photos, for costs,
+   itineraries, how-tos) and `styled`: a photo-led trend style from `config/styles/`
+   (`python run.py style-list`; e.g. split-letters-moody, film-polaroid, magazine-cover,
+   cinematic-title). Make at most one `styled` post a week, following
+   `.claude/skills/trend-carousel/SKILL.md` steps 3-4 (rank photos with `style-pick`, sequence them,
+   preview and check the slides, delete the rendered files before pushing). (`gallery` = the
+   split-letters-moody style.)
 5. Do NOT render. GitHub Actions renders the slides and queues them as `pending` after your push.
 5b. **Videos (story engine; see "Story videos" below).** Write them as
    `content/videos/<YYYYMMDD>-<slug>/story.json` (Story schema), YYYYMMDD = the slot:

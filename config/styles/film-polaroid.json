@@ -1,0 +1,18 @@
+{
+  "slug": "film-polaroid",
+  "name": "Film polaroids",
+  "summary": "Warm faded film look; each photo printed as a slightly tilted polaroid on paper with a handwritten-style italic caption.",
+  "why_trending": "Analog/film nostalgia and scrapbook-style layouts feel personal rather than polished; they suit trip memories and 'things we loved' lists.",
+  "sources": [],
+  "updated": "2026-12-21",
+  "grade": "warm_film",
+  "palette": {"brightness": [0.35, 0.75], "saturation": [0.15, 0.5], "warmth": [0.0, 0.25], "contrast": [0.14, 0.3]},
+  "prefer_light": ["golden", "sunset", "warm", "cafe", "street", "train"],
+  "fonts": {"title": "Lora.ttf", "label": "Poppins-Regular.ttf", "body": "Lora-Italic.ttf"},
+  "colors": {"bg": "#e9e4da", "text": "#ffffff", "ink": "#2a2622", "accent": "#a8652b"},
+  "uppercase_titles": false,
+  "cover": "framed_magazine", "slide": "polaroid", "cta": "solid_text", "label": "under_photo",
+  "min_slides": 6, "max_slides": 9,
+  "use_for": "Trip diaries, food walks, train journeys, 'X things we loved in ...'.",
+  "avoid": "Night shots (they turn muddy) and very busy photos."
+}

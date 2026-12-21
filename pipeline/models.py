@@ -31,6 +31,9 @@ class Slide(BaseModel):
     tag: Optional[str] = Field(default=None, description="Small label top-left, e.g. 'DAY 2', 'COST', 'TIP'")
     photo_id: Optional[str] = Field(default=None, description="id of one of the owner's own photos (m_...) from the MEDIA LIBRARY; background for cover/cta/photo slides. Only use a photo whose location matches what the slide says")
     ai_image_prompt: Optional[str] = Field(default=None, description="ONLY for things that cannot be photographed (route map, packing flat-lay, concept): what the illustration shows. Never a realistic view of a real place, never people. Gets an 'AI illustration' badge")
+    stock_query: Optional[str] = Field(default=None, description="styled/gallery layouts: when there is no own photo, a concrete licensed-stock search for exactly this place, e.g. 'Christ Church Shimla Ridge' (the best match for the style's colours is picked and credited)")
+    photo_id_2: Optional[str] = Field(default=None, description="diptych slides: the second (lower) photo")
+    stock_query_2: Optional[str] = Field(default=None, description="diptych slides: stock search for the second photo")
 
 
 class Carousel(BaseModel):
@@ -43,6 +46,17 @@ class Carousel(BaseModel):
     alt_text: str = Field(description="One sentence accessibility description of the carousel")
     photo_query: str
     fact_check_notes: str = Field(description="Any numbers/claims the reviewer should double-check before publishing")
+    layout: Literal["guide", "gallery", "styled"] = Field(
+        default="guide",
+        description="guide = text slides with photos (tips, costs, itineraries). gallery = photo-led: split-panel "
+                    "cover with the place name in big letters, then full-bleed graded photos with only a tiny "
+                    "location label; all the information goes in the caption. Use gallery only when the library "
+                    "has 7+ good (quality >= 4) photos of the place. styled = a trend style from config/styles (set `style`)")
+    style: Optional[str] = Field(default=None, description="styled layout: slug of a style in config/styles/ (python run.py style-list)")
+    cover_word: Optional[str] = Field(default=None, description="gallery: 4-8 letters spread across the cover panels, e.g. SHIMLA")
+    cover_words: List[str] = Field(default_factory=list, description="gallery: optional small word under each cover letter (same count as letters), e.g. ['winter','mall road','ridge','snow','sunset','2 din']")
+    cover_photo_ids: List[str] = Field(default_factory=list, description="split-letter covers: one own photo per cover letter (different from each other)")
+    cover_stock_queries: List[str] = Field(default_factory=list, description="split-letter covers: stock searches for letters with no own photo")
 
 
 class ShortScene(BaseModel):

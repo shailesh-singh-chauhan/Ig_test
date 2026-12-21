@@ -1,0 +1,17 @@
+{
+  "slug": "split-letters-moody",
+  "name": "Split letters, moody",
+  "summary": "Cover split into vertical photo strips, one big letter of the place name on each; then full-bleed moody photos with a tiny spaced location label.",
+  "why_trending": "Photographer-style 'photo dump' carousels with a typographic cover get high dwell time and shares; the cover reads as a poster and the swipe pays off with strong images.",
+  "sources": [],
+  "updated": "2026-12-21",
+  "grade": "moody_teal_orange",
+  "palette": {"brightness": [0.15, 0.5], "saturation": [0.15, 0.55], "warmth": [-0.08, 0.2], "contrast": [0.18, 0.34]},
+  "prefer_light": ["dusk", "blue", "night", "sunset", "golden", "silhouette", "mist", "lamp"],
+  "fonts": {"title": "Poppins-Medium.ttf", "label": "Poppins-Regular.ttf", "body": "Lora-Italic.ttf"},
+  "colors": {"bg": "#0b0d12", "text": "#ffffff", "ink": "#16181d", "accent": "#e8a33d"},
+  "cover": "split_letters", "slide": "full_bleed", "cta": "photo_line", "label": "bottom_spaced",
+  "min_slides": 7, "max_slides": 10,
+  "use_for": "A single place with strong evening/night photos (city, hill town, fort).",
+  "avoid": "Daylight-only sets, guides that need text on slides."
+}
