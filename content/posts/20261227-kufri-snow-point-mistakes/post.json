@@ -7,8 +7,13 @@
       "kind": "cover",
       "title": "Kufri snow point: 6 galtiyan",
       "body": "Shimla se sirf ~16 km. Phir bhi log poora din jam, ghode wale aur geele joote mein guzaar dete hain.",
+      "bullets": [],
       "tag": "MISTAKES",
-      "photo_id": "m_0c800081b4"
+      "photo_id": "m_0c800081b4",
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
@@ -19,7 +24,12 @@
         "Dhalli ke baad traffic sabse zyada",
         "Wapsi 4 baje tak shuru karo, 5:30 tak andhera"
       ],
-      "tag": "GALTI 1"
+      "tag": "GALTI 1",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
@@ -30,24 +40,41 @@
         "Snow kam ho toh Narkanda: ~60 km, ~2,700 m",
         "Narkanda mein snow zyada der tikti hai"
       ],
-      "tag": "GALTI 2"
+      "tag": "GALTI 2",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "photo",
       "title": "Snow point tak ka ghoda trail",
       "body": "Kachcha, pathreela aur snow mein phisalta raasta. Humari trip, March 2019.",
-      "photo_id": "m_2da86a15be"
+      "bullets": [],
+      "tag": null,
+      "photo_id": "m_2da86a15be",
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Galti 3: ghoda bina rate tay kiye",
+      "body": null,
       "bullets": [
         "Rate board ya union counter pe dekho",
         "Clear karo: one-way ya round trip, kitne points",
         "Paisa wapas aakar do, pehle nahi",
         "Chal sakte ho toh paidal bhi ja sakte ho"
       ],
-      "tag": "GALTI 3"
+      "tag": "GALTI 3",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
@@ -58,30 +85,53 @@
         "Snow coat/suit: ~₹200-400",
         "Extra moze aur gloves bag mein rakho"
       ],
-      "tag": "GALTI 4"
+      "tag": "GALTI 4",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "photo",
       "title": "Yak ke saath photo? Pehle rate poocho",
       "body": "Pose karne ke baad rate sunoge toh behas pakki.",
-      "photo_id": "m_16f1668318"
+      "bullets": [],
+      "tag": null,
+      "photo_id": "m_16f1668318",
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Galti 5 aur 6: taxi aur cash",
+      "body": null,
       "bullets": [
         "Shimla se taxi pe Kufri-Fagu-Narkanda ka rate pehle tay karo",
         "Snow mein apni gaadi? Chains aur experience dono chahiye",
         "Upar network aur UPI kamzor: cash rakho",
         "Kachra wapas laao, snow point pe dustbin kam hain"
       ],
-      "tag": "GALTI 5-6"
+      "tag": "GALTI 5-6",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "cta",
       "title": "Save karo, Shimla trip se pehle",
       "body": "Kufri ya Narkanda: tum kaunsa choose karoge? Comment mein batao.",
-      "photo_id": "m_4c6aa0cd14"
+      "bullets": [],
+      "tag": null,
+      "photo_id": "m_4c6aa0cd14",
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     }
   ],
   "caption": "Kufri snow point: 6 galtiyan jo poora din kharab karti hain.\n\nKufri Shimla se sirf ~16 km hai, par snow wale din yahi 16 km 2-3 ghante le lete hain.\n\n1. Late nikalna: subah 8 se pehle Shimla chhodo.\n2. Snow pakki maan lena: Kufri ~2,500 m pe hai. Snow kam ho toh Narkanda (~60 km, ~2,700 m) better bet hai.\n3. Ghoda bina rate tay kiye: board dekho, one-way ya round trip clear karo, paisa end mein do.\n4. Sneakers mein snow: gumboots aur coat wahin rent pe mil jaate hain.\n5. Taxi ka rate baad mein: Kufri-Fagu-Narkanda ka package pehle fix karo.\n6. Sirf UPI pe bharosa: upar network kamzor hai, cash rakho.\n\nPhotos humari apni trip ki hain (March 2019, Shimla ke paas snow point).\n\nSave karo aur us dost ko bhejo jo New Year pe Shimla ja raha hai.",
@@ -107,5 +157,11 @@
   ],
   "alt_text": "Carousel on six mistakes at the Kufri snow point near Shimla, with the owner's own photos of a snowfield, a pony trail and a decorated yak, and tips on timing, Narkanda as backup, rentals, taxis and cash.",
   "photo_query": "Kufri snow Himachal",
-  "fact_check_notes": "Shimla-Kufri ~16 km, Shimla-Narkanda ~60-65 km, Kufri ~2,500 m, Narkanda ~2,700 m are approximate published figures. '2-3 hours on snow days' is a typical-jam estimate, not data. Gumboot (~₹100-200) and coat (~₹200-400) rental ranges are not quotes; rates change by season. Pony rates deliberately not given: check the posted union rate board. Owner's photos are labelled 'near Shimla (snow point, likely Kufri)' in the library, so slides say 'snow point' and the caption says 'Shimla ke paas snow point'."
+  "fact_check_notes": "Shimla-Kufri ~16 km, Shimla-Narkanda ~60-65 km, Kufri ~2,500 m, Narkanda ~2,700 m are approximate published figures. '2-3 hours on snow days' is a typical-jam estimate, not data. Gumboot (~₹100-200) and coat (~₹200-400) rental ranges are not quotes; rates change by season. Pony rates deliberately not given: check the posted union rate board. Owner's photos are labelled 'near Shimla (snow point, likely Kufri)' in the library, so slides say 'snow point' and the caption says 'Shimla ke paas snow point'.",
+  "layout": "guide",
+  "style": null,
+  "cover_word": null,
+  "cover_words": [],
+  "cover_photo_ids": [],
+  "cover_stock_queries": []
 }

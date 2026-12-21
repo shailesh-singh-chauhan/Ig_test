@@ -1308,7 +1308,8 @@
   ],
   "status": "ready",
   "used_in": [
-   "post:20261220-shimla-winter-2-din-plan"
+   "post:20261220-shimla-winter-2-din-plan",
+   "post:20261227-kufri-snow-point-mistakes"
   ],
   "description": "A man in a white sweatshirt walks away across a snowfield toward a tall deodar and pine forest with distant hills under cloud.",
   "location": "near Shimla (snow point, likely Kufri)",
@@ -1443,7 +1444,9 @@
    "media/library/thumbs/m_0e1e41859e.jpg"
   ],
   "status": "ready",
-  "used_in": [],
+  "used_in": [
+   "post:20270101-goa-january-4-din-kharcha"
+  ],
   "description": "Portrait-frame sunset over the sea from a Goa clifftop, palms and rooftops in the foreground, sun glowing through haze.",
   "location": "Goa",
   "tags": [
@@ -2550,7 +2553,9 @@
    "media/library/thumbs/m_15d6c2aed0.jpg"
   ],
   "status": "ready",
-  "used_in": [],
+  "used_in": [
+   "post:20270101-goa-january-4-din-kharcha"
+  ],
   "description": "Wide view of breaking waves under a misty sky with a small red sun and its reflection on the sand at sunset, Goa.",
   "location": "Goa",
   "tags": [
@@ -2818,7 +2823,9 @@
    "media/library/thumbs/m_16f1668318.jpg"
   ],
   "status": "ready",
-  "used_in": [],
+  "used_in": [
+   "post:20261227-kufri-snow-point-mistakes"
+  ],
   "description": "A black yak decorated with red tassels stands on a dirt path among pines, waiting for tourists, overcast daylight.",
   "location": "near Shimla (snow point, likely Kufri)",
   "tags": [
@@ -5648,7 +5655,9 @@
    "media/library/thumbs/m_2da86a15be.jpg"
   ],
   "status": "ready",
-  "used_in": [],
+  "used_in": [
+   "post:20261227-kufri-snow-point-mistakes"
+  ],
   "description": "Two men ride ponies, one white, up a steep rocky forest trail with other riders behind.",
   "location": "near Shimla (snow point, likely Kufri)",
   "tags": [
@@ -9170,7 +9179,9 @@
    "media/library/thumbs/m_4c6aa0cd14.jpg"
   ],
   "status": "ready",
-  "used_in": [],
+  "used_in": [
+   "post:20261227-kufri-snow-point-mistakes"
+  ],
   "description": "A trampled snowy slope among pine trees with a few distant tourists, overcast daylight.",
   "location": "near Shimla (snow point, likely Kufri)",
   "tags": [
@@ -13031,7 +13042,8 @@
   ],
   "status": "ready",
   "used_in": [
-   "post:20261224-goa-new-year-mistakes"
+   "post:20261224-goa-new-year-mistakes",
+   "post:20270101-goa-january-4-din-kharcha"
   ],
   "description": "Tall coconut palms frame a calm, hazy sea from a clifftop in soft afternoon light.",
   "location": "Goa",
@@ -28516,7 +28528,8 @@
   ],
   "status": "ready",
   "used_in": [
-   "post:20261224-goa-new-year-mistakes"
+   "post:20261224-goa-new-year-mistakes",
+   "post:20270101-goa-january-4-din-kharcha"
   ],
   "description": "A wooden signpost with a lifebuoy pointing to Agonda Cottages, The Cape Goa, Agonda Villas and Akasa Goa among palms and greenery.",
   "location": "Agonda, Goa",

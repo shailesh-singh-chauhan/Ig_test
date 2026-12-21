@@ -7,18 +7,30 @@
       "kind": "cover",
       "title": "Gulmarg January: Phase 1 ya Phase 2?",
       "body": "Snow season peak pe hai. Gondola ka kaunsa phase kiske liye, booking kaise, aur 3 din ka plan.",
-      "tag": "SEASONAL"
+      "bullets": [],
+      "tag": "SEASONAL",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Pahunchna: Srinagar se ~50 km",
+      "body": null,
       "bullets": [
         "Srinagar airport se taxi, ~1.5-2 ghante",
         "Tangmarg ke baad ~12 km ka ghumavdaar climb",
         "Snow mein chains wali gaadi chahiye, local taxi lo",
         "Ek taraf ka taxi ~₹2,500-3,500, rate pehle tay karo"
       ],
-      "tag": "REACH"
+      "tag": "REACH",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
@@ -28,7 +40,12 @@
         "Ticket ~₹750-850 per person",
         "Bachche aur buzurg: yahi best"
       ],
-      "tag": "PHASE 1"
+      "tag": "PHASE 1",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
@@ -39,45 +56,75 @@
         "Tez hawa mein band ho jaata hai: subah jaldi jao",
         "Tickets Phase 1 se kam: pehle book karo"
       ],
-      "tag": "PHASE 2"
+      "tag": "PHASE 2",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Booking: sirf online",
+      "body": null,
       "bullets": [
         "J&K Cable Car Corporation ki official site se",
         "Season mein 2-3 din pehle dono phase saath book karo",
         "Agent ke 'VIP ticket' pe bharosa mat karo",
         "ID card saath rakho"
       ],
-      "tag": "BOOKING"
+      "tag": "BOOKING",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "3 din ka simple plan",
+      "body": null,
       "bullets": [
         "Day 1: Srinagar se Gulmarg, shaam snow walk",
         "Day 2: pehle slot ki Gondola, Phase 1 + 2",
         "Day 3: beginner ski lesson ya sledge, phir Srinagar",
         "Ek din extra rakho: snow mein road band ho sakti hai"
       ],
-      "tag": "PLAN"
+      "tag": "PLAN",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Dhyan rakhna",
+      "body": null,
       "bullets": [
         "Raat mein -5 se -10°C: thermals aur waterproof joote",
         "Doosre state ka prepaid SIM J&K mein nahi chalta",
         "Sledge aur guide ka rate pehle tay karo",
         "Jaane se pehle weather aur road update dekho"
       ],
-      "tag": "TIPS"
+      "tag": "TIPS",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "cta",
       "title": "Save karo, snow trip ke liye",
-      "body": "Tum Phase 1 waale ho ya Phase 2 waale? Comment mein batao."
+      "body": "Tum Phase 1 waale ho ya Phase 2 waale? Comment mein batao.",
+      "bullets": [],
+      "tag": null,
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     }
   ],
   "caption": "Gulmarg January: Gondola Phase 1 ya Phase 2?\n\nJanuary se March tak Gulmarg mein sabse gehri snow hoti hai. Srinagar se ~50 km, taxi se ~1.5-2 ghante, aur Tangmarg ke baad ka climb snow mein chains maangta hai.\n\nPhase 1 (Gulmarg se Kongdoori, ~15 min): snow play, sledge, family. Zyaadatar logon ke liye kaafi.\nPhase 2 (Apharwat, ~4,000 m ke paas): gehri snow, skiing, sabse khule views. Hawa tez ho toh band.\n\nBooking sirf online, J&K Cable Car Corporation ki official site se. Season mein 2-3 din pehle dono phase saath book karo, aur subah ka pehla slot lo.\n\nTicket ~₹750-850 (Phase 1) aur ~₹950-1,050 (Phase 2) ke aas-paas: book karte waqt current rate zaroor dekhna.\n\nAur haan: doosre state ka prepaid SIM wahan nahi chalega. Postpaid rakho.\n\nSave karo aur snow trip waale group mein bhejo.",
@@ -103,5 +150,11 @@
   ],
   "alt_text": "Text carousel explaining the Gulmarg Gondola in January: reaching from Srinagar, what Phase 1 and Phase 2 offer, online booking, a 3-day plan and winter safety tips.",
   "photo_query": "Gulmarg gondola snow",
-  "fact_check_notes": "Gondola fares (~₹750-850 Phase 1, ~₹950-1,050 Phase 2) are ranges built around figures on secondary sites (e.g. zoutons.com, ~₹800 and ~₹1,000); check the official J&K Cable Car Corporation booking site for 2026-27 rates. Ride times (~15 min Phase 1) and Apharwat top station 'near 4,000 m' (sources say ~3,950-4,200 m) are approximate. Srinagar-Gulmarg ~50 km, taxi ₹2,500-3,500 one way are from the same secondary source. Prepaid SIMs from other states not working in J&K is a long-standing rule: confirm it still applies. Night temperatures are typical, not forecasts. No safety claims made; check current travel advisories."
+  "fact_check_notes": "Gondola fares (~₹750-850 Phase 1, ~₹950-1,050 Phase 2) are ranges built around figures on secondary sites (e.g. zoutons.com, ~₹800 and ~₹1,000); check the official J&K Cable Car Corporation booking site for 2026-27 rates. Ride times (~15 min Phase 1) and Apharwat top station 'near 4,000 m' (sources say ~3,950-4,200 m) are approximate. Srinagar-Gulmarg ~50 km, taxi ₹2,500-3,500 one way are from the same secondary source. Prepaid SIMs from other states not working in J&K is a long-standing rule: confirm it still applies. Night temperatures are typical, not forecasts. No safety claims made; check current travel advisories.",
+  "layout": "guide",
+  "style": null,
+  "cover_word": null,
+  "cover_words": [],
+  "cover_photo_ids": [],
+  "cover_stock_queries": []
 }

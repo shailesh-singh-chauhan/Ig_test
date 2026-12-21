@@ -7,73 +7,122 @@
       "kind": "cover",
       "title": "Houseboat ki bheed? Munroe Island chalo",
       "body": "Kerala backwaters ka chhota, shaant version. Badi boat nahi, patli nahron mein canoe.",
-      "tag": "OFFBEAT"
+      "bullets": [],
+      "tag": "OFFBEAT",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Munroe Island kya hai",
       "body": "Kollam district mein, jahan Ashtamudi lake aur Kallada river milte hain. Chhote-chhote islands, nahrein, nariyal aur gaon ki zindagi.",
-      "tag": "BASICS"
+      "bullets": [],
+      "tag": "BASICS",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Kaise pahunchein",
+      "body": null,
       "bullets": [
         "Kollam station se ~25 km, taxi ya bus ~45 min-1 ghanta",
         "Passenger train: Munroe Thuruthu station",
         "Sabse paas airport: Thiruvananthapuram, ~90 km",
         "Alappuzha se road ~85 km, ~2-2.5 ghante"
       ],
-      "tag": "REACH"
+      "tag": "REACH",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Asli plan: subah 6:30 ka canoe",
+      "body": null,
       "bullets": [
         "2-3 ghante patli nahron mein, ek ek ghar ke saamne se",
         "Coir banate log, dhaan ke khet, pakshi",
         "Kai jagah pull ke neeche jhukna padta hai",
         "Shaam ko Ashtamudi lake pe sunset"
       ],
-      "tag": "DO THIS"
+      "tag": "DO THIS",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Houseboat vs canoe",
+      "body": null,
       "bullets": [
         "Alleppey houseboat: ~₹8,000-20,000 per night, couple",
         "Munroe canoe: ~₹500-1,500 per person",
         "Houseboat = aaram, khana, AC. Canoe = asli gaon",
         "Budget kam hai? Canoe + homestay"
       ],
-      "tag": "COST"
+      "tag": "COST",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "1.5 din ka plan",
+      "body": null,
       "bullets": [
         "Day 1: dopahar Kollam, shaam tak Munroe homestay",
         "Day 2: subah canoe, phir Kollam beach ya lighthouse",
         "Time ho toh Kollam se Alappuzha boat cruise",
         "Ya seedhe Varkala, ~40 km door"
       ],
-      "tag": "PLAN"
+      "tag": "PLAN",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "content",
       "title": "Dhyan rakhna",
+      "body": null,
       "bullets": [
         "Canoe homestay ya local operator se, ek din pehle",
         "Mosquito repellent, topi, paani ki bottle",
         "Phone ke liye dry bag ya zip pouch",
         "Cash rakho, gaon mein UPI har jagah nahi"
       ],
-      "tag": "TIPS"
+      "tag": "TIPS",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     },
     {
       "kind": "cta",
       "title": "Save karo, Kerala trip ke liye",
-      "body": "Houseboat ya canoe: tumhara vote kya hai? Comment mein batao."
+      "body": "Houseboat ya canoe: tumhara vote kya hai? Comment mein batao.",
+      "bullets": [],
+      "tag": null,
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": null,
+      "photo_id_2": null,
+      "stock_query_2": null
     }
   ],
   "caption": "Alleppey houseboat ki bheed? Munroe Island pe canoe karo.\n\nMunroe Island Kollam district mein hai, jahan Ashtamudi lake aur Kallada river milte hain. Badi houseboat yahan andar nahi jaa sakti, isliye canoe patli nahron mein gaon ke ghar, coir ka kaam aur dhaan ke khet dikhata hai.\n\nKaise: Kollam station se ~25 km, taxi ya bus. Thiruvananthapuram airport ~90 km.\n\nPlan: raat homestay mein, subah 6:30 ka canoe (2-3 ghante), phir Kollam ya Varkala.\n\nKharcha: canoe ~₹500-1,500 per person, Alleppey houseboat ~₹8,000-20,000 per night. Rates jaane se pehle confirm karna.\n\nJanuary Kerala ke liye sahi time hai: sookha mausam, Christmas waali bheed khatam.\n\nSave karo aur Kerala plan karne waale dost ko bhejo.",
@@ -99,5 +148,11 @@
   ],
   "alt_text": "Text carousel suggesting Munroe Island near Kollam as a quieter alternative to Alleppey houseboats: what it is, how to reach, an early-morning canoe ride, cost comparison, a 1.5-day plan and tips.",
   "photo_query": "Munroe Island canoe Kerala",
-  "fact_check_notes": "Ashtamudi lake + Kallada river confluence and Munroe Island railway station are from Kerala Tourism's destination page. Kollam-Munroe ~25 km, Thiruvananthapuram airport ~90 km, Alappuzha ~85 km, Kollam-Varkala ~40 km are approximate. Canoe (~₹500-1,500 pp) and houseboat (~₹8,000-20,000 per night) ranges are not quotes. The Kollam-Alappuzha boat cruise (DTPC/SWTD) schedule and whether it is running should be checked. Canoe timings (6:30 am, 2-3 h) are typical, not fixed."
+  "fact_check_notes": "Ashtamudi lake + Kallada river confluence and Munroe Island railway station are from Kerala Tourism's destination page. Kollam-Munroe ~25 km, Thiruvananthapuram airport ~90 km, Alappuzha ~85 km, Kollam-Varkala ~40 km are approximate. Canoe (~₹500-1,500 pp) and houseboat (~₹8,000-20,000 per night) ranges are not quotes. The Kollam-Alappuzha boat cruise (DTPC/SWTD) schedule and whether it is running should be checked. Canoe timings (6:30 am, 2-3 h) are typical, not fixed.",
+  "layout": "guide",
+  "style": null,
+  "cover_word": null,
+  "cover_words": [],
+  "cover_photo_ids": [],
+  "cover_stock_queries": []
 }
