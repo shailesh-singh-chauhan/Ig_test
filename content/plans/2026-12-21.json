@@ -1,0 +1,46 @@
+{
+  "week_of": "2026-12-21",
+  "summary": "Reddit and Google Trends came through empty this week (network blocked here; the Sunday collection had no Reddit/Trends rows) and we have no published analytics yet, so the mix follows search autocomplete and the seasonal calendar. Autocomplete is dominated by trip-length itineraries and costs (Goa 3-5 days and cost per person, Gulmarg 2-3 days, Hampi 2-3 days from Bengaluru/Hyderabad, 'shimla to kufri to narkanda', 'kerala backwaters alternatives'), so this week is about early-January trips: two posts built on the owner's own Kufri (2019) and South Goa (Mar 2026) photos, plus Hampi, Gulmarg and a Kerala backwaters alternative on text slides and stock.",
+  "topics": [
+    {
+      "slug": "kufri-snow-point-mistakes",
+      "title": "Kufri snow point: 6 galtiyan jo poora din kharab karti hain",
+      "pillar": "mistakes",
+      "why_now": "Snow season near Shimla has started and 'shimla to kufri to narkanda', 'which is better shimla or kufri' are top autocomplete searches before New Year.",
+      "angle": "Built on our own snow-point photos: start time, when to skip Kufri for Narkanda, pony and yak rates, boot rentals, taxi and cash rules.",
+      "photo_query": "Kufri snow Himachal"
+    },
+    {
+      "slug": "hampi-3-din-itinerary",
+      "title": "Hampi 3 din: Bengaluru se overnight train, cycle pe ruins",
+      "pillar": "itinerary",
+      "why_now": "January is Hampi's coolest, driest month and 'hampi itinerary 3 days from bangalore/hyderabad' is a strong search.",
+      "angle": "Overnight train to Hosapete, a day-by-day route split by area (Bazaar, river side, Royal Centre), cycle vs moped, one ASI ticket, and Hampi Utsav now being in November.",
+      "photo_query": "Hampi Vittala temple stone chariot"
+    },
+    {
+      "slug": "gulmarg-january-gondola-guide",
+      "title": "Gulmarg January: Gondola Phase 1 ya Phase 2, aur 3 din ka plan",
+      "pillar": "seasonal",
+      "why_now": "January-March is peak snow and ski season in Gulmarg, and 'gulmarg in 3 days' / 'how many days for gulmarg' are rising searches.",
+      "angle": "Which gondola phase is worth it for whom, online-only booking, Tangmarg snow-chain stretch, realistic cost ranges and the prepaid-SIM catch.",
+      "photo_query": "Gulmarg gondola snow"
+    },
+    {
+      "slug": "munroe-island-backwaters-alternative",
+      "title": "Alleppey houseboat ki bheed? Munroe Island pe canoe karo",
+      "pillar": "offbeat",
+      "why_now": "January is dry and calm in Kerala, and 'kerala backwaters alternatives' is showing up in search.",
+      "angle": "A 1.5-day Kollam plan: early-morning canoe through narrow canals instead of a big houseboat, with how to reach and cost ranges.",
+      "photo_query": "Munroe Island canoe Kerala"
+    },
+    {
+      "slug": "goa-january-4-din-kharcha",
+      "title": "New Year ke baad Goa: 4 din, poora kharcha",
+      "pillar": "costs_hacks",
+      "why_now": "Goa rates drop after the New Year week and 'goa trip cost per person' / 'goa itinerary 4 days' are the biggest searches in our data.",
+      "angle": "Per-person cost ranges for 4 days, North vs South stay, getting around cheaply, built on our own South Goa photos; pairs with this week's long video.",
+      "photo_query": "South Goa beach palms"
+    }
+  ]
+}

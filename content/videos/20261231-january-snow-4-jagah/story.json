@@ -1,0 +1,91 @@
+{
+ "slug": "20261231-january-snow-4-jagah",
+ "format": "short",
+ "title": "January mein snow pakki kahan milegi? 4 jagah #Shorts",
+ "logline": "New Year ke baad snow trip plan karne waalon ke liye: January ki 4 sabse bharosemand snow jagah, aur har ek ka ek catch.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "जनवरी में स्नो चाहिए? ये 4 जगह, और हर एक का एक कैच।",
+   "onscreen": "जनवरी स्नो: 4 जगह",
+   "emphasis": ["4 जगह"],
+   "visuals": [
+    {"query": "Himalaya snowfall village", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "एक, गुलमर्ग। जनवरी से मार्च तक सबसे गहरी स्नो। कैच: गोंडोला टिकट सिर्फ़ ऑनलाइन।",
+   "onscreen": "1. गुलमर्ग",
+   "tag": "1",
+   "emphasis": ["गुलमर्ग"],
+   "visuals": [
+    {"query": "Gulmarg snow winter"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "narration": "दो, नारकंडा। शिमला से करीब 60 किलोमीटर। कैच: बर्फ़ के बाद रोड कुछ घंटे बंद हो सकती है।",
+   "onscreen": "2. नारकंडा",
+   "tag": "2",
+   "emphasis": ["नारकंडा", "60 किलोमीटर"],
+   "visuals": [
+    {"query": "Narkanda snow Himachal"},
+    {"media_id": "m_a3b6d72cbe", "anchor": "रोड"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "narration": "तीन, चोपता। ट्रेल पर जनवरी में सबसे पक्की स्नो। कैच: तुंगनाथ मंदिर सर्दियों में बंद रहता है।",
+   "onscreen": "3. चोपता",
+   "tag": "3",
+   "emphasis": ["चोपता", "तुंगनाथ"],
+   "visuals": [
+    {"query": "Chopta snow trek"},
+    {"query": "Tungnath temple snow", "anchor": "तुंगनाथ"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "narration": "चार, औली। स्कीइंग वाली ढलान। कैच: स्नो कितनी होगी, ये हर साल बदलता है। रोपवे का स्टेटस पहले देखो।",
+   "onscreen": "4. औली",
+   "tag": "4",
+   "emphasis": ["औली", "रोपवे"],
+   "visuals": [
+    {"query": "Auli ski slope snow"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "जो भी चुनो, एक दिन एक्स्ट्रा रखो। पहाड़ में स्नो के बाद प्लान बदलता ही है।",
+   "onscreen": "1 दिन एक्स्ट्रा रखो",
+   "tag": "TIP",
+   "emphasis": ["एक दिन एक्स्ट्रा"],
+   "visuals": [
+    {"media_id": "m_0c800081b4"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "cta",
+   "narration": "इन चार में से तुम कहाँ जा रहे हो? कमेंट में बताओ।",
+   "onscreen": "तुम कहाँ जा रहे हो?",
+   "emphasis": ["चार"],
+   "visuals": [
+    {"media_id": "m_4c6aa0cd14"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "January mein snow ke liye 4 jagah aur har ek ka catch:\n1. Gulmarg: Jan-Mar sabse gehri snow; Gondola tickets sirf online.\n2. Narkanda: Shimla se ~60 km; snowfall ke baad road kuch ghante band ho sakti hai.\n3. Chopta: January trail pe sabse pakki snow; Tungnath mandir winter mein band.\n4. Auli: skiing slopes, snow har saal alag; ropeway status pehle check karein.\nJo bhi chuno, ek din extra rakho. Snow point ki photos humari apni Shimla trip (March 2019) ki hain; baaki licensed stock.",
+ "tags": ["snow in january india", "january snow places", "gulmarg", "narkanda", "chopta snow", "auli skiing", "snowfall places india"],
+ "hashtags": ["#SnowInIndia", "#WinterTrip", "#Himalayas", "#Shorts"],
+ "ig_caption": "January mein snow: Gulmarg, Narkanda, Chopta, Auli. Har jagah ka ek catch hai, aur ek din extra hamesha rakho.",
+ "fact_check_notes": "Snow reliability per place follows config/seasons.json (Jan entries, medium/low confidence); snow is never guaranteed. Tungnath temple closes in winter (doli moves to Makkumath): confirm for 2026-27. Auli ropeway has been shut since the Joshimath subsidence (2023) as far as we know: check current status before publishing; narration only says 'check ropeway status'. The owner's snow photos are from near Shimla (likely Kufri) and are used only on the generic tip/cta beats, not labelled as Narkanda; the winding-road photo is from the same Shimla-area trip and is shown on the Narkanda road line as a generic hill road.",
+ "related_post": null
+}

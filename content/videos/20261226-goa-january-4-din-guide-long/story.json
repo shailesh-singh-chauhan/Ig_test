@@ -1,0 +1,295 @@
+{
+ "slug": "20261226-goa-january-4-din-guide-long",
+ "format": "long",
+ "title": "Goa January Trip: New Year ke baad 4 din, poora plan aur kharcha (North vs South)",
+ "logline": "Goa ki pehli ya doosri trip plan karne waalon ke liye: New Year ke baad kab jaayein, North ya South mein kahan rukein, kaise ghoomein, 4 din ka plan aur per-person kharcha, humari apni Goa footage ke saath.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "जो कमरा 31 दिसंबर को सबसे महँगा होता है, वही कमरा 15 जनवरी को अक्सर काफ़ी कम में मिल जाता है। वही गोवा, वही धूप, वही समंदर। फ़र्क सिर्फ़ तारीख का है।",
+   "onscreen": "वही गोवा, आधी भीड़",
+   "emphasis": ["31 दिसंबर", "15 जनवरी"],
+   "visuals": [
+    {"media_id": "m_1ae8f1cc37", "prefer": "video"},
+    {"media_id": "m_e6003cff17", "anchor": "वही समंदर।"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "promise",
+   "narration": "इस वीडियो के आख़िर तक आपको पता होगा: जनवरी में किस हफ़्ते जाना है, नॉर्थ या साउथ में कहाँ रुकना है, कैसे पहुँचना और घूमना है, 4 दिन का पूरा प्लान, और प्रति व्यक्ति कितना खर्चा आता है। और एक सवाल जो सब पूछते हैं: क्या ₹10,000 में गोवा हो सकता है? उसका सीधा जवाब आख़िर में मिलेगा।",
+   "onscreen": "कब, कहाँ, कैसे, कितना",
+   "emphasis": ["4 दिन", "₹10,000"],
+   "visuals": [
+    {"media_id": "m_e50bc945b4", "prefer": "video"},
+    {"media_id": "m_0e1e41859e", "anchor": "₹10,000"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "setup",
+   "chapter": "January hi kyun",
+   "narration": "पहले समझो गोवा का कैलेंडर। क्रिसमस से लेकर करीब 5 जनवरी तक गोवा साल का सबसे महँगा हफ़्ता जीता है। फ़्लाइट, होटल, टैक्सी, सब कुछ ऊपर। फिर छुट्टियाँ ख़त्म होती हैं, लोग घर लौटते हैं, और जनवरी के दूसरे हफ़्ते से रेट धीरे-धीरे नीचे आने लगते हैं।",
+   "onscreen": "क्रिसमस से 5 जनवरी: सबसे महँगा",
+   "tag": "TIMING",
+   "emphasis": ["5 जनवरी", "दूसरे हफ़्ते"],
+   "visuals": [
+    {"query": "Goa beach crowd sunset", "prefer": "video"},
+    {"media_id": "m_956f724cac", "prefer": "video", "anchor": "दूसरे हफ़्ते"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "January hi kyun",
+   "narration": "और मौसम? जनवरी गोवा का सबसे आरामदायक महीना है। दिन में करीब 30 से 32 डिग्री, धूप साफ़, बारिश नहीं, और रात को हल्की ठंडक। समंदर भी ज़्यादातर शांत रहता है। मतलब बीच का पूरा मज़ा, बिना उस भीड़ के जो नए साल पर होती है।",
+   "onscreen": "दिन ~30-32°C, बारिश नहीं",
+   "tag": "WEATHER",
+   "emphasis": ["30 से 32 डिग्री", "शांत"],
+   "visuals": [
+    {"media_id": "m_71f443091e"},
+    {"media_id": "m_187a83d423", "anchor": "शांत"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "tension",
+   "chapter": "January hi kyun",
+   "narration": "बस एक तारीख से बचना। 26 जनवरी 2027 मंगलवार को है। सोमवार की छुट्टी लेकर बहुत लोग लंबा वीकेंड बनाएँगे, तो 23 से 26 जनवरी के आसपास फिर से भीड़ और रेट दोनों बढ़ सकते हैं। सबसे सस्ता और शांत समय: 10 से 22 जनवरी के बीच के वीकडे।",
+   "onscreen": "बेस्ट: 10-22 जनवरी, वीकडे",
+   "tag": "AVOID",
+   "emphasis": ["26 जनवरी", "10 से 22 जनवरी"],
+   "visuals": [
+    {"ai_image_prompt": "Clean flat calendar illustration of January 2027 with the 10th to the 22nd highlighted in green and the 23rd to the 26th marked in red, small palm tree icon, no text other than dates"},
+    {"media_id": "m_df165fbe5f", "anchor": "10 से 22 जनवरी"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "setup",
+   "chapter": "North ya South Goa",
+   "narration": "अब सबसे बड़ा सवाल: नॉर्थ गोवा या साउथ गोवा? ये फ़ैसला पहले कर लो, क्योंकि गोवा जितना छोटा दिखता है उतना है नहीं। नॉर्थ के आरम्बोल से साउथ के पालोलेम तक गाड़ी से करीब तीन घंटे लग जाते हैं।",
+   "onscreen": "आरम्बोल > पालोलेम: ~3 घंटे",
+   "tag": "STAY",
+   "emphasis": ["नॉर्थ", "साउथ", "तीन घंटे"],
+   "visuals": [
+    {"route": ["Arambol, Goa", "Panaji", "Palolem, Goa"], "route_mode": "road", "query": "Goa coastal road"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "North ya South Goa",
+   "narration": "नॉर्थ गोवा, यानी अंजुना, वागातोर, आरम्बोल। कैफ़े, म्यूज़िक, नाइटलाइफ़, मार्केट, सब यहीं है। पहली बार जा रहे हो, दोस्तों का ग्रुप है, और रात को बाहर रहना है, तो नॉर्थ। मोपा एयरपोर्ट और थिविम स्टेशन यहाँ से पास पड़ते हैं।",
+   "onscreen": "नॉर्थ: कैफ़े, पार्टी, मोपा",
+   "tag": "NORTH",
+   "emphasis": ["अंजुना", "मोपा"],
+   "visuals": [
+    {"query": "Anjuna beach Goa", "prefer": "video"},
+    {"query": "Vagator cliff Goa", "anchor": "वागातोर"},
+    {"query": "Goa night market lights", "anchor": "मार्केट"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "North ya South Goa",
+   "narration": "साउथ गोवा, यानी अगोंडा, पालोलेम, और आसपास के छोटे बीच। यहाँ रात को सन्नाटा होता है, बीच ज़्यादा साफ़ और खुले, और ठहरना धीमा। हमारी मार्च वाली ट्रिप में हम अगोंडा भी गए थे, ये साइनबोर्ड वहीं का है। कपल हो, फ़ैमिली हो, या बस आराम चाहिए, तो साउथ।",
+   "onscreen": "साउथ: शांत, साफ़, धीमा",
+   "tag": "SOUTH",
+   "emphasis": ["अगोंडा", "पालोलेम"],
+   "visuals": [
+    {"media_id": "m_4c0babacb8", "prefer": "video"},
+    {"media_id": "m_e25effde7b", "anchor": "ये साइनबोर्ड"},
+    {"media_id": "m_decc9c0e41", "anchor": "आराम"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "payoff",
+   "chapter": "North ya South Goa",
+   "narration": "हमारा सिंपल रूल: एक ही बेस लो। 4 दिन में दो बार होटल बदलोगे तो आधा दिन बैग में चला जाएगा। साउथ में रुको और एक दिन नॉर्थ घूम आओ, या उल्टा। दोनों तरफ़ होटल बुक करना ज़रूरी नहीं।",
+   "onscreen": "एक बेस, एक डे-ट्रिप",
+   "tag": "RULE",
+   "emphasis": ["एक ही बेस"],
+   "visuals": [
+    {"media_id": "m_240282d80c"},
+    {"media_id": "m_fde40ff104", "anchor": "उल्टा।"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "journey",
+   "chapter": "Pahunchna aur ghoomna",
+   "narration": "पहुँचना। गोवा में दो एयरपोर्ट हैं: नॉर्थ में मोपा, और बीच में वास्को के पास डाबोलिम। साउथ में रुक रहे हो तो डाबोलिम उतरो, अगोंडा तक करीब डेढ़ घंटा। गलत एयरपोर्ट चुना तो कैब में ही ढाई-तीन घंटे और अच्छा-खासा किराया चला जाएगा।",
+   "onscreen": "साउथ = डाबोलिम | नॉर्थ = मोपा",
+   "tag": "FLIGHT",
+   "emphasis": ["मोपा", "डाबोलिम"],
+   "visuals": [
+    {"query": "Goa airport runway plane", "prefer": "video"},
+    {"route": ["Dabolim Airport, Goa", "Margao", "Agonda, Goa"], "route_mode": "road", "query": "South Goa road palms", "anchor": "अगोंडा तक"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "Pahunchna aur ghoomna",
+   "narration": "ट्रेन सस्ती पड़ती है, खासकर मुंबई, पुणे या बेंगलुरु से। साउथ के लिए मडगाँव, नॉर्थ के लिए थिविम, और पणजी के लिए करमाली स्टेशन। जनवरी में भी अच्छी ट्रेनों में वेटिंग रहती है, तो टिकट जल्दी लो।",
+   "onscreen": "मडगाँव | थिविम | करमाली",
+   "tag": "TRAIN",
+   "emphasis": ["मडगाँव", "थिविम", "करमाली"],
+   "visuals": [
+    {"query": "Konkan railway train coast", "prefer": "video"},
+    {"query": "Madgaon railway station", "anchor": "मडगाँव"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "Pahunchna aur ghoomna",
+   "narration": "गोवा में घूमने का सबसे सस्ता तरीका है स्कूटी। किराया आमतौर पर ₹300 से ₹500 रोज़, पेट्रोल अलग। तीन चीज़ें साथ रखो: हेलमेट, ड्राइविंग लाइसेंस, और रेंटल के कागज़। चेकिंग होती है, और चालान का पैसा पूरे दिन का किराया खा जाता है।",
+   "onscreen": "स्कूटी: ₹300-500 रोज़",
+   "tag": "SCOOTER",
+   "emphasis": ["₹300 से ₹500", "हेलमेट"],
+   "visuals": [
+    {"media_id": "m_f2e2dcbf3c"},
+    {"query": "scooter ride Goa road", "prefer": "video", "anchor": "हेलमेट"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tension",
+   "chapter": "Pahunchna aur ghoomna",
+   "narration": "और टैक्सी? गोवा में टैक्सी का किराया सबसे ज़्यादा शिकायत वाला मुद्दा है। बैठने से पहले रेट तय करो, या ऐप वाली टैक्सी और एयरपोर्ट का प्रीपेड काउंटर इस्तेमाल करो। रात को लौटना हो तो वापसी का इंतज़ाम पहले कर लो।",
+   "onscreen": "टैक्सी: रेट पहले तय",
+   "tag": "TAXI",
+   "emphasis": ["रेट तय", "प्रीपेड काउंटर"],
+   "visuals": [
+    {"query": "Goa taxi road", "prefer": "video"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "4 din ka plan",
+   "narration": "अब 4 दिन का प्लान, साउथ को बेस मानकर। पहला दिन: पहुँचो, चेक-इन करो, और कुछ भी प्लान मत करो। दोपहर बीच शैक पर खाना, और शाम को सनसेट। सफ़र की थकान उतारने का यही सही तरीका है।",
+   "onscreen": "Day 1: पहुँचो, सनसेट",
+   "tag": "DAY 1",
+   "emphasis": ["पहला दिन", "सनसेट"],
+   "visuals": [
+    {"media_id": "m_fbb914ab74", "prefer": "video"},
+    {"media_id": "m_15d6c2aed0", "anchor": "सनसेट।"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "detail",
+   "chapter": "4 din ka plan",
+   "narration": "दूसरा दिन: साउथ के बीच। सुबह जल्दी अगोंडा पर टहलो, फिर स्कूटी से पालोलेम। शाम को काबो दे रामा किले की तरफ़ जाओ, जहाँ से समंदर ऊपर से दिखता है। चट्टानों वाले किनारों पर लहरें देखना अलग ही अनुभव है।",
+   "onscreen": "Day 2: अगोंडा, पालोलेम, किला",
+   "tag": "DAY 2",
+   "emphasis": ["पालोलेम", "काबो दे रामा"],
+   "visuals": [
+    {"query": "Palolem beach Goa", "prefer": "video"},
+    {"query": "Cabo de Rama fort Goa", "anchor": "काबो दे रामा"},
+    {"media_id": "m_9d4cea43f2", "anchor": "चट्टानों वाले किनारों"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "journey",
+   "chapter": "4 din ka plan",
+   "narration": "तीसरा दिन: बीच से ब्रेक। ओल्ड गोवा के पुराने चर्च देखो, फिर पणजी में फ़ॉन्टेनहास की रंगीन गलियाँ। शाम को मांडवी नदी के किनारे टहलो। साउथ से ये एक लंबा दिन है, तो सुबह 8 बजे तक निकल जाना।",
+   "onscreen": "Day 3: ओल्ड गोवा + पणजी",
+   "tag": "DAY 3",
+   "emphasis": ["ओल्ड गोवा", "फ़ॉन्टेनहास"],
+   "visuals": [
+    {"route": ["Agonda, Goa", "Old Goa", "Panaji"], "route_mode": "road", "query": "Old Goa church"},
+    {"query": "Fontainhas Panjim colourful houses", "anchor": "फ़ॉन्टेनहास"},
+    {"query": "Mandovi river Panjim evening", "anchor": "मांडवी नदी"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "4 din ka plan",
+   "narration": "चौथा दिन: जो पसंद आया वही दोबारा। आराम चाहिए तो एक और बीच वाली सुबह। नॉर्थ देखना है और फ़्लाइट मोपा से है, तो रास्ते में अंजुना और वागातोर रुकते हुए जाओ। बस फ़्लाइट से चार घंटे पहले निकलना।",
+   "onscreen": "Day 4: आराम या नॉर्थ",
+   "tag": "DAY 4",
+   "emphasis": ["चौथा दिन", "चार घंटे"],
+   "visuals": [
+    {"media_id": "m_00c9b9d6ef"},
+    {"query": "Vagator beach Goa", "anchor": "वागातोर"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "detail",
+   "chapter": "Poora kharcha",
+   "narration": "अब पैसे की बात। ये सब अंदाज़े हैं, कोटेशन नहीं, और दो लोग कमरा शेयर करें तो प्रति व्यक्ति। रहना: साधारण कमरा करीब ₹1,500 से ₹4,000 एक रात, यानी 4 रातों में आपका हिस्सा करीब ₹3,000 से ₹8,000। हॉस्टल का डॉर्म इससे भी सस्ता पड़ता है।",
+   "onscreen": "स्टे: ~₹3,000-8,000 / व्यक्ति",
+   "tag": "STAY",
+   "emphasis": ["₹1,500 से ₹4,000", "₹3,000 से ₹8,000"],
+   "visuals": [
+    {"media_id": "m_4830c2c99a"},
+    {"ai_image_prompt": "Simple flat infographic of a 4-day trip budget split into four coloured blocks: stay, scooter, food, extras, with rupee symbols and small icons of a bed, scooter, plate and ticket, no real place shown"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "chapter": "Poora kharcha",
+   "narration": "स्कूटी और पेट्रोल: शेयर करो तो करीब ₹1,000 से ₹1,500। खाना: शैक और लोकल होटल मिलाकर ₹800 से ₹1,500 रोज़, यानी करीब ₹3,200 से ₹6,000। लोकल फ़िश थाली या वेज थाली अक्सर ₹150 से ₹300 में मिल जाती है, और शैक से कहीं सस्ती पड़ती है।",
+   "onscreen": "स्कूटी ~₹1,500 | खाना ~₹3,200-6,000",
+   "tag": "FOOD",
+   "emphasis": ["₹1,500", "थाली"],
+   "visuals": [
+    {"media_id": "m_c1ceb1bbbc", "prefer": "video"},
+    {"query": "Goan fish thali", "anchor": "थाली"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "payoff",
+   "chapter": "Poora kharcha",
+   "narration": "तो कुल मिलाकर, फ़्लाइट या ट्रेन छोड़कर, 4 दिन का गोवा करीब ₹8,000 से ₹16,000 प्रति व्यक्ति। और वो सवाल, क्या ₹10,000 में हो सकता है? हाँ, अगर जनवरी के बीच वाले हफ़्ते में जाओ, डॉर्म या सस्ता गेस्टहाउस लो, स्कूटी शेयर करो, और दिन में एक बार लोकल थाली खाओ। ट्रैवल का खर्चा अलग।",
+   "onscreen": "4 दिन: ~₹8,000-16,000",
+   "tag": "TOTAL",
+   "emphasis": ["₹8,000 से ₹16,000", "₹10,000"],
+   "visuals": [
+    {"media_id": "m_9d8091ef2c"},
+    {"media_id": "m_671943d828", "anchor": "₹10,000"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "recap",
+   "chapter": "Poora kharcha",
+   "narration": "जल्दी से दोहरा लेते हैं। 10 से 22 जनवरी के वीकडे। एक बेस, नॉर्थ या साउथ। एयरपोर्ट अपने बेस के हिसाब से। स्कूटी पर हेलमेट और कागज़, टैक्सी का रेट पहले। और हर शाम का सनसेट, जो पूरी ट्रिप की सबसे अच्छी चीज़ है और बिल्कुल फ़्री।",
+   "onscreen": "10-22 जनवरी | एक बेस | सनसेट फ़्री",
+   "emphasis": ["10 से 22 जनवरी", "फ़्री।"],
+   "visuals": [
+    {"media_id": "m_714c07fa5d"},
+    {"media_id": "m_e50bc945b4", "prefer": "video", "anchor": "सनसेट,"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "cta",
+   "narration": "अगर ये प्लान काम का लगा, तो उस दोस्त को भेजो जो हर साल गोवा का प्लान बनाता है और जाता नहीं। और कमेंट में बताओ: तुम नॉर्थ वाले हो या साउथ वाले? अगली वीडियो में मिलते हैं।",
+   "onscreen": "नॉर्थ या साउथ?",
+   "emphasis": ["नॉर्थ", "साउथ"],
+   "visuals": [
+    {"media_id": "m_0e1e41859e"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Goa January trip ka poora plan: New Year ke baad kab jaayein, North ya South Goa, kaise pahunchein aur ghoomein, 4 din ka day-by-day plan, aur per-person kharcha.\n\nIs video mein:\n- Christmas se ~5 January tak sabse mehenga; 10-22 January ke weekdays sabse sahi\n- 26 January 2027 (Tuesday) ka long weekend: 23-26 Jan ke aas-paas bheed\n- North (Anjuna, Vagator, Arambol) vs South (Agonda, Palolem): ek base lo\n- Mopa vs Dabolim airport, Madgaon / Thivim / Karmali stations\n- Scooter ₹300-500/din: helmet, licence, rental papers\n- 4 din: South beaches, Cabo de Rama, Old Goa aur Fontainhas, North day-trip\n- Kharcha: ~₹8,000-16,000 per person (bina travel). Kya ₹10,000 mein ho sakta hai?\n\nNote: Saare prices ranges hain, quotes nahi. Jaane se pehle current rates aur timings check karein. Goa footage humari apni trip (March 2026) ki hai; baaki shots licensed stock.\n\nCarousel version Instagram pe: @chalain.ghoomne",
+ "tags": ["goa trip", "goa in january", "goa itinerary 4 days", "goa trip cost", "goa trip cost per person", "north goa vs south goa", "south goa", "agonda", "palolem", "goa budget trip", "mopa vs dabolim", "goa scooter rent", "old goa", "fontainhas", "hindi travel vlog"],
+ "hashtags": ["#Goa", "#GoaTrip", "#SouthGoa", "#GoaBudget", "#IndiaTravel"],
+ "ig_caption": "Goa January: New Year ke baad 4 din, poora plan aur kharcha. North ya South, airport, scooter aur ₹8,000-16,000 ka budget. Full video YouTube pe: Chalain Ghoomne.",
+ "thumbnail_text": "GOA 4 DIN ₹10K?",
+ "fact_check_notes": "26 Jan 2027 is a Tuesday (calendar check). 'Rates drop from the second week of January' is a general pattern, not data. Arambol-Palolem ~3 h and Dabolim-Agonda ~1.5 h by road are approximate. Stations: Madgaon (South), Thivim (North), Karmali (Panaji/Old Goa). All prices are ranges: room ₹1,500-4,000/night, scooter ₹300-500/day, food ₹800-1,500/day, thali ₹150-300, total ₹8,000-16,000 pp excl. travel. Taxi-fare complaints are framed generally (cf. Business Today, Dec 2026, used in last week's post). The Agonda signpost is the only own shot with a confirmed beach; other own Goa shots are generic 'Goa'. Two AI illustrations (calendar, budget infographic). Stock for North Goa, Old Goa, Fontainhas, Cabo de Rama, trains.",
+ "related_post": "20270101-goa-january-4-din-kharcha"
+}

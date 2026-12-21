@@ -1,0 +1,92 @@
+{
+ "slug": "20261227-hampi-3-din-cycle",
+ "format": "short",
+ "title": "Hampi 3 din: overnight train aur cycle, poora route #Shorts",
+ "logline": "January mein Hampi jaane waalon ke liye: Bengaluru se kaise pahunchein aur 3 din ko area ke hisaab se kaise baantein.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "एक रात की ट्रेन, एक साइकिल, और 500 साल पुराना शहर।",
+   "onscreen": "हम्पी: 3 दिन",
+   "emphasis": ["500 साल"],
+   "visuals": [
+    {"query": "Hampi ruins boulders sunrise", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "journey",
+   "narration": "बेंगलुरु से रात की ट्रेन होसपेट तक, करीब 8 से 10 घंटे। वहाँ से हम्पी सिर्फ़ 13 किलोमीटर।",
+   "onscreen": "बेंगलुरु > होसपेट: रात की ट्रेन",
+   "tag": "REACH",
+   "emphasis": ["होसपेट", "13 किलोमीटर"],
+   "visuals": [
+    {"route": ["Bengaluru", "Hosapete", "Hampi"], "route_mode": "train", "query": "Indian train night journey"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "narration": "पहला दिन बाज़ार वाली साइड: सुबह विरुपाक्ष मंदिर, शाम को हेमकूट हिल से सनसेट।",
+   "onscreen": "Day 1: विरुपाक्ष + हेमकूट",
+   "tag": "DAY 1",
+   "emphasis": ["विरुपाक्ष", "हेमकूट"],
+   "visuals": [
+    {"query": "Virupaksha temple Hampi"},
+    {"query": "Hemakuta hill sunset Hampi", "anchor": "हेमकूट हिल"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "narration": "दूसरा दिन नदी के साथ पैदल, विट्ठल मंदिर तक। पत्थर का रथ यहीं है।",
+   "onscreen": "Day 2: विट्ठल मंदिर",
+   "tag": "DAY 2",
+   "emphasis": ["विट्ठल मंदिर", "पत्थर का रथ"],
+   "visuals": [
+    {"query": "Tungabhadra river Hampi"},
+    {"query": "Hampi stone chariot Vittala", "anchor": "पत्थर का रथ"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "तीसरा दिन साइकिल पर रॉयल सेंटर: लोटस महल और हाथियों के अस्तबल। साइकिल करीब ₹100 से ₹200 रोज़।",
+   "onscreen": "Day 3: साइकिल पर रॉयल सेंटर",
+   "tag": "DAY 3",
+   "emphasis": ["लोटस महल", "₹100"],
+   "visuals": [
+    {"query": "Lotus Mahal Hampi"},
+    {"query": "Elephant stables Hampi", "anchor": "हाथियों के अस्तबल"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "बस 12 से 3 बजे की धूप से बचो, और अंधेरे में पत्थरों पर मत उतरो।",
+   "onscreen": "12-3 बजे धूप से बचो",
+   "tag": "TIP",
+   "emphasis": ["12 से 3"],
+   "visuals": [
+    {"query": "Hampi boulders landscape"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "cta",
+   "narration": "पूरा प्लान और खर्चा कैरोसेल में। साइकिल लोगे या स्कूटी?",
+   "onscreen": "साइकिल या स्कूटी?",
+   "emphasis": ["साइकिल"],
+   "visuals": [
+    {"query": "cycling Hampi ruins"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Hampi 3 din ka plan: Bengaluru se overnight train Hosapete tak (~8-10 ghante), wahan se ~13 km. Day 1: Virupaksha mandir aur Hemakuta hill sunset. Day 2: Tungabhadra ke saath paidal Vittala mandir aur stone chariot. Day 3: cycle pe Royal Centre: Lotus Mahal, Elephant Stables. Cycle ~₹100-200 din ka. Dopahar 12-3 ki dhoop se bacho. Times aur rates approximate hain, jaane se pehle confirm karein.",
+ "tags": ["hampi", "hampi itinerary", "hampi 3 days", "bangalore to hampi", "hampi by cycle", "vittala temple", "karnataka travel"],
+ "hashtags": ["#Hampi", "#Karnataka", "#TravelIndia", "#Shorts"],
+ "ig_caption": "Hampi 3 din: overnight train, cycle aur Vittala ka stone chariot. Area ke hisaab se poora plan carousel mein.",
+ "fact_check_notes": "Bengaluru-Hosapete train ~8-10 h and Hosapete-Hampi ~13 km are approximate; check the current timetable. Cycle rent ₹100-200/day is a range. All visuals are licensed stock (no own Hampi media).",
+ "related_post": "20261228-hampi-3-din-itinerary"
+}

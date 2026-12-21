@@ -1,0 +1,79 @@
+{
+ "slug": "20261228-gulmarg-gondola-phase",
+ "format": "short",
+ "title": "Gulmarg Gondola: Phase 1 ya Phase 2, kaunsa ticket lein? #Shorts",
+ "logline": "January mein Gulmarg jaane waalon ke liye: Gondola ke dono phase mein kya farak hai, aur booking kaise karein.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "गुलमर्ग गोंडोला का फ़ेज़ 2 सबको नहीं लेना चाहिए। क्यों?",
+   "onscreen": "फ़ेज़ 1 या फ़ेज़ 2?",
+   "emphasis": ["फ़ेज़ 2"],
+   "visuals": [
+    {"query": "Gulmarg gondola snow", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "फ़ेज़ 1 गुलमर्ग से कोंगडोरी तक जाता है, करीब 15 मिनट। स्नो में खेलना, स्लेज, फ़ैमिली के लिए यही काफ़ी है।",
+   "onscreen": "फ़ेज़ 1: कोंगडोरी, ~15 मिनट",
+   "tag": "PHASE 1",
+   "emphasis": ["कोंगडोरी", "15 मिनट"],
+   "visuals": [
+    {"query": "Gulmarg snow sledge"},
+    {"query": "Kongdori Gulmarg snow", "anchor": "स्लेज"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "detail",
+   "narration": "फ़ेज़ 2 अफ़रवट तक, करीब 4,000 मीटर के पास। गहरी स्नो, स्कीइंग, और बहुत तेज़ हवा।",
+   "onscreen": "फ़ेज़ 2: अफ़रवट, ~4,000 मी",
+   "tag": "PHASE 2",
+   "emphasis": ["अफ़रवट", "4,000 मीटर"],
+   "visuals": [
+    {"query": "Apharwat peak skiing"},
+    {"query": "Gulmarg skiing deep snow", "anchor": "स्कीइंग"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "tension",
+   "narration": "हवा तेज़ हुई तो फ़ेज़ 2 बंद हो जाता है। इसलिए सुबह का पहला स्लॉट लो।",
+   "onscreen": "सुबह का पहला स्लॉट",
+   "emphasis": ["पहला स्लॉट"],
+   "visuals": [
+    {"query": "Gulmarg cable car winter morning"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "टिकट सिर्फ़ ऑनलाइन, जम्मू कश्मीर केबल कार कॉर्पोरेशन की साइट से। सीज़न में दो-तीन दिन पहले बुक करो।",
+   "onscreen": "टिकट सिर्फ़ ऑनलाइन",
+   "tag": "BOOKING",
+   "emphasis": ["ऑनलाइन", "दो-तीन दिन"],
+   "visuals": [
+    {"ai_image_prompt": "Simple flat illustration of a phone screen showing a cable-car ticket booking with two options labelled Phase 1 and Phase 2, snowy mountain icon, no real logos"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "cta",
+   "narration": "3 दिन का प्लान और खर्चा कैरोसेल में। तुम कौन सा फ़ेज़ लोगे?",
+   "onscreen": "तुम कौन सा फ़ेज़ लोगे?",
+   "emphasis": ["3 दिन"],
+   "visuals": [
+    {"query": "Gulmarg meadow snow pine"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Gulmarg Gondola ke 2 phase: Phase 1 Gulmarg se Kongdoori (~15 min), snow play aur family ke liye kaafi. Phase 2 Apharwat tak (~4,000 m ke paas), gehri snow aur skiing, tez hawa mein band. Tickets sirf online, J&K Cable Car Corporation ki official site se; season mein 2-3 din pehle book karein aur subah ka pehla slot lein. Rates aur rules booking ke waqt confirm karein.",
+ "tags": ["gulmarg", "gulmarg gondola", "gondola phase 2", "apharwat", "kashmir in january", "gulmarg snow", "gulmarg trip"],
+ "hashtags": ["#Gulmarg", "#Kashmir", "#Gondola", "#Shorts"],
+ "ig_caption": "Gulmarg Gondola: Phase 1 family aur snow play ke liye, Phase 2 deep snow aur skiing ke liye. Booking sirf online. 3 din ka plan carousel mein.",
+ "fact_check_notes": "Phase 1 ~15 min and Apharwat 'near 4,000 m' (sources ~3,950-4,200 m) are approximate. Online-only booking via J&K Cable Car Corporation: confirm for 2026-27. One AI illustration (booking screen concept). Visuals are licensed stock.",
+ "related_post": "20261229-gulmarg-january-gondola-guide"
+}

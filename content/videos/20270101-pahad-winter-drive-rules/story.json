@@ -1,0 +1,90 @@
+{
+ "slug": "20270101-pahad-winter-drive-rules",
+ "format": "short",
+ "title": "Winter mein pahad ki drive: 5 rules jo trip bachate hain #Shorts",
+ "logline": "December-January mein khud drive karke ya taxi se pahad jaane waalon ke liye: 5 seedhe rules jo time aur khatre dono bachate hain.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "सर्दियों में पहाड़ की ड्राइव? ये 5 रूल ट्रिप बचा देंगे।",
+   "onscreen": "विंटर ड्राइव: 5 रूल",
+   "emphasis": ["5 रूल"],
+   "visuals": [
+    {"media_id": "m_4eb14d9db0", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "tip",
+   "narration": "एक, अंधेरे से पहले पहुँचो। जनवरी में पहाड़ों में साढ़े 5 बजे तक अंधेरा।",
+   "onscreen": "1. अंधेरे से पहले पहुँचो",
+   "tag": "1",
+   "emphasis": ["साढ़े 5"],
+   "visuals": [
+    {"media_id": "m_d4cc3bb258", "prefer": "video"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "दो, सुबह छाँव वाले मोड़ों पर ब्लैक आइस होती है। दिखती नहीं, पर गाड़ी फिसलती है।",
+   "onscreen": "2. छाँव में ब्लैक आइस",
+   "tag": "2",
+   "emphasis": ["ब्लैक आइस"],
+   "visuals": [
+    {"query": "icy mountain road winter", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "tip",
+   "narration": "तीन, टंकी फ़ुल रखो। ऊपर पेट्रोल पंप दूर-दूर हैं, और जाम में भी हीटर चलता है।",
+   "onscreen": "3. टंकी फ़ुल",
+   "tag": "3",
+   "emphasis": ["टंकी फ़ुल"],
+   "visuals": [
+    {"media_id": "m_9484ef7180", "prefer": "video"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "चार, स्नो पर बिना चेन और बिना अनुभव के मत चलाओ। वहाँ से चेन वाली लोकल टैक्सी लो।",
+   "onscreen": "4. स्नो पर लोकल टैक्सी",
+   "tag": "4",
+   "emphasis": ["चेन", "लोकल टैक्सी"],
+   "visuals": [
+    {"query": "snow chains car tyre"},
+    {"media_id": "m_a3b6d72cbe", "anchor": "लोकल टैक्सी"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "पाँच, निकलने से पहले रोड स्टेटस देखो। लैंडस्लाइड या स्नो से रास्ते बंद होते रहते हैं।",
+   "onscreen": "5. पहले रोड स्टेटस",
+   "tag": "5",
+   "emphasis": ["रोड स्टेटस", "लैंडस्लाइड"],
+   "visuals": [
+    {"media_id": "m_76b44ca067", "prefer": "video"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "cta",
+   "narration": "कोई रूल छूट गया? अपना रूल कमेंट में लिखो।",
+   "onscreen": "तुम्हारा रूल?",
+   "emphasis": ["कमेंट"],
+   "visuals": [
+    {"media_id": "m_5a8fbd2348", "prefer": "video"}
+   ],
+   "energy": "low"
+  }
+ ],
+ "yt_description": "Winter mein pahad ki drive ke 5 rules: 1) andhere se pehle pahuncho (January mein ~5:30 tak andhera), 2) subah chhaanv waale modon pe black ice, 3) tanki full rakho, 4) snow pe bina chains/experience mat chalao, local taxi lo, 5) nikalne se pehle road status dekho. Road clips humari apni Uttarakhand drive (September 2026) ke hain; snow road photo Shimla trip (March 2019) ki.",
+ "tags": ["winter driving tips", "mountain driving india", "himachal road trip winter", "uttarakhand road trip", "black ice", "snow driving india", "road trip tips"],
+ "hashtags": ["#RoadTrip", "#WinterTravel", "#TravelTips", "#Shorts"],
+ "ig_caption": "Winter mein pahad ki drive: andhere se pehle pahuncho, black ice se bacho, tanki full, snow pe local taxi, aur road status pehle. Tumhara rule kya hai?",
+ "fact_check_notes": "Sunset ~5:15-5:45 pm in the Western Himalaya in January is approximate and varies by place. Road clips are the owner's own Uttarakhand footage (Sept 2026, no snow) used as generic hill roads, not labelled as a specific place; the landslide clip is the owner's own. Snow-patch road photo is from near Shimla (Mar 2019).",
+ "related_post": null
+}

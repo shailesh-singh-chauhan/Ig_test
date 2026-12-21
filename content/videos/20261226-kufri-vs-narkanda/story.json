@@ -1,0 +1,79 @@
+{
+ "slug": "20261226-kufri-vs-narkanda",
+ "format": "short",
+ "title": "Kufri ya Narkanda: snow ke liye kahan jaayein? #Shorts",
+ "logline": "Shimla se snow dekhne waalon ke liye: Kufri aur Narkanda mein kya farak hai, aur kab kaunsa chunna hai.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "शिमला से स्नो देखनी है? कुफ़री जाओगे तो शायद पछताओगे।",
+   "onscreen": "कुफ़री या नारकंडा?",
+   "emphasis": ["कुफ़री"],
+   "visuals": [
+    {"media_id": "m_0c800081b4"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "कुफ़री शिमला से सिर्फ़ 16 किलोमीटर है, करीब 2,500 मीटर पर। पास है, इसलिए भीड़ भी सबसे ज़्यादा।",
+   "onscreen": "कुफ़री: 16 किमी, ~2,500 मी",
+   "tag": "KUFRI",
+   "emphasis": ["16 किलोमीटर", "भीड़"],
+   "visuals": [
+    {"media_id": "m_4c6aa0cd14"},
+    {"media_id": "m_71a24059ad", "anchor": "भीड़"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tension",
+   "narration": "और स्नो वाले दिन यही 16 किलोमीटर दो-तीन घंटे ले लेते हैं। ऊपर से स्नो हर हफ़्ते टिकती भी नहीं।",
+   "onscreen": "16 किमी = 2-3 घंटे",
+   "emphasis": ["दो-तीन घंटे"],
+   "visuals": [
+    {"media_id": "m_a3b6d72cbe"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "नारकंडा करीब 60 किलोमीटर आगे है, लगभग 2,700 मीटर पर। ढाई घंटे की ड्राइव, पर स्नो ज़्यादा देर टिकती है।",
+   "onscreen": "नारकंडा: ~60 किमी, ~2,700 मी",
+   "tag": "NARKANDA",
+   "emphasis": ["नारकंडा", "60 किलोमीटर"],
+   "visuals": [
+    {"route": ["Shimla", "Kufri", "Narkanda"], "route_mode": "road", "query": "Narkanda snow road"},
+    {"query": "Narkanda snow Himachal", "anchor": "स्नो ज़्यादा देर"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "tip",
+   "narration": "रूल सिंपल है: कुफ़री में स्नो की खबर हो तो सुबह 8 से पहले निकलो। नहीं तो सीधे नारकंडा।",
+   "onscreen": "सुबह 8 से पहले निकलो",
+   "tag": "RULE",
+   "emphasis": ["8 से पहले", "नारकंडा"],
+   "visuals": [
+    {"media_id": "m_2c7e2d70e9"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "cta",
+   "narration": "बाकी 6 गलतियाँ कैरोसेल में हैं। तुम कुफ़री वाले हो या नारकंडा वाले?",
+   "onscreen": "कुफ़री या नारकंडा?",
+   "emphasis": ["6 गलतियाँ"],
+   "visuals": [
+    {"media_id": "m_2883616ec5"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Shimla se snow: Kufri ya Narkanda? Kufri ~16 km door, ~2,500 m, sabse zyada bheed aur snow wale din 2-3 ghante ka jam. Narkanda ~60 km aage, ~2,700 m, ~2.5 ghante, snow zyada der tikti hai. Rule: Kufri mein snow ki khabar ho toh subah 8 se pehle niklo, warna seedhe Narkanda. Kufri photos humari apni March 2019 trip ki hain (Shimla ke paas snow point). Distances aur time approximate hain.",
+ "tags": ["kufri", "narkanda", "shimla snow", "kufri vs narkanda", "shimla to narkanda", "himachal snow", "shimla trip"],
+ "hashtags": ["#Kufri", "#Narkanda", "#ShimlaSnow", "#Shorts"],
+ "ig_caption": "Kufri ya Narkanda? Kufri paas hai par bheed aur jam zyada, Narkanda door hai par snow zyada der tikti hai. Baaki 6 galtiyan carousel mein.",
+ "fact_check_notes": "Shimla-Kufri ~16 km, Shimla-Narkanda ~60-65 km (~2.5 h), altitudes ~2,500 m / ~2,700 m are approximate. Snow-day jam time is an estimate. Owner's photos are labelled 'near Shimla (snow point, likely Kufri)' in the library and are used on the Kufri beats only; Narkanda shots are stock.",
+ "related_post": "20261227-kufri-snow-point-mistakes"
+}

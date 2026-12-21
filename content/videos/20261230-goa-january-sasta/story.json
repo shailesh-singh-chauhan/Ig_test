@@ -1,0 +1,78 @@
+{
+ "slug": "20261230-goa-january-sasta",
+ "format": "short",
+ "title": "Goa sasta kab hota hai? New Year ke baad 4 din ka kharcha #Shorts",
+ "logline": "Goa plan karne waalon ke liye: New Year ke baad rates kab girte hain aur 4 din ka per-person kharcha kitna aata hai.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "वही गोवा, वही धूप, बस 10 दिन रुक जाओ।",
+   "onscreen": "गोवा: 10 दिन रुक जाओ",
+   "emphasis": ["10 दिन"],
+   "visuals": [
+    {"media_id": "m_1ae8f1cc37", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "detail",
+   "narration": "क्रिसमस से करीब 5 जनवरी तक गोवा सबसे महँगा होता है। जनवरी के दूसरे हफ़्ते से रेट गिरने लगते हैं।",
+   "onscreen": "5 जनवरी के बाद रेट गिरते हैं",
+   "tag": "TIMING",
+   "emphasis": ["5 जनवरी", "दूसरे हफ़्ते"],
+   "visuals": [
+    {"media_id": "m_956f724cac", "prefer": "video"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "payoff",
+   "narration": "4 दिन, दो लोग शेयर करें तो प्रति व्यक्ति: स्टे ₹3,000 से ₹8,000, स्कूटी करीब ₹1,500, खाना ₹3,000 से ₹6,000।",
+   "onscreen": "4 दिन: स्टे + स्कूटी + खाना",
+   "tag": "COST",
+   "emphasis": ["₹3,000", "₹1,500"],
+   "visuals": [
+    {"media_id": "m_e25effde7b", "anchor": "स्टे"},
+    {"media_id": "m_f2e2dcbf3c", "anchor": "स्कूटी"},
+    {"media_id": "m_c1ceb1bbbc", "prefer": "video", "anchor": "खाना"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "recap",
+   "narration": "यानी ट्रैवल छोड़कर करीब ₹8,000 से ₹16,000 में पूरा ट्रिप।",
+   "onscreen": "कुल: ~₹8,000-16,000",
+   "emphasis": ["₹8,000", "₹16,000"],
+   "visuals": [
+    {"media_id": "m_e50bc945b4", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "tip",
+   "narration": "और सबसे अच्छी चीज़ फ़्री है: हर शाम का सनसेट।",
+   "onscreen": "सनसेट: फ़्री",
+   "emphasis": ["फ़्री"],
+   "visuals": [
+    {"media_id": "m_15d6c2aed0"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "cta",
+   "narration": "4 दिन का पूरा प्लान यूट्यूब वाली लंबी वीडियो में है। तुम कब जा रहे हो?",
+   "onscreen": "पूरा प्लान: लंबी वीडियो",
+   "emphasis": ["लंबी वीडियो"],
+   "visuals": [
+    {"media_id": "m_9d8091ef2c"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Goa sasta kab hota hai? Christmas se ~5 January tak sabse mehenga; second week January se rates girte hain. 4 din, 2 log share karein toh per person: stay ~₹3,000-8,000, scooter ~₹1,500, khana ~₹3,000-6,000. Total bina travel ~₹8,000-16,000. Poora 4 din ka plan humari long video mein, channel pe. Clips humari apni Goa trip (March 2026) ke hain. Saare rates ranges hain, quotes nahi.",
+ "tags": ["goa trip cost", "goa in january", "goa budget", "goa 4 days", "goa trip cost per person", "goa after new year", "goa travel"],
+ "hashtags": ["#Goa", "#GoaBudget", "#TravelIndia", "#Shorts"],
+ "ig_caption": "Goa sasta kab hota hai? New Year ke baad. 4 din per person ~₹8,000-16,000 (bina travel). Poora plan YouTube pe: Chalain Ghoomne.",
+ "fact_check_notes": "Price ranges are estimates, not quotes; 'rates drop from the second week of January' is a general pattern. Clips/photos are the owner's own Goa footage (Mar 2026); exact beaches not identified except the Agonda signpost.",
+ "related_post": "20270101-goa-january-4-din-kharcha"
+}

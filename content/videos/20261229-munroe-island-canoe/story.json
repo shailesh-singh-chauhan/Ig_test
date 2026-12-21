@@ -1,0 +1,81 @@
+{
+ "slug": "20261229-munroe-island-canoe",
+ "format": "short",
+ "title": "Houseboat skip karo: Munroe Island ka subah wala canoe #Shorts",
+ "logline": "Kerala backwaters dekhna hai par houseboat ki bheed ya budget nahi: Munroe Island ka canoe kya hai, kaise pahunchein, kitna kharcha.",
+ "beats": [
+  {
+   "role": "hook",
+   "narration": "केरल के बैकवॉटर्स, बिना हाउसबोट के, आधे से भी कम खर्चे में।",
+   "onscreen": "बिना हाउसबोट के बैकवॉटर्स",
+   "emphasis": ["बिना हाउसबोट"],
+   "visuals": [
+    {"query": "Munroe Island canoe canal", "prefer": "video"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "setup",
+   "narration": "ये है मुनरो आइलैंड, कोल्लम में। यहाँ अष्टमुडी झील और कल्लडा नदी मिलते हैं।",
+   "onscreen": "मुनरो आइलैंड, कोल्लम",
+   "tag": "WHERE",
+   "emphasis": ["मुनरो आइलैंड", "अष्टमुडी"],
+   "visuals": [
+    {"query": "Ashtamudi lake Kollam"},
+    {"query": "Kerala village canal coconut", "anchor": "कल्लडा नदी"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "detail",
+   "narration": "सुबह साढ़े 6 बजे कैनो में बैठो। दो-तीन घंटे पतली नहरों में, घरों के ठीक सामने से।",
+   "onscreen": "सुबह 6:30, 2-3 घंटे",
+   "tag": "DO THIS",
+   "emphasis": ["साढ़े 6", "पतली नहरों"],
+   "visuals": [
+    {"query": "Kerala canoe narrow canal morning"},
+    {"query": "Kerala backwater village houses", "anchor": "घरों के ठीक सामने"}
+   ],
+   "energy": "low"
+  },
+  {
+   "role": "payoff",
+   "narration": "खर्चा? कैनो करीब ₹500 से ₹1,500 प्रति व्यक्ति। हाउसबोट की एक रात ₹8,000 से ऊपर।",
+   "onscreen": "कैनो ₹500-1,500 | हाउसबोट ₹8,000+",
+   "tag": "COST",
+   "emphasis": ["₹500", "₹8,000"],
+   "visuals": [
+    {"query": "Alleppey houseboat backwaters"},
+    {"query": "canoe Kerala backwaters", "anchor": "हाउसबोट की एक रात"}
+   ],
+   "energy": "high"
+  },
+  {
+   "role": "journey",
+   "narration": "कोल्लम स्टेशन से करीब 25 किलोमीटर। रात होमस्टे में रुको, ताकि सुबह का कैनो छूटे नहीं।",
+   "onscreen": "कोल्लम से ~25 किमी",
+   "tag": "REACH",
+   "emphasis": ["25 किलोमीटर", "होमस्टे"],
+   "visuals": [
+    {"route": ["Kollam", "Munroe Island, Kerala"], "route_mode": "road", "query": "Kollam road Kerala"}
+   ],
+   "energy": "mid"
+  },
+  {
+   "role": "cta",
+   "narration": "डेढ़ दिन का पूरा प्लान कैरोसेल में। हाउसबोट या कैनो, तुम्हारा वोट?",
+   "onscreen": "हाउसबोट या कैनो?",
+   "emphasis": ["डेढ़ दिन"],
+   "visuals": [
+    {"query": "Ashtamudi lake sunset"}
+   ],
+   "energy": "mid"
+  }
+ ],
+ "yt_description": "Munroe Island, Kollam: jahan Ashtamudi lake aur Kallada river milte hain. Subah 6:30 ka canoe, 2-3 ghante patli nahron mein. Canoe ~₹500-1,500 per person, Alleppey houseboat ~₹8,000+ ek raat. Kollam station se ~25 km; raat homestay mein ruko. Rates aur distance approximate hain, confirm karke jaayein.",
+ "tags": ["munroe island", "kollam", "kerala backwaters", "kerala backwaters alternative", "munroe island canoe", "ashtamudi lake", "kerala trip"],
+ "hashtags": ["#MunroeIsland", "#Kerala", "#Backwaters", "#Shorts"],
+ "ig_caption": "Kerala backwaters bina houseboat ke: Munroe Island pe subah ka canoe. Kharcha aur 1.5 din ka plan carousel mein.",
+ "fact_check_notes": "Confluence of Ashtamudi lake and Kallada river is from Kerala Tourism. Kollam-Munroe ~25 km, canoe ₹500-1,500 pp and houseboat ₹8,000+ per night are ranges, not quotes. Visuals are licensed stock.",
+ "related_post": "20261231-munroe-island-backwaters-alternative"
+}
