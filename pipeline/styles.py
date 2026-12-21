@@ -449,9 +449,25 @@ def render(car, d: Path) -> list[Path]:
     pool = [p for p in paths if p]
     if not pool:
         raise RuntimeError(f"{car.slug}: no photos found (library ids or stock queries)")
-    out = []
-    for i, (s, p) in enumerate(zip(slides, paths), 1):
-        p = p or pool[(i - 1) % len(pool)]
+    # never show the same picture twice: a photo slide whose photo couldn't be found is dropped,
+    # cover/cta borrow a picture no other slide uses (or the cover's, for the cta)
+    spare = [p for p in pool if paths.count(p) == 1]
+    keep = []
+    for s, p in zip(slides, paths):
+        if p is None and s.kind == "photo":
+            print(f"  {car.slug}: no photo for '{s.title}', slide dropped")
+            continue
+        keep.append((s, p))
+    if len(keep) < 5:
+        raise RuntimeError(f"{car.slug}: only {len(keep)} slides with their own photo; need 5+ "
+                           f"(stock sources may be rate-limited; re-run later or add own photos)")
+    shown = {p for _, p in keep if p}
+    out, first = [], None
+    for i, (s, p) in enumerate(keep, 1):
+        if p is None:
+            p = next((x for x in spare if x not in shown), None) or (first if s.kind == "cta" and first else pool[0])
+            shown.add(p)
+        first = first or p
         label = s.title if s.title and s.title != "-" else ""
         if s.kind == "cover":
             if st.cover == "split_letters":
