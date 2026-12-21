@@ -151,6 +151,13 @@ def render_html(car: Carousel, pid: str) -> list[Path]:
 def render_pngs(car: Carousel, pid: str) -> list[Path]:
     from playwright.sync_api import sync_playwright  # lazy import
 
+    if car.layout == "gallery":
+        from . import gallery, storyframe, library
+        d = POSTS_DIR / pid
+        pngs = gallery.render(car, d)
+        storyframe.make(pngs[0], storyframe.path_for(d))
+        library.mark_used([s.photo_id for s in car.slides] + list(car.cover_photo_ids), f"post:{pid}")
+        return pngs
     b = load_brand()["carousel"]
     htmls = render_html(car, pid)
     pngs = []

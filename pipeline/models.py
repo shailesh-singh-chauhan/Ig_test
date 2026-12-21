@@ -43,6 +43,15 @@ class Carousel(BaseModel):
     alt_text: str = Field(description="One sentence accessibility description of the carousel")
     photo_query: str
     fact_check_notes: str = Field(description="Any numbers/claims the reviewer should double-check before publishing")
+    layout: Literal["guide", "gallery"] = Field(
+        default="guide",
+        description="guide = text slides with photos (tips, costs, itineraries). gallery = photo-led: split-panel "
+                    "cover with the place name in big letters, then full-bleed graded photos with only a tiny "
+                    "location label; all the information goes in the caption. Use gallery only when the library "
+                    "has 7+ good (quality >= 4) photos of the place")
+    cover_word: Optional[str] = Field(default=None, description="gallery: 4-8 letters spread across the cover panels, e.g. SHIMLA")
+    cover_words: List[str] = Field(default_factory=list, description="gallery: optional small word under each cover letter (same count as letters), e.g. ['winter','mall road','ridge','snow','sunset','2 din']")
+    cover_photo_ids: List[str] = Field(default_factory=list, description="gallery: one photo per cover letter (different from each other)")
 
 
 class ShortScene(BaseModel):

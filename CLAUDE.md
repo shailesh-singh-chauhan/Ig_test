@@ -60,6 +60,13 @@ Setup in any fresh checkout:
    - Text slides automatically get a dimmed photo behind the words: more of the owner's shots of the
      same places, else licensed stock for `photo_query` (credited in the caption). So always give a
      concrete `photo_query` for the post's main place.
+   **Two layouts** (`layout` in post.json): `guide` (default: text slides with photos, for costs,
+   itineraries, how-tos) and `gallery` (photo-led, like a travel photographer's post: split-panel
+   cover with `cover_word` in big letters over `cover_photo_ids`, one photo per letter, optional
+   `cover_words` under each letter; then 6-8 full-bleed photo slides whose `title` is only a tiny
+   location label; a photo `cta`; every slide needs an own `photo_id`, quality >= 4, moody/golden/
+   blue-hour shots first; all the useful information goes in the caption). Make at most one
+   `gallery` post a week, only for a place with 7+ quality >= 4 photos, and never reuse a cover set.
 5. Do NOT render. GitHub Actions renders the slides and queues them as `pending` after your push.
 5b. **Videos (story engine; see "Story videos" below).** Write them as
    `content/videos/<YYYYMMDD>-<slug>/story.json` (Story schema), YYYYMMDD = the slot:

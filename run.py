@@ -314,6 +314,20 @@ def cmd_validate(a):
         problems.append(f"{n} slides; need {c['min_slides']}-{c['max_slides']}")
     if car.slides[0].kind != "cover": problems.append("slide 1 must be kind=cover")
     if car.slides[-1].kind != "cta": problems.append("last slide must be kind=cta")
+    if car.layout == "gallery":
+        from pipeline import library
+        word = (car.cover_word or "").strip()
+        if not 3 <= len(word) <= 8 or not word.isalpha():
+            problems.append("gallery: cover_word must be 3-8 letters")
+        elif len(car.cover_photo_ids) < len(word):
+            problems.append(f"gallery: need {len(word)} cover_photo_ids (one per letter)")
+        if car.cover_words and len(car.cover_words) != len(word):
+            problems.append("gallery: cover_words must have one entry per cover letter")
+        for i, s in enumerate(car.slides[1:], 2):
+            if not s.photo_id:
+                problems.append(f"gallery: slide {i} needs a photo_id (own photos only)")
+        for pid_ in car.cover_photo_ids:
+            if not library.get(pid_): problems.append(f"gallery: cover photo {pid_} not in the library")
     for i, s in enumerate(car.slides, 1):
         if len(s.title) > 60: problems.append(f"slide {i} title > 60 chars")
         if s.body and len(s.body) > 200: problems.append(f"slide {i} body > 200 chars")

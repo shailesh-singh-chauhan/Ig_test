@@ -57,7 +57,13 @@ Starting schedule (IST, assumption until data comes in):
 
 ## What gets made
 
-**Carousels** (1080×1350, 6–9 slides): built around your own photos. Every text slide also shows a
+**Gallery carousels** (`layout: gallery`): photo-led posts in the style of travel photographers:
+a split-panel cover with the place name in big letters across 4–8 of your photos, then full-bleed
+photos with only a small location label, all colour-graded to one moody look (`pipeline/gallery.py`),
+phone watermarks cropped away, details in the caption. At most one a week, for places with 7+
+strong photos.
+
+**Guide carousels** (1080×1350, 6–9 slides): built around your own photos. Every text slide also shows a
 dimmed photo of the same place (more of your shots, else licensed stock, credited in the caption).
 AI illustrations only for maps/concepts, badged "AI ILLUSTRATION". Each post also gets a 9:16
 Story image (`story.png`): slide 1 as a card, "NEW POST" above, "Pura post profile pe dekho" below.
