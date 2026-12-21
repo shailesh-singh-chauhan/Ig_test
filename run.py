@@ -393,7 +393,7 @@ def cmd_validate(a):
             if len(b) > 70: problems.append(f"slide {i} bullet > 70 chars: {b[:30]}...")
     from pipeline import library
     for i, s in enumerate(car.slides, 1):
-        if s.kind == "photo" and not (s.photo_id or s.ai_image_prompt):
+        if s.kind == "photo" and not (s.photo_id or s.ai_image_prompt or (car.layout != "guide" and s.stock_query)):
             problems.append(f"slide {i} is kind=photo but has no photo_id or ai_image_prompt")
         if s.photo_id:
             it = library.get(s.photo_id)
