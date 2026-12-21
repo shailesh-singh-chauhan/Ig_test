@@ -1,0 +1,18 @@
+{
+  "slug": "magazine-cover",
+  "name": "Travel magazine",
+  "summary": "Editorial look: cream background, photo framed with margins, serif headline and italic captions like a print travel magazine.",
+  "why_trending": "Editorial, magazine-style carousels read as premium and get saved as reference; serif type and generous white space stand out in a feed of bold sans-serif slides.",
+  "sources": [],
+  "updated": "2026-12-21",
+  "grade": "clean_bright",
+  "palette": {"brightness": [0.4, 0.8], "saturation": [0.15, 0.55], "warmth": [-0.05, 0.2], "contrast": [0.12, 0.3]},
+  "prefer_light": ["morning", "clouds", "colonial", "church", "street", "view"],
+  "fonts": {"title": "Lora.ttf", "label": "Poppins-Regular.ttf", "body": "Lora-Italic.ttf"},
+  "colors": {"bg": "#f3efe7", "text": "#ffffff", "ink": "#16181d", "accent": "#9a5b2b"},
+  "uppercase_titles": false,
+  "cover": "framed_magazine", "slide": "framed", "cta": "solid_text", "label": "under_photo",
+  "min_slides": 6, "max_slides": 9,
+  "use_for": "Heritage towns, architecture, 'a weekend in ...', slow-travel guides.",
+  "avoid": "Dark night photos."
+}

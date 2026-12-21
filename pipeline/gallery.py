@@ -1,4 +1,7 @@
-"""Photo-led "gallery" carousels: full-bleed, colour-graded photos and a split-panel cover with
+"""Shared image helpers for photo-led carousels (cropping, watermark removal, text). Layouts and
+colour grades live in pipeline/styles.py; `layout: gallery` = style split-letters-moody.
+
+Original gallery notes: photo-led "gallery" carousels: full-bleed, colour-graded photos and a split-panel cover with
 the place name in big letters across the panels. Text lives in the caption, not on the slides.
 
 Slides (1080x1350):
@@ -180,28 +183,3 @@ def cta(src: Path, line: str, handle: str) -> Image.Image:
     if handle:
         _spaced(d, (W / 2, H - 100), handle, _font("Poppins-Light.ttf", 24), (225, 225, 225), 3)
     return img
-
-
-def render(car, d: Path) -> list[Path]:
-    """Render a gallery carousel into d/slide_NN.png."""
-    from . import library
-    handle = str(load_brand().get("handle", "")).strip()
-
-    def path_of(pid: str | None) -> Path | None:
-        it = library.get(pid) if pid else None
-        return (library.ROOT / it["file"]) if it else None
-
-    photos = [p for p in (path_of(s.photo_id) for s in car.slides) if p]
-    cover_photos = [p for p in (path_of(x) for x in (car.cover_photo_ids or [])) if p] or photos[1:] or photos
-    out = []
-    for i, s in enumerate(car.slides, 1):
-        if s.kind == "cover":
-            img = cover(cover_photos, car.cover_word or s.title.split()[0], car.cover_words, handle)
-        elif s.kind == "cta":
-            img = cta(path_of(s.photo_id) or photos[-1], s.title, handle)
-        else:
-            img = photo(path_of(s.photo_id), s.title if s.title and s.title != "-" else None)
-        p = d / f"slide_{i:02d}.png"
-        img.save(p, "PNG", optimize=True)
-        out.append(p)
-    return out

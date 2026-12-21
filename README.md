@@ -57,11 +57,15 @@ Starting schedule (IST, assumption until data comes in):
 
 ## What gets made
 
-**Gallery carousels** (`layout: gallery`): photo-led posts in the style of travel photographers:
-a split-panel cover with the place name in big letters across 4–8 of your photos, then full-bleed
-photos with only a small location label, all colour-graded to one moody look (`pipeline/gallery.py`),
-phone watermarks cropped away, details in the caption. At most one a week, for places with 7+
-strong photos.
+**Trend-style carousels** (`layout: styled`): photo-led posts in styles that travel creators are
+using now. Each style is a JSON spec in `config/styles/` (cover/slide/CTA layout, colour grade,
+fonts, colours, and the kind of photos that suit it). Photos come from your library or licensed
+stock and are ranked by how well their colours fit the style; phone watermarks are cropped away;
+details go in the caption. Engine: `pipeline/styles.py`. Starter styles: split-letters-moody,
+film-polaroid, magazine-cover, cinematic-title. To refresh them from current trends and make one,
+ask Claude in this repo: *"Check trends for new carousel styles and make one"* (skill:
+`.claude/skills/trend-carousel/SKILL.md`). Commands: `style-list`, `style-validate`,
+`style-pick <style> --place Shimla`, `style-preview <post-id>`. At most one styled post a week.
 
 **Guide carousels** (1080×1350, 6–9 slides): built around your own photos. Every text slide also shows a
 dimmed photo of the same place (more of your shots, else licensed stock, credited in the caption).

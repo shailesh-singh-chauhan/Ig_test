@@ -137,6 +137,52 @@ def cmd_reject(a):
     print("rejected" if approval.set_status(a.id, "rejected", notes=a.note or "") else "not found")
 
 
+def cmd_style_list(_a):
+    from pipeline import styles
+    for st in styles.all_styles():
+        print(f"{st.slug:24} {st.cover} / {st.slide} / {st.cta}, grade {st.grade}, updated {st.updated}")
+        print(f"{'':24} {st.summary}")
+        if st.use_for:
+            print(f"{'':24} use for: {st.use_for}")
+
+
+def cmd_style_validate(a):
+    from pipeline import styles
+    bad = 0
+    for p in ([styles.path(a.slug)] if a.slug != "all" else sorted(styles.STYLES_DIR.glob("*.json"))):
+        try:
+            st = styles.StyleSpec.model_validate_json(p.read_text(encoding="utf-8"))
+            problems = []
+            if st.grade not in styles.GRADES: problems.append(f"grade must be one of {list(styles.GRADES)}")
+            for k, f in st.fonts.items():
+                if not (styles.FONTS / f).exists(): problems.append(f"font {k}={f} not in assets/fonts")
+            for k, v in st.palette.model_dump().items():
+                lo = -1 if k == "warmth" else 0
+                if len(v) != 2 or not lo <= v[0] <= v[1] <= 1: problems.append(f"palette.{k} must be [low, high] in {lo}..1")
+            if st.slug != p.stem: problems.append("slug must match the file name")
+        except Exception as e:  # noqa: BLE001
+            problems = [str(e)[:300]]
+        print(f"{'OK' if not problems else 'INVALID'} {p.stem}" + "".join(f"\n  - {x}" for x in problems))
+        bad += bool(problems)
+    if bad:
+        sys.exit(1)
+
+
+def cmd_style_pick(a):
+    """Rank the owner's photos for a style (best fit first, near-duplicates removed)."""
+    from pipeline import styles
+    for r in styles.rank_library(styles.load(a.slug), a.place or "", a.min_quality)[:a.n]:
+        print(f"{r['id']}  fit {r['score']:.2f}  used {r['used']}  {r['location'][:30]:30} {r['description'][:80]}")
+
+
+def cmd_style_preview(a):
+    """Render a styled post locally (stock photos need network) so its slides can be checked."""
+    from pipeline.generate import load_carousel
+    from pipeline.render import render_pngs
+    for p in render_pngs(load_carousel(a.id), a.id):
+        print(p)
+
+
 def cmd_publish_window(a):
     """Which formats should go out now (per config/posting_schedule.json). Writes GitHub step outputs."""
     import os
@@ -314,20 +360,32 @@ def cmd_validate(a):
         problems.append(f"{n} slides; need {c['min_slides']}-{c['max_slides']}")
     if car.slides[0].kind != "cover": problems.append("slide 1 must be kind=cover")
     if car.slides[-1].kind != "cta": problems.append("last slide must be kind=cta")
-    if car.layout == "gallery":
-        from pipeline import library
-        word = (car.cover_word or "").strip()
-        if not 3 <= len(word) <= 8 or not word.isalpha():
-            problems.append("gallery: cover_word must be 3-8 letters")
-        elif len(car.cover_photo_ids) < len(word):
-            problems.append(f"gallery: need {len(word)} cover_photo_ids (one per letter)")
-        if car.cover_words and len(car.cover_words) != len(word):
-            problems.append("gallery: cover_words must have one entry per cover letter")
-        for i, s in enumerate(car.slides[1:], 2):
-            if not s.photo_id:
-                problems.append(f"gallery: slide {i} needs a photo_id (own photos only)")
-        for pid_ in car.cover_photo_ids:
-            if not library.get(pid_): problems.append(f"gallery: cover photo {pid_} not in the library")
+    if car.layout in ("gallery", "styled"):
+        from pipeline import library, styles
+        slug = car.style or ("split-letters-moody" if car.layout == "gallery" else "")
+        if not slug or not styles.path(slug).exists():
+            problems.append(f"style '{slug}' not found (python run.py style-list)")
+        else:
+            st = styles.load(slug)
+            if st.cover == "split_letters":
+                word = (car.cover_word or "").strip()
+                if not 3 <= len(word) <= 8 or not word.isalpha():
+                    problems.append("cover_word must be 3-8 letters")
+                elif len(car.cover_photo_ids) + len(car.cover_stock_queries) < len(word):
+                    problems.append(f"need {len(word)} cover photos (cover_photo_ids + cover_stock_queries)")
+                if car.cover_words and len(car.cover_words) != len(word):
+                    problems.append("cover_words must have one entry per cover letter")
+            for i, s in enumerate(car.slides, 1):
+                if s.kind == "cta" and st.cta == "solid_text":
+                    continue
+                if s.kind == "cover" and st.cover == "split_letters":
+                    continue
+                if not (s.photo_id or s.stock_query):
+                    problems.append(f"slide {i} needs a photo_id or stock_query")
+                if st.slide == "diptych" and s.kind == "photo" and not (s.photo_id_2 or s.stock_query_2):
+                    problems.append(f"slide {i}: diptych needs photo_id_2 or stock_query_2")
+            for pid_ in list(car.cover_photo_ids) + [x for s in car.slides for x in (s.photo_id, s.photo_id_2) if x]:
+                if not library.get(pid_): problems.append(f"photo {pid_} not in the library")
     for i, s in enumerate(car.slides, 1):
         if len(s.title) > 60: problems.append(f"slide {i} title > 60 chars")
         if s.body and len(s.body) > 200: problems.append(f"slide {i} body > 200 chars")
@@ -1043,6 +1101,11 @@ def main():
     sub.add_parser("ig-token-check").set_defaults(fn=cmd_ig_token_check)
     nt = sub.add_parser("notify"); nt.add_argument("text"); nt.add_argument("--with-run", action="store_true"); nt.set_defaults(fn=cmd_notify)
     st = sub.add_parser("status"); st.add_argument("--notify", action="store_true"); st.set_defaults(fn=cmd_status)
+    sl = sub.add_parser("style-list"); sl.set_defaults(fn=cmd_style_list)
+    sv = sub.add_parser("style-validate"); sv.add_argument("slug", nargs="?", default="all"); sv.set_defaults(fn=cmd_style_validate)
+    sp = sub.add_parser("style-pick"); sp.add_argument("slug"); sp.add_argument("--place", default="")
+    sp.add_argument("--n", type=int, default=25); sp.add_argument("--min-quality", type=int, default=4); sp.set_defaults(fn=cmd_style_pick)
+    sw = sub.add_parser("style-preview"); sw.add_argument("id"); sw.set_defaults(fn=cmd_style_preview)
     pw = sub.add_parser("publish-window"); pw.add_argument("--all", action="store_true", help="treat every format as due (manual run)")
     pw.set_defaults(fn=cmd_publish_window)
     sub.add_parser("schedule").set_defaults(fn=cmd_schedule)

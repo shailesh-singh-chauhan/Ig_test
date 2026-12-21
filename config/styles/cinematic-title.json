@@ -1,0 +1,17 @@
+{
+  "slug": "cinematic-title",
+  "name": "Cinematic title",
+  "summary": "Full-bleed cover with a huge condensed headline at the bottom like a film poster, then cinematic full-bleed photos with a small top-left label.",
+  "why_trending": "Poster-style covers with big condensed type stop the scroll; cinematic grading keeps the set consistent.",
+  "sources": [],
+  "updated": "2026-12-21",
+  "grade": "cool_blue_hour",
+  "palette": {"brightness": [0.2, 0.55], "saturation": [0.15, 0.5], "warmth": [-0.12, 0.12], "contrast": [0.18, 0.34]},
+  "prefer_light": ["blue", "dusk", "mist", "snow", "mountain", "clouds", "night"],
+  "fonts": {"title": "Anton-Regular.ttf", "label": "Poppins-Regular.ttf", "body": "Lora-Italic.ttf"},
+  "colors": {"bg": "#0b0d12", "text": "#ffffff", "ink": "#16181d", "accent": "#9fd3ff"},
+  "cover": "title_overlay", "slide": "full_bleed", "cta": "photo_line", "label": "top_left",
+  "min_slides": 6, "max_slides": 10,
+  "use_for": "Mountains, snow, road trips, dramatic landscapes.",
+  "avoid": "Flat midday photos."
+}
