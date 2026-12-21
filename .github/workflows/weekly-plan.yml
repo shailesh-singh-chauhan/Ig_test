@@ -61,7 +61,7 @@ jobs:
           git add content
           for f in config/seasons.json config/geocache.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || git commit -m "content: week of $(date -u +%F) (writer: ${WRITER:-auto})"
-          git pull --rebase && git push
+          git pull --rebase --autostash && git push
       - name: Render the videos
         if: success()
         run: gh workflow run content-render.yml --ref main

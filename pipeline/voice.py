@@ -68,6 +68,22 @@ def provider() -> str | None:
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 
+def _pace(wav: Path, words: int, hindi: bool) -> None:
+    """Gemini often reads Hindi slowly. Speed a slow line up to the target pace (pitch kept, at most
+    1.3x) so Shorts fit their limit. Target: shorts.voice.gemini.target_wps (Hindi) / words_per_second."""
+    g = _vcfg().get("gemini", {})
+    target = float(g.get("target_wps_hindi", 2.3) if hindi else load_brand().get("shorts", {}).get("words_per_second", 2.6))
+    secs = wav_duration(wav)
+    if secs <= 0 or words < 3:
+        return
+    factor = min(float(g.get("max_speedup", 1.3)), secs / (words / target))
+    if factor <= 1.04:
+        return
+    tmp = wav.with_name(wav.stem + ".pace.wav")
+    run_ffmpeg(["-i", str(wav), "-af", f"atempo={factor:.3f}", "-ar", "44100", "-ac", "1", "-sample_fmt", "s16", str(tmp)])
+    tmp.replace(wav)
+
+
 def gemini_tts(text: str, out_wav: Path) -> None:
     """Gemini TTS -> 44.1 kHz mono 16-bit WAV, leading/trailing silence trimmed.
     Tries each model in shorts.voice.gemini.models; retries rate limits with back-off."""
@@ -90,10 +106,14 @@ def gemini_tts(text: str, out_wav: Path) -> None:
             },
         }
 
+    import re as _re
+    hindi = bool(_re.search(r"[\u0900-\u097f]", text))
+
     def too_long(secs: float) -> bool:
-        """Far longer than the words need -> the direction was probably spoken too."""
-        wps = float(load_brand().get("shorts", {}).get("words_per_second", 2.6))
-        return secs > 1.8 * len(text.split()) / wps + 2.0
+        """Far longer than the words need -> the direction was probably spoken too.
+        Hindi is spoken a little slower than English, so it gets more room before a retry."""
+        wps = float(load_brand().get("shorts", {}).get("words_per_second", 2.6)) * (0.8 if hindi else 1.0)
+        return secs > 2.0 * len(text.split()) / wps + 2.0
 
     last = ""
     styled = True
@@ -134,6 +154,7 @@ def gemini_tts(text: str, out_wav: Path) -> None:
                 out_wav.unlink(missing_ok=True)
                 raise RuntimeError(f"Gemini TTS audio is {secs:.1f} s for {len(text.split())} words even without "
                                    "a style direction; refusing to use it")
+            _pace(out_wav, len(text.split()), hindi)
             return
     raise RuntimeError(f"Gemini TTS failed ({last}). Free-tier limits reset daily; re-run the render later.")
 
