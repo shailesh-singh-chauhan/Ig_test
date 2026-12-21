@@ -118,9 +118,14 @@ def grade(img: Image.Image, name: str = "moody_teal_orange", **over) -> Image.Im
 
 
 # ------------------------------------------------------------------ photo fit
+def _open(p: Path) -> Image.Image:
+    """Open a photo the right way up (stock photos often rely on the EXIF orientation tag)."""
+    return ImageOps.exif_transpose(Image.open(p))
+
+
 def features(path_: Path) -> dict:
     """Colour/tone numbers (0-1) of a photo, plus a perceptual hash for spotting near-duplicates."""
-    im = Image.open(path_).convert("RGB")
+    im = _open(path_).convert("RGB")
     im.thumbnail((256, 256))
     a = np.asarray(im).astype(np.float32) / 255.0
     lum = 0.299 * a[..., 0] + 0.587 * a[..., 1] + 0.114 * a[..., 2]
@@ -150,7 +155,7 @@ def fit_score(f: dict, style: StyleSpec, text: str = "", quality: int = 3) -> fl
     return round(s, 3)
 
 
-def similar(a: int, b: int, max_bits: int = 10) -> bool:
+def similar(a: int, b: int, max_bits: int = 14) -> bool:
     return bin(a ^ b).count("1") <= max_bits
 
 
@@ -289,7 +294,7 @@ def cover_split_letters(photos: list[Path], word: str, sub: list[str], st: Style
     canvas = Image.new("RGB", (W, H), _rgb(st.colors.get("bg", "#0b0d12")))
     edges = [round(i * W / n) for i in range(n + 1)]
     for i in range(n):
-        canvas.paste(_g(fit(Image.open(photos[i % len(photos)]), edges[i + 1] - edges[i], H), st), (edges[i], 0))
+        canvas.paste(_g(fit(_open(photos[i % len(photos)]), edges[i + 1] - edges[i], H), st), (edges[i], 0))
     a = np.asarray(canvas).astype(np.float32)
     yy = np.arange(H)[:, None, None]
     canvas = Image.fromarray(np.clip(a * (1 - 0.28 * np.exp(-((yy - H * 0.36) ** 2) / (2 * (H * 0.14) ** 2))), 0, 255).astype(np.uint8))
@@ -312,7 +317,7 @@ def cover_split_letters(photos: list[Path], word: str, sub: list[str], st: Style
 
 
 def cover_title_overlay(photo_: Path, title: str, kicker: str, st: StyleSpec, handle: str) -> Image.Image:
-    img = _darken(_g(fit(Image.open(photo_), W, H), st), 0.45, 0.75)
+    img = _darken(_g(fit(_open(photo_), W, H), st), 0.45, 0.75)
     d = ImageDraw.Draw(img)
     t = title.upper() if st.uppercase_titles else title
     size = 150
@@ -341,7 +346,7 @@ def cover_framed_magazine(photo_: Path, title: str, kicker: str, st: StyleSpec, 
     bg, ink = _rgb(st.colors.get("bg", "#f3efe7")), _rgb(st.colors.get("ink", "#16181d"))
     img = Image.new("RGB", (W, H), bg)
     m, top, ph = 64, 150, 860
-    img.paste(_g(fit(Image.open(photo_), W - 2 * m, ph), st), (m, top))
+    img.paste(_g(fit(_open(photo_), W - 2 * m, ph), st), (m, top))
     d = ImageDraw.Draw(img)
     brand = str(load_brand().get("name", "")).upper()
     _spaced(d, (W / 2, 78), brand, _font(st.fonts.get("label", "Poppins-Regular.ttf"), 26), ink, 8)
@@ -361,14 +366,14 @@ def cover_framed_magazine(photo_: Path, title: str, kicker: str, st: StyleSpec, 
 
 # ------------------------------------------------------------------ slides
 def slide_full_bleed(p: Path, label: str, st: StyleSpec) -> Image.Image:
-    return _label(_g(fit(Image.open(p), W, H), st), label, st, st.label)
+    return _label(_g(fit(_open(p), W, H), st), label, st, st.label)
 
 
 def slide_framed(p: Path, label: str, st: StyleSpec) -> Image.Image:
     bg, ink = _rgb(st.colors.get("bg", "#f3efe7")), _rgb(st.colors.get("ink", "#16181d"))
     img = Image.new("RGB", (W, H), bg)
     m = 64
-    img.paste(_g(fit(Image.open(p), W - 2 * m, H - 2 * m - 110), st), (m, m))
+    img.paste(_g(fit(_open(p), W - 2 * m, H - 2 * m - 110), st), (m, m))
     if label:
         ImageDraw.Draw(img).text((m, H - m - 70), label, font=_font(st.fonts.get("body", "Lora-Italic.ttf"), 38), fill=ink)
     return img
@@ -381,7 +386,7 @@ def slide_polaroid(p: Path, label: str, st: StyleSpec, i: int) -> Image.Image:
     img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
     cw, chh, pad = 860, 1120, 40
     card = Image.new("RGB", (cw, chh), (250, 248, 243))
-    card.paste(_g(fit(Image.open(p), cw - 2 * pad, cw - 2 * pad + 160), st), (pad, pad))
+    card.paste(_g(fit(_open(p), cw - 2 * pad, cw - 2 * pad + 160), st), (pad, pad))
     if label:
         ImageDraw.Draw(card).text((cw / 2, chh - 95), label, font=_font(st.fonts.get("body", "Lora-Italic.ttf"), 40),
                                   fill=_rgb(st.colors.get("ink", "#16181d")), anchor="mm")
@@ -401,14 +406,14 @@ def slide_diptych(p1: Path, p2: Path | None, label: str, st: StyleSpec) -> Image
     if not p2:
         return slide_full_bleed(p1, label, st)
     hh = (H - 12) // 2
-    img.paste(_g(fit(Image.open(p1), W, hh), st), (0, 0))
-    img.paste(_g(fit(Image.open(p2), W, hh), st), (0, hh + 12))
+    img.paste(_g(fit(_open(p1), W, hh), st), (0, 0))
+    img.paste(_g(fit(_open(p2), W, hh), st), (0, hh + 12))
     return _label(img, label, st, st.label if st.label != "under_photo" else "bottom_spaced")
 
 
 # ------------------------------------------------------------------ ctas
 def cta_photo_line(p: Path, line: str, st: StyleSpec, handle: str) -> Image.Image:
-    img = _darken(_g(fit(Image.open(p), W, H), st), 0.55, 0.7)
+    img = _darken(_g(fit(_open(p), W, H), st), 0.55, 0.7)
     _shadow_text(img, (W / 2, H - 230), line, _font(st.fonts.get("title", "Poppins-Medium.ttf"), 46),
                  fill=_rgb(st.colors.get("text", "#ffffff")), blur=8)
     d = ImageDraw.Draw(img)
@@ -420,6 +425,8 @@ def cta_photo_line(p: Path, line: str, st: StyleSpec, handle: str) -> Image.Imag
 
 def cta_solid_text(line: str, body: str, st: StyleSpec, handle: str) -> Image.Image:
     bg, ink = _rgb(st.colors.get("bg", "#f3efe7")), _rgb(st.colors.get("ink", "#16181d"))
+    if sum(bg) < 3 * 110:                       # dark background: light text
+        ink = _rgb(st.colors.get("text", "#ffffff"))
     img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
     tf = _font(st.fonts.get("title", "Lora.ttf"), 78)
@@ -461,12 +468,21 @@ def render(car, d: Path) -> list[Path]:
     if len(keep) < 5:
         raise RuntimeError(f"{car.slug}: only {len(keep)} slides with their own photo; need 5+ "
                            f"(stock sources may be rate-limited; re-run later or add own photos)")
+    if keep and keep[0][0].kind == "cover" and keep[0][1] is None and not any(
+            x for x in spare if x not in {p for _, p in keep if p}):
+        # cover photo missing and nothing spare: the last photo slide's picture becomes the cover
+        j = max((k for k, (s, p) in enumerate(keep) if s.kind == "photo" and p), default=None)
+        if j is not None and len(keep) > 5:
+            keep[0] = (keep[0][0], keep.pop(j)[1])
     shown = {p for _, p in keep if p}
     out, first = [], None
     for i, (s, p) in enumerate(keep, 1):
         if p is None:
-            p = next((x for x in spare if x not in shown), None) or (first if s.kind == "cta" and first else pool[0])
-            shown.add(p)
+            p = next((x for x in spare if x not in shown), None)
+            if p is None and s.kind == "cover":
+                raise RuntimeError(f"{car.slug}: no photo left for the cover without repeating one")
+            if p:
+                shown.add(p)
         first = first or p
         label = s.title if s.title and s.title != "-" else ""
         if s.kind == "cover":
@@ -480,7 +496,9 @@ def render(car, d: Path) -> list[Path]:
             else:
                 img = cover_title_overlay(p, label, s.body or "", st, handle)
         elif s.kind == "cta":
-            img = cta_solid_text(label, s.body or "", st, handle) if st.cta == "solid_text" else cta_photo_line(p, label, st, handle)
+            # no unused photo left -> a text-only ending instead of repeating a picture
+            img = (cta_solid_text(label, s.body or "", st, handle) if st.cta == "solid_text" or p is None
+                   else cta_photo_line(p, label, st, handle))
         elif st.slide == "framed":
             img = slide_framed(p, label, st)
         elif st.slide == "polaroid":
