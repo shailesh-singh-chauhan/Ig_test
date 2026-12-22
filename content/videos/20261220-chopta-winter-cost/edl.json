@@ -1,0 +1,1119 @@
+{
+ "id": "20261220-chopta-winter-cost",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 48.939,
+ "frames": 1468,
+ "voice": "content/videos/20261220-chopta-winter-cost/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261220-chopta-winter-cost/_build/music_upbeat.wav",
+ "bpm": 108.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.936,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_99f424d9f2.jpg",
+   "key": "own:m_99f424d9f2",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 28
+  },
+  {
+   "start": 0.936,
+   "end": 2.072,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 2.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 28,
+   "f1": 62
+  },
+  {
+   "start": 2.072,
+   "end": 2.778,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_99f424d9f2.jpg",
+   "key": "own:m_99f424d9f2",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 62,
+   "f1": 83
+  },
+  {
+   "start": 2.778,
+   "end": 3.333,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 14.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 83,
+   "f1": 100
+  },
+  {
+   "start": 3.333,
+   "end": 4.444,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_99f424d9f2.jpg",
+   "key": "own:m_99f424d9f2",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 100,
+   "f1": 133
+  },
+  {
+   "start": 4.444,
+   "end": 5.181,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 2.74,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 133,
+   "f1": 155
+  },
+  {
+   "start": 5.181,
+   "end": 6.111,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_99f424d9f2.jpg",
+   "key": "own:m_99f424d9f2",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 155,
+   "f1": 183
+  },
+  {
+   "start": 6.111,
+   "end": 6.866,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1c0fca365a.mov",
+   "key": "own:m_1c0fca365a",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 14.75,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 183,
+   "f1": 206
+  },
+  {
+   "start": 6.866,
+   "end": 8.422,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_99f424d9f2.jpg",
+   "key": "own:m_99f424d9f2",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 206,
+   "f1": 253
+  },
+  {
+   "start": 8.422,
+   "end": 11.111,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "BUS",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 253,
+   "f1": 333
+  },
+  {
+   "start": 11.111,
+   "end": 12.899,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "BUS",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 333,
+   "f1": 387
+  },
+  {
+   "start": 12.899,
+   "end": 16.749,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_cc755afaa2bca6.mp4",
+   "key": "map:route_cc755afaa2bca6.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 1.388,
+     "kind": "tick"
+    },
+    {
+     "t": 1.576,
+     "kind": "tick"
+    },
+    {
+     "t": 2.686,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 387,
+   "f1": 502
+  },
+  {
+   "start": 16.749,
+   "end": 18.889,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 4.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 502,
+   "f1": 567
+  },
+  {
+   "start": 18.889,
+   "end": 20.556,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 34.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 567,
+   "f1": 617
+  },
+  {
+   "start": 20.556,
+   "end": 21.896,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.34,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 617,
+   "f1": 657
+  },
+  {
+   "start": 21.896,
+   "end": 23.889,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "STAY",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 657,
+   "f1": 717
+  },
+  {
+   "start": 23.889,
+   "end": 25.346,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "STAY",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 717,
+   "f1": 760
+  },
+  {
+   "start": 25.346,
+   "end": 27.778,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_00797f9584.jpg",
+   "key": "own:m_00797f9584",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 760,
+   "f1": 833
+  },
+  {
+   "start": 27.778,
+   "end": 29.071,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_00797f9584.jpg",
+   "key": "own:m_00797f9584",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 833,
+   "f1": 872
+  },
+  {
+   "start": 29.071,
+   "end": 30.46,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_00797f9584.jpg",
+   "key": "own:m_00797f9584",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 872,
+   "f1": 914
+  },
+  {
+   "start": 30.46,
+   "end": 32.428,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 914,
+   "f1": 973
+  },
+  {
+   "start": 32.428,
+   "end": 34.444,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.02,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 973,
+   "f1": 1033
+  },
+  {
+   "start": 34.444,
+   "end": 36.51,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.61,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1033,
+   "f1": 1095
+  },
+  {
+   "start": 36.51,
+   "end": 38.105,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1095,
+   "f1": 1143
+  },
+  {
+   "start": 38.105,
+   "end": 40.762,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1143,
+   "f1": 1223
+  },
+  {
+   "start": 40.762,
+   "end": 42.555,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_c86c48f6c0.jpg",
+   "key": "own:m_c86c48f6c0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1223,
+   "f1": 1277
+  },
+  {
+   "start": 42.555,
+   "end": 44.444,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_c86c48f6c0.jpg",
+   "key": "own:m_c86c48f6c0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1277,
+   "f1": 1333
+  },
+  {
+   "start": 44.444,
+   "end": 47.222,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_c86c48f6c0.jpg",
+   "key": "own:m_c86c48f6c0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1333,
+   "f1": 1417
+  },
+  {
+   "start": 47.222,
+   "end": 48.93916099773243,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_c86c48f6c0.jpg",
+   "key": "own:m_c86c48f6c0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1417,
+   "f1": 1468
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.422086167800453,
+   "tag": null,
+   "onscreen": "₹6,000-10,000 प्रति व्यक्ति",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 2.122,
+   "words": [
+    [
+     "चोपता",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ],
+    [
+     "ट्रिप,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.122,
+   "end": 3.308,
+   "words": [
+    [
+     "दिल्ली",
+     false
+    ],
+    [
+     "से:",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.308,
+   "end": 5.181,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "खर्चा",
+     false
+    ],
+    [
+     "सिर्फ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.181,
+   "end": 6.866,
+   "words": [
+    [
+     "6",
+     true
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "10",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.866,
+   "end": 8.103,
+   "words": [
+    [
+     "हज़ार।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.422086167800453,
+   "end": 12.89875283446712,
+   "tag": "BUS",
+   "onscreen": "बस: ₹1,000-1,800",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 8.422,
+   "end": 9.488,
+   "words": [
+    [
+     "दिल्ली",
+     false
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "ऋषिकेश",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.488,
+   "end": 10.372,
+   "words": [
+    [
+     "रात",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "बस,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.372,
+   "end": 11.103,
+   "words": [
+    [
+     "आना-जाना:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.103,
+   "end": 12.835,
+   "words": [
+    [
+     "1,000",
+     true
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "1,800।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 12.89875283446712,
+   "end": 21.895578231292518,
+   "tag": "CAB",
+   "onscreen": "कैब शेयर: ₹2,500-3,500",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 12.899,
+   "end": 14.385,
+   "words": [
+    [
+     "ऋषिकेश",
+     false
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "चोपता",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.385,
+   "end": 16.13,
+   "words": [
+    [
+     "200",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.13,
+   "end": 17.542,
+   "words": [
+    [
+     "कैब।",
+     false
+    ],
+    [
+     "चार",
+     false
+    ],
+    [
+     "लोग",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.542,
+   "end": 18.619,
+   "words": [
+    [
+     "शेयर",
+     false
+    ],
+    [
+     "करो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.619,
+   "end": 19.77,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "2,500",
+     true
+    ],
+    [
+     "से",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.77,
+   "end": 21.293,
+   "words": [
+    [
+     "3,500",
+     true
+    ],
+    [
+     "हर",
+     false
+    ],
+    [
+     "एक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.293,
+   "end": 21.779,
+   "words": [
+    [
+     "का।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 21.895578231292518,
+   "end": 30.45965986394558,
+   "tag": "STAY",
+   "onscreen": "स्टे + खाना: ₹2,500-5,000",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 21.896,
+   "end": 22.771,
+   "words": [
+    [
+     "दो",
+     false
+    ],
+    [
+     "रात",
+     false
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.771,
+   "end": 24.127,
+   "words": [
+    [
+     "स्टे",
+     false
+    ],
+    [
+     "1,000",
+     true
+    ],
+    [
+     "से",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.127,
+   "end": 26.009,
+   "words": [
+    [
+     "2,500।",
+     true
+    ],
+    [
+     "खाना,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.009,
+   "end": 27.934,
+   "words": [
+    [
+     "गाइड",
+     false
+    ],
+    [
+     "और",
+     false
+    ],
+    [
+     "बफ़र:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.934,
+   "end": 30.29,
+   "words": [
+    [
+     "1,500",
+     true
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "2,500।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 30.45965986394558,
+   "end": 40.76176870748299,
+   "tag": "HACK",
+   "onscreen": "ऊखीमठ तक बस = सस्ता",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 30.46,
+   "end": 32.478,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "सस्ता",
+     false
+    ],
+    [
+     "चाहिए?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.478,
+   "end": 34.542,
+   "words": [
+    [
+     "ऊखीमठ",
+     true
+    ],
+    [
+     "तक",
+     false
+    ],
+    [
+     "बस,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.542,
+   "end": 36.56,
+   "words": [
+    [
+     "आगे",
+     false
+    ],
+    [
+     "लोकल",
+     false
+    ],
+    [
+     "टैक्सी।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.56,
+   "end": 38.155,
+   "words": [
+    [
+     "कैश",
+     true
+    ],
+    [
+     "साथ",
+     false
+    ],
+    [
+     "रखो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.155,
+   "end": 39.563,
+   "words": [
+    [
+     "ऊपर",
+     false
+    ],
+    [
+     "ATM",
+     false
+    ],
+    [
+     "नहीं",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.563,
+   "end": 40.567,
+   "words": [
+    [
+     "मिलेगा।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 40.76176870748299,
+   "end": 48.93916099773243,
+   "tag": null,
+   "onscreen": "कितने लोग हो? कमेंट करो",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 40.762,
+   "end": 42.555,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "फ़ुल",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.555,
+   "end": 44.526,
+   "words": [
+    [
+     "वीडियो",
+     true
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.526,
+   "end": 46.319,
+   "words": [
+    [
+     "तुम्हारी",
+     false
+    ],
+    [
+     "टीम",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.319,
+   "end": 48.411,
+   "words": [
+    [
+     "कितने",
+     false
+    ],
+    [
+     "लोग",
+     false
+    ],
+    [
+     "हैं?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

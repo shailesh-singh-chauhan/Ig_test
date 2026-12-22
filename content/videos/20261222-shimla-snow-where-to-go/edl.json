@@ -1,0 +1,1362 @@
+{
+ "id": "20261222-shimla-snow-where-to-go",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 60.501,
+ "frames": 1815,
+ "voice": "content/videos/20261222-shimla-snow-where-to-go/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261222-shimla-snow-where-to-go/_build/music_upbeat.wav",
+ "bpm": 110.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.091,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बर्फ़ आ गई, पर कहाँ?",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 0,
+   "f1": 33
+  },
+  {
+   "start": 1.091,
+   "end": 1.905,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बर्फ़ आ गई, पर कहाँ?",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 33,
+   "f1": 57
+  },
+  {
+   "start": 1.905,
+   "end": 2.727,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बर्फ़ आ गई, पर कहाँ?",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 57,
+   "f1": 82
+  },
+  {
+   "start": 2.727,
+   "end": 3.818,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बर्फ़ आ गई, पर कहाँ?",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 82,
+   "f1": 115
+  },
+  {
+   "start": 3.818,
+   "end": 4.518,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बर्फ़ आ गई, पर कहाँ?",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 115,
+   "f1": 136
+  },
+  {
+   "start": 4.518,
+   "end": 5.062,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 136,
+   "f1": 152
+  },
+  {
+   "start": 5.062,
+   "end": 6.15,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 152,
+   "f1": 184
+  },
+  {
+   "start": 6.15,
+   "end": 6.695,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 184,
+   "f1": 201
+  },
+  {
+   "start": 6.695,
+   "end": 8.067,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 201,
+   "f1": 242
+  },
+  {
+   "start": 8.067,
+   "end": 10.035,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "UPDATE",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 242,
+   "f1": 301
+  },
+  {
+   "start": 10.035,
+   "end": 11.455,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "UPDATE",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 301,
+   "f1": 344
+  },
+  {
+   "start": 11.455,
+   "end": 12.833,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_9702098.jpg",
+   "key": "wikimedia:9702098",
+   "fit": true,
+   "credit": "Photo by Shahnoor Habib Munmun (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Kufri_Simla_Himachal_India_(6).jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 344,
+   "f1": 385
+  },
+  {
+   "start": 12.833,
+   "end": 14.594,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_9702098.jpg",
+   "key": "wikimedia:9702098",
+   "fit": true,
+   "credit": "Photo by Shahnoor Habib Munmun (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Kufri_Simla_Himachal_India_(6).jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 385,
+   "f1": 438
+  },
+  {
+   "start": 14.594,
+   "end": 16.909,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "UPDATE",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 438,
+   "f1": 507
+  },
+  {
+   "start": 16.909,
+   "end": 18.754,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "UPDATE",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 507,
+   "f1": 563
+  },
+  {
+   "start": 18.754,
+   "end": 22.493,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_8a7116e08ee96b.mp4",
+   "key": "map:route_8a7116e08ee96b.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 0.996,
+     "kind": "tick"
+    },
+    {
+     "t": 2.611,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 563,
+   "f1": 675
+  },
+  {
+   "start": 22.493,
+   "end": 25.091,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_361894fbb8ae4b.mp4",
+   "key": "map:route_361894fbb8ae4b.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 675,
+   "f1": 753
+  },
+  {
+   "start": 25.091,
+   "end": 26.597,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_52d8db74742322.mp4",
+   "key": "map:route_52d8db74742322.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 753,
+   "f1": 798
+  },
+  {
+   "start": 26.597,
+   "end": 28.756,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_8cdb29b90c7abd.mp4",
+   "key": "map:route_8cdb29b90c7abd.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 798,
+   "f1": 863
+  },
+  {
+   "start": 28.756,
+   "end": 30.109,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "कुफ़री 16 किमी |",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 863,
+   "f1": 903
+  },
+  {
+   "start": 30.109,
+   "end": 31.464,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 903,
+   "f1": 944
+  },
+  {
+   "start": 31.464,
+   "end": 32.483,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 944,
+   "f1": 974
+  },
+  {
+   "start": 32.483,
+   "end": 34.364,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 974,
+   "f1": 1031
+  },
+  {
+   "start": 34.364,
+   "end": 36.0,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1031,
+   "f1": 1080
+  },
+  {
+   "start": 36.0,
+   "end": 36.893,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1080,
+   "f1": 1107
+  },
+  {
+   "start": 36.893,
+   "end": 38.182,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1107,
+   "f1": 1145
+  },
+  {
+   "start": 38.182,
+   "end": 39.558,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1145,
+   "f1": 1187
+  },
+  {
+   "start": 39.558,
+   "end": 41.034,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "type": "card",
+   "ghost": "WARNING",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1187,
+   "f1": 1231
+  },
+  {
+   "start": 41.034,
+   "end": 43.091,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_27114c8782.jpg",
+   "key": "own:m_27114c8782",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1231,
+   "f1": 1293
+  },
+  {
+   "start": 43.091,
+   "end": 45.273,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_27114c8782.jpg",
+   "key": "own:m_27114c8782",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1293,
+   "f1": 1358
+  },
+  {
+   "start": 45.273,
+   "end": 46.855,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_27114c8782.jpg",
+   "key": "own:m_27114c8782",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1358,
+   "f1": 1406
+  },
+  {
+   "start": 46.855,
+   "end": 48.834,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1406,
+   "f1": 1465
+  },
+  {
+   "start": 48.834,
+   "end": 50.797,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1465,
+   "f1": 1524
+  },
+  {
+   "start": 50.797,
+   "end": 52.364,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1524,
+   "f1": 1571
+  },
+  {
+   "start": 52.364,
+   "end": 54.545,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1571,
+   "f1": 1636
+  },
+  {
+   "start": 54.545,
+   "end": 56.913,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1636,
+   "f1": 1707
+  },
+  {
+   "start": 56.913,
+   "end": 58.712,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1707,
+   "f1": 1761
+  },
+  {
+   "start": 58.712,
+   "end": 60.50113378684807,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1761,
+   "f1": 1815
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.066530612244897,
+   "tag": null,
+   "onscreen": "बर्फ़ आ गई, पर कहाँ?",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.905,
+   "words": [
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "तरफ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.905,
+   "end": 3.266,
+   "words": [
+    [
+     "बर्फ़",
+     true
+    ],
+    [
+     "आ",
+     false
+    ],
+    [
+     "गई",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.266,
+   "end": 5.062,
+   "words": [
+    [
+     "है।",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "मॉल",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.062,
+   "end": 6.695,
+   "words": [
+    [
+     "रोड",
+     true
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "नहीं",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.695,
+   "end": 7.811,
+   "words": [
+    [
+     "मिलेगी।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.066530612244897,
+   "end": 18.753605442176873,
+   "tag": "UPDATE",
+   "onscreen": "17 दिसंबर: कुफ़री 2 सेमी",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 8.067,
+   "end": 10.035,
+   "words": [
+    [
+     "17",
+     true
+    ],
+    [
+     "दिसंबर",
+     false
+    ],
+    [
+     "को",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.035,
+   "end": 11.538,
+   "words": [
+    [
+     "कुफ़री",
+     true
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "2",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.538,
+   "end": 14.076,
+   "words": [
+    [
+     "सेंटीमीटर",
+     true
+    ],
+    [
+     "ताज़ा",
+     false
+    ],
+    [
+     "बर्फ़,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.076,
+   "end": 15.63,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "जाखू",
+     true
+    ],
+    [
+     "पर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.63,
+   "end": 17.443,
+   "words": [
+    [
+     "पहली",
+     false
+    ],
+    [
+     "बार",
+     false
+    ],
+    [
+     "बर्फ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.443,
+   "end": 18.52,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "फाहे।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 18.75360544217687,
+   "end": 30.109024943310658,
+   "tag": null,
+   "onscreen": "कुफ़री 16 किमी | नारकंडा ~60 किमी",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 18.754,
+   "end": 20.296,
+   "words": [
+    [
+     "कुफ़री",
+     false
+    ],
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.296,
+   "end": 22.543,
+   "words": [
+    [
+     "16",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.543,
+   "end": 24.262,
+   "words": [
+    [
+     "पक्की",
+     false
+    ],
+    [
+     "बर्फ़",
+     false
+    ],
+    [
+     "चाहिए,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.262,
+   "end": 26.156,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "60",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.156,
+   "end": 27.654,
+   "words": [
+    [
+     "आगे",
+     false
+    ],
+    [
+     "नारकंडा,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.654,
+   "end": 28.756,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "वहाँ",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.756,
+   "end": 29.937,
+   "words": [
+    [
+     "हाटू",
+     true
+    ],
+    [
+     "पीक।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 30.109024943310658,
+   "end": 41.034240362811786,
+   "tag": "WARNING",
+   "onscreen": "पहले रोड अपडेट चेक करो",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 30.109,
+   "end": 31.514,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "ध्यान",
+     false
+    ],
+    [
+     "दो:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.514,
+   "end": 33.452,
+   "words": [
+    [
+     "उसी",
+     false
+    ],
+    [
+     "दिन",
+     false
+    ],
+    [
+     "हिमाचल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.452,
+   "end": 35.051,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "92",
+     true
+    ],
+    [
+     "सड़कें",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.051,
+   "end": 36.65,
+   "words": [
+    [
+     "बंद",
+     false
+    ],
+    [
+     "थीं।",
+     false
+    ],
+    [
+     "बर्फ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.65,
+   "end": 38.104,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "बाद",
+     false
+    ],
+    [
+     "पहले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.104,
+   "end": 40.042,
+   "words": [
+    [
+     "रोड",
+     false
+    ],
+    [
+     "अपडेट",
+     false
+    ],
+    [
+     "चेक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.042,
+   "end": 40.827,
+   "words": [
+    [
+     "करो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 41.034240362811786,
+   "end": 50.79705215419501,
+   "tag": "TIP",
+   "onscreen": "लोकल टैक्सी > अपनी गाड़ी",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 41.034,
+   "end": 42.32,
+   "words": [
+    [
+     "अपनी",
+     false
+    ],
+    [
+     "गाड़ी",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.32,
+   "end": 44.034,
+   "words": [
+    [
+     "बर्फ़",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "ड्राइविंग",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.034,
+   "end": 45.063,
+   "words": [
+    [
+     "नहीं",
+     false
+    ],
+    [
+     "आती,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.063,
+   "end": 46.348,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "लोकल",
+     true
+    ],
+    [
+     "टैक्सी",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.348,
+   "end": 48.191,
+   "words": [
+    [
+     "लो।",
+     false
+    ],
+    [
+     "गमबूट",
+     true
+    ],
+    [
+     "वहीं",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 48.191,
+   "end": 49.691,
+   "words": [
+    [
+     "किराए",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "मिल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.691,
+   "end": 50.634,
+   "words": [
+    [
+     "जाते",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 50.79705215419501,
+   "end": 60.50113378684807,
+   "tag": null,
+   "onscreen": "कुफ़री या नारकंडा?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 50.797,
+   "end": 52.339,
+   "words": [
+    [
+     "ये",
+     false
+    ],
+    [
+     "फ़ोटो",
+     false
+    ],
+    [
+     "हमारी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 52.339,
+   "end": 54.446,
+   "words": [
+    [
+     "2019",
+     true
+    ],
+    [
+     "वाली",
+     false
+    ],
+    [
+     "ट्रिप",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 54.446,
+   "end": 55.885,
+   "words": [
+    [
+     "की",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ],
+    [
+     "इस",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 55.885,
+   "end": 57.684,
+   "words": [
+    [
+     "बार",
+     false
+    ],
+    [
+     "तुम",
+     false
+    ],
+    [
+     "कुफ़री",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 57.684,
+   "end": 60.04,
+   "words": [
+    [
+     "जाओगे",
+     false
+    ],
+    [
+     "या",
+     false
+    ],
+    [
+     "नारकंडा?",
+     true
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Shahnoor Habib Munmun (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Kufri_Simla_Himachal_India_(6).jpg"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

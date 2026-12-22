@@ -1,0 +1,1259 @@
+{
+ "id": "20261223-rann-utsav-full-moon",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 55.836,
+ "frames": 1675,
+ "voice": "content/videos/20261223-rann-utsav-full-moon/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261223-rann-utsav-full-moon/_build/music_upbeat.wav",
+ "bpm": 101.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.594,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 0,
+   "f1": 18
+  },
+  {
+   "start": 0.594,
+   "end": 1.188,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 18,
+   "f1": 36
+  },
+  {
+   "start": 1.188,
+   "end": 2.091,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 36,
+   "f1": 63
+  },
+  {
+   "start": 2.091,
+   "end": 2.704,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 63,
+   "f1": 81
+  },
+  {
+   "start": 2.704,
+   "end": 3.564,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 81,
+   "f1": 107
+  },
+  {
+   "start": 3.564,
+   "end": 4.395,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 107,
+   "f1": 132
+  },
+  {
+   "start": 4.395,
+   "end": 5.347,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 132,
+   "f1": 160
+  },
+  {
+   "start": 5.347,
+   "end": 5.941,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 160,
+   "f1": 178
+  },
+  {
+   "start": 5.941,
+   "end": 6.535,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 178,
+   "f1": 196
+  },
+  {
+   "start": 6.535,
+   "end": 7.381,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 196,
+   "f1": 221
+  },
+  {
+   "start": 7.381,
+   "end": 8.515,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 छुट्टी = 5 दिन",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 221,
+   "f1": 255
+  },
+  {
+   "start": 8.515,
+   "end": 10.099,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DATES",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 255,
+   "f1": 303
+  },
+  {
+   "start": 10.099,
+   "end": 11.881,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DATES",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 303,
+   "f1": 356
+  },
+  {
+   "start": 11.881,
+   "end": 13.663,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DATES",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 356,
+   "f1": 410
+  },
+  {
+   "start": 13.663,
+   "end": 16.568,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DATES",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 410,
+   "f1": 497
+  },
+  {
+   "start": 16.568,
+   "end": 17.674,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 497,
+   "f1": 530
+  },
+  {
+   "start": 17.674,
+   "end": 19.223,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 530,
+   "f1": 577
+  },
+  {
+   "start": 19.223,
+   "end": 20.544,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 577,
+   "f1": 616
+  },
+  {
+   "start": 20.544,
+   "end": 21.827,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 616,
+   "f1": 655
+  },
+  {
+   "start": 21.827,
+   "end": 23.426,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 655,
+   "f1": 703
+  },
+  {
+   "start": 23.426,
+   "end": 24.95,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 703,
+   "f1": 748
+  },
+  {
+   "start": 24.95,
+   "end": 26.345,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 748,
+   "f1": 790
+  },
+  {
+   "start": 26.345,
+   "end": 27.327,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 790,
+   "f1": 820
+  },
+  {
+   "start": 27.327,
+   "end": 28.589,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "HACK",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 820,
+   "f1": 858
+  },
+  {
+   "start": 28.589,
+   "end": 32.673,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_009d0d4bb011a9.mp4",
+   "key": "map:route_009d0d4bb011a9.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 2.845,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 858,
+   "f1": 980
+  },
+  {
+   "start": 32.673,
+   "end": 34.633,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_f4be101f4fad58.mp4",
+   "key": "map:route_f4be101f4fad58.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 980,
+   "f1": 1039
+  },
+  {
+   "start": 34.633,
+   "end": 36.565,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_86d4dc68795c15.mp4",
+   "key": "map:route_86d4dc68795c15.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 1039,
+   "f1": 1097
+  },
+  {
+   "start": 36.565,
+   "end": 38.022,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_770e6ee61e8d01.mp4",
+   "key": "map:route_770e6ee61e8d01.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 1097,
+   "f1": 1141
+  },
+  {
+   "start": 38.022,
+   "end": 39.802,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_149216909.jpg",
+   "key": "wikimedia:149216909",
+   "fit": false,
+   "credit": "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_010.jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1141,
+   "f1": 1194
+  },
+  {
+   "start": 39.802,
+   "end": 40.99,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_149216908.jpg",
+   "key": "wikimedia:149216908",
+   "fit": false,
+   "credit": "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_021.jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1194,
+   "f1": 1230
+  },
+  {
+   "start": 40.99,
+   "end": 42.772,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_149216907.jpg",
+   "key": "wikimedia:149216907",
+   "fit": false,
+   "credit": "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_026.jpg",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1230,
+   "f1": 1283
+  },
+  {
+   "start": 42.772,
+   "end": 44.441,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_149216917.jpg",
+   "key": "wikimedia:149216917",
+   "fit": false,
+   "credit": "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_033.jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1283,
+   "f1": 1333
+  },
+  {
+   "start": 44.441,
+   "end": 46.337,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "BUDGET",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1333,
+   "f1": 1390
+  },
+  {
+   "start": 46.337,
+   "end": 47.686,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "BUDGET",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1390,
+   "f1": 1431
+  },
+  {
+   "start": 47.686,
+   "end": 49.901,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/wikimedia_46873506.jpg",
+   "key": "wikimedia:46873506",
+   "fit": false,
+   "credit": "Photo by Jainamishra (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Antique_Kutch_Embroidery.jpg",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1431,
+   "f1": 1497
+  },
+  {
+   "start": 49.901,
+   "end": 51.683,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/wikimedia_46873506.jpg",
+   "key": "wikimedia:46873506",
+   "fit": false,
+   "credit": "Photo by Jainamishra (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Antique_Kutch_Embroidery.jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1497,
+   "f1": 1550
+  },
+  {
+   "start": 51.683,
+   "end": 53.24,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/wikimedia_46873506.jpg",
+   "key": "wikimedia:46873506",
+   "fit": false,
+   "credit": "Photo by Jainamishra (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Antique_Kutch_Embroidery.jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1550,
+   "f1": 1597
+  },
+  {
+   "start": 53.24,
+   "end": 55.835804988662126,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/wikimedia_46873506.jpg",
+   "key": "wikimedia:46873506",
+   "fit": false,
+   "credit": "Photo by Jainamishra (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Antique_Kutch_Embroidery.jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1597,
+   "f1": 1675
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.514965986394557,
+   "tag": null,
+   "onscreen": "1 छुट्टी = 5 दिन",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.634,
+   "words": [
+    [
+     "सिर्फ़",
+     false
+    ],
+    [
+     "1",
+     true
+    ],
+    [
+     "छुट्टी",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.634,
+   "end": 2.141,
+   "words": [
+    [
+     "लो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.141,
+   "end": 4.113,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "सफ़ेद",
+     false
+    ],
+    [
+     "रण",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.113,
+   "end": 6.029,
+   "words": [
+    [
+     "की",
+     false
+    ],
+    [
+     "पूर्णिमा",
+     false
+    ],
+    [
+     "देखो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.029,
+   "end": 7.381,
+   "words": [
+    [
+     "5",
+     true
+    ],
+    [
+     "दिन",
+     true
+    ],
+    [
+     "के",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 7.381,
+   "end": 8.244,
+   "words": [
+    [
+     "लिए।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.514965986394557,
+   "end": 16.567868480725625,
+   "tag": "DATES",
+   "onscreen": "रण उत्सव: 7 मार्च 2027 तक",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 8.515,
+   "end": 10.994,
+   "words": [
+    [
+     "रण",
+     false
+    ],
+    [
+     "उत्सव",
+     false
+    ],
+    [
+     "धोरडो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.994,
+   "end": 12.481,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "7",
+     true
+    ],
+    [
+     "मार्च",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.481,
+   "end": 15.022,
+   "words": [
+    [
+     "2027",
+     true
+    ],
+    [
+     "तक",
+     false
+    ],
+    [
+     "चल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.022,
+   "end": 16.252,
+   "words": [
+    [
+     "रहा",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 16.567868480725622,
+   "end": 28.58895691609977,
+   "tag": "HACK",
+   "onscreen": "शुक्र 22 - मंगल 26 जनवरी",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 16.568,
+   "end": 18.338,
+   "words": [
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "पूर्णिमा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.338,
+   "end": 20.019,
+   "words": [
+    [
+     "शुक्रवार",
+     false
+    ],
+    [
+     "22",
+     true
+    ],
+    [
+     "को",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.019,
+   "end": 21.877,
+   "words": [
+    [
+     "है।",
+     false
+    ],
+    [
+     "फिर",
+     false
+    ],
+    [
+     "वीकेंड,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.877,
+   "end": 24.001,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "मंगलवार",
+     false
+    ],
+    [
+     "26",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.001,
+   "end": 25.903,
+   "words": [
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "छुट्टी।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.903,
+   "end": 27.452,
+   "words": [
+    [
+     "बस",
+     false
+    ],
+    [
+     "सोमवार",
+     true
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.452,
+   "end": 28.415,
+   "words": [
+    [
+     "छुट्टी",
+     false
+    ],
+    [
+     "लो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 28.588956916099768,
+   "end": 38.0219954648526,
+   "tag": null,
+   "onscreen": "भुज > धोरडो ~85 किमी",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 28.589,
+   "end": 30.57,
+   "words": [
+    [
+     "भुज",
+     true
+    ],
+    [
+     "तक",
+     false
+    ],
+    [
+     "फ़्लाइट",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.57,
+   "end": 31.512,
+   "words": [
+    [
+     "या",
+     false
+    ],
+    [
+     "ट्रेन,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.512,
+   "end": 33.89,
+   "words": [
+    [
+     "फिर",
+     false
+    ],
+    [
+     "85",
+     true
+    ],
+    [
+     "किलोमीटर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.89,
+   "end": 35.574,
+   "words": [
+    [
+     "रोड",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "धोरडो,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.574,
+   "end": 37.806,
+   "words": [
+    [
+     "लगभग",
+     false
+    ],
+    [
+     "2",
+     true
+    ],
+    [
+     "घंटे।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 38.0219954648526,
+   "end": 47.685895691609964,
+   "tag": "BUDGET",
+   "onscreen": "बजट: भुज से डे ट्रिप",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 38.022,
+   "end": 39.878,
+   "words": [
+    [
+     "टेंट",
+     false
+    ],
+    [
+     "सिटी",
+     false
+    ],
+    [
+     "महँगी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.878,
+   "end": 40.62,
+   "words": [
+    [
+     "लगे,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.62,
+   "end": 41.68,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "भुज",
+     true
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.68,
+   "end": 43.006,
+   "words": [
+    [
+     "रुको",
+     false
+    ],
+    [
+     "और",
+     false
+    ],
+    [
+     "डे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 43.006,
+   "end": 45.551,
+   "words": [
+    [
+     "ट्रिप",
+     false
+    ],
+    [
+     "करो।",
+     false
+    ],
+    [
+     "परमिट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.551,
+   "end": 47.442,
+   "words": [
+    [
+     "पहले",
+     false
+    ],
+    [
+     "ले",
+     false
+    ],
+    [
+     "लेना।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 47.68589569160997,
+   "end": 55.835804988662126,
+   "tag": null,
+   "onscreen": "टेंट या भुज? कमेंट करो",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 47.686,
+   "end": 49.997,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "कैरोसेल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.997,
+   "end": 51.615,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "है।",
+     false
+    ],
+    [
+     "टेंट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.615,
+   "end": 53.29,
+   "words": [
+    [
+     "सिटी",
+     true
+    ],
+    [
+     "या",
+     false
+    ],
+    [
+     "भुज,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 53.29,
+   "end": 55.324,
+   "words": [
+    [
+     "तुम",
+     false
+    ],
+    [
+     "क्या",
+     false
+    ],
+    [
+     "चुनोगे?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Jainamishra (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Antique_Kutch_Embroidery.jpg",
+  "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_010.jpg",
+  "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_021.jpg",
+  "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_026.jpg",
+  "Photo by Ms Sarah Welch (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Selor_Vav,_Madhapar_Bhuj_Gujarat_033.jpg"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}
