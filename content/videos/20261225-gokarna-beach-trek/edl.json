@@ -1,0 +1,1220 @@
+{
+ "id": "20261225-gokarna-beach-trek",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 55.385,
+ "frames": 1662,
+ "voice": "content/videos/20261225-gokarna-beach-trek/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261225-gokarna-beach-trek/_build/music_upbeat.wav",
+ "bpm": 99.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.606,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 0,
+   "f1": 18
+  },
+  {
+   "start": 0.606,
+   "end": 1.668,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 18,
+   "f1": 50
+  },
+  {
+   "start": 1.668,
+   "end": 2.424,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 50,
+   "f1": 73
+  },
+  {
+   "start": 2.424,
+   "end": 3.03,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 73,
+   "f1": 91
+  },
+  {
+   "start": 3.03,
+   "end": 3.636,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 91,
+   "f1": 109
+  },
+  {
+   "start": 3.636,
+   "end": 4.242,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 109,
+   "f1": 127
+  },
+  {
+   "start": 4.242,
+   "end": 5.455,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 127,
+   "f1": 164
+  },
+  {
+   "start": 5.455,
+   "end": 6.278,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 164,
+   "f1": 188
+  },
+  {
+   "start": 6.278,
+   "end": 7.273,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 188,
+   "f1": 218
+  },
+  {
+   "start": 7.273,
+   "end": 8.353,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "1 सुबह, 3 बीच",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 218,
+   "f1": 251
+  },
+  {
+   "start": 8.353,
+   "end": 12.934,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_2dd51230532b2a.mp4",
+   "key": "map:route_2dd51230532b2a.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 3.183,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 251,
+   "f1": 388
+  },
+  {
+   "start": 12.934,
+   "end": 15.152,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_6bff9433418569.mp4",
+   "key": "map:route_6bff9433418569.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 388,
+   "f1": 455
+  },
+  {
+   "start": 15.152,
+   "end": 16.364,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_60ca85477fc17b.mp4",
+   "key": "map:route_60ca85477fc17b.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 455,
+   "f1": 491
+  },
+  {
+   "start": 16.364,
+   "end": 18.387,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_62057f4e4e7e79.mp4",
+   "key": "map:route_62057f4e4e7e79.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 491,
+   "f1": 552
+  },
+  {
+   "start": 18.387,
+   "end": 20.033,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_2d063cd9118329.mp4",
+   "key": "map:route_2d063cd9118329.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 552,
+   "f1": 601
+  },
+  {
+   "start": 20.033,
+   "end": 21.818,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "कुडले > ओम",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 601,
+   "f1": 655
+  },
+  {
+   "start": 21.818,
+   "end": 24.242,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/wikimedia_6449540.jpg",
+   "key": "wikimedia:6449540",
+   "fit": true,
+   "credit": "Photo by Happyshopper (Wikimedia, CC BY 2.5) https://commons.wikimedia.org/wiki/File:Kudle_beach_gokarna.jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 655,
+   "f1": 727
+  },
+  {
+   "start": 24.242,
+   "end": 26.645,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/wikimedia_6449540.jpg",
+   "key": "wikimedia:6449540",
+   "fit": true,
+   "credit": "Photo by Happyshopper (Wikimedia, CC BY 2.5) https://commons.wikimedia.org/wiki/File:Kudle_beach_gokarna.jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 727,
+   "f1": 799
+  },
+  {
+   "start": 26.645,
+   "end": 29.152,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "कुडले > ओम",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 799,
+   "f1": 875
+  },
+  {
+   "start": 29.152,
+   "end": 30.581,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "ओम > हाफ़ मून: 30-45",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 875,
+   "f1": 917
+  },
+  {
+   "start": 30.581,
+   "end": 31.903,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "ओम > हाफ़ मून: 30-45",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 917,
+   "f1": 957
+  },
+  {
+   "start": 31.903,
+   "end": 34.132,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "ओम > हाफ़ मून: 30-45",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 957,
+   "f1": 1024
+  },
+  {
+   "start": 34.132,
+   "end": 35.954,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "ओम > हाफ़ मून: 30-45",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1024,
+   "f1": 1079
+  },
+  {
+   "start": 35.954,
+   "end": 37.388,
+   "beat": 3,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "ओम > हाफ़ मून: 30-45",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1079,
+   "f1": 1122
+  },
+  {
+   "start": 37.388,
+   "end": 38.788,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "TIP",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1122,
+   "f1": 1164
+  },
+  {
+   "start": 38.788,
+   "end": 40.0,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_92320054.jpg",
+   "key": "wikimedia:92320054",
+   "fit": true,
+   "credit": "Photo by Nishanth Jois from Bangalore, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Busy_Port_(Explored)_-_Flickr_-_NJ...jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1164,
+   "f1": 1200
+  },
+  {
+   "start": 40.0,
+   "end": 41.212,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_5461373.jpg",
+   "key": "wikimedia:5461373",
+   "fit": true,
+   "credit": "Photo by Rudolph.A.furtado (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Offloading_fish_from_Trawlers_to_wharf(Malpe).JPG",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1200,
+   "f1": 1236
+  },
+  {
+   "start": 41.212,
+   "end": 42.645,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_93782726.jpg",
+   "key": "wikimedia:93782726",
+   "fit": true,
+   "credit": "Photo by Hari K  Patibanda (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Sunset_@_Hosapeatea_Beach,_Mangalore,_Karnataka,_India_(28231736794).jpg",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1236,
+   "f1": 1279
+  },
+  {
+   "start": 42.645,
+   "end": 44.242,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_92320054.jpg",
+   "key": "wikimedia:92320054",
+   "fit": true,
+   "credit": "Photo by Nishanth Jois from Bangalore, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Busy_Port_(Explored)_-_Flickr_-_NJ...jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1279,
+   "f1": 1327
+  },
+  {
+   "start": 44.242,
+   "end": 46.893,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_5461373.jpg",
+   "key": "wikimedia:5461373",
+   "fit": true,
+   "credit": "Photo by Rudolph.A.furtado (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Offloading_fish_from_Trawlers_to_wharf(Malpe).JPG",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1327,
+   "f1": 1407
+  },
+  {
+   "start": 46.893,
+   "end": 48.485,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "गोवा या गोकर्ण?",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1407,
+   "f1": 1455
+  },
+  {
+   "start": 48.485,
+   "end": 51.294,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "गोवा या गोकर्ण?",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1455,
+   "f1": 1539
+  },
+  {
+   "start": 51.294,
+   "end": 53.787,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "गोवा या गोकर्ण?",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1539,
+   "f1": 1614
+  },
+  {
+   "start": 53.787,
+   "end": 55.38544217687075,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "गोवा या गोकर्ण?",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1614,
+   "f1": 1662
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.352607709750567,
+   "tag": null,
+   "onscreen": "1 सुबह, 3 बीच",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.718,
+   "words": [
+    [
+     "एक",
+     false
+    ],
+    [
+     "सुबह,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.718,
+   "end": 3.139,
+   "words": [
+    [
+     "तीन",
+     true
+    ],
+    [
+     "बीच,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.139,
+   "end": 5.39,
+   "words": [
+    [
+     "ज़ीरो",
+     false
+    ],
+    [
+     "एंट्री",
+     false
+    ],
+    [
+     "फ़ीस।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.39,
+   "end": 7.167,
+   "words": [
+    [
+     "गोकर्ण",
+     true
+    ],
+    [
+     "का",
+     false
+    ],
+    [
+     "क्लिफ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 7.167,
+   "end": 8.059,
+   "words": [
+    [
+     "ट्रेल।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.352607709750567,
+   "end": 20.033038548752835,
+   "tag": null,
+   "onscreen": "गोवा से ~140 किमी",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 8.353,
+   "end": 10.534,
+   "words": [
+    [
+     "गोकर्ण",
+     false
+    ],
+    [
+     "कर्नाटक",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.534,
+   "end": 11.025,
+   "words": [
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.025,
+   "end": 12.934,
+   "words": [
+    [
+     "गोवा",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "लगभग",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.934,
+   "end": 16.478,
+   "words": [
+    [
+     "140",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ],
+    [
+     "दक्षिण।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.478,
+   "end": 18.387,
+   "words": [
+    [
+     "मडगाँव",
+     true
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "ट्रेन",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.387,
+   "end": 19.777,
+   "words": [
+    [
+     "भी",
+     false
+    ],
+    [
+     "जाती",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 20.033038548752835,
+   "end": 29.151791383219955,
+   "tag": null,
+   "onscreen": "कुडले > ओम",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 20.033,
+   "end": 21.723,
+   "words": [
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "7",
+     true
+    ],
+    [
+     "बजे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.723,
+   "end": 23.215,
+   "words": [
+    [
+     "कुडले",
+     true
+    ],
+    [
+     "बीच",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.215,
+   "end": 24.408,
+   "words": [
+    [
+     "शुरू",
+     false
+    ],
+    [
+     "करो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.408,
+   "end": 25.651,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "क्लिफ़",
+     false
+    ],
+    [
+     "के",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.651,
+   "end": 27.143,
+   "words": [
+    [
+     "ऊपर",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "ओम",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.143,
+   "end": 28.934,
+   "words": [
+    [
+     "बीच",
+     true
+    ],
+    [
+     "तक",
+     false
+    ],
+    [
+     "चलो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 29.151791383219955,
+   "end": 37.38802721088435,
+   "tag": null,
+   "onscreen": "ओम > हाफ़ मून: 30-45 मिनट",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 29.152,
+   "end": 30.581,
+   "words": [
+    [
+     "ओम",
+     false
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "हाफ़",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.581,
+   "end": 31.953,
+   "words": [
+    [
+     "मून",
+     true
+    ],
+    [
+     "बीच:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.953,
+   "end": 34.182,
+   "words": [
+    [
+     "जंगल",
+     false
+    ],
+    [
+     "वाला",
+     false
+    ],
+    [
+     "ट्रेल,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.182,
+   "end": 35.954,
+   "words": [
+    [
+     "30",
+     true
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "45",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.954,
+   "end": 37.111,
+   "words": [
+    [
+     "मिनट।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 37.38802721088435,
+   "end": 46.89337868480725,
+   "tag": "TIP",
+   "onscreen": "स्नीकर्स पहनो",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 37.388,
+   "end": 38.704,
+   "words": [
+    [
+     "वापस",
+     false
+    ],
+    [
+     "बोट",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.704,
+   "end": 40.59,
+   "words": [
+    [
+     "या",
+     false
+    ],
+    [
+     "पैदल।",
+     false
+    ],
+    [
+     "चप्पल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.59,
+   "end": 41.204,
+   "words": [
+    [
+     "नहीं,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.204,
+   "end": 42.695,
+   "words": [
+    [
+     "स्नीकर्स",
+     true
+    ],
+    [
+     "पहनो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.695,
+   "end": 44.23,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "करंट",
+     false
+    ],
+    [
+     "तेज़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.23,
+   "end": 45.107,
+   "words": [
+    [
+     "हो",
+     false
+    ],
+    [
+     "तो",
+     false
+    ],
+    [
+     "पानी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.107,
+   "end": 46.722,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "मत",
+     false
+    ],
+    [
+     "उतरो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 46.89337868480725,
+   "end": 55.38544217687075,
+   "tag": null,
+   "onscreen": "गोवा या गोकर्ण?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 46.893,
+   "end": 48.467,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "2",
+     true
+    ],
+    [
+     "दिन",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 48.467,
+   "end": 50.367,
+   "words": [
+    [
+     "का",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "कैरोसेल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 50.367,
+   "end": 51.615,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "है।",
+     false
+    ],
+    [
+     "न्यू",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.615,
+   "end": 53.515,
+   "words": [
+    [
+     "ईयर",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "गोवा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 53.515,
+   "end": 54.901,
+   "words": [
+    [
+     "या",
+     false
+    ],
+    [
+     "गोकर्ण?",
+     true
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Happyshopper (Wikimedia, CC BY 2.5) https://commons.wikimedia.org/wiki/File:Kudle_beach_gokarna.jpg",
+  "Photo by Hari K  Patibanda (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Sunset_@_Hosapeatea_Beach,_Mangalore,_Karnataka,_India_(28231736794).jpg",
+  "Photo by Nishanth Jois from Bangalore, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Busy_Port_(Explored)_-_Flickr_-_NJ...jpg",
+  "Photo by Rudolph.A.furtado (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Offloading_fish_from_Trawlers_to_wharf(Malpe).JPG"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

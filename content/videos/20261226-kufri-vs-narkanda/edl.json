@@ -1,0 +1,1306 @@
+{
+ "id": "20261226-kufri-vs-narkanda",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 57.882,
+ "frames": 1736,
+ "voice": "content/videos/20261226-kufri-vs-narkanda/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261226-kufri-vs-narkanda/_build/music_upbeat.wav",
+ "bpm": 106.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.956,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 29
+  },
+  {
+   "start": 0.956,
+   "end": 1.913,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 29,
+   "f1": 57
+  },
+  {
+   "start": 1.913,
+   "end": 2.869,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 57,
+   "f1": 86
+  },
+  {
+   "start": 2.869,
+   "end": 3.826,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 86,
+   "f1": 115
+  },
+  {
+   "start": 3.826,
+   "end": 4.782,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 115,
+   "f1": 143
+  },
+  {
+   "start": 4.782,
+   "end": 5.738,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 143,
+   "f1": 172
+  },
+  {
+   "start": 5.738,
+   "end": 6.695,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 172,
+   "f1": 201
+  },
+  {
+   "start": 6.695,
+   "end": 7.651,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 201,
+   "f1": 230
+  },
+  {
+   "start": 7.651,
+   "end": 9.884,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 230,
+   "f1": 297
+  },
+  {
+   "start": 9.884,
+   "end": 11.887,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 297,
+   "f1": 357
+  },
+  {
+   "start": 11.887,
+   "end": 13.799,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 357,
+   "f1": 414
+  },
+  {
+   "start": 13.799,
+   "end": 15.35,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 414,
+   "f1": 460
+  },
+  {
+   "start": 15.35,
+   "end": 17.511,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_71a24059ad.jpg",
+   "key": "own:m_71a24059ad",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 460,
+   "f1": 525
+  },
+  {
+   "start": 17.511,
+   "end": 19.245,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 525,
+   "f1": 577
+  },
+  {
+   "start": 19.245,
+   "end": 20.943,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 577,
+   "f1": 628
+  },
+  {
+   "start": 20.943,
+   "end": 22.075,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 628,
+   "f1": 662
+  },
+  {
+   "start": 22.075,
+   "end": 23.774,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 662,
+   "f1": 713
+  },
+  {
+   "start": 23.774,
+   "end": 25.05,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 713,
+   "f1": 752
+  },
+  {
+   "start": 25.05,
+   "end": 26.71,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 752,
+   "f1": 801
+  },
+  {
+   "start": 26.71,
+   "end": 30.566,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_9ae1a4a3b0033a.mp4",
+   "key": "map:route_9ae1a4a3b0033a.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 1.023,
+     "kind": "tick"
+    },
+    {
+     "t": 2.69,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 801,
+   "f1": 917
+  },
+  {
+   "start": 30.566,
+   "end": 32.264,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_99dd53aa34a30e.mp4",
+   "key": "map:route_99dd53aa34a30e.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 917,
+   "f1": 968
+  },
+  {
+   "start": 32.264,
+   "end": 33.962,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_99dd53aa34a30e.mp4",
+   "key": "map:route_99dd53aa34a30e.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 968,
+   "f1": 1019
+  },
+  {
+   "start": 33.962,
+   "end": 35.815,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "video",
+   "path": "media/cache/maps/route_a87138ea2bd700.mp4",
+   "key": "map:route_a87138ea2bd700.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 1019,
+   "f1": 1074
+  },
+  {
+   "start": 35.815,
+   "end": 38.336,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "NARKANDA",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1074,
+   "f1": 1150
+  },
+  {
+   "start": 38.336,
+   "end": 40.189,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1150,
+   "f1": 1206
+  },
+  {
+   "start": 40.189,
+   "end": 42.453,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1206,
+   "f1": 1274
+  },
+  {
+   "start": 42.453,
+   "end": 44.563,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1274,
+   "f1": 1337
+  },
+  {
+   "start": 44.563,
+   "end": 46.415,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1337,
+   "f1": 1392
+  },
+  {
+   "start": 46.415,
+   "end": 47.888,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1392,
+   "f1": 1437
+  },
+  {
+   "start": 47.888,
+   "end": 49.486,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_2c7e2d70e9.jpg",
+   "key": "own:m_2c7e2d70e9",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1437,
+   "f1": 1485
+  },
+  {
+   "start": 49.486,
+   "end": 51.509,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2883616ec5.jpg",
+   "key": "own:m_2883616ec5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1485,
+   "f1": 1545
+  },
+  {
+   "start": 51.509,
+   "end": 53.208,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2883616ec5.jpg",
+   "key": "own:m_2883616ec5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1545,
+   "f1": 1596
+  },
+  {
+   "start": 53.208,
+   "end": 55.472,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2883616ec5.jpg",
+   "key": "own:m_2883616ec5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1596,
+   "f1": 1664
+  },
+  {
+   "start": 55.472,
+   "end": 57.881700680272104,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_2883616ec5.jpg",
+   "key": "own:m_2883616ec5",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1664,
+   "f1": 1736
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 7.651179138321996,
+   "tag": null,
+   "onscreen": "कुफ़री या नारकंडा?",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.384,
+   "words": [
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.384,
+   "end": 2.935,
+   "words": [
+    [
+     "देखनी",
+     false
+    ],
+    [
+     "है?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.935,
+   "end": 4.873,
+   "words": [
+    [
+     "कुफ़री",
+     true
+    ],
+    [
+     "जाओगे",
+     false
+    ],
+    [
+     "तो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.873,
+   "end": 7.388,
+   "words": [
+    [
+     "शायद",
+     false
+    ],
+    [
+     "पछताओगे।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 7.651179138321996,
+   "end": 17.51077097505669,
+   "tag": "KUFRI",
+   "onscreen": "कुफ़री: 16 किमी, ~2,500 मी",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 7.651,
+   "end": 8.998,
+   "words": [
+    [
+     "कुफ़री",
+     false
+    ],
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 8.998,
+   "end": 10.846,
+   "words": [
+    [
+     "सिर्फ़",
+     false
+    ],
+    [
+     "16",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.846,
+   "end": 11.193,
+   "words": [
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.193,
+   "end": 13.156,
+   "words": [
+    [
+     "करीब",
+     false
+    ],
+    [
+     "2,500",
+     true
+    ],
+    [
+     "मीटर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.156,
+   "end": 14.58,
+   "words": [
+    [
+     "पर।",
+     false
+    ],
+    [
+     "पास",
+     false
+    ],
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.58,
+   "end": 15.928,
+   "words": [
+    [
+     "इसलिए",
+     false
+    ],
+    [
+     "भीड़",
+     true
+    ],
+    [
+     "भी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.928,
+   "end": 17.383,
+   "words": [
+    [
+     "सबसे",
+     false
+    ],
+    [
+     "ज़्यादा।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 17.51077097505669,
+   "end": 26.70997732426304,
+   "tag": null,
+   "onscreen": "16 किमी = 2-3 घंटे",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 17.511,
+   "end": 18.524,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ],
+    [
+     "वाले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.524,
+   "end": 19.862,
+   "words": [
+    [
+     "दिन",
+     false
+    ],
+    [
+     "यही",
+     false
+    ],
+    [
+     "16",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.862,
+   "end": 21.888,
+   "words": [
+    [
+     "किलोमीटर",
+     false
+    ],
+    [
+     "दो-तीन",
+     true
+    ],
+    [
+     "घंटे",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.888,
+   "end": 23.023,
+   "words": [
+    [
+     "ले",
+     false
+    ],
+    [
+     "लेते",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.023,
+   "end": 24.037,
+   "words": [
+    [
+     "ऊपर",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.037,
+   "end": 25.658,
+   "words": [
+    [
+     "हर",
+     false
+    ],
+    [
+     "हफ़्ते",
+     false
+    ],
+    [
+     "टिकती",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.658,
+   "end": 26.566,
+   "words": [
+    [
+     "भी",
+     false
+    ],
+    [
+     "नहीं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 26.709977324263036,
+   "end": 38.3359410430839,
+   "tag": "NARKANDA",
+   "onscreen": "नारकंडा: ~60 किमी, ~2,700 मी",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 26.71,
+   "end": 28.697,
+   "words": [
+    [
+     "नारकंडा",
+     true
+    ],
+    [
+     "करीब",
+     false
+    ],
+    [
+     "60",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.697,
+   "end": 30.518,
+   "words": [
+    [
+     "किलोमीटर",
+     true
+    ],
+    [
+     "आगे",
+     false
+    ],
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.518,
+   "end": 32.835,
+   "words": [
+    [
+     "लगभग",
+     false
+    ],
+    [
+     "2,700",
+     true
+    ],
+    [
+     "मीटर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.835,
+   "end": 34.408,
+   "words": [
+    [
+     "पर।",
+     false
+    ],
+    [
+     "ढाई",
+     false
+    ],
+    [
+     "घंटे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.408,
+   "end": 35.402,
+   "words": [
+    [
+     "की",
+     false
+    ],
+    [
+     "ड्राइव,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.402,
+   "end": 36.643,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ],
+    [
+     "ज़्यादा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.643,
+   "end": 38.185,
+   "words": [
+    [
+     "देर",
+     false
+    ],
+    [
+     "टिकती",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 38.3359410430839,
+   "end": 49.48569160997732,
+   "tag": "RULE",
+   "onscreen": "सुबह 8 से पहले निकलो",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 38.336,
+   "end": 40.13,
+   "words": [
+    [
+     "रूल",
+     false
+    ],
+    [
+     "सिंपल",
+     false
+    ],
+    [
+     "है:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.13,
+   "end": 41.45,
+   "words": [
+    [
+     "कुफ़री",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.45,
+   "end": 42.769,
+   "words": [
+    [
+     "की",
+     false
+    ],
+    [
+     "खबर",
+     false
+    ],
+    [
+     "हो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.769,
+   "end": 44.299,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "8",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.299,
+   "end": 46.569,
+   "words": [
+    [
+     "से",
+     true
+    ],
+    [
+     "पहले",
+     true
+    ],
+    [
+     "निकलो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.569,
+   "end": 47.888,
+   "words": [
+    [
+     "नहीं",
+     false
+    ],
+    [
+     "तो",
+     false
+    ],
+    [
+     "सीधे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 47.888,
+   "end": 49.244,
+   "words": [
+    [
+     "नारकंडा।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 49.48569160997732,
+   "end": 57.88170068027211,
+   "tag": null,
+   "onscreen": "कुफ़री या नारकंडा?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 49.486,
+   "end": 51.447,
+   "words": [
+    [
+     "बाकी",
+     false
+    ],
+    [
+     "6",
+     true
+    ],
+    [
+     "गलतियाँ",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.447,
+   "end": 53.358,
+   "words": [
+    [
+     "कैरोसेल",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 53.358,
+   "end": 55.118,
+   "words": [
+    [
+     "तुम",
+     false
+    ],
+    [
+     "कुफ़री",
+     false
+    ],
+    [
+     "वाले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 55.118,
+   "end": 56.627,
+   "words": [
+    [
+     "हो",
+     false
+    ],
+    [
+     "या",
+     false
+    ],
+    [
+     "नारकंडा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 56.627,
+   "end": 57.43,
+   "words": [
+    [
+     "वाले?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

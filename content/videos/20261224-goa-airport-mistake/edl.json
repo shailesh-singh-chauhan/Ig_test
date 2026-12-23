@@ -1,0 +1,1197 @@
+{
+ "id": "20261224-goa-airport-mistake",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 52.338,
+ "frames": 1570,
+ "voice": "content/videos/20261224-goa-airport-mistake/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261224-goa-airport-mistake/_build/music_upbeat.wav",
+ "bpm": 103.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.906,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 0,
+   "f1": 27
+  },
+  {
+   "start": 0.906,
+   "end": 1.812,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.91,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 27,
+   "f1": 54
+  },
+  {
+   "start": 1.812,
+   "end": 2.719,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.81,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 54,
+   "f1": 82
+  },
+  {
+   "start": 2.719,
+   "end": 3.625,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.72,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 82,
+   "f1": 109
+  },
+  {
+   "start": 3.625,
+   "end": 4.531,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.62,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 109,
+   "f1": 136
+  },
+  {
+   "start": 4.531,
+   "end": 5.437,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 4.53,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 136,
+   "f1": 163
+  },
+  {
+   "start": 5.437,
+   "end": 6.344,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.44,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 163,
+   "f1": 190
+  },
+  {
+   "start": 6.344,
+   "end": 7.25,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 6.34,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 190,
+   "f1": 218
+  },
+  {
+   "start": 7.25,
+   "end": 9.903,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "मोपा = नॉर्थ |",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 218,
+   "f1": 297
+  },
+  {
+   "start": 9.903,
+   "end": 12.526,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "मोपा = नॉर्थ |",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 297,
+   "f1": 376
+  },
+  {
+   "start": 12.526,
+   "end": 14.235,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "मोपा = नॉर्थ |",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 376,
+   "f1": 427
+  },
+  {
+   "start": 14.235,
+   "end": 15.893,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "मोपा = नॉर्थ |",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 427,
+   "f1": 477
+  },
+  {
+   "start": 15.893,
+   "end": 20.209,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "type": "video",
+   "path": "media/cache/maps/route_5f12160780d1af.mp4",
+   "key": "map:route_5f12160780d1af.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 3.003,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 477,
+   "f1": 606
+  },
+  {
+   "start": 20.209,
+   "end": 21.75,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 606,
+   "f1": 652
+  },
+  {
+   "start": 21.75,
+   "end": 22.983,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.23,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 652,
+   "f1": 689
+  },
+  {
+   "start": 22.983,
+   "end": 24.466,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.97,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 689,
+   "f1": 734
+  },
+  {
+   "start": 24.466,
+   "end": 25.312,
+   "beat": 2,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.54,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 734,
+   "f1": 759
+  },
+  {
+   "start": 25.312,
+   "end": 27.379,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 759,
+   "f1": 821
+  },
+  {
+   "start": 27.379,
+   "end": 29.126,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 821,
+   "f1": 874
+  },
+  {
+   "start": 29.126,
+   "end": 30.722,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 874,
+   "f1": 922
+  },
+  {
+   "start": 30.722,
+   "end": 32.313,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 922,
+   "f1": 969
+  },
+  {
+   "start": 32.313,
+   "end": 33.915,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 969,
+   "f1": 1017
+  },
+  {
+   "start": 33.915,
+   "end": 35.276,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_71f443091e.jpg",
+   "key": "own:m_71f443091e",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1017,
+   "f1": 1058
+  },
+  {
+   "start": 35.276,
+   "end": 37.282,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "TAXI",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1058,
+   "f1": 1118
+  },
+  {
+   "start": 37.282,
+   "end": 39.391,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "TAXI",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1118,
+   "f1": 1182
+  },
+  {
+   "start": 39.391,
+   "end": 41.656,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "TAXI",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1182,
+   "f1": 1250
+  },
+  {
+   "start": 41.656,
+   "end": 43.903,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "TAXI",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1250,
+   "f1": 1317
+  },
+  {
+   "start": 43.903,
+   "end": 46.019,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1317,
+   "f1": 1381
+  },
+  {
+   "start": 46.019,
+   "end": 48.592,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1381,
+   "f1": 1458
+  },
+  {
+   "start": 48.592,
+   "end": 50.097,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1458,
+   "f1": 1503
+  },
+  {
+   "start": 50.097,
+   "end": 52.338435374149654,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1503,
+   "f1": 1570
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 7.249818594104308,
+   "tag": null,
+   "onscreen": "गोवा: 2 एयरपोर्ट",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.517,
+   "words": [
+    [
+     "गोवा",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "सबसे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.517,
+   "end": 3.438,
+   "words": [
+    [
+     "महँगी",
+     false
+    ],
+    [
+     "गलती?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.438,
+   "end": 5.967,
+   "words": [
+    [
+     "गलत",
+     true
+    ],
+    [
+     "एयरपोर्ट",
+     true
+    ],
+    [
+     "बुक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.967,
+   "end": 7.025,
+   "words": [
+    [
+     "करना।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 7.249818594104308,
+   "end": 15.892698412698412,
+   "tag": null,
+   "onscreen": "मोपा = नॉर्थ | डाबोलिम = बीच में",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 7.25,
+   "end": 8.152,
+   "words": [
+    [
+     "गोवा",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "दो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 8.152,
+   "end": 10.316,
+   "words": [
+    [
+     "एयरपोर्ट",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ],
+    [
+     "मोपा",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.316,
+   "end": 12.075,
+   "words": [
+    [
+     "एकदम",
+     false
+    ],
+    [
+     "नॉर्थ",
+     false
+    ],
+    [
+     "में,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.075,
+   "end": 13.879,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "डाबोलिम",
+     true
+    ],
+    [
+     "बीच",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.879,
+   "end": 14.285,
+   "words": [
+    [
+     "में,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.285,
+   "end": 15.712,
+   "words": [
+    [
+     "वास्को",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "पास।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 15.892698412698412,
+   "end": 25.311995464852608,
+   "tag": null,
+   "onscreen": "मोपा > पालोलेम: 2.5-3 घंटे",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 15.893,
+   "end": 17.434,
+   "words": [
+    [
+     "स्टे",
+     false
+    ],
+    [
+     "साउथ",
+     false
+    ],
+    [
+     "गोवा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.434,
+   "end": 18.462,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "है",
+     false
+    ],
+    [
+     "और",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.462,
+   "end": 19.952,
+   "words": [
+    [
+     "मोपा",
+     false
+    ],
+    [
+     "उतरे,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.952,
+   "end": 21.75,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "पालोलेम",
+     false
+    ],
+    [
+     "तक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.75,
+   "end": 22.983,
+   "words": [
+    [
+     "ढाई",
+     true
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "3",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.983,
+   "end": 24.524,
+   "words": [
+    [
+     "घंटे",
+     true
+    ],
+    [
+     "सिर्फ़",
+     false
+    ],
+    [
+     "कैब",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.524,
+   "end": 25.081,
+   "words": [
+    [
+     "में।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 25.311995464852608,
+   "end": 35.27630385487528,
+   "tag": "RULE",
+   "onscreen": "नॉर्थ = मोपा | साउथ = डाबोलिम",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 25.312,
+   "end": 26.598,
+   "words": [
+    [
+     "सिंपल",
+     false
+    ],
+    [
+     "रूल:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.598,
+   "end": 27.44,
+   "words": [
+    [
+     "अंजुना,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.44,
+   "end": 29.214,
+   "words": [
+    [
+     "अरम्बोल",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "तरफ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 29.214,
+   "end": 30.5,
+   "words": [
+    [
+     "रुक",
+     false
+    ],
+    [
+     "रहे",
+     false
+    ],
+    [
+     "हो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.5,
+   "end": 32.363,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "मोपा।",
+     true
+    ],
+    [
+     "अगोंडा,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.363,
+   "end": 33.915,
+   "words": [
+    [
+     "पालोलेम",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "लिए",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.915,
+   "end": 35.102,
+   "words": [
+    [
+     "डाबोलिम।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 35.27630385487528,
+   "end": 43.90342403628117,
+   "tag": "TAXI",
+   "onscreen": "रेट पहले फ़िक्स करो",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 35.276,
+   "end": 36.384,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "टैक्सी",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.384,
+   "end": 37.934,
+   "words": [
+    [
+     "बैठने",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "पहले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 37.934,
+   "end": 39.441,
+   "words": [
+    [
+     "रेट",
+     false
+    ],
+    [
+     "फ़िक्स",
+     false
+    ],
+    [
+     "करो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.441,
+   "end": 40.992,
+   "words": [
+    [
+     "या",
+     false
+    ],
+    [
+     "एयरपोर्ट",
+     false
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.992,
+   "end": 42.986,
+   "words": [
+    [
+     "प्रीपेड",
+     true
+    ],
+    [
+     "काउंटर",
+     true
+    ],
+    [
+     "यूज़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.986,
+   "end": 43.729,
+   "words": [
+    [
+     "करो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 43.90342403628117,
+   "end": 52.338435374149654,
+   "tag": null,
+   "onscreen": "नॉर्थ या साउथ?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 43.903,
+   "end": 46.005,
+   "words": [
+    [
+     "बाकी",
+     false
+    ],
+    [
+     "5",
+     true
+    ],
+    [
+     "गलतियाँ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.005,
+   "end": 48.053,
+   "words": [
+    [
+     "कैरोसेल",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 48.053,
+   "end": 49.67,
+   "words": [
+    [
+     "तुम",
+     false
+    ],
+    [
+     "नॉर्थ",
+     true
+    ],
+    [
+     "वाले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.67,
+   "end": 51.018,
+   "words": [
+    [
+     "हो",
+     false
+    ],
+    [
+     "या",
+     false
+    ],
+    [
+     "साउथ",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.018,
+   "end": 51.857,
+   "words": [
+    [
+     "वाले?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}
