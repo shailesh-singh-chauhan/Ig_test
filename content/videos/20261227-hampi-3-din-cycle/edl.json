@@ -1,0 +1,1335 @@
+{
+ "id": "20261227-hampi-3-din-cycle",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 65.323,
+ "frames": 1960,
+ "voice": "content/videos/20261227-hampi-3-din-cycle/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261227-hampi-3-din-cycle/_build/music_upbeat.wav",
+ "bpm": 102.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.176,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 0,
+   "f1": 35
+  },
+  {
+   "start": 1.176,
+   "end": 2.183,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 35,
+   "f1": 65
+  },
+  {
+   "start": 2.183,
+   "end": 2.805,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 65,
+   "f1": 84
+  },
+  {
+   "start": 2.805,
+   "end": 4.118,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 84,
+   "f1": 124
+  },
+  {
+   "start": 4.118,
+   "end": 4.706,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 124,
+   "f1": 141
+  },
+  {
+   "start": 4.706,
+   "end": 5.725,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 141,
+   "f1": 172
+  },
+  {
+   "start": 5.725,
+   "end": 6.298,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 172,
+   "f1": 189
+  },
+  {
+   "start": 6.298,
+   "end": 7.059,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 189,
+   "f1": 212
+  },
+  {
+   "start": 7.059,
+   "end": 8.594,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "हम्पी: 3 दिन",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 212,
+   "f1": 258
+  },
+  {
+   "start": 8.594,
+   "end": 12.941,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_8a1a086b7b0da0.mp4",
+   "key": "map:route_8a1a086b7b0da0.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 2.691,
+     "kind": "tick"
+    },
+    {
+     "t": 3.024,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 258,
+   "f1": 388
+  },
+  {
+   "start": 12.941,
+   "end": 14.706,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_ef0e36891ab4eb.mp4",
+   "key": "map:route_ef0e36891ab4eb.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 388,
+   "f1": 441
+  },
+  {
+   "start": 14.706,
+   "end": 16.249,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_c5041a9fb71159.mp4",
+   "key": "map:route_c5041a9fb71159.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 441,
+   "f1": 487
+  },
+  {
+   "start": 16.249,
+   "end": 18.336,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_77f76a5cac90ad.mp4",
+   "key": "map:route_77f76a5cac90ad.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 487,
+   "f1": 550
+  },
+  {
+   "start": 18.336,
+   "end": 20.0,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 1",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 550,
+   "f1": 600
+  },
+  {
+   "start": 20.0,
+   "end": 21.895,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 1",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 600,
+   "f1": 657
+  },
+  {
+   "start": 21.895,
+   "end": 24.183,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 1",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 657,
+   "f1": 725
+  },
+  {
+   "start": 24.183,
+   "end": 26.971,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 1",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 725,
+   "f1": 809
+  },
+  {
+   "start": 26.971,
+   "end": 28.824,
+   "beat": 3,
+   "energy": "high",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 2",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 809,
+   "f1": 865
+  },
+  {
+   "start": 28.824,
+   "end": 30.747,
+   "beat": 3,
+   "energy": "high",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 2",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 865,
+   "f1": 922
+  },
+  {
+   "start": 30.747,
+   "end": 31.628,
+   "beat": 3,
+   "energy": "high",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_106322438.jpg",
+   "key": "wikimedia:106322438",
+   "fit": true,
+   "credit": "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 922,
+   "f1": 949
+  },
+  {
+   "start": 31.628,
+   "end": 33.408,
+   "beat": 3,
+   "energy": "high",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_106322438.jpg",
+   "key": "wikimedia:106322438",
+   "fit": true,
+   "credit": "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 949,
+   "f1": 1002
+  },
+  {
+   "start": 33.408,
+   "end": 34.567,
+   "beat": 3,
+   "energy": "high",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 2",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1002,
+   "f1": 1037
+  },
+  {
+   "start": 34.567,
+   "end": 36.516,
+   "beat": 3,
+   "energy": "high",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 2",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1037,
+   "f1": 1095
+  },
+  {
+   "start": 36.516,
+   "end": 38.504,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 3",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1095,
+   "f1": 1155
+  },
+  {
+   "start": 38.504,
+   "end": 40.399,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 3",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1155,
+   "f1": 1212
+  },
+  {
+   "start": 40.399,
+   "end": 42.216,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 3",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1212,
+   "f1": 1266
+  },
+  {
+   "start": 42.216,
+   "end": 44.287,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 3",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1266,
+   "f1": 1329
+  },
+  {
+   "start": 44.287,
+   "end": 45.882,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 3",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1329,
+   "f1": 1376
+  },
+  {
+   "start": 45.882,
+   "end": 48.522,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DAY 3",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1376,
+   "f1": 1456
+  },
+  {
+   "start": 48.522,
+   "end": 51.421,
+   "beat": 5,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_95961370.jpg",
+   "key": "wikimedia:95961370",
+   "fit": true,
+   "credit": "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Huge_granite_rock_boulders_amidst_palm_trees_in_Hampi_landscape.jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1456,
+   "f1": 1543
+  },
+  {
+   "start": 51.421,
+   "end": 53.529,
+   "beat": 5,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_95961368.jpg",
+   "key": "wikimedia:95961368",
+   "fit": true,
+   "credit": "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Huge_granite_rock_boulders_amidst_palm_trees_in_Hampi_rocky_landscape.jpg",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1543,
+   "f1": 1606
+  },
+  {
+   "start": 53.529,
+   "end": 56.543,
+   "beat": 5,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_95961367.jpg",
+   "key": "wikimedia:95961367",
+   "fit": true,
+   "credit": "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Huge_granite_rock_boulders_in_Hampi_rocky_landscape.jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1606,
+   "f1": 1696
+  },
+  {
+   "start": 56.543,
+   "end": 59.219,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "साइकिल या स्कूटी?",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1696,
+   "f1": 1777
+  },
+  {
+   "start": 59.219,
+   "end": 61.377,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "साइकिल या स्कूटी?",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1777,
+   "f1": 1841
+  },
+  {
+   "start": 61.377,
+   "end": 63.529,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "साइकिल या स्कूटी?",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1841,
+   "f1": 1906
+  },
+  {
+   "start": 63.529,
+   "end": 65.32301587301586,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "साइकिल या स्कूटी?",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1906,
+   "f1": 1960
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.593696145124715,
+   "tag": null,
+   "onscreen": "हम्पी: 3 दिन",
+   "progress": 14
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.431,
+   "words": [
+    [
+     "एक",
+     false
+    ],
+    [
+     "रात",
+     false
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.431,
+   "end": 2.233,
+   "words": [
+    [
+     "ट्रेन,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.233,
+   "end": 4.18,
+   "words": [
+    [
+     "एक",
+     false
+    ],
+    [
+     "साइकिल,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.18,
+   "end": 6.298,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "500",
+     true
+    ],
+    [
+     "साल",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.298,
+   "end": 8.316,
+   "words": [
+    [
+     "पुराना",
+     false
+    ],
+    [
+     "शहर।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.593696145124715,
+   "end": 18.335555555555555,
+   "tag": "REACH",
+   "onscreen": "बेंगलुरु > होसपेट: रात की ट्रेन",
+   "progress": 29
+  },
+  {
+   "type": "caption",
+   "start": 8.594,
+   "end": 10.091,
+   "words": [
+    [
+     "बेंगलुरु",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "रात",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.091,
+   "end": 11.587,
+   "words": [
+    [
+     "की",
+     false
+    ],
+    [
+     "ट्रेन",
+     false
+    ],
+    [
+     "होसपेट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.587,
+   "end": 12.186,
+   "words": [
+    [
+     "तक,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.186,
+   "end": 13.426,
+   "words": [
+    [
+     "करीब",
+     false
+    ],
+    [
+     "8",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.426,
+   "end": 15.18,
+   "words": [
+    [
+     "10",
+     true
+    ],
+    [
+     "घंटे।",
+     false
+    ],
+    [
+     "वहाँ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.18,
+   "end": 16.249,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "हम्पी",
+     false
+    ],
+    [
+     "सिर्फ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.249,
+   "end": 18.174,
+   "words": [
+    [
+     "13",
+     true
+    ],
+    [
+     "किलोमीटर।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 18.33555555555555,
+   "end": 26.971201814058954,
+   "tag": "DAY 1",
+   "onscreen": "Day 1: विरुपाक्ष + हेमकूट",
+   "progress": 43
+  },
+  {
+   "type": "caption",
+   "start": 18.336,
+   "end": 20.031,
+   "words": [
+    [
+     "पहला",
+     false
+    ],
+    [
+     "दिन",
+     false
+    ],
+    [
+     "बाज़ार",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.031,
+   "end": 21.259,
+   "words": [
+    [
+     "वाली",
+     false
+    ],
+    [
+     "साइड:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.259,
+   "end": 23.547,
+   "words": [
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "विरुपाक्ष",
+     true
+    ],
+    [
+     "मंदिर,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.547,
+   "end": 25.03,
+   "words": [
+    [
+     "शाम",
+     false
+    ],
+    [
+     "को",
+     false
+    ],
+    [
+     "हेमकूट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.03,
+   "end": 26.813,
+   "words": [
+    [
+     "हिल",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "सनसेट।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 26.97120181405895,
+   "end": 36.5163492063492,
+   "tag": "DAY 2",
+   "onscreen": "Day 2: विट्ठल मंदिर",
+   "progress": 57
+  },
+  {
+   "type": "caption",
+   "start": 26.971,
+   "end": 28.911,
+   "words": [
+    [
+     "दूसरा",
+     false
+    ],
+    [
+     "दिन",
+     false
+    ],
+    [
+     "नदी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.911,
+   "end": 30.797,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "साथ",
+     false
+    ],
+    [
+     "पैदल,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.797,
+   "end": 33.458,
+   "words": [
+    [
+     "विट्ठल",
+     true
+    ],
+    [
+     "मंदिर",
+     true
+    ],
+    [
+     "तक।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.458,
+   "end": 35.121,
+   "words": [
+    [
+     "पत्थर",
+     true
+    ],
+    [
+     "का",
+     true
+    ],
+    [
+     "रथ",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.121,
+   "end": 36.253,
+   "words": [
+    [
+     "यहीं",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 36.5163492063492,
+   "end": 48.52222222222221,
+   "tag": "DAY 3",
+   "onscreen": "Day 3: साइकिल पर रॉयल सेंटर",
+   "progress": 71
+  },
+  {
+   "type": "caption",
+   "start": 36.516,
+   "end": 38.504,
+   "words": [
+    [
+     "तीसरा",
+     false
+    ],
+    [
+     "दिन",
+     false
+    ],
+    [
+     "साइकिल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.504,
+   "end": 40.449,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "रॉयल",
+     false
+    ],
+    [
+     "सेंटर:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.449,
+   "end": 42.216,
+   "words": [
+    [
+     "लोटस",
+     true
+    ],
+    [
+     "महल",
+     true
+    ],
+    [
+     "और",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.216,
+   "end": 44.337,
+   "words": [
+    [
+     "हाथियों",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "अस्तबल।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.337,
+   "end": 46.634,
+   "words": [
+    [
+     "साइकिल",
+     false
+    ],
+    [
+     "करीब",
+     false
+    ],
+    [
+     "₹100",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.634,
+   "end": 48.348,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "₹200",
+     true
+    ],
+    [
+     "रोज़।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 48.52222222222221,
+   "end": 56.5434013605442,
+   "tag": "TIP",
+   "onscreen": "12-3 बजे धूप से बचो",
+   "progress": 86
+  },
+  {
+   "type": "caption",
+   "start": 48.522,
+   "end": 49.831,
+   "words": [
+    [
+     "बस",
+     false
+    ],
+    [
+     "12",
+     true
+    ],
+    [
+     "से",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.831,
+   "end": 50.953,
+   "words": [
+    [
+     "3",
+     true
+    ],
+    [
+     "बजे",
+     false
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 50.953,
+   "end": 52.309,
+   "words": [
+    [
+     "धूप",
+     false
+    ],
+    [
+     "से",
+     true
+    ],
+    [
+     "बचो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 52.309,
+   "end": 53.712,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "अंधेरे",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 53.712,
+   "end": 55.348,
+   "words": [
+    [
+     "पत्थरों",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "मत",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 55.348,
+   "end": 56.349,
+   "words": [
+    [
+     "उतरो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 56.54340136054421,
+   "end": 65.32301587301586,
+   "tag": null,
+   "onscreen": "साइकिल या स्कूटी?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 56.543,
+   "end": 58.55,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "और",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 58.55,
+   "end": 61.427,
+   "words": [
+    [
+     "खर्चा",
+     false
+    ],
+    [
+     "कैरोसेल",
+     false
+    ],
+    [
+     "में।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 61.427,
+   "end": 63.768,
+   "words": [
+    [
+     "साइकिल",
+     true
+    ],
+    [
+     "लोगे",
+     false
+    ],
+    [
+     "या",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 63.768,
+   "end": 64.737,
+   "words": [
+    [
+     "स्कूटी?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Huge_granite_rock_boulders_amidst_palm_trees_in_Hampi_landscape.jpg",
+  "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Huge_granite_rock_boulders_amidst_palm_trees_in_Hampi_rocky_landscape.jpg",
+  "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Huge_granite_rock_boulders_in_Hampi_rocky_landscape.jpg",
+  "Photo by Vyacheslav Argenberg (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

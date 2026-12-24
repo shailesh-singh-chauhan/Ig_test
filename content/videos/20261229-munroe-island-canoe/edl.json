@@ -1,0 +1,1215 @@
+{
+ "id": "20261229-munroe-island-canoe",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 60.328,
+ "frames": 1810,
+ "voice": "content/videos/20261229-munroe-island-canoe/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261229-munroe-island-canoe/_build/music_upbeat.wav",
+ "bpm": 112.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.071,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बिना हाउसबोट के",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 0,
+   "f1": 32
+  },
+  {
+   "start": 1.071,
+   "end": 2.8,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बिना हाउसबोट के",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 32,
+   "f1": 84
+  },
+  {
+   "start": 2.8,
+   "end": 3.432,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बिना हाउसबोट के",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 84,
+   "f1": 103
+  },
+  {
+   "start": 3.432,
+   "end": 4.821,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बिना हाउसबोट के",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 103,
+   "f1": 145
+  },
+  {
+   "start": 4.821,
+   "end": 5.357,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "बिना हाउसबोट के",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 145,
+   "f1": 161
+  },
+  {
+   "start": 5.357,
+   "end": 6.282,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/wikimedia_169298507.jpg",
+   "key": "wikimedia:169298507",
+   "fit": true,
+   "credit": "Photo by Mohammad Anees Qamar (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:View_of_Munroe_Island,_Kerala,_India.jpg",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 161,
+   "f1": 188
+  },
+  {
+   "start": 6.282,
+   "end": 7.155,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/wikimedia_169298507.jpg",
+   "key": "wikimedia:169298507",
+   "fit": true,
+   "credit": "Photo by Mohammad Anees Qamar (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:View_of_Munroe_Island,_Kerala,_India.jpg",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 188,
+   "f1": 215
+  },
+  {
+   "start": 7.155,
+   "end": 7.736,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/wikimedia_169298507.jpg",
+   "key": "wikimedia:169298507",
+   "fit": true,
+   "credit": "Photo by Mohammad Anees Qamar (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:View_of_Munroe_Island,_Kerala,_India.jpg",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 215,
+   "f1": 232
+  },
+  {
+   "start": 7.736,
+   "end": 8.612,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/wikimedia_169298507.jpg",
+   "key": "wikimedia:169298507",
+   "fit": true,
+   "credit": "Photo by Mohammad Anees Qamar (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:View_of_Munroe_Island,_Kerala,_India.jpg",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 232,
+   "f1": 258
+  },
+  {
+   "start": 8.612,
+   "end": 11.127,
+   "beat": 1,
+   "energy": "low",
+   "role": "setup",
+   "type": "card",
+   "ghost": "WHERE",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 258,
+   "f1": 334
+  },
+  {
+   "start": 11.127,
+   "end": 13.167,
+   "beat": 1,
+   "energy": "low",
+   "role": "setup",
+   "type": "card",
+   "ghost": "WHERE",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 334,
+   "f1": 395
+  },
+  {
+   "start": 13.167,
+   "end": 15.261,
+   "beat": 1,
+   "energy": "low",
+   "role": "setup",
+   "type": "card",
+   "ghost": "WHERE",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 395,
+   "f1": 458
+  },
+  {
+   "start": 15.261,
+   "end": 18.156,
+   "beat": 1,
+   "energy": "low",
+   "role": "setup",
+   "type": "card",
+   "ghost": "WHERE",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 458,
+   "f1": 545
+  },
+  {
+   "start": 18.156,
+   "end": 21.429,
+   "beat": 2,
+   "energy": "low",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DO THIS",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 545,
+   "f1": 643
+  },
+  {
+   "start": 21.429,
+   "end": 23.571,
+   "beat": 2,
+   "energy": "low",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DO THIS",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 643,
+   "f1": 707
+  },
+  {
+   "start": 23.571,
+   "end": 25.674,
+   "beat": 2,
+   "energy": "low",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DO THIS",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 707,
+   "f1": 770
+  },
+  {
+   "start": 25.674,
+   "end": 28.688,
+   "beat": 2,
+   "energy": "low",
+   "role": "detail",
+   "type": "card",
+   "ghost": "DO THIS",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 770,
+   "f1": 861
+  },
+  {
+   "start": 28.688,
+   "end": 29.594,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "COST",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 861,
+   "f1": 888
+  },
+  {
+   "start": 29.594,
+   "end": 31.071,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "COST",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 888,
+   "f1": 932
+  },
+  {
+   "start": 31.071,
+   "end": 32.143,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/wikimedia_137729950.jpg",
+   "key": "wikimedia:137729950",
+   "fit": true,
+   "credit": "Photo by Paul Arps from The Netherlands (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Houseboat_on_Alleppey_backwaters_(Kerala,_India_2023)_(52703799562).jpg",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 932,
+   "f1": 964
+  },
+  {
+   "start": 32.143,
+   "end": 33.214,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/wikimedia_137729944.jpg",
+   "key": "wikimedia:137729944",
+   "fit": true,
+   "credit": "Photo by Paul Arps from The Netherlands (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Houseboat_on_Alleppey_backwaters_(Kerala,_India_2023)_(52703799587).jpg",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 964,
+   "f1": 996
+  },
+  {
+   "start": 33.214,
+   "end": 34.695,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/wikimedia_137729899.jpg",
+   "key": "wikimedia:137729899",
+   "fit": true,
+   "credit": "Photo by Paul Arps from The Netherlands (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Houseboat_on_Alleppey_backwaters_(Kerala,_India_2023)_(52703799657).jpg",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 996,
+   "f1": 1041
+  },
+  {
+   "start": 34.695,
+   "end": 36.429,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "COST",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1041,
+   "f1": 1093
+  },
+  {
+   "start": 36.429,
+   "end": 37.5,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "COST",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1093,
+   "f1": 1125
+  },
+  {
+   "start": 37.5,
+   "end": 38.571,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "COST",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1125,
+   "f1": 1157
+  },
+  {
+   "start": 38.571,
+   "end": 40.125,
+   "beat": 3,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "COST",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1157,
+   "f1": 1204
+  },
+  {
+   "start": 40.125,
+   "end": 45.136,
+   "beat": 4,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_582d59278ef986.mp4",
+   "key": "map:route_582d59278ef986.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 3.475,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 1204,
+   "f1": 1354
+  },
+  {
+   "start": 45.136,
+   "end": 46.607,
+   "beat": 4,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_6e36b2fb876562.mp4",
+   "key": "map:route_6e36b2fb876562.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 1354,
+   "f1": 1398
+  },
+  {
+   "start": 46.607,
+   "end": 48.214,
+   "beat": 4,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_79efc5b0ae32bb.mp4",
+   "key": "map:route_79efc5b0ae32bb.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 1398,
+   "f1": 1446
+  },
+  {
+   "start": 48.214,
+   "end": 50.077,
+   "beat": 4,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_40d735d64605dc.mp4",
+   "key": "map:route_40d735d64605dc.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [],
+   "ai": false,
+   "f0": 1446,
+   "f1": 1502
+  },
+  {
+   "start": 50.077,
+   "end": 51.429,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "हाउसबोट या कैनो?",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1502,
+   "f1": 1543
+  },
+  {
+   "start": 51.429,
+   "end": 53.036,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "हाउसबोट या कैनो?",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1543,
+   "f1": 1591
+  },
+  {
+   "start": 53.036,
+   "end": 55.009,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "हाउसबोट या कैनो?",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1591,
+   "f1": 1650
+  },
+  {
+   "start": 55.009,
+   "end": 57.857,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "हाउसबोट या कैनो?",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1650,
+   "f1": 1736
+  },
+  {
+   "start": 57.857,
+   "end": 60.327891156462584,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "हाउसबोट या कैनो?",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1736,
+   "f1": 1810
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.61249433106576,
+   "tag": null,
+   "onscreen": "बिना हाउसबोट के बैकवॉटर्स",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 2.85,
+   "words": [
+    [
+     "केरल",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "बैकवॉटर्स,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.85,
+   "end": 5.41,
+   "words": [
+    [
+     "बिना",
+     true
+    ],
+    [
+     "हाउसबोट",
+     true
+    ],
+    [
+     "के,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.41,
+   "end": 6.573,
+   "words": [
+    [
+     "आधे",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "भी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.573,
+   "end": 8.327,
+   "words": [
+    [
+     "कम",
+     false
+    ],
+    [
+     "खर्चे",
+     false
+    ],
+    [
+     "में।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.61249433106576,
+   "end": 18.155759637188208,
+   "tag": "WHERE",
+   "onscreen": "मुनरो आइलैंड, कोल्लम",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 8.612,
+   "end": 9.921,
+   "words": [
+    [
+     "ये",
+     false
+    ],
+    [
+     "है",
+     false
+    ],
+    [
+     "मुनरो",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.921,
+   "end": 11.177,
+   "words": [
+    [
+     "आइलैंड,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.177,
+   "end": 13.167,
+   "words": [
+    [
+     "कोल्लम",
+     false
+    ],
+    [
+     "में।",
+     false
+    ],
+    [
+     "यहाँ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.167,
+   "end": 15.261,
+   "words": [
+    [
+     "अष्टमुडी",
+     true
+    ],
+    [
+     "झील",
+     false
+    ],
+    [
+     "और",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.261,
+   "end": 17.355,
+   "words": [
+    [
+     "कल्लडा",
+     false
+    ],
+    [
+     "नदी",
+     false
+    ],
+    [
+     "मिलते",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.355,
+   "end": 17.916,
+   "words": [
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 18.155759637188208,
+   "end": 28.68809523809524,
+   "tag": "DO THIS",
+   "onscreen": "सुबह 6:30, 2-3 घंटे",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 18.156,
+   "end": 19.981,
+   "words": [
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "साढ़े",
+     true
+    ],
+    [
+     "6",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.981,
+   "end": 21.323,
+   "words": [
+    [
+     "बजे",
+     false
+    ],
+    [
+     "कैनो",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.323,
+   "end": 23.631,
+   "words": [
+    [
+     "बैठो।",
+     false
+    ],
+    [
+     "दो-तीन",
+     false
+    ],
+    [
+     "घंटे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.631,
+   "end": 25.724,
+   "words": [
+    [
+     "पतली",
+     true
+    ],
+    [
+     "नहरों",
+     true
+    ],
+    [
+     "में,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.724,
+   "end": 27.066,
+   "words": [
+    [
+     "घरों",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "ठीक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.066,
+   "end": 28.439,
+   "words": [
+    [
+     "सामने",
+     false
+    ],
+    [
+     "से।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 28.688095238095237,
+   "end": 40.125464852607706,
+   "tag": "COST",
+   "onscreen": "कैनो ₹500-1,500 | हाउसबोट ₹8,000+",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 28.688,
+   "end": 29.644,
+   "words": [
+    [
+     "खर्चा?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 29.644,
+   "end": 31.876,
+   "words": [
+    [
+     "कैनो",
+     false
+    ],
+    [
+     "करीब",
+     false
+    ],
+    [
+     "₹500",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.876,
+   "end": 33.789,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "₹1,500",
+     true
+    ],
+    [
+     "प्रति",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.789,
+   "end": 36.339,
+   "words": [
+    [
+     "व्यक्ति।",
+     false
+    ],
+    [
+     "हाउसबोट",
+     false
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.339,
+   "end": 38.518,
+   "words": [
+    [
+     "एक",
+     false
+    ],
+    [
+     "रात",
+     false
+    ],
+    [
+     "₹8,000",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.518,
+   "end": 39.88,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "ऊपर।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 40.125464852607706,
+   "end": 50.077460317460314,
+   "tag": "REACH",
+   "onscreen": "कोल्लम से ~25 किमी",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 40.125,
+   "end": 41.779,
+   "words": [
+    [
+     "कोल्लम",
+     false
+    ],
+    [
+     "स्टेशन",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.779,
+   "end": 44.663,
+   "words": [
+    [
+     "करीब",
+     false
+    ],
+    [
+     "25",
+     true
+    ],
+    [
+     "किलोमीटर।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.663,
+   "end": 46.081,
+   "words": [
+    [
+     "रात",
+     false
+    ],
+    [
+     "होमस्टे",
+     true
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.081,
+   "end": 46.743,
+   "words": [
+    [
+     "रुको,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.743,
+   "end": 48.161,
+   "words": [
+    [
+     "ताकि",
+     false
+    ],
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 48.161,
+   "end": 49.879,
+   "words": [
+    [
+     "कैनो",
+     false
+    ],
+    [
+     "छूटे",
+     false
+    ],
+    [
+     "नहीं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 50.077460317460314,
+   "end": 60.327891156462584,
+   "tag": null,
+   "onscreen": "हाउसबोट या कैनो?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 50.077,
+   "end": 51.674,
+   "words": [
+    [
+     "डेढ़",
+     true
+    ],
+    [
+     "दिन",
+     true
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.674,
+   "end": 54.229,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "कैरोसेल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 54.229,
+   "end": 56.975,
+   "words": [
+    [
+     "में।",
+     false
+    ],
+    [
+     "हाउसबोट",
+     false
+    ],
+    [
+     "या",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 56.975,
+   "end": 57.87,
+   "words": [
+    [
+     "कैनो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 57.87,
+   "end": 59.766,
+   "words": [
+    [
+     "तुम्हारा",
+     false
+    ],
+    [
+     "वोट?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Mohammad Anees Qamar (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:View_of_Munroe_Island,_Kerala,_India.jpg",
+  "Photo by Paul Arps from The Netherlands (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Houseboat_on_Alleppey_backwaters_(Kerala,_India_2023)_(52703799562).jpg",
+  "Photo by Paul Arps from The Netherlands (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Houseboat_on_Alleppey_backwaters_(Kerala,_India_2023)_(52703799587).jpg",
+  "Photo by Paul Arps from The Netherlands (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Houseboat_on_Alleppey_backwaters_(Kerala,_India_2023)_(52703799657).jpg"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}
