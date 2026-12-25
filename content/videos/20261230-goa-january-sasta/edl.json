@@ -1,0 +1,1285 @@
+{
+ "id": "20261230-goa-january-sasta",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 58.076,
+ "frames": 1742,
+ "voice": "content/videos/20261230-goa-january-sasta/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261230-goa-january-sasta/_build/music_upbeat.wav",
+ "bpm": 101.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.74,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 0,
+   "f1": 22
+  },
+  {
+   "start": 0.74,
+   "end": 1.782,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.04,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 22,
+   "f1": 53
+  },
+  {
+   "start": 1.782,
+   "end": 2.517,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.47,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 53,
+   "f1": 76
+  },
+  {
+   "start": 2.517,
+   "end": 3.564,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.14,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 76,
+   "f1": 107
+  },
+  {
+   "start": 3.564,
+   "end": 4.293,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.92,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 107,
+   "f1": 129
+  },
+  {
+   "start": 4.293,
+   "end": 5.347,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.27,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 129,
+   "f1": 160
+  },
+  {
+   "start": 5.347,
+   "end": 5.941,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.56,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 160,
+   "f1": 178
+  },
+  {
+   "start": 5.941,
+   "end": 6.736,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.56,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 178,
+   "f1": 202
+  },
+  {
+   "start": 6.736,
+   "end": 8.188,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_1ae8f1cc37.mov",
+   "key": "own:m_1ae8f1cc37",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.13,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 202,
+   "f1": 246
+  },
+  {
+   "start": 8.188,
+   "end": 9.869,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_956f724cac.mp4",
+   "key": "own:m_956f724cac",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 246,
+   "f1": 296
+  },
+  {
+   "start": 9.869,
+   "end": 11.881,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_956f724cac.mp4",
+   "key": "own:m_956f724cac",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 22.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 296,
+   "f1": 356
+  },
+  {
+   "start": 11.881,
+   "end": 14.106,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_956f724cac.mp4",
+   "key": "own:m_956f724cac",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.22,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 356,
+   "f1": 423
+  },
+  {
+   "start": 14.106,
+   "end": 15.837,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_956f724cac.mp4",
+   "key": "own:m_956f724cac",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 23.73,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 423,
+   "f1": 475
+  },
+  {
+   "start": 15.837,
+   "end": 17.822,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_956f724cac.mp4",
+   "key": "own:m_956f724cac",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.97,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 475,
+   "f1": 535
+  },
+  {
+   "start": 17.822,
+   "end": 19.026,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/m_956f724cac.mp4",
+   "key": "own:m_956f724cac",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 24.41,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 535,
+   "f1": 571
+  },
+  {
+   "start": 19.026,
+   "end": 20.198,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 571,
+   "f1": 606
+  },
+  {
+   "start": 20.198,
+   "end": 21.637,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_f2e2dcbf3c.jpg",
+   "key": "own:m_f2e2dcbf3c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 606,
+   "f1": 649
+  },
+  {
+   "start": 21.637,
+   "end": 23.508,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/m_c1ceb1bbbc.mp4",
+   "key": "own:m_c1ceb1bbbc",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.5,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 649,
+   "f1": 705
+  },
+  {
+   "start": 23.508,
+   "end": 24.95,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 705,
+   "f1": 748
+  },
+  {
+   "start": 24.95,
+   "end": 26.267,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_e25effde7b.jpg",
+   "key": "own:m_e25effde7b",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 748,
+   "f1": 788
+  },
+  {
+   "start": 26.267,
+   "end": 27.548,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_f2e2dcbf3c.jpg",
+   "key": "own:m_f2e2dcbf3c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 788,
+   "f1": 826
+  },
+  {
+   "start": 27.548,
+   "end": 28.73,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/library/photos/m_f2e2dcbf3c.jpg",
+   "key": "own:m_f2e2dcbf3c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 826,
+   "f1": 862
+  },
+  {
+   "start": 28.73,
+   "end": 30.297,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/m_c1ceb1bbbc.mp4",
+   "key": "own:m_c1ceb1bbbc",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.37,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 862,
+   "f1": 909
+  },
+  {
+   "start": 30.297,
+   "end": 32.101,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/m_c1ceb1bbbc.mp4",
+   "key": "own:m_c1ceb1bbbc",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.66,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 909,
+   "f1": 963
+  },
+  {
+   "start": 32.101,
+   "end": 33.571,
+   "beat": 3,
+   "energy": "high",
+   "role": "recap",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 963,
+   "f1": 1007
+  },
+  {
+   "start": 33.571,
+   "end": 35.644,
+   "beat": 3,
+   "energy": "high",
+   "role": "recap",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.07,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1007,
+   "f1": 1069
+  },
+  {
+   "start": 35.644,
+   "end": 37.158,
+   "beat": 3,
+   "energy": "high",
+   "role": "recap",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.03,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1069,
+   "f1": 1115
+  },
+  {
+   "start": 37.158,
+   "end": 38.614,
+   "beat": 3,
+   "energy": "high",
+   "role": "recap",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 4.37,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1115,
+   "f1": 1158
+  },
+  {
+   "start": 38.614,
+   "end": 40.688,
+   "beat": 3,
+   "energy": "high",
+   "role": "recap",
+   "path": "media/cache/m_e50bc945b4.mp4",
+   "key": "own:m_e50bc945b4",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.84,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1158,
+   "f1": 1221
+  },
+  {
+   "start": 40.688,
+   "end": 43.57,
+   "beat": 4,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/library/photos/m_15d6c2aed0.jpg",
+   "key": "own:m_15d6c2aed0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1221,
+   "f1": 1307
+  },
+  {
+   "start": 43.57,
+   "end": 46.337,
+   "beat": 4,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/library/photos/m_15d6c2aed0.jpg",
+   "key": "own:m_15d6c2aed0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1307,
+   "f1": 1390
+  },
+  {
+   "start": 46.337,
+   "end": 48.302,
+   "beat": 4,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/library/photos/m_15d6c2aed0.jpg",
+   "key": "own:m_15d6c2aed0",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1390,
+   "f1": 1449
+  },
+  {
+   "start": 48.302,
+   "end": 50.305,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1449,
+   "f1": 1509
+  },
+  {
+   "start": 50.305,
+   "end": 52.277,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1509,
+   "f1": 1568
+  },
+  {
+   "start": 52.277,
+   "end": 54.059,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1568,
+   "f1": 1622
+  },
+  {
+   "start": 54.059,
+   "end": 56.436,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1622,
+   "f1": 1693
+  },
+  {
+   "start": 56.436,
+   "end": 58.07578231292517,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_9d8091ef2c.jpg",
+   "key": "own:m_9d8091ef2c",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1693,
+   "f1": 1742
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.187868480725623,
+   "tag": null,
+   "onscreen": "गोवा: 10 दिन रुक जाओ",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.776,
+   "words": [
+    [
+     "वही",
+     false
+    ],
+    [
+     "गोवा,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.776,
+   "end": 3.553,
+   "words": [
+    [
+     "वही",
+     false
+    ],
+    [
+     "धूप,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.553,
+   "end": 5.995,
+   "words": [
+    [
+     "बस",
+     false
+    ],
+    [
+     "10",
+     true
+    ],
+    [
+     "दिन",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.995,
+   "end": 7.776,
+   "words": [
+    [
+     "रुक",
+     false
+    ],
+    [
+     "जाओ।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.187868480725623,
+   "end": 19.025532879818595,
+   "tag": "TIMING",
+   "onscreen": "5 जनवरी के बाद रेट गिरते हैं",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 8.188,
+   "end": 9.869,
+   "words": [
+    [
+     "क्रिसमस",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "करीब",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.869,
+   "end": 11.508,
+   "words": [
+    [
+     "5",
+     true
+    ],
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "तक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.508,
+   "end": 13.19,
+   "words": [
+    [
+     "गोवा",
+     false
+    ],
+    [
+     "सबसे",
+     false
+    ],
+    [
+     "महँगा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.19,
+   "end": 14.997,
+   "words": [
+    [
+     "होता",
+     false
+    ],
+    [
+     "है।",
+     false
+    ],
+    [
+     "जनवरी",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.997,
+   "end": 16.468,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "दूसरे",
+     true
+    ],
+    [
+     "हफ़्ते",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.468,
+   "end": 17.729,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "रेट",
+     false
+    ],
+    [
+     "गिरने",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.729,
+   "end": 18.869,
+   "words": [
+    [
+     "लगते",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 19.02553287981859,
+   "end": 32.10147392290249,
+   "tag": "COST",
+   "onscreen": "4 दिन: स्टे + स्कूटी + खाना",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 19.026,
+   "end": 20.159,
+   "words": [
+    [
+     "4",
+     true
+    ],
+    [
+     "दिन,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.159,
+   "end": 21.637,
+   "words": [
+    [
+     "दो",
+     false
+    ],
+    [
+     "लोग",
+     false
+    ],
+    [
+     "शेयर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.637,
+   "end": 22.868,
+   "words": [
+    [
+     "करें",
+     false
+    ],
+    [
+     "तो",
+     false
+    ],
+    [
+     "प्रति",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.868,
+   "end": 23.558,
+   "words": [
+    [
+     "व्यक्ति:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.558,
+   "end": 25.085,
+   "words": [
+    [
+     "स्टे",
+     false
+    ],
+    [
+     "₹3,000",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.085,
+   "end": 26.317,
+   "words": [
+    [
+     "₹8,000,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.317,
+   "end": 28.78,
+   "words": [
+    [
+     "स्कूटी",
+     false
+    ],
+    [
+     "करीब",
+     false
+    ],
+    [
+     "₹1,500,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.78,
+   "end": 30.553,
+   "words": [
+    [
+     "खाना",
+     false
+    ],
+    [
+     "₹3,000",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.553,
+   "end": 31.888,
+   "words": [
+    [
+     "₹6,000।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 32.10147392290249,
+   "end": 40.68834467120181,
+   "tag": null,
+   "onscreen": "कुल: ~₹8,000-16,000",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 32.101,
+   "end": 34.747,
+   "words": [
+    [
+     "यानी",
+     false
+    ],
+    [
+     "ट्रैवल",
+     false
+    ],
+    [
+     "छोड़कर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.747,
+   "end": 37.158,
+   "words": [
+    [
+     "करीब",
+     false
+    ],
+    [
+     "₹8,000",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 37.158,
+   "end": 39.51,
+   "words": [
+    [
+     "₹16,000",
+     true
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "पूरा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.51,
+   "end": 40.397,
+   "words": [
+    [
+     "ट्रिप।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 40.68834467120181,
+   "end": 48.30183673469387,
+   "tag": null,
+   "onscreen": "सनसेट: फ़्री",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 40.688,
+   "end": 42.93,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "सबसे",
+     false
+    ],
+    [
+     "अच्छी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.93,
+   "end": 44.787,
+   "words": [
+    [
+     "चीज़",
+     false
+    ],
+    [
+     "फ़्री",
+     true
+    ],
+    [
+     "है:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.787,
+   "end": 46.388,
+   "words": [
+    [
+     "हर",
+     false
+    ],
+    [
+     "शाम",
+     false
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.388,
+   "end": 47.969,
+   "words": [
+    [
+     "सनसेट।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 48.30183673469388,
+   "end": 58.07578231292517,
+   "tag": null,
+   "onscreen": "पूरा प्लान: लंबी वीडियो",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 48.302,
+   "end": 49.716,
+   "words": [
+    [
+     "4",
+     true
+    ],
+    [
+     "दिन",
+     false
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.716,
+   "end": 51.777,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "यूट्यूब",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.777,
+   "end": 53.839,
+   "words": [
+    [
+     "वाली",
+     false
+    ],
+    [
+     "लंबी",
+     true
+    ],
+    [
+     "वीडियो",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 53.839,
+   "end": 55.488,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "है।",
+     false
+    ],
+    [
+     "तुम",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 55.488,
+   "end": 56.96,
+   "words": [
+    [
+     "कब",
+     false
+    ],
+    [
+     "जा",
+     false
+    ],
+    [
+     "रहे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 56.96,
+   "end": 57.555,
+   "words": [
+    [
+     "हो?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [],
+ "ai_used": false,
+ "ai_video_used": false
+}
