@@ -1,0 +1,1435 @@
+{
+ "id": "20270101-pahad-winter-drive-rules",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 64.023,
+ "frames": 1921,
+ "voice": "content/videos/20270101-pahad-winter-drive-rules/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20270101-pahad-winter-drive-rules/_build/music_upbeat.wav",
+ "bpm": 100.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.473,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 4.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 0,
+   "f1": 44
+  },
+  {
+   "start": 1.473,
+   "end": 3.0,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 34.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 44,
+   "f1": 90
+  },
+  {
+   "start": 3.0,
+   "end": 4.588,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.59,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 90,
+   "f1": 138
+  },
+  {
+   "start": 4.588,
+   "end": 5.669,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 35.08,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 138,
+   "f1": 170
+  },
+  {
+   "start": 5.669,
+   "end": 6.405,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.47,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 170,
+   "f1": 192
+  },
+  {
+   "start": 6.405,
+   "end": 7.2,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 35.59,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 192,
+   "f1": 216
+  },
+  {
+   "start": 7.2,
+   "end": 7.8,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.8,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 216,
+   "f1": 234
+  },
+  {
+   "start": 7.8,
+   "end": 9.323,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 38.57,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 234,
+   "f1": 280
+  },
+  {
+   "start": 9.323,
+   "end": 10.8,
+   "beat": 1,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 280,
+   "f1": 324
+  },
+  {
+   "start": 10.8,
+   "end": 12.947,
+   "beat": 1,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.15,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 324,
+   "f1": 388
+  },
+  {
+   "start": 12.947,
+   "end": 15.294,
+   "beat": 1,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.48,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 388,
+   "f1": 459
+  },
+  {
+   "start": 15.294,
+   "end": 16.8,
+   "beat": 1,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.45,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 459,
+   "f1": 504
+  },
+  {
+   "start": 16.8,
+   "end": 18.578,
+   "beat": 1,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_d4cc3bb258.mov",
+   "key": "own:m_d4cc3bb258",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.56,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 504,
+   "f1": 557
+  },
+  {
+   "start": 18.578,
+   "end": 19.8,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_145365736.jpg",
+   "key": "wikimedia:145365736",
+   "fit": false,
+   "credit": "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_across_the_Great_Plains_(MODIS_2015-12-10).jpg",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 557,
+   "f1": 594
+  },
+  {
+   "start": 19.8,
+   "end": 21.6,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_145387442.jpg",
+   "key": "wikimedia:145387442",
+   "fit": true,
+   "credit": "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_in_the_eastern_Rocky_Mountains_and_Great_Plains_(MODIS_2016-12-20).jpg",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 594,
+   "f1": 648
+  },
+  {
+   "start": 21.6,
+   "end": 22.8,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_145365736.jpg",
+   "key": "wikimedia:145365736",
+   "fit": false,
+   "credit": "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_across_the_Great_Plains_(MODIS_2015-12-10).jpg",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 648,
+   "f1": 684
+  },
+  {
+   "start": 22.8,
+   "end": 23.771,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_145387442.jpg",
+   "key": "wikimedia:145387442",
+   "fit": true,
+   "credit": "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_in_the_eastern_Rocky_Mountains_and_Great_Plains_(MODIS_2016-12-20).jpg",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 684,
+   "f1": 713
+  },
+  {
+   "start": 23.771,
+   "end": 25.2,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_183928678.webm",
+   "key": "wikimedia:183928678",
+   "fit": true,
+   "credit": "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm",
+   "type": "video",
+   "in": 118.2,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 713,
+   "f1": 756
+  },
+  {
+   "start": 25.2,
+   "end": 26.115,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_183928678.webm",
+   "key": "wikimedia:183928678",
+   "fit": true,
+   "credit": "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm",
+   "type": "video",
+   "in": 119.16,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 756,
+   "f1": 783
+  },
+  {
+   "start": 26.115,
+   "end": 27.78,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_183928678.webm",
+   "key": "wikimedia:183928678",
+   "fit": true,
+   "credit": "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm",
+   "type": "video",
+   "in": 121.7,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 783,
+   "f1": 833
+  },
+  {
+   "start": 27.78,
+   "end": 28.986,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_9484ef7180.mov",
+   "key": "own:m_9484ef7180",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 1.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 833,
+   "f1": 870
+  },
+  {
+   "start": 28.986,
+   "end": 31.2,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_9484ef7180.mov",
+   "key": "own:m_9484ef7180",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.21,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 870,
+   "f1": 936
+  },
+  {
+   "start": 31.2,
+   "end": 33.81,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_9484ef7180.mov",
+   "key": "own:m_9484ef7180",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 6.22,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 936,
+   "f1": 1014
+  },
+  {
+   "start": 33.81,
+   "end": 35.4,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_9484ef7180.mov",
+   "key": "own:m_9484ef7180",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 5.77,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1014,
+   "f1": 1062
+  },
+  {
+   "start": 35.4,
+   "end": 37.649,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_9484ef7180.mov",
+   "key": "own:m_9484ef7180",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 10.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1062,
+   "f1": 1129
+  },
+  {
+   "start": 37.649,
+   "end": 39.39,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_79409063.jpg",
+   "key": "wikimedia:79409063",
+   "fit": false,
+   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1129,
+   "f1": 1182
+  },
+  {
+   "start": 39.39,
+   "end": 40.8,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_79409063.jpg",
+   "key": "wikimedia:79409063",
+   "fit": false,
+   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1182,
+   "f1": 1224
+  },
+  {
+   "start": 40.8,
+   "end": 43.2,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_79409063.jpg",
+   "key": "wikimedia:79409063",
+   "fit": false,
+   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1224,
+   "f1": 1296
+  },
+  {
+   "start": 43.2,
+   "end": 44.88,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/wikimedia_79409063.jpg",
+   "key": "wikimedia:79409063",
+   "fit": false,
+   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1296,
+   "f1": 1346
+  },
+  {
+   "start": 44.88,
+   "end": 46.696,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1346,
+   "f1": 1401
+  },
+  {
+   "start": 46.696,
+   "end": 49.2,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 1.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1401,
+   "f1": 1476
+  },
+  {
+   "start": 49.2,
+   "end": 51.248,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 24.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1476,
+   "f1": 1537
+  },
+  {
+   "start": 51.248,
+   "end": 52.8,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 2.55,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1537,
+   "f1": 1584
+  },
+  {
+   "start": 52.8,
+   "end": 54.6,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 25.8,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1584,
+   "f1": 1638
+  },
+  {
+   "start": 54.6,
+   "end": 56.067,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 3.93,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1638,
+   "f1": 1682
+  },
+  {
+   "start": 56.067,
+   "end": 59.4,
+   "beat": 6,
+   "energy": "low",
+   "role": "cta",
+   "path": "media/cache/m_5a8fbd2348.mov",
+   "key": "own:m_5a8fbd2348",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1682,
+   "f1": 1782
+  },
+  {
+   "start": 59.4,
+   "end": 62.097,
+   "beat": 6,
+   "energy": "low",
+   "role": "cta",
+   "path": "media/cache/m_5a8fbd2348.mov",
+   "key": "own:m_5a8fbd2348",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 2.7,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1782,
+   "f1": 1863
+  },
+  {
+   "start": 62.097,
+   "end": 64.02292517006802,
+   "beat": 6,
+   "energy": "low",
+   "role": "cta",
+   "path": "media/cache/m_5a8fbd2348.mov",
+   "key": "own:m_5a8fbd2348",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 3.85,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1863,
+   "f1": 1921
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 9.323242630385487,
+   "tag": null,
+   "onscreen": "विंटर ड्राइव: 5 रूल",
+   "progress": 14
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 2.577,
+   "words": [
+    [
+     "सर्दियों",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "पहाड़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.577,
+   "end": 4.638,
+   "words": [
+    [
+     "की",
+     false
+    ],
+    [
+     "ड्राइव?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.638,
+   "end": 6.405,
+   "words": [
+    [
+     "ये",
+     false
+    ],
+    [
+     "5",
+     true
+    ],
+    [
+     "रूल",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.405,
+   "end": 8.914,
+   "words": [
+    [
+     "ट्रिप",
+     false
+    ],
+    [
+     "बचा",
+     false
+    ],
+    [
+     "देंगे।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 9.323242630385487,
+   "end": 18.578049886621315,
+   "tag": "1",
+   "onscreen": "1. अंधेरे से पहले पहुँचो",
+   "progress": 29
+  },
+  {
+   "type": "caption",
+   "start": 9.323,
+   "end": 10.037,
+   "words": [
+    [
+     "एक,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.037,
+   "end": 11.824,
+   "words": [
+    [
+     "अंधेरे",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "पहले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.824,
+   "end": 14.273,
+   "words": [
+    [
+     "पहुँचो।",
+     false
+    ],
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.273,
+   "end": 15.804,
+   "words": [
+    [
+     "पहाड़ों",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "साढ़े",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.804,
+   "end": 17.284,
+   "words": [
+    [
+     "5",
+     true
+    ],
+    [
+     "बजे",
+     false
+    ],
+    [
+     "तक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.284,
+   "end": 18.35,
+   "words": [
+    [
+     "अंधेरा।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 18.578049886621315,
+   "end": 27.780430839002268,
+   "tag": "2",
+   "onscreen": "2. छाँव में ब्लैक आइस",
+   "progress": 43
+  },
+  {
+   "type": "caption",
+   "start": 18.578,
+   "end": 18.999,
+   "words": [
+    [
+     "दो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.999,
+   "end": 20.638,
+   "words": [
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "छाँव",
+     false
+    ],
+    [
+     "वाले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.638,
+   "end": 22.042,
+   "words": [
+    [
+     "मोड़ों",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "ब्लैक",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.042,
+   "end": 23.821,
+   "words": [
+    [
+     "आइस",
+     true
+    ],
+    [
+     "होती",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.821,
+   "end": 25.179,
+   "words": [
+    [
+     "दिखती",
+     false
+    ],
+    [
+     "नहीं,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.179,
+   "end": 27.052,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "गाड़ी",
+     false
+    ],
+    [
+     "फिसलती",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.052,
+   "end": 27.586,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 27.780430839002264,
+   "end": 37.64913832199546,
+   "tag": "3",
+   "onscreen": "3. टंकी फ़ुल",
+   "progress": 57
+  },
+  {
+   "type": "caption",
+   "start": 27.78,
+   "end": 28.484,
+   "words": [
+    [
+     "तीन,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.484,
+   "end": 30.393,
+   "words": [
+    [
+     "टंकी",
+     true
+    ],
+    [
+     "फ़ुल",
+     true
+    ],
+    [
+     "रखो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.393,
+   "end": 32.403,
+   "words": [
+    [
+     "ऊपर",
+     false
+    ],
+    [
+     "पेट्रोल",
+     false
+    ],
+    [
+     "पंप",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.403,
+   "end": 33.86,
+   "words": [
+    [
+     "दूर-दूर",
+     false
+    ],
+    [
+     "हैं,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.86,
+   "end": 35.117,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "जाम",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.117,
+   "end": 36.875,
+   "words": [
+    [
+     "भी",
+     false
+    ],
+    [
+     "हीटर",
+     false
+    ],
+    [
+     "चलता",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.875,
+   "end": 37.427,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 37.64913832199546,
+   "end": 46.69625850340135,
+   "tag": "4",
+   "onscreen": "4. स्नो पर लोकल टैक्सी",
+   "progress": 71
+  },
+  {
+   "type": "caption",
+   "start": 37.649,
+   "end": 38.274,
+   "words": [
+    [
+     "चार,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.274,
+   "end": 39.39,
+   "words": [
+    [
+     "स्नो",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "बिना",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.39,
+   "end": 40.729,
+   "words": [
+    [
+     "चेन",
+     true
+    ],
+    [
+     "और",
+     false
+    ],
+    [
+     "बिना",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.729,
+   "end": 42.291,
+   "words": [
+    [
+     "अनुभव",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "मत",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.291,
+   "end": 43.987,
+   "words": [
+    [
+     "चलाओ।",
+     false
+    ],
+    [
+     "वहाँ",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 43.987,
+   "end": 45.55,
+   "words": [
+    [
+     "चेन",
+     true
+    ],
+    [
+     "वाली",
+     false
+    ],
+    [
+     "लोकल",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.55,
+   "end": 46.519,
+   "words": [
+    [
+     "टैक्सी",
+     true
+    ],
+    [
+     "लो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 46.69625850340135,
+   "end": 56.067097505668926,
+   "tag": "5",
+   "onscreen": "5. पहले रोड स्टेटस",
+   "progress": 86
+  },
+  {
+   "type": "caption",
+   "start": 46.696,
+   "end": 47.36,
+   "words": [
+    [
+     "पाँच,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 47.36,
+   "end": 49.258,
+   "words": [
+    [
+     "निकलने",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "पहले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.258,
+   "end": 51.298,
+   "words": [
+    [
+     "रोड",
+     true
+    ],
+    [
+     "स्टेटस",
+     true
+    ],
+    [
+     "देखो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.298,
+   "end": 52.958,
+   "words": [
+    [
+     "लैंडस्लाइड",
+     true
+    ],
+    [
+     "या",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 52.958,
+   "end": 54.144,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "रास्ते",
+     false
+    ],
+    [
+     "बंद",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 54.144,
+   "end": 55.867,
+   "words": [
+    [
+     "होते",
+     false
+    ],
+    [
+     "रहते",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 56.067097505668926,
+   "end": 64.02292517006802,
+   "tag": null,
+   "onscreen": "तुम्हारा रूल?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 56.067,
+   "end": 58.123,
+   "words": [
+    [
+     "कोई",
+     false
+    ],
+    [
+     "रूल",
+     false
+    ],
+    [
+     "छूट",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 58.123,
+   "end": 59.356,
+   "words": [
+    [
+     "गया?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 59.356,
+   "end": 62.097,
+   "words": [
+    [
+     "अपना",
+     false
+    ],
+    [
+     "रूल",
+     false
+    ],
+    [
+     "कमेंट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 62.097,
+   "end": 63.425,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "लिखो।",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_across_the_Great_Plains_(MODIS_2015-12-10).jpg",
+  "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_in_the_eastern_Rocky_Mountains_and_Great_Plains_(MODIS_2016-12-20).jpg",
+  "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
+  "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

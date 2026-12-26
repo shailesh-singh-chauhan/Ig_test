@@ -1,0 +1,1400 @@
+{
+ "id": "20261231-january-snow-4-jagah",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 65.751,
+ "frames": 1973,
+ "voice": "content/videos/20261231-january-snow-4-jagah/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20261231-january-snow-4-jagah/_build/music_upbeat.wav",
+ "bpm": 108.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.111,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 0,
+   "f1": 33
+  },
+  {
+   "start": 1.111,
+   "end": 1.667,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 33,
+   "f1": 50
+  },
+  {
+   "start": 1.667,
+   "end": 3.047,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 50,
+   "f1": 91
+  },
+  {
+   "start": 3.047,
+   "end": 3.889,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 91,
+   "f1": 117
+  },
+  {
+   "start": 3.889,
+   "end": 5.0,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 117,
+   "f1": 150
+  },
+  {
+   "start": 5.0,
+   "end": 6.111,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 150,
+   "f1": 183
+  },
+  {
+   "start": 6.111,
+   "end": 6.667,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 183,
+   "f1": 200
+  },
+  {
+   "start": 6.667,
+   "end": 7.656,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 200,
+   "f1": 230
+  },
+  {
+   "start": 7.656,
+   "end": 8.827,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "जनवरी स्नो: 4 जगह",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 230,
+   "f1": 265
+  },
+  {
+   "start": 8.827,
+   "end": 10.556,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_105217971.jpg",
+   "key": "wikimedia:105217971",
+   "fit": true,
+   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 265,
+   "f1": 317
+  },
+  {
+   "start": 10.556,
+   "end": 12.778,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_105217971.jpg",
+   "key": "wikimedia:105217971",
+   "fit": true,
+   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 317,
+   "f1": 383
+  },
+  {
+   "start": 12.778,
+   "end": 14.605,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_105217971.jpg",
+   "key": "wikimedia:105217971",
+   "fit": true,
+   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 383,
+   "f1": 438
+  },
+  {
+   "start": 14.605,
+   "end": 16.667,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_105217971.jpg",
+   "key": "wikimedia:105217971",
+   "fit": true,
+   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 438,
+   "f1": 500
+  },
+  {
+   "start": 16.667,
+   "end": 18.676,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_105217971.jpg",
+   "key": "wikimedia:105217971",
+   "fit": true,
+   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 500,
+   "f1": 560
+  },
+  {
+   "start": 18.676,
+   "end": 20.271,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "2",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 560,
+   "f1": 608
+  },
+  {
+   "start": 20.271,
+   "end": 22.456,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_58857374.jpg",
+   "key": "wikimedia:58857374",
+   "fit": true,
+   "credit": "Photo by Ashish Gupta from Noida, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Narkanda_DSC_5958_(22095899772).jpg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 608,
+   "f1": 674
+  },
+  {
+   "start": 22.456,
+   "end": 24.444,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_58857340.jpg",
+   "key": "wikimedia:58857340",
+   "fit": true,
+   "credit": "Photo by Ashish Gupta from Noida, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Narkanda_DSC_5959_(21920534888).jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 674,
+   "f1": 733
+  },
+  {
+   "start": 24.444,
+   "end": 25.658,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_58857374.jpg",
+   "key": "wikimedia:58857374",
+   "fit": true,
+   "credit": "Photo by Ashish Gupta from Noida, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Narkanda_DSC_5958_(22095899772).jpg",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 733,
+   "f1": 770
+  },
+  {
+   "start": 25.658,
+   "end": 27.778,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 770,
+   "f1": 833
+  },
+  {
+   "start": 27.778,
+   "end": 29.024,
+   "beat": 2,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/library/photos/m_a3b6d72cbe.jpg",
+   "key": "own:m_a3b6d72cbe",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 833,
+   "f1": 871
+  },
+  {
+   "start": 29.024,
+   "end": 30.556,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "3",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 871,
+   "f1": 917
+  },
+  {
+   "start": 30.556,
+   "end": 32.222,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "3",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 917,
+   "f1": 967
+  },
+  {
+   "start": 32.222,
+   "end": 34.656,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "3",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 967,
+   "f1": 1040
+  },
+  {
+   "start": 34.656,
+   "end": 36.826,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_71359425.jpg",
+   "key": "wikimedia:71359425",
+   "fit": true,
+   "credit": "Photo by Siddharth Chugh (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Higest_Shiv_Temple_In_The_World_Tungnath_Temple_In_Chopta_Uttrakhand_(242691741).jpeg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1040,
+   "f1": 1105
+  },
+  {
+   "start": 36.826,
+   "end": 38.769,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/wikimedia_23696345.jpg",
+   "key": "wikimedia:23696345",
+   "fit": true,
+   "credit": "Photo by (WT-en) Wikid at English Wikivoyage (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Tungnath_-_Highest_Siva_Temple,_Rudraprayag.jpg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1105,
+   "f1": 1163
+  },
+  {
+   "start": 38.769,
+   "end": 40.17,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1163,
+   "f1": 1205
+  },
+  {
+   "start": 40.17,
+   "end": 42.346,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1205,
+   "f1": 1270
+  },
+  {
+   "start": 42.346,
+   "end": 44.444,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1270,
+   "f1": 1333
+  },
+  {
+   "start": 44.444,
+   "end": 47.222,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1333,
+   "f1": 1417
+  },
+  {
+   "start": 47.222,
+   "end": 48.889,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1417,
+   "f1": 1467
+  },
+  {
+   "start": 48.889,
+   "end": 50.405,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1467,
+   "f1": 1512
+  },
+  {
+   "start": 50.405,
+   "end": 52.778,
+   "beat": 5,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1512,
+   "f1": 1583
+  },
+  {
+   "start": 52.778,
+   "end": 55.556,
+   "beat": 5,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1583,
+   "f1": 1667
+  },
+  {
+   "start": 55.556,
+   "end": 58.824,
+   "beat": 5,
+   "energy": "low",
+   "role": "tip",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1667,
+   "f1": 1765
+  },
+  {
+   "start": 58.824,
+   "end": 61.111,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1765,
+   "f1": 1833
+  },
+  {
+   "start": 61.111,
+   "end": 63.013,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1833,
+   "f1": 1890
+  },
+  {
+   "start": 63.013,
+   "end": 65.75061224489795,
+   "beat": 6,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_4c6aa0cd14.jpg",
+   "key": "own:m_4c6aa0cd14",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1890,
+   "f1": 1973
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 8.827414965986394,
+   "tag": null,
+   "onscreen": "जनवरी स्नो: 4 जगह",
+   "progress": 14
+  },
+  {
+   "type": "caption",
+   "start": 0.0,
+   "end": 1.753,
+   "words": [
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "स्नो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.753,
+   "end": 3.097,
+   "words": [
+    [
+     "चाहिए?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.097,
+   "end": 5.026,
+   "words": [
+    [
+     "ये",
+     false
+    ],
+    [
+     "4",
+     true
+    ],
+    [
+     "जगह,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.026,
+   "end": 6.779,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "हर",
+     false
+    ],
+    [
+     "एक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.779,
+   "end": 8.54,
+   "words": [
+    [
+     "का",
+     false
+    ],
+    [
+     "एक",
+     false
+    ],
+    [
+     "कैच।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 8.827414965986394,
+   "end": 18.676326530612247,
+   "tag": "1",
+   "onscreen": "1. गुलमर्ग",
+   "progress": 29
+  },
+  {
+   "type": "caption",
+   "start": 8.827,
+   "end": 9.455,
+   "words": [
+    [
+     "एक,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.455,
+   "end": 11.831,
+   "words": [
+    [
+     "गुलमर्ग।",
+     true
+    ],
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.831,
+   "end": 13.4,
+   "words": [
+    [
+     "मार्च",
+     false
+    ],
+    [
+     "तक",
+     false
+    ],
+    [
+     "सबसे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.4,
+   "end": 15.283,
+   "words": [
+    [
+     "गहरी",
+     false
+    ],
+    [
+     "स्नो।",
+     false
+    ],
+    [
+     "कैच:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.283,
+   "end": 17.076,
+   "words": [
+    [
+     "गोंडोला",
+     false
+    ],
+    [
+     "टिकट",
+     false
+    ],
+    [
+     "सिर्फ़",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.076,
+   "end": 18.497,
+   "words": [
+    [
+     "ऑनलाइन।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 18.676326530612243,
+   "end": 29.024376417233558,
+   "tag": "2",
+   "onscreen": "2. नारकंडा",
+   "progress": 43
+  },
+  {
+   "type": "caption",
+   "start": 18.676,
+   "end": 19.076,
+   "words": [
+    [
+     "दो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.076,
+   "end": 21.211,
+   "words": [
+    [
+     "नारकंडा।",
+     true
+    ],
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.211,
+   "end": 23.923,
+   "words": [
+    [
+     "करीब",
+     false
+    ],
+    [
+     "60",
+     true
+    ],
+    [
+     "किलोमीटर।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.923,
+   "end": 24.546,
+   "words": [
+    [
+     "कैच:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.546,
+   "end": 25.658,
+   "words": [
+    [
+     "बर्फ़",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "बाद",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.658,
+   "end": 26.992,
+   "words": [
+    [
+     "रोड",
+     false
+    ],
+    [
+     "कुछ",
+     false
+    ],
+    [
+     "घंटे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.992,
+   "end": 28.326,
+   "words": [
+    [
+     "बंद",
+     false
+    ],
+    [
+     "हो",
+     false
+    ],
+    [
+     "सकती",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.326,
+   "end": 28.848,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 29.024376417233558,
+   "end": 38.7691156462585,
+   "tag": "3",
+   "onscreen": "3. चोपता",
+   "progress": 57
+  },
+  {
+   "type": "caption",
+   "start": 29.024,
+   "end": 29.618,
+   "words": [
+    [
+     "तीन,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 29.618,
+   "end": 31.441,
+   "words": [
+    [
+     "चोपता।",
+     true
+    ],
+    [
+     "ट्रेल",
+     false
+    ],
+    [
+     "पर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.441,
+   "end": 33.137,
+   "words": [
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "सबसे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.137,
+   "end": 34.706,
+   "words": [
+    [
+     "पक्की",
+     false
+    ],
+    [
+     "स्नो।",
+     false
+    ],
+    [
+     "कैच:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.706,
+   "end": 36.826,
+   "words": [
+    [
+     "तुंगनाथ",
+     true
+    ],
+    [
+     "मंदिर",
+     false
+    ],
+    [
+     "सर्दियों",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 36.826,
+   "end": 38.098,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "बंद",
+     false
+    ],
+    [
+     "रहता",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.098,
+   "end": 38.61,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 38.7691156462585,
+   "end": 50.40523809523809,
+   "tag": "4",
+   "onscreen": "4. औली",
+   "progress": 71
+  },
+  {
+   "type": "caption",
+   "start": 38.769,
+   "end": 39.404,
+   "words": [
+    [
+     "चार,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.404,
+   "end": 41.353,
+   "words": [
+    [
+     "औली।",
+     true
+    ],
+    [
+     "स्कीइंग",
+     false
+    ],
+    [
+     "वाली",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.353,
+   "end": 43.031,
+   "words": [
+    [
+     "ढलान।",
+     false
+    ],
+    [
+     "कैच:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 43.031,
+   "end": 44.572,
+   "words": [
+    [
+     "स्नो",
+     false
+    ],
+    [
+     "कितनी",
+     false
+    ],
+    [
+     "होगी,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.572,
+   "end": 45.706,
+   "words": [
+    [
+     "ये",
+     false
+    ],
+    [
+     "हर",
+     false
+    ],
+    [
+     "साल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.706,
+   "end": 47.882,
+   "words": [
+    [
+     "बदलता",
+     false
+    ],
+    [
+     "है।",
+     false
+    ],
+    [
+     "रोपवे",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 47.882,
+   "end": 49.469,
+   "words": [
+    [
+     "का",
+     false
+    ],
+    [
+     "स्टेटस",
+     false
+    ],
+    [
+     "पहले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 49.469,
+   "end": 50.222,
+   "words": [
+    [
+     "देखो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 50.40523809523809,
+   "end": 58.82412698412698,
+   "tag": "TIP",
+   "onscreen": "1 दिन एक्स्ट्रा रखो",
+   "progress": 86
+  },
+  {
+   "type": "caption",
+   "start": 50.405,
+   "end": 51.65,
+   "words": [
+    [
+     "जो",
+     false
+    ],
+    [
+     "भी",
+     false
+    ],
+    [
+     "चुनो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 51.65,
+   "end": 53.206,
+   "words": [
+    [
+     "एक",
+     true
+    ],
+    [
+     "दिन",
+     true
+    ],
+    [
+     "एक्स्ट्रा",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 53.206,
+   "end": 55.177,
+   "words": [
+    [
+     "रखो।",
+     false
+    ],
+    [
+     "पहाड़",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 55.177,
+   "end": 56.214,
+   "words": [
+    [
+     "स्नो",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "बाद",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 56.214,
+   "end": 58.03,
+   "words": [
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "बदलता",
+     false
+    ],
+    [
+     "ही",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 58.03,
+   "end": 58.589,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 58.82412698412698,
+   "end": 65.75061224489795,
+   "tag": null,
+   "onscreen": "तुम कहाँ जा रहे हो?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 58.824,
+   "end": 60.183,
+   "words": [
+    [
+     "इन",
+     false
+    ],
+    [
+     "चार",
+     true
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 60.183,
+   "end": 61.542,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "तुम",
+     false
+    ],
+    [
+     "कहाँ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 61.542,
+   "end": 63.063,
+   "words": [
+    [
+     "जा",
+     false
+    ],
+    [
+     "रहे",
+     false
+    ],
+    [
+     "हो?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 63.063,
+   "end": 65.266,
+   "words": [
+    [
+     "कमेंट",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "बताओ।",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Photo by (WT-en) Wikid at English Wikivoyage (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Tungnath_-_Highest_Siva_Temple,_Rudraprayag.jpg",
+  "Photo by Ashish Gupta from Noida, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Narkanda_DSC_5958_(22095899772).jpg",
+  "Photo by Ashish Gupta from Noida, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Narkanda_DSC_5959_(21920534888).jpg",
+  "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
+  "Photo by Siddharth Chugh (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:Higest_Shiv_Temple_In_The_World_Tungnath_Temple_In_Chopta_Uttrakhand_(242691741).jpeg"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}
