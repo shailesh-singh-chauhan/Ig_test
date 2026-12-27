@@ -1,65 +1,65 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "timezone": "Asia/Kolkata",
   "followers": 2,
   "sources": [
-    "assumption"
+    "own_posts"
   ],
   "days": {
     "Mon": {
       "carousel": "20:30",
-      "reel": "18:30",
-      "long": "22:30"
+      "reel": "22:30",
+      "long": "18:30"
     },
     "Tue": {
       "carousel": "20:30",
-      "reel": "18:30",
-      "long": "22:30"
+      "reel": "22:30",
+      "long": "18:30"
     },
     "Wed": {
       "carousel": "20:30",
-      "reel": "18:30",
-      "long": "22:30"
+      "reel": "22:30",
+      "long": "18:30"
     },
     "Thu": {
       "carousel": "20:30",
-      "reel": "18:30",
-      "long": "22:30"
+      "reel": "22:30",
+      "long": "18:30"
     },
     "Fri": {
       "carousel": "20:30",
-      "reel": "18:30",
-      "long": "22:30"
+      "reel": "22:30",
+      "long": "18:30"
     },
     "Sat": {
       "carousel": "20:30",
       "reel": "11:00",
-      "long": "18:30"
+      "long": "22:30"
     },
     "Sun": {
       "carousel": "20:30",
       "reel": "11:00",
-      "long": "18:30"
+      "long": "22:30"
     }
   },
   "weights": {
     "carousel": {
       "online_followers": 0.0,
-      "own_posts": 0.0,
-      "assumption": 1.0,
-      "posts_used": 0
+      "own_posts": 0.09,
+      "assumption": 0.91,
+      "posts_used": 4
     },
     "reel": {
       "online_followers": 0.0,
-      "own_posts": 0.0,
-      "assumption": 1.0,
-      "posts_used": 0
+      "own_posts": 0.09,
+      "assumption": 0.91,
+      "posts_used": 4
     },
     "long": {
       "online_followers": 0.0,
-      "own_posts": 0.0,
-      "assumption": 1.0,
-      "posts_used": 0
+      "own_posts": 0.09,
+      "assumption": 0.91,
+      "posts_used": 4
     }
   },
   "notes": [
