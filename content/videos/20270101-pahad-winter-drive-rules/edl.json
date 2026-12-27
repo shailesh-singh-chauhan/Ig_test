@@ -4,8 +4,8 @@
  "W": 1080,
  "H": 1920,
  "fps": 30,
- "total": 64.023,
- "frames": 1921,
+ "total": 62.166,
+ "frames": 1865,
  "voice": "content/videos/20270101-pahad-winter-drive-rules/_build/voice.wav",
  "silent": false,
  "music": "content/videos/20270101-pahad-winter-drive-rules/_build/music_upbeat.wav",
@@ -13,7 +13,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 1.473,
+   "end": 1.2,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -27,11 +27,11 @@
    "loop": false,
    "ai": false,
    "f0": 0,
-   "f1": 44
+   "f1": 36
   },
   {
-   "start": 1.473,
-   "end": 3.0,
+   "start": 1.2,
+   "end": 2.4,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -44,12 +44,12 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 44,
-   "f1": 90
+   "f0": 36,
+   "f1": 72
   },
   {
-   "start": 3.0,
-   "end": 4.588,
+   "start": 2.4,
+   "end": 3.6,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -58,16 +58,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 5.59,
+   "in": 5.2,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 90,
-   "f1": 138
+   "f0": 72,
+   "f1": 108
   },
   {
-   "start": 4.588,
-   "end": 5.669,
+   "start": 3.6,
+   "end": 4.59,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -76,16 +76,34 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 35.08,
+   "in": 34.99,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 108,
+   "f1": 138
+  },
+  {
+   "start": 4.59,
+   "end": 5.782,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/m_4eb14d9db0.mov",
+   "key": "own:m_4eb14d9db0",
+   "fit": false,
+   "credit": null,
+   "type": "video",
+   "in": 6.38,
    "speed": 1.0,
    "loop": false,
    "ai": false,
    "f0": 138,
-   "f1": 170
+   "f1": 173
   },
   {
-   "start": 5.669,
-   "end": 6.405,
+   "start": 5.782,
+   "end": 6.378,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -94,16 +112,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 5.47,
+   "in": 35.19,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 170,
-   "f1": 192
+   "f0": 173,
+   "f1": 191
   },
   {
-   "start": 6.405,
-   "end": 7.2,
+   "start": 6.378,
+   "end": 7.571,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -112,52 +130,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 35.59,
+   "in": 7.58,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 192,
-   "f1": 216
+   "f0": 191,
+   "f1": 227
   },
   {
-   "start": 7.2,
-   "end": 7.8,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "path": "media/cache/m_4eb14d9db0.mov",
-   "key": "own:m_4eb14d9db0",
-   "fit": false,
-   "credit": null,
-   "type": "video",
-   "in": 5.8,
-   "speed": 1.0,
-   "loop": false,
-   "ai": false,
-   "f0": 216,
-   "f1": 234
-  },
-  {
-   "start": 7.8,
-   "end": 9.323,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "path": "media/cache/m_4eb14d9db0.mov",
-   "key": "own:m_4eb14d9db0",
-   "fit": false,
-   "credit": null,
-   "type": "video",
-   "in": 38.57,
-   "speed": 1.0,
-   "loop": false,
-   "ai": false,
-   "f0": 234,
-   "f1": 280
-  },
-  {
-   "start": 9.323,
-   "end": 10.8,
+   "start": 7.571,
+   "end": 9.0,
    "beat": 1,
    "energy": "mid",
    "role": "tip",
@@ -170,12 +152,12 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 280,
-   "f1": 324
+   "f0": 227,
+   "f1": 270
   },
   {
-   "start": 10.8,
-   "end": 12.947,
+   "start": 9.0,
+   "end": 11.4,
    "beat": 1,
    "energy": "mid",
    "role": "tip",
@@ -184,16 +166,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 2.15,
+   "in": 2.4,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 324,
-   "f1": 388
+   "f0": 270,
+   "f1": 342
   },
   {
-   "start": 12.947,
-   "end": 15.294,
+   "start": 11.4,
+   "end": 13.8,
    "beat": 1,
    "energy": "mid",
    "role": "tip",
@@ -202,16 +184,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 2.48,
+   "in": 2.64,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 388,
-   "f1": 459
+   "f0": 342,
+   "f1": 414
   },
   {
-   "start": 15.294,
-   "end": 16.8,
+   "start": 13.8,
+   "end": 15.272,
    "beat": 1,
    "energy": "mid",
    "role": "tip",
@@ -220,16 +202,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 1.45,
+   "in": 1.31,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 459,
-   "f1": 504
+   "f0": 414,
+   "f1": 458
   },
   {
-   "start": 16.8,
-   "end": 18.578,
+   "start": 15.272,
+   "end": 17.133,
    "beat": 1,
    "energy": "mid",
    "role": "tip",
@@ -238,16 +220,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 0.56,
+   "in": 1.07,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 504,
-   "f1": 557
+   "f0": 458,
+   "f1": 514
   },
   {
-   "start": 18.578,
-   "end": 19.8,
+   "start": 17.133,
+   "end": 18.6,
    "beat": 2,
    "energy": "high",
    "role": "tip",
@@ -258,12 +240,12 @@
    "type": "still",
    "motion": "fast_in",
    "ai": false,
-   "f0": 557,
-   "f1": 594
+   "f0": 514,
+   "f1": 558
   },
   {
-   "start": 19.8,
-   "end": 21.6,
+   "start": 18.6,
+   "end": 20.4,
    "beat": 2,
    "energy": "high",
    "role": "tip",
@@ -274,12 +256,12 @@
    "type": "still",
    "motion": "fast_right",
    "ai": false,
-   "f0": 594,
-   "f1": 648
+   "f0": 558,
+   "f1": 612
   },
   {
-   "start": 21.6,
-   "end": 22.8,
+   "start": 20.4,
+   "end": 21.6,
    "beat": 2,
    "energy": "high",
    "role": "tip",
@@ -290,28 +272,12 @@
    "type": "still",
    "motion": "fast_out",
    "ai": false,
-   "f0": 648,
-   "f1": 684
+   "f0": 612,
+   "f1": 648
   },
   {
-   "start": 22.8,
-   "end": 23.771,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/cache/stock/wikimedia_145387442.jpg",
-   "key": "wikimedia:145387442",
-   "fit": true,
-   "credit": "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_in_the_eastern_Rocky_Mountains_and_Great_Plains_(MODIS_2016-12-20).jpg",
-   "type": "still",
-   "motion": "fast_left",
-   "ai": false,
-   "f0": 684,
-   "f1": 713
-  },
-  {
-   "start": 23.771,
-   "end": 25.2,
+   "start": 21.6,
+   "end": 23.276,
    "beat": 2,
    "energy": "high",
    "role": "tip",
@@ -324,12 +290,12 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 713,
-   "f1": 756
+   "f0": 648,
+   "f1": 698
   },
   {
-   "start": 25.2,
-   "end": 26.115,
+   "start": 23.276,
+   "end": 24.205,
    "beat": 2,
    "energy": "high",
    "role": "tip",
@@ -338,16 +304,16 @@
    "fit": true,
    "credit": "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm",
    "type": "video",
-   "in": 119.16,
+   "in": 119.18,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 756,
-   "f1": 783
+   "f0": 698,
+   "f1": 726
   },
   {
-   "start": 26.115,
-   "end": 27.78,
+   "start": 24.205,
+   "end": 25.775,
    "beat": 2,
    "energy": "high",
    "role": "tip",
@@ -356,16 +322,16 @@
    "fit": true,
    "credit": "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm",
    "type": "video",
-   "in": 121.7,
+   "in": 121.5,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 783,
-   "f1": 833
+   "f0": 726,
+   "f1": 773
   },
   {
-   "start": 27.78,
-   "end": 28.986,
+   "start": 25.775,
+   "end": 27.0,
    "beat": 3,
    "energy": "mid",
    "role": "tip",
@@ -378,12 +344,12 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 833,
-   "f1": 870
+   "f0": 773,
+   "f1": 810
   },
   {
-   "start": 28.986,
-   "end": 31.2,
+   "start": 27.0,
+   "end": 28.391,
    "beat": 3,
    "energy": "mid",
    "role": "tip",
@@ -392,16 +358,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 3.21,
+   "in": 2.39,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 870,
-   "f1": 936
+   "f0": 810,
+   "f1": 852
   },
   {
-   "start": 31.2,
-   "end": 33.81,
+   "start": 28.391,
+   "end": 30.0,
    "beat": 3,
    "energy": "mid",
    "role": "tip",
@@ -410,16 +376,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 6.22,
+   "in": 4.22,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 936,
-   "f1": 1014
+   "f0": 852,
+   "f1": 900
   },
   {
-   "start": 33.81,
-   "end": 35.4,
+   "start": 30.0,
+   "end": 31.928,
    "beat": 3,
    "energy": "mid",
    "role": "tip",
@@ -428,16 +394,16 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 5.77,
+   "in": 6.78,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1014,
-   "f1": 1062
+   "f0": 900,
+   "f1": 958
   },
   {
-   "start": 35.4,
-   "end": 37.649,
+   "start": 31.928,
+   "end": 33.6,
    "beat": 3,
    "energy": "mid",
    "role": "tip",
@@ -446,80 +412,94 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 10.0,
+   "in": 7.69,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1062,
-   "f1": 1129
+   "f0": 958,
+   "f1": 1008
   },
   {
-   "start": 37.649,
-   "end": 39.39,
-   "beat": 4,
+   "start": 33.6,
+   "end": 35.84,
+   "beat": 3,
    "energy": "mid",
    "role": "tip",
-   "path": "media/cache/stock/wikimedia_79409063.jpg",
-   "key": "wikimedia:79409063",
+   "path": "media/cache/m_9484ef7180.mov",
+   "key": "own:m_9484ef7180",
    "fit": false,
-   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
-   "type": "still",
-   "motion": "in",
+   "credit": null,
+   "type": "video",
+   "in": 3.15,
+   "speed": 1.0,
+   "loop": false,
    "ai": false,
-   "f0": 1129,
-   "f1": 1182
+   "f0": 1008,
+   "f1": 1075
   },
   {
-   "start": 39.39,
-   "end": 40.8,
+   "start": 35.84,
+   "end": 37.604,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
-   "path": "media/cache/stock/wikimedia_79409063.jpg",
-   "key": "wikimedia:79409063",
-   "fit": false,
-   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
-   "type": "still",
-   "motion": "right",
-   "ai": false,
-   "f0": 1182,
-   "f1": 1224
-  },
-  {
-   "start": 40.8,
-   "end": 43.2,
-   "beat": 4,
-   "energy": "mid",
-   "role": "tip",
-   "path": "media/cache/stock/wikimedia_79409063.jpg",
-   "key": "wikimedia:79409063",
-   "fit": false,
-   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
-   "type": "still",
-   "motion": "out",
-   "ai": false,
-   "f0": 1224,
-   "f1": 1296
-  },
-  {
-   "start": 43.2,
-   "end": 44.88,
-   "beat": 4,
-   "energy": "mid",
-   "role": "tip",
-   "path": "media/cache/stock/wikimedia_79409063.jpg",
-   "key": "wikimedia:79409063",
-   "fit": false,
-   "credit": "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
-   "type": "still",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
    "motion": "left",
+   "credit": null,
    "ai": false,
-   "f0": 1296,
-   "f1": 1346
+   "f0": 1075,
+   "f1": 1128
   },
   {
-   "start": 44.88,
-   "end": 46.696,
+   "start": 37.604,
+   "end": 39.0,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 1128,
+   "f1": 1170
+  },
+  {
+   "start": 39.0,
+   "end": 41.533,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1170,
+   "f1": 1246
+  },
+  {
+   "start": 41.533,
+   "end": 43.166,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 1246,
+   "f1": 1295
+  },
+  {
+   "start": 43.166,
+   "end": 45.004,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -528,14 +508,14 @@
    "fit": true,
    "credit": null,
    "type": "still",
-   "motion": "in",
+   "motion": "left",
    "ai": false,
-   "f0": 1346,
-   "f1": 1401
+   "f0": 1295,
+   "f1": 1350
   },
   {
-   "start": 46.696,
-   "end": 49.2,
+   "start": 45.004,
+   "end": 46.8,
    "beat": 5,
    "energy": "mid",
    "role": "tip",
@@ -548,12 +528,12 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1401,
-   "f1": 1476
+   "f0": 1350,
+   "f1": 1404
   },
   {
-   "start": 49.2,
-   "end": 51.248,
+   "start": 46.8,
+   "end": 48.162,
    "beat": 5,
    "energy": "mid",
    "role": "tip",
@@ -566,11 +546,47 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1476,
-   "f1": 1537
+   "f0": 1404,
+   "f1": 1445
   },
   {
-   "start": 51.248,
+   "start": 48.162,
+   "end": 49.8,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 2.64,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1445,
+   "f1": 1494
+  },
+  {
+   "start": 49.8,
+   "end": 51.0,
+   "beat": 5,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/m_76b44ca067.mov",
+   "key": "own:m_76b44ca067",
+   "fit": true,
+   "credit": null,
+   "type": "video",
+   "in": 25.2,
+   "speed": 1.0,
+   "loop": false,
+   "ai": false,
+   "f0": 1494,
+   "f1": 1530
+  },
+  {
+   "start": 51.0,
    "end": 52.8,
    "beat": 5,
    "energy": "mid",
@@ -580,16 +596,16 @@
    "fit": true,
    "credit": null,
    "type": "video",
-   "in": 2.55,
+   "in": 4.6,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1537,
+   "f0": 1530,
    "f1": 1584
   },
   {
    "start": 52.8,
-   "end": 54.6,
+   "end": 54.747,
    "beat": 5,
    "energy": "mid",
    "role": "tip",
@@ -598,34 +614,16 @@
    "fit": true,
    "credit": null,
    "type": "video",
-   "in": 25.8,
+   "in": 27.89,
    "speed": 1.0,
    "loop": false,
    "ai": false,
    "f0": 1584,
-   "f1": 1638
+   "f1": 1642
   },
   {
-   "start": 54.6,
-   "end": 56.067,
-   "beat": 5,
-   "energy": "mid",
-   "role": "tip",
-   "path": "media/cache/m_76b44ca067.mov",
-   "key": "own:m_76b44ca067",
-   "fit": true,
-   "credit": null,
-   "type": "video",
-   "in": 3.93,
-   "speed": 1.0,
-   "loop": false,
-   "ai": false,
-   "f0": 1638,
-   "f1": 1682
-  },
-  {
-   "start": 56.067,
-   "end": 59.4,
+   "start": 54.747,
+   "end": 57.754,
    "beat": 6,
    "energy": "low",
    "role": "cta",
@@ -638,12 +636,12 @@
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1682,
-   "f1": 1782
+   "f0": 1642,
+   "f1": 1733
   },
   {
-   "start": 59.4,
-   "end": 62.097,
+   "start": 57.754,
+   "end": 62.16553287981859,
    "beat": 6,
    "energy": "low",
    "role": "cta",
@@ -652,37 +650,19 @@
    "fit": false,
    "credit": null,
    "type": "video",
-   "in": 2.7,
+   "in": 2.44,
    "speed": 1.0,
    "loop": false,
    "ai": false,
-   "f0": 1782,
-   "f1": 1863
-  },
-  {
-   "start": 62.097,
-   "end": 64.02292517006802,
-   "beat": 6,
-   "energy": "low",
-   "role": "cta",
-   "path": "media/cache/m_5a8fbd2348.mov",
-   "key": "own:m_5a8fbd2348",
-   "fit": false,
-   "credit": null,
-   "type": "video",
-   "in": 3.85,
-   "speed": 1.0,
-   "loop": false,
-   "ai": false,
-   "f0": 1863,
-   "f1": 1921
+   "f0": 1733,
+   "f1": 1865
   }
  ],
  "overlays": [
   {
    "type": "frame",
    "start": 0.0,
-   "end": 9.323242630385487,
+   "end": 7.571496598639456,
    "tag": null,
    "onscreen": "विंटर ड्राइव: 5 रूल",
    "progress": 14
@@ -690,7 +670,7 @@
   {
    "type": "caption",
    "start": 0.0,
-   "end": 2.577,
+   "end": 2.086,
    "words": [
     [
      "सर्दियों",
@@ -708,8 +688,8 @@
   },
   {
    "type": "caption",
-   "start": 2.577,
-   "end": 4.638,
+   "start": 2.086,
+   "end": 3.756,
    "words": [
     [
      "की",
@@ -723,8 +703,8 @@
   },
   {
    "type": "caption",
-   "start": 4.638,
-   "end": 6.405,
+   "start": 3.756,
+   "end": 5.186,
    "words": [
     [
      "ये",
@@ -742,8 +722,8 @@
   },
   {
    "type": "caption",
-   "start": 6.405,
-   "end": 8.914,
+   "start": 5.186,
+   "end": 7.275,
    "words": [
     [
      "ट्रिप",
@@ -761,16 +741,16 @@
   },
   {
    "type": "frame",
-   "start": 9.323242630385487,
-   "end": 18.578049886621315,
+   "start": 7.571496598639456,
+   "end": 17.133015873015875,
    "tag": "1",
    "onscreen": "1. अंधेरे से पहले पहुँचो",
    "progress": 29
   },
   {
    "type": "caption",
-   "start": 9.323,
-   "end": 10.037,
+   "start": 7.571,
+   "end": 8.309,
    "words": [
     [
      "एक,",
@@ -780,8 +760,8 @@
   },
   {
    "type": "caption",
-   "start": 10.037,
-   "end": 11.824,
+   "start": 8.309,
+   "end": 10.156,
    "words": [
     [
      "अंधेरे",
@@ -799,8 +779,8 @@
   },
   {
    "type": "caption",
-   "start": 11.824,
-   "end": 14.273,
+   "start": 10.156,
+   "end": 12.687,
    "words": [
     [
      "पहुँचो।",
@@ -818,8 +798,8 @@
   },
   {
    "type": "caption",
-   "start": 14.273,
-   "end": 15.804,
+   "start": 12.687,
+   "end": 14.27,
    "words": [
     [
      "पहाड़ों",
@@ -837,8 +817,8 @@
   },
   {
    "type": "caption",
-   "start": 15.804,
-   "end": 17.284,
+   "start": 14.27,
+   "end": 15.799,
    "words": [
     [
      "5",
@@ -856,8 +836,8 @@
   },
   {
    "type": "caption",
-   "start": 17.284,
-   "end": 18.35,
+   "start": 15.799,
+   "end": 16.891,
    "words": [
     [
      "अंधेरा।",
@@ -867,16 +847,16 @@
   },
   {
    "type": "frame",
-   "start": 18.578049886621315,
-   "end": 27.780430839002268,
+   "start": 17.13301587301587,
+   "end": 25.774512471655328,
    "tag": "2",
    "onscreen": "2. छाँव में ब्लैक आइस",
    "progress": 43
   },
   {
    "type": "caption",
-   "start": 18.578,
-   "end": 18.999,
+   "start": 17.133,
+   "end": 17.528,
    "words": [
     [
      "दो,",
@@ -886,8 +866,8 @@
   },
   {
    "type": "caption",
-   "start": 18.999,
-   "end": 20.638,
+   "start": 17.528,
+   "end": 19.066,
    "words": [
     [
      "सुबह",
@@ -905,8 +885,8 @@
   },
   {
    "type": "caption",
-   "start": 20.638,
-   "end": 22.042,
+   "start": 19.066,
+   "end": 20.383,
    "words": [
     [
      "मोड़ों",
@@ -924,8 +904,8 @@
   },
   {
    "type": "caption",
-   "start": 22.042,
-   "end": 23.821,
+   "start": 20.383,
+   "end": 22.053,
    "words": [
     [
      "आइस",
@@ -943,8 +923,8 @@
   },
   {
    "type": "caption",
-   "start": 23.821,
-   "end": 25.179,
+   "start": 22.053,
+   "end": 23.326,
    "words": [
     [
      "दिखती",
@@ -958,8 +938,8 @@
   },
   {
    "type": "caption",
-   "start": 25.179,
-   "end": 27.052,
+   "start": 23.326,
+   "end": 25.083,
    "words": [
     [
      "पर",
@@ -977,8 +957,8 @@
   },
   {
    "type": "caption",
-   "start": 27.052,
-   "end": 27.586,
+   "start": 25.083,
+   "end": 25.603,
    "words": [
     [
      "है।",
@@ -988,16 +968,16 @@
   },
   {
    "type": "frame",
-   "start": 27.780430839002264,
-   "end": 37.64913832199546,
+   "start": 25.774512471655328,
+   "end": 35.84024943310657,
    "tag": "3",
    "onscreen": "3. टंकी फ़ुल",
    "progress": 57
   },
   {
    "type": "caption",
-   "start": 27.78,
-   "end": 28.484,
+   "start": 25.775,
+   "end": 26.493,
    "words": [
     [
      "तीन,",
@@ -1007,8 +987,8 @@
   },
   {
    "type": "caption",
-   "start": 28.484,
-   "end": 30.393,
+   "start": 26.493,
+   "end": 28.441,
    "words": [
     [
      "टंकी",
@@ -1026,8 +1006,8 @@
   },
   {
    "type": "caption",
-   "start": 30.393,
-   "end": 32.403,
+   "start": 28.441,
+   "end": 30.492,
    "words": [
     [
      "ऊपर",
@@ -1045,8 +1025,8 @@
   },
   {
    "type": "caption",
-   "start": 32.403,
-   "end": 33.86,
+   "start": 30.492,
+   "end": 31.978,
    "words": [
     [
      "दूर-दूर",
@@ -1060,8 +1040,8 @@
   },
   {
    "type": "caption",
-   "start": 33.86,
-   "end": 35.117,
+   "start": 31.978,
+   "end": 33.26,
    "words": [
     [
      "और",
@@ -1079,8 +1059,8 @@
   },
   {
    "type": "caption",
-   "start": 35.117,
-   "end": 36.875,
+   "start": 33.26,
+   "end": 35.054,
    "words": [
     [
      "भी",
@@ -1098,8 +1078,8 @@
   },
   {
    "type": "caption",
-   "start": 36.875,
-   "end": 37.427,
+   "start": 35.054,
+   "end": 35.611,
    "words": [
     [
      "है।",
@@ -1109,16 +1089,16 @@
   },
   {
    "type": "frame",
-   "start": 37.64913832199546,
-   "end": 46.69625850340135,
+   "start": 35.84024943310658,
+   "end": 45.00433106575964,
    "tag": "4",
    "onscreen": "4. स्नो पर लोकल टैक्सी",
    "progress": 71
   },
   {
    "type": "caption",
-   "start": 37.649,
-   "end": 38.274,
+   "start": 35.84,
+   "end": 36.473,
    "words": [
     [
      "चार,",
@@ -1128,8 +1108,8 @@
   },
   {
    "type": "caption",
-   "start": 38.274,
-   "end": 39.39,
+   "start": 36.473,
+   "end": 37.604,
    "words": [
     [
      "स्नो",
@@ -1147,8 +1127,8 @@
   },
   {
    "type": "caption",
-   "start": 39.39,
-   "end": 40.729,
+   "start": 37.604,
+   "end": 38.96,
    "words": [
     [
      "चेन",
@@ -1166,8 +1146,8 @@
   },
   {
    "type": "caption",
-   "start": 40.729,
-   "end": 42.291,
+   "start": 38.96,
+   "end": 40.543,
    "words": [
     [
      "अनुभव",
@@ -1185,8 +1165,8 @@
   },
   {
    "type": "caption",
-   "start": 42.291,
-   "end": 43.987,
+   "start": 40.543,
+   "end": 42.261,
    "words": [
     [
      "चलाओ।",
@@ -1204,8 +1184,8 @@
   },
   {
    "type": "caption",
-   "start": 43.987,
-   "end": 45.55,
+   "start": 42.261,
+   "end": 43.844,
    "words": [
     [
      "चेन",
@@ -1223,8 +1203,8 @@
   },
   {
    "type": "caption",
-   "start": 45.55,
-   "end": 46.519,
+   "start": 43.844,
+   "end": 44.822,
    "words": [
     [
      "टैक्सी",
@@ -1238,16 +1218,16 @@
   },
   {
    "type": "frame",
-   "start": 46.69625850340135,
-   "end": 56.067097505668926,
+   "start": 45.00433106575964,
+   "end": 54.74705215419501,
    "tag": "5",
    "onscreen": "5. पहले रोड स्टेटस",
    "progress": 86
   },
   {
    "type": "caption",
-   "start": 46.696,
-   "end": 47.36,
+   "start": 45.004,
+   "end": 45.695,
    "words": [
     [
      "पाँच,",
@@ -1257,8 +1237,8 @@
   },
   {
    "type": "caption",
-   "start": 47.36,
-   "end": 49.258,
+   "start": 45.695,
+   "end": 47.669,
    "words": [
     [
      "निकलने",
@@ -1276,8 +1256,8 @@
   },
   {
    "type": "caption",
-   "start": 49.258,
-   "end": 51.298,
+   "start": 47.669,
+   "end": 49.791,
    "words": [
     [
      "रोड",
@@ -1295,8 +1275,8 @@
   },
   {
    "type": "caption",
-   "start": 51.298,
-   "end": 52.958,
+   "start": 49.791,
+   "end": 51.518,
    "words": [
     [
      "लैंडस्लाइड",
@@ -1314,8 +1294,8 @@
   },
   {
    "type": "caption",
-   "start": 52.958,
-   "end": 54.144,
+   "start": 51.518,
+   "end": 52.752,
    "words": [
     [
      "से",
@@ -1333,8 +1313,8 @@
   },
   {
    "type": "caption",
-   "start": 54.144,
-   "end": 55.867,
+   "start": 52.752,
+   "end": 54.532,
    "words": [
     [
      "होते",
@@ -1352,16 +1332,16 @@
   },
   {
    "type": "frame",
-   "start": 56.067097505668926,
-   "end": 64.02292517006802,
+   "start": 54.74705215419501,
+   "end": 62.16553287981859,
    "tag": null,
    "onscreen": "तुम्हारा रूल?",
    "progress": 100
   },
   {
    "type": "caption",
-   "start": 56.067,
-   "end": 58.123,
+   "start": 54.747,
+   "end": 56.657,
    "words": [
     [
      "कोई",
@@ -1379,8 +1359,8 @@
   },
   {
    "type": "caption",
-   "start": 58.123,
-   "end": 59.356,
+   "start": 56.657,
+   "end": 57.804,
    "words": [
     [
      "गया?",
@@ -1390,8 +1370,8 @@
   },
   {
    "type": "caption",
-   "start": 59.356,
-   "end": 62.097,
+   "start": 57.804,
+   "end": 60.351,
    "words": [
     [
      "अपना",
@@ -1409,8 +1389,8 @@
   },
   {
    "type": "caption",
-   "start": 62.097,
-   "end": 63.425,
+   "start": 60.351,
+   "end": 61.606,
    "words": [
     [
      "में",
@@ -1427,7 +1407,6 @@
  "credits": [
   "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_across_the_Great_Plains_(MODIS_2015-12-10).jpg",
   "Photo by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Snow_in_the_eastern_Rocky_Mountains_and_Great_Plains_(MODIS_2016-12-20).jpg",
-  "Photo by Unknown authorUnknown author (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Lanchester_armoured_car,_IWM_Q_107436.jpg",
   "Video by Sasa Vignjevic (Wikimedia, CC BY 4.0) https://commons.wikimedia.org/wiki/File:Deska-_Fifteen_Inches_of_Pure_White_Snow.webm"
  ],
  "ai_used": false,
