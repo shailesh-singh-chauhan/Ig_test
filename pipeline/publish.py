@@ -74,7 +74,11 @@ class IG:
     def verify_media_public(self, pid: str, n: int) -> None:
         for i in range(1, n + 1):
             url = self.slide_url(pid, i)
-            r = requests.head(url, timeout=30, allow_redirects=True)
+            for wait in (5, 15, 45, 0):   # GitHub sometimes answers 503 / 429 for a short while
+                r = requests.head(url, timeout=30, allow_redirects=True)
+                if r.status_code == 200 or not wait or (r.status_code < 500 and r.status_code != 429):
+                    break
+                time.sleep(wait)
             if r.status_code != 200:
                 raise RuntimeError(f"Slide not publicly reachable ({r.status_code}): {url}\n"
                                    "Push the rendered PNGs to the public repo / host first.")

@@ -3,7 +3,7 @@ agents/best_time). Falls back to posting.time_ist in brand.yaml."""
 from __future__ import annotations
 
 import json
-from datetime import datetime, timedelta
+from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from . import approval
@@ -42,8 +42,8 @@ def published_today(fmt: str, now: datetime) -> bool:
     return False
 
 
-def due_now(fmt: str, now: datetime | None = None, window_minutes: int = 150) -> bool:
-    """True from the slot time until `window_minutes` later, unless this format already went out today."""
+def due_now(fmt: str, now: datetime | None = None) -> bool:
+    """True from the slot time until midnight IST, unless this format already went out today."""
     now = now or datetime.now(IST)
     start = slot_time(fmt, now)
-    return start <= now < start + timedelta(minutes=window_minutes) and not published_today(fmt, now)
+    return start <= now and not published_today(fmt, now)
