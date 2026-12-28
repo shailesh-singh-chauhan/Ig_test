@@ -97,8 +97,8 @@ shorts:
     gemini:                          # free tier with a GEMINI_API_KEY from aistudio.google.com
       models: ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]   # first that works is used
       voice: Kore                    # try others in AI Studio's speech page (Puck, Charon, Aoede, ...)
-      # one short "Say ..." direction; it is sent as "<style>: <narration>" (longer text gets read aloud)
-      style: Say this in warm, natural Hindi like a young Indian travel vlogger, at a brisk conversational pace
+      # leave style empty, so that only the narration is sent to the voice
+      style: ""   # keep empty: any direction here gets read aloud
     model: eleven_multilingual_v2   # ElevenLabs: reads Hindi (Devanagari) and Indian place names well
     stability: 0.45
     similarity_boost: 0.8
