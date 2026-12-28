@@ -4,8 +4,8 @@
  "W": 1080,
  "H": 1920,
  "fps": 30,
- "total": 66.92,
- "frames": 2008,
+ "total": 44.429,
+ "frames": 1333,
  "voice": "content/videos/20261231-january-snow-4-jagah/_build/voice.wav",
  "silent": false,
  "music": "content/videos/20261231-january-snow-4-jagah/_build/music_upbeat.wav",
@@ -28,7 +28,7 @@
   },
   {
    "start": 1.111,
-   "end": 1.667,
+   "end": 1.964,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -39,11 +39,11 @@
    "credit": null,
    "ai": false,
    "f0": 33,
-   "f1": 50
+   "f1": 59
   },
   {
-   "start": 1.667,
-   "end": 2.778,
+   "start": 1.964,
+   "end": 2.546,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -53,12 +53,12 @@
    "motion": "out",
    "credit": null,
    "ai": false,
-   "f0": 50,
-   "f1": 83
+   "f0": 59,
+   "f1": 76
   },
   {
-   "start": 2.778,
-   "end": 3.546,
+   "start": 2.546,
+   "end": 3.333,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -68,11 +68,11 @@
    "motion": "left",
    "credit": null,
    "ai": false,
-   "f0": 83,
-   "f1": 106
+   "f0": 76,
+   "f1": 100
   },
   {
-   "start": 3.546,
+   "start": 3.333,
    "end": 4.444,
    "beat": 0,
    "energy": "high",
@@ -83,7 +83,7 @@
    "motion": "in",
    "credit": null,
    "ai": false,
-   "f0": 106,
+   "f0": 100,
    "f1": 133
   },
   {
@@ -103,7 +103,7 @@
   },
   {
    "start": 5.0,
-   "end": 6.111,
+   "end": 5.782,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -114,179 +114,91 @@
    "credit": null,
    "ai": false,
    "f0": 150,
-   "f1": 183
+   "f1": 173
   },
   {
-   "start": 6.111,
-   "end": 6.934,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "type": "card",
-   "ghost": "जनवरी स्नो: 4 जगह",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 183,
-   "f1": 208
-  },
-  {
-   "start": 6.934,
-   "end": 8.006,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "type": "card",
-   "ghost": "जनवरी स्नो: 4 जगह",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
-   "ai": false,
-   "f0": 208,
-   "f1": 240
-  },
-  {
-   "start": 8.006,
-   "end": 9.755,
+   "start": 5.782,
+   "end": 7.778,
    "beat": 1,
    "energy": "mid",
    "role": "detail",
-   "type": "card",
-   "ghost": "1",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_1HQb-lFWnqI.jpg",
+   "key": "unsplash:1HQb-lFWnqI",
+   "fit": false,
+   "credit": "Photo by Sanju Pandita (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-holding-an-umbrella-in-the-snow-1HQb-lFWnqI",
+   "type": "still",
+   "motion": "left",
    "ai": false,
-   "f0": 240,
+   "f0": 173,
+   "f1": 233
+  },
+  {
+   "start": 7.778,
+   "end": 9.775,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_VcQdwkud0uk.jpg",
+   "key": "unsplash:VcQdwkud0uk",
+   "fit": false,
+   "credit": "Photo by Sagar Shetty (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-standing-on-top-of-a-snow-covered-mountain-VcQdwkud0uk",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 233,
    "f1": 293
   },
   {
-   "start": 9.755,
-   "end": 11.667,
+   "start": 9.775,
+   "end": 11.995,
    "beat": 1,
    "energy": "mid",
    "role": "detail",
-   "type": "card",
-   "ghost": "1",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_fc5mlaG5yaw.jpg",
+   "key": "unsplash:fc5mlaG5yaw",
+   "fit": false,
+   "credit": "Photo by Zeeshan Ali (Unsplash, Unsplash License) https://unsplash.com/photos/a-house-is-lit-up-at-night-in-the-snow-fc5mlaG5yaw",
+   "type": "still",
+   "motion": "right",
    "ai": false,
    "f0": 293,
-   "f1": 350
+   "f1": 360
   },
   {
-   "start": 11.667,
-   "end": 13.525,
-   "beat": 1,
-   "energy": "mid",
-   "role": "detail",
-   "path": "media/cache/stock/wikimedia_105217971.jpg",
-   "key": "wikimedia:105217971",
-   "fit": true,
-   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
-   "type": "still",
-   "motion": "left",
-   "ai": false,
-   "f0": 350,
-   "f1": 406
-  },
-  {
-   "start": 13.525,
-   "end": 15.556,
-   "beat": 1,
-   "energy": "mid",
-   "role": "detail",
-   "path": "media/cache/stock/wikimedia_105217971.jpg",
-   "key": "wikimedia:105217971",
-   "fit": true,
-   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
-   "type": "still",
-   "motion": "in",
-   "ai": false,
-   "f0": 406,
-   "f1": 467
-  },
-  {
-   "start": 15.556,
-   "end": 17.423,
-   "beat": 1,
-   "energy": "mid",
-   "role": "detail",
-   "path": "media/cache/stock/wikimedia_105217971.jpg",
-   "key": "wikimedia:105217971",
-   "fit": true,
-   "credit": "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg",
-   "type": "still",
-   "motion": "right",
-   "ai": false,
-   "f0": 467,
-   "f1": 523
-  },
-  {
-   "start": 17.423,
-   "end": 18.889,
+   "start": 11.995,
+   "end": 14.444,
    "beat": 2,
    "energy": "mid",
    "role": "detail",
-   "type": "card",
-   "ghost": "2",
-   "key": "card",
+   "path": "media/cache/stock/unsplash_5g_OYxtkzaQ.jpg",
+   "key": "unsplash:5g_OYxtkzaQ",
+   "fit": false,
+   "credit": "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-river-running-through-a-lush-green-forest-5g_OYxtkzaQ",
+   "type": "still",
    "motion": "out",
-   "credit": null,
    "ai": false,
-   "f0": 523,
-   "f1": 567
+   "f0": 360,
+   "f1": 433
   },
   {
-   "start": 18.889,
-   "end": 20.556,
+   "start": 14.444,
+   "end": 16.706,
    "beat": 2,
    "energy": "mid",
    "role": "detail",
-   "type": "card",
-   "ghost": "2",
-   "key": "card",
+   "path": "media/cache/stock/unsplash_UkxtUTPcZWw.jpg",
+   "key": "unsplash:UkxtUTPcZWw",
+   "fit": false,
+   "credit": "Photo by Tejj (Unsplash, Unsplash License) https://unsplash.com/photos/aerial-view-of-city-near-snow-covered-mountains-during-daytime-UkxtUTPcZWw",
+   "type": "still",
    "motion": "left",
-   "credit": null,
    "ai": false,
-   "f0": 567,
-   "f1": 617
+   "f0": 433,
+   "f1": 501
   },
   {
-   "start": 20.556,
-   "end": 22.491,
-   "beat": 2,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "2",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
-   "ai": false,
-   "f0": 617,
-   "f1": 675
-  },
-  {
-   "start": 22.491,
-   "end": 24.232,
-   "beat": 2,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "2",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
-   "ai": false,
-   "f0": 675,
-   "f1": 727
-  },
-  {
-   "start": 24.232,
-   "end": 26.111,
+   "start": 16.706,
+   "end": 19.016,
    "beat": 2,
    "energy": "mid",
    "role": "detail",
@@ -295,227 +207,138 @@
    "fit": true,
    "credit": null,
    "type": "still",
-   "motion": "out",
-   "ai": false,
-   "f0": 727,
-   "f1": 783
-  },
-  {
-   "start": 26.111,
-   "end": 27.519,
-   "beat": 2,
-   "energy": "mid",
-   "role": "detail",
-   "path": "media/library/photos/m_a3b6d72cbe.jpg",
-   "key": "own:m_a3b6d72cbe",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "left",
-   "ai": false,
-   "f0": 783,
-   "f1": 826
-  },
-  {
-   "start": 27.519,
-   "end": 29.256,
-   "beat": 3,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "3",
-   "key": "card",
    "motion": "in",
-   "credit": null,
    "ai": false,
-   "f0": 826,
-   "f1": 878
+   "f0": 501,
+   "f1": 570
   },
   {
-   "start": 29.256,
-   "end": 31.479,
+   "start": 19.016,
+   "end": 21.667,
    "beat": 3,
    "energy": "mid",
    "role": "detail",
-   "type": "card",
-   "ghost": "3",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
-   "ai": false,
-   "f0": 878,
-   "f1": 944
-  },
-  {
-   "start": 31.479,
-   "end": 33.94,
-   "beat": 3,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "3",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
-   "ai": false,
-   "f0": 944,
-   "f1": 1018
-  },
-  {
-   "start": 33.94,
-   "end": 36.667,
-   "beat": 3,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "3",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 1018,
-   "f1": 1100
-  },
-  {
-   "start": 36.667,
-   "end": 38.6,
-   "beat": 3,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "3",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
-   "ai": false,
-   "f0": 1100,
-   "f1": 1158
-  },
-  {
-   "start": 38.6,
-   "end": 40.0,
-   "beat": 4,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "4",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
-   "ai": false,
-   "f0": 1158,
-   "f1": 1200
-  },
-  {
-   "start": 40.0,
-   "end": 42.222,
-   "beat": 4,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "4",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
-   "ai": false,
-   "f0": 1200,
-   "f1": 1267
-  },
-  {
-   "start": 42.222,
-   "end": 44.275,
-   "beat": 4,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "4",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 1267,
-   "f1": 1328
-  },
-  {
-   "start": 44.275,
-   "end": 46.868,
-   "beat": 4,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "4",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
-   "ai": false,
-   "f0": 1328,
-   "f1": 1406
-  },
-  {
-   "start": 46.868,
-   "end": 48.484,
-   "beat": 4,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "4",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
-   "ai": false,
-   "f0": 1406,
-   "f1": 1455
-  },
-  {
-   "start": 48.484,
-   "end": 50.08,
-   "beat": 4,
-   "energy": "mid",
-   "role": "detail",
-   "type": "card",
-   "ghost": "4",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
-   "ai": false,
-   "f0": 1455,
-   "f1": 1502
-  },
-  {
-   "start": 50.08,
-   "end": 52.778,
-   "beat": 5,
-   "energy": "low",
-   "role": "tip",
-   "path": "media/library/photos/m_0c800081b4.jpg",
-   "key": "own:m_0c800081b4",
+   "path": "media/cache/stock/openverse_9d8ccecc-2083-4804-858a-0683cf856723.jpg",
+   "key": "openverse:9d8ccecc-2083-4804-858a-0683cf856723",
    "fit": false,
-   "credit": null,
+   "credit": "Photo by Makarand Mane (Openverse, CC CC0 1.0) https://wordpress.org/photos/photo/341663b908/",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 570,
+   "f1": 650
+  },
+  {
+   "start": 21.667,
+   "end": 23.335,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_0XNU5B9zwYY.jpg",
+   "key": "unsplash:0XNU5B9zwYY",
+   "fit": false,
+   "credit": "Photo by Ashwini Chaudhary(Monty) (Unsplash, Unsplash License) https://unsplash.com/photos/black-and-silver-pendant-lamp-0XNU5B9zwYY",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 650,
+   "f1": 700
+  },
+  {
+   "start": 23.335,
+   "end": 25.0,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_O48GozwMzxo.jpg",
+   "key": "unsplash:O48GozwMzxo",
+   "fit": false,
+   "credit": "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-stone-path-leading-up-a-mountain-covered-in-snow-O48GozwMzxo",
    "type": "still",
    "motion": "left",
    "ai": false,
-   "f0": 1502,
-   "f1": 1583
+   "f0": 700,
+   "f1": 750
   },
   {
-   "start": 52.778,
-   "end": 55.556,
-   "beat": 5,
-   "energy": "low",
-   "role": "tip",
-   "path": "media/library/photos/m_0c800081b4.jpg",
-   "key": "own:m_0c800081b4",
+   "start": 25.0,
+   "end": 26.537,
+   "beat": 3,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_GOFSTSCF24E.jpg",
+   "key": "unsplash:GOFSTSCF24E",
    "fit": false,
-   "credit": null,
+   "credit": "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-building-with-a-yellow-door-and-a-striped-door-GOFSTSCF24E",
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 1583,
-   "f1": 1667
+   "f0": 750,
+   "f1": 796
   },
   {
-   "start": 55.556,
-   "end": 57.222,
+   "start": 26.537,
+   "end": 28.333,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 796,
+   "f1": 850
+  },
+  {
+   "start": 28.333,
+   "end": 30.556,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 850,
+   "f1": 917
+  },
+  {
+   "start": 30.556,
+   "end": 32.541,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 917,
+   "f1": 976
+  },
+  {
+   "start": 32.541,
+   "end": 34.925,
+   "beat": 4,
+   "energy": "mid",
+   "role": "detail",
+   "type": "card",
+   "ghost": "4",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 976,
+   "f1": 1048
+  },
+  {
+   "start": 34.925,
+   "end": 37.222,
    "beat": 5,
    "energy": "low",
    "role": "tip",
@@ -526,12 +349,12 @@
    "type": "still",
    "motion": "right",
    "ai": false,
-   "f0": 1667,
-   "f1": 1717
+   "f0": 1048,
+   "f1": 1117
   },
   {
-   "start": 57.222,
-   "end": 59.627,
+   "start": 37.222,
+   "end": 40.497,
    "beat": 5,
    "energy": "low",
    "role": "tip",
@@ -542,12 +365,12 @@
    "type": "still",
    "motion": "out",
    "ai": false,
-   "f0": 1717,
-   "f1": 1789
+   "f0": 1117,
+   "f1": 1215
   },
   {
-   "start": 59.627,
-   "end": 61.922,
+   "start": 40.497,
+   "end": 42.778,
    "beat": 6,
    "energy": "mid",
    "role": "cta",
@@ -558,12 +381,12 @@
    "type": "still",
    "motion": "left",
    "ai": false,
-   "f0": 1789,
-   "f1": 1858
+   "f0": 1215,
+   "f1": 1283
   },
   {
-   "start": 61.922,
-   "end": 64.053,
+   "start": 42.778,
+   "end": 44.42868480725624,
    "beat": 6,
    "energy": "mid",
    "role": "cta",
@@ -574,31 +397,15 @@
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 1858,
-   "f1": 1922
-  },
-  {
-   "start": 64.053,
-   "end": 66.92004535147392,
-   "beat": 6,
-   "energy": "mid",
-   "role": "cta",
-   "path": "media/library/photos/m_4c6aa0cd14.jpg",
-   "key": "own:m_4c6aa0cd14",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "right",
-   "ai": false,
-   "f0": 1922,
-   "f1": 2008
+   "f0": 1283,
+   "f1": 1333
   }
  ],
  "overlays": [
   {
    "type": "frame",
    "start": 0.0,
-   "end": 8.006485260770974,
+   "end": 5.781587301587302,
    "tag": null,
    "onscreen": "जनवरी स्नो: 4 जगह",
    "progress": 14
@@ -606,7 +413,7 @@
   {
    "type": "caption",
    "start": 0.0,
-   "end": 1.588,
+   "end": 1.14,
    "words": [
     [
      "जनवरी",
@@ -624,8 +431,8 @@
   },
   {
    "type": "caption",
-   "start": 1.588,
-   "end": 2.805,
+   "start": 1.14,
+   "end": 2.014,
    "words": [
     [
      "चाहिए?",
@@ -635,8 +442,8 @@
   },
   {
    "type": "caption",
-   "start": 2.805,
-   "end": 4.552,
+   "start": 2.014,
+   "end": 3.268,
    "words": [
     [
      "ये",
@@ -654,8 +461,8 @@
   },
   {
    "type": "caption",
-   "start": 4.552,
-   "end": 6.14,
+   "start": 3.268,
+   "end": 4.408,
    "words": [
     [
      "और",
@@ -673,8 +480,8 @@
   },
   {
    "type": "caption",
-   "start": 6.14,
-   "end": 7.763,
+   "start": 4.408,
+   "end": 5.658,
    "words": [
     [
      "का",
@@ -692,16 +499,16 @@
   },
   {
    "type": "frame",
-   "start": 8.006485260770974,
-   "end": 17.422879818594105,
+   "start": 5.781587301587302,
+   "end": 11.994625850340135,
    "tag": "1",
    "onscreen": "1. गुलमर्ग",
    "progress": 29
   },
   {
    "type": "caption",
-   "start": 8.006,
-   "end": 8.606,
+   "start": 5.782,
+   "end": 6.175,
    "words": [
     [
      "एक,",
@@ -711,8 +518,8 @@
   },
   {
    "type": "caption",
-   "start": 8.606,
-   "end": 10.876,
+   "start": 6.175,
+   "end": 7.663,
    "words": [
     [
      "गुलमर्ग।",
@@ -730,8 +537,8 @@
   },
   {
    "type": "caption",
-   "start": 10.876,
-   "end": 12.376,
+   "start": 7.663,
+   "end": 8.646,
    "words": [
     [
      "मार्च",
@@ -749,8 +556,8 @@
   },
   {
    "type": "caption",
-   "start": 12.376,
-   "end": 14.175,
+   "start": 8.646,
+   "end": 9.825,
    "words": [
     [
      "गहरी",
@@ -768,8 +575,8 @@
   },
   {
    "type": "caption",
-   "start": 14.175,
-   "end": 15.889,
+   "start": 9.825,
+   "end": 10.948,
    "words": [
     [
      "गोंडोला",
@@ -787,8 +594,8 @@
   },
   {
    "type": "caption",
-   "start": 15.889,
-   "end": 17.26,
+   "start": 10.948,
+   "end": 11.95,
    "words": [
     [
      "ऑनलाइन।",
@@ -798,16 +605,16 @@
   },
   {
    "type": "frame",
-   "start": 17.422879818594105,
-   "end": 27.518548752834466,
+   "start": 11.994625850340135,
+   "end": 19.01639455782313,
    "tag": "2",
    "onscreen": "2. नारकंडा",
    "progress": 43
   },
   {
    "type": "caption",
-   "start": 17.423,
-   "end": 17.813,
+   "start": 11.995,
+   "end": 12.265,
    "words": [
     [
      "दो,",
@@ -817,8 +624,8 @@
   },
   {
    "type": "caption",
-   "start": 17.813,
-   "end": 19.895,
+   "start": 12.265,
+   "end": 13.705,
    "words": [
     [
      "नारकंडा।",
@@ -836,8 +643,8 @@
   },
   {
    "type": "caption",
-   "start": 19.895,
-   "end": 22.541,
+   "start": 13.705,
+   "end": 15.536,
    "words": [
     [
      "करीब",
@@ -855,8 +662,8 @@
   },
   {
    "type": "caption",
-   "start": 22.541,
-   "end": 23.148,
+   "start": 15.536,
+   "end": 15.956,
    "words": [
     [
      "कैच:",
@@ -866,8 +673,8 @@
   },
   {
    "type": "caption",
-   "start": 23.148,
-   "end": 24.232,
+   "start": 15.956,
+   "end": 16.706,
    "words": [
     [
      "बर्फ़",
@@ -885,8 +692,8 @@
   },
   {
    "type": "caption",
-   "start": 24.232,
-   "end": 25.534,
+   "start": 16.706,
+   "end": 17.606,
    "words": [
     [
      "रोड",
@@ -904,8 +711,8 @@
   },
   {
    "type": "caption",
-   "start": 25.534,
-   "end": 26.835,
+   "start": 17.606,
+   "end": 18.507,
    "words": [
     [
      "बंद",
@@ -923,8 +730,8 @@
   },
   {
    "type": "caption",
-   "start": 26.835,
-   "end": 27.352,
+   "start": 18.507,
+   "end": 18.957,
    "words": [
     [
      "है।",
@@ -934,16 +741,16 @@
   },
   {
    "type": "frame",
-   "start": 27.518548752834466,
-   "end": 38.600249433106576,
+   "start": 19.016394557823126,
+   "end": 26.537437641723354,
    "tag": "3",
    "onscreen": "3. चोपता",
    "progress": 57
   },
   {
    "type": "caption",
-   "start": 27.519,
-   "end": 28.195,
+   "start": 19.016,
+   "end": 19.472,
    "words": [
     [
      "तीन,",
@@ -953,8 +760,8 @@
   },
   {
    "type": "caption",
-   "start": 28.195,
-   "end": 30.271,
+   "start": 19.472,
+   "end": 20.874,
    "words": [
     [
      "चोपता।",
@@ -972,8 +779,8 @@
   },
   {
    "type": "caption",
-   "start": 30.271,
-   "end": 32.203,
+   "start": 20.874,
+   "end": 22.179,
    "words": [
     [
      "जनवरी",
@@ -991,8 +798,8 @@
   },
   {
    "type": "caption",
-   "start": 32.203,
-   "end": 33.99,
+   "start": 22.179,
+   "end": 23.385,
    "words": [
     [
      "पक्की",
@@ -1010,8 +817,8 @@
   },
   {
    "type": "caption",
-   "start": 33.99,
-   "end": 36.404,
+   "start": 23.385,
+   "end": 25.015,
    "words": [
     [
      "तुंगनाथ",
@@ -1029,8 +836,8 @@
   },
   {
    "type": "caption",
-   "start": 36.404,
-   "end": 37.853,
+   "start": 25.015,
+   "end": 25.993,
    "words": [
     [
      "में",
@@ -1048,8 +855,8 @@
   },
   {
    "type": "caption",
-   "start": 37.853,
-   "end": 38.394,
+   "start": 25.993,
+   "end": 26.456,
    "words": [
     [
      "है।",
@@ -1059,16 +866,16 @@
   },
   {
    "type": "frame",
-   "start": 38.600249433106576,
-   "end": 50.07984126984127,
+   "start": 26.537437641723354,
+   "end": 34.92514739229025,
    "tag": "4",
    "onscreen": "4. औली",
    "progress": 71
   },
   {
    "type": "caption",
-   "start": 38.6,
-   "end": 39.226,
+   "start": 26.537,
+   "end": 26.993,
    "words": [
     [
      "चार,",
@@ -1078,8 +885,8 @@
   },
   {
    "type": "caption",
-   "start": 39.226,
-   "end": 41.149,
+   "start": 26.993,
+   "end": 28.392,
    "words": [
     [
      "औली।",
@@ -1097,8 +904,8 @@
   },
   {
    "type": "caption",
-   "start": 41.149,
-   "end": 42.804,
+   "start": 28.392,
+   "end": 29.597,
    "words": [
     [
      "ढलान।",
@@ -1112,8 +919,8 @@
   },
   {
    "type": "caption",
-   "start": 42.804,
-   "end": 44.325,
+   "start": 29.597,
+   "end": 30.703,
    "words": [
     [
      "स्नो",
@@ -1131,8 +938,8 @@
   },
   {
    "type": "caption",
-   "start": 44.325,
-   "end": 45.443,
+   "start": 30.703,
+   "end": 31.517,
    "words": [
     [
      "ये",
@@ -1150,8 +957,8 @@
   },
   {
    "type": "caption",
-   "start": 45.443,
-   "end": 47.589,
+   "start": 31.517,
+   "end": 33.08,
    "words": [
     [
      "बदलता",
@@ -1169,8 +976,8 @@
   },
   {
    "type": "caption",
-   "start": 47.589,
-   "end": 49.155,
+   "start": 33.08,
+   "end": 34.219,
    "words": [
     [
      "का",
@@ -1188,8 +995,8 @@
   },
   {
    "type": "caption",
-   "start": 49.155,
-   "end": 49.902,
+   "start": 34.219,
+   "end": 34.844,
    "words": [
     [
      "देखो।",
@@ -1199,16 +1006,16 @@
   },
   {
    "type": "frame",
-   "start": 50.07984126984127,
-   "end": 59.627052154195006,
+   "start": 34.92514739229025,
+   "end": 40.49691609977324,
    "tag": "TIP",
    "onscreen": "1 दिन एक्स्ट्रा रखो",
    "progress": 86
   },
   {
    "type": "caption",
-   "start": 50.08,
-   "end": 51.494,
+   "start": 34.925,
+   "end": 35.743,
    "words": [
     [
      "जो",
@@ -1226,8 +1033,8 @@
   },
   {
    "type": "caption",
-   "start": 51.494,
-   "end": 53.262,
+   "start": 35.743,
+   "end": 36.765,
    "words": [
     [
      "एक",
@@ -1245,8 +1052,8 @@
   },
   {
    "type": "caption",
-   "start": 53.262,
-   "end": 55.501,
+   "start": 36.765,
+   "end": 38.06,
    "words": [
     [
      "रखो।",
@@ -1264,8 +1071,8 @@
   },
   {
    "type": "caption",
-   "start": 55.501,
-   "end": 56.679,
+   "start": 38.06,
+   "end": 38.741,
    "words": [
     [
      "स्नो",
@@ -1283,8 +1090,8 @@
   },
   {
    "type": "caption",
-   "start": 56.679,
-   "end": 58.741,
+   "start": 38.741,
+   "end": 39.934,
    "words": [
     [
      "प्लान",
@@ -1302,8 +1109,8 @@
   },
   {
    "type": "caption",
-   "start": 58.741,
-   "end": 59.336,
+   "start": 39.934,
+   "end": 40.404,
    "words": [
     [
      "है।",
@@ -1313,16 +1120,16 @@
   },
   {
    "type": "frame",
-   "start": 59.627052154195006,
-   "end": 66.92004535147392,
+   "start": 40.496916099773244,
+   "end": 44.42868480725624,
    "tag": null,
    "onscreen": "तुम कहाँ जा रहे हो?",
    "progress": 100
   },
   {
    "type": "caption",
-   "start": 59.627,
-   "end": 61.062,
+   "start": 40.497,
+   "end": 41.237,
    "words": [
     [
      "इन",
@@ -1340,8 +1147,8 @@
   },
   {
    "type": "caption",
-   "start": 61.062,
-   "end": 62.496,
+   "start": 41.237,
+   "end": 41.977,
    "words": [
     [
      "से",
@@ -1359,8 +1166,8 @@
   },
   {
    "type": "caption",
-   "start": 62.496,
-   "end": 64.103,
+   "start": 41.977,
+   "end": 42.806,
    "words": [
     [
      "जा",
@@ -1378,8 +1185,8 @@
   },
   {
    "type": "caption",
-   "start": 64.103,
-   "end": 66.411,
+   "start": 42.806,
+   "end": 44.142,
    "words": [
     [
      "कमेंट",
@@ -1398,7 +1205,15 @@
  ],
  "chapters": [],
  "credits": [
-  "Photo by Rajarshi MITRA from Mumbai, India (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:Winter_postcard_from_Kashmir!_(45869758282).jpg"
+  "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-river-running-through-a-lush-green-forest-5g_OYxtkzaQ",
+  "Photo by Ashwini Chaudhary(Monty) (Unsplash, Unsplash License) https://unsplash.com/photos/black-and-silver-pendant-lamp-0XNU5B9zwYY",
+  "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-building-with-a-yellow-door-and-a-striped-door-GOFSTSCF24E",
+  "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-stone-path-leading-up-a-mountain-covered-in-snow-O48GozwMzxo",
+  "Photo by Makarand Mane (Openverse, CC CC0 1.0) https://wordpress.org/photos/photo/341663b908/",
+  "Photo by Sagar Shetty (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-standing-on-top-of-a-snow-covered-mountain-VcQdwkud0uk",
+  "Photo by Sanju Pandita (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-holding-an-umbrella-in-the-snow-1HQb-lFWnqI",
+  "Photo by Tejj (Unsplash, Unsplash License) https://unsplash.com/photos/aerial-view-of-city-near-snow-covered-mountains-during-daytime-UkxtUTPcZWw",
+  "Photo by Zeeshan Ali (Unsplash, Unsplash License) https://unsplash.com/photos/a-house-is-lit-up-at-night-in-the-snow-fc5mlaG5yaw"
  ],
  "ai_used": false,
  "ai_video_used": false

@@ -4,8 +4,8 @@
  "W": 1080,
  "H": 1920,
  "fps": 30,
- "total": 64.35,
- "frames": 1931,
+ "total": 40.142,
+ "frames": 1204,
  "voice": "content/videos/20261221-kalka-shimla-toy-train/_build/voice.wav",
  "silent": false,
  "music": "content/videos/20261221-kalka-shimla-toy-train/_build/music_upbeat.wav",
@@ -29,7 +29,7 @@
   },
   {
    "start": 1.25,
-   "end": 1.875,
+   "end": 2.5,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -41,11 +41,11 @@
    "motion": "fast_right",
    "ai": false,
    "f0": 38,
-   "f1": 56
+   "f1": 75
   },
   {
-   "start": 1.875,
-   "end": 3.125,
+   "start": 2.5,
+   "end": 3.47,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -56,44 +56,44 @@
    "type": "still",
    "motion": "fast_out",
    "ai": false,
-   "f0": 56,
-   "f1": 94
+   "f0": 75,
+   "f1": 104
   },
   {
-   "start": 3.125,
-   "end": 4.047,
+   "start": 3.47,
+   "end": 4.021,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "path": "media/library/photos/m_9923c16ba9.jpg",
-   "key": "own:m_9923c16ba9",
-   "fit": false,
+   "path": "media/library/photos/m_3580700cb3.jpg",
+   "key": "own:m_3580700cb3",
+   "fit": true,
    "credit": null,
    "type": "still",
    "motion": "fast_left",
    "ai": false,
-   "f0": 94,
+   "f0": 104,
    "f1": 121
   },
   {
-   "start": 4.047,
-   "end": 5.347,
+   "start": 4.021,
+   "end": 5.156,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "path": "media/library/photos/m_9923c16ba9.jpg",
-   "key": "own:m_9923c16ba9",
-   "fit": false,
+   "path": "media/library/photos/m_3580700cb3.jpg",
+   "key": "own:m_3580700cb3",
+   "fit": true,
    "credit": null,
    "type": "still",
    "motion": "fast_in",
    "ai": false,
    "f0": 121,
-   "f1": 160
+   "f1": 155
   },
   {
-   "start": 5.347,
-   "end": 6.25,
+   "start": 5.156,
+   "end": 6.022,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -104,66 +104,18 @@
    "type": "still",
    "motion": "fast_right",
    "ai": false,
-   "f0": 160,
-   "f1": 188
+   "f0": 155,
+   "f1": 181
   },
   {
-   "start": 6.25,
-   "end": 6.875,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "path": "media/library/photos/m_3580700cb3.jpg",
-   "key": "own:m_3580700cb3",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_out",
-   "ai": false,
-   "f0": 188,
-   "f1": 206
-  },
-  {
-   "start": 6.875,
-   "end": 7.945,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "path": "media/library/photos/m_3580700cb3.jpg",
-   "key": "own:m_3580700cb3",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_left",
-   "ai": false,
-   "f0": 206,
-   "f1": 238
-  },
-  {
-   "start": 7.945,
-   "end": 9.214,
-   "beat": 0,
-   "energy": "high",
-   "role": "hook",
-   "path": "media/library/photos/m_3580700cb3.jpg",
-   "key": "own:m_3580700cb3",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_in",
-   "ai": false,
-   "f0": 238,
-   "f1": 276
-  },
-  {
-   "start": 9.214,
-   "end": 14.655,
+   "start": 6.022,
+   "end": 10.577,
    "beat": 1,
    "energy": "mid",
    "role": "detail",
    "type": "video",
-   "path": "media/cache/maps/route_a20e35c5a820b9.mp4",
-   "key": "map:route_a20e35c5a820b9.mp4",
+   "path": "media/cache/maps/route_b7930ad4bca62b.mp4",
+   "key": "map:route_b7930ad4bca62b.mp4",
    "fit": false,
    "in": 0.0,
    "speed": 1.0,
@@ -180,41 +132,21 @@
      "kind": "tick"
     },
     {
-     "t": 1.827,
+     "t": 1.548,
      "kind": "tick"
     },
     {
-     "t": 3.768,
+     "t": 3.165,
      "kind": "tick"
     }
    ],
    "ai": false,
-   "f0": 276,
-   "f1": 440
+   "f0": 181,
+   "f1": 317
   },
   {
-   "start": 14.655,
-   "end": 16.391,
-   "beat": 1,
-   "energy": "mid",
-   "role": "detail",
-   "type": "video",
-   "path": "media/cache/maps/route_63ca3543adbceb.mp4",
-   "key": "map:route_63ca3543adbceb.mp4",
-   "fit": false,
-   "in": 0.0,
-   "speed": 1.0,
-   "loop": false,
-   "graphic": true,
-   "credit": "Map data © OpenStreetMap contributors (ODbL)",
-   "sfx": [],
-   "ai": false,
-   "f0": 440,
-   "f1": 492
-  },
-  {
-   "start": 16.391,
-   "end": 18.727,
+   "start": 10.577,
+   "end": 12.104,
    "beat": 1,
    "energy": "mid",
    "role": "detail",
@@ -223,174 +155,94 @@
    "fit": true,
    "credit": null,
    "type": "still",
-   "motion": "right",
+   "motion": "out",
    "ai": false,
-   "f0": 492,
+   "f0": 317,
+   "f1": 363
+  },
+  {
+   "start": 12.104,
+   "end": 13.383,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/library/photos/m_b1c8c5095d.jpg",
+   "key": "own:m_b1c8c5095d",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 363,
+   "f1": 401
+  },
+  {
+   "start": 13.383,
+   "end": 14.375,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/library/photos/m_b1c8c5095d.jpg",
+   "key": "own:m_b1c8c5095d",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 401,
+   "f1": 431
+  },
+  {
+   "start": 14.375,
+   "end": 15.389,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/library/photos/m_b1c8c5095d.jpg",
+   "key": "own:m_b1c8c5095d",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 431,
+   "f1": 462
+  },
+  {
+   "start": 15.389,
+   "end": 16.875,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/library/photos/m_2ddd9255e2.jpg",
+   "key": "own:m_2ddd9255e2",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 462,
+   "f1": 506
+  },
+  {
+   "start": 16.875,
+   "end": 18.735,
+   "beat": 2,
+   "energy": "high",
+   "role": "tip",
+   "path": "media/library/photos/m_2ddd9255e2.jpg",
+   "key": "own:m_2ddd9255e2",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 506,
    "f1": 562
   },
   {
-   "start": 18.727,
-   "end": 20.0,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_b1c8c5095d.jpg",
-   "key": "own:m_b1c8c5095d",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_out",
-   "ai": false,
-   "f0": 562,
-   "f1": 600
-  },
-  {
-   "start": 20.0,
-   "end": 21.42,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_b1c8c5095d.jpg",
-   "key": "own:m_b1c8c5095d",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_left",
-   "ai": false,
-   "f0": 600,
-   "f1": 643
-  },
-  {
-   "start": 21.42,
-   "end": 22.743,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_b1c8c5095d.jpg",
-   "key": "own:m_b1c8c5095d",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_in",
-   "ai": false,
-   "f0": 643,
-   "f1": 682
-  },
-  {
-   "start": 22.743,
-   "end": 23.884,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_b1c8c5095d.jpg",
-   "key": "own:m_b1c8c5095d",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_right",
-   "ai": false,
-   "f0": 682,
-   "f1": 717
-  },
-  {
-   "start": 23.884,
-   "end": 25.0,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_2ddd9255e2.jpg",
-   "key": "own:m_2ddd9255e2",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_out",
-   "ai": false,
-   "f0": 717,
-   "f1": 750
-  },
-  {
-   "start": 25.0,
-   "end": 26.394,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_2ddd9255e2.jpg",
-   "key": "own:m_2ddd9255e2",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_left",
-   "ai": false,
-   "f0": 750,
-   "f1": 792
-  },
-  {
-   "start": 26.394,
-   "end": 27.5,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_2ddd9255e2.jpg",
-   "key": "own:m_2ddd9255e2",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_in",
-   "ai": false,
-   "f0": 792,
-   "f1": 825
-  },
-  {
-   "start": 27.5,
-   "end": 29.069,
-   "beat": 2,
-   "energy": "high",
-   "role": "tip",
-   "path": "media/library/photos/m_2ddd9255e2.jpg",
-   "key": "own:m_2ddd9255e2",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_right",
-   "ai": false,
-   "f0": 825,
-   "f1": 872
-  },
-  {
-   "start": 29.069,
-   "end": 31.25,
-   "beat": 3,
-   "energy": "mid",
-   "role": "detail",
-   "path": "media/library/photos/m_394ec7d3a6.jpg",
-   "key": "own:m_394ec7d3a6",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "out",
-   "ai": false,
-   "f0": 872,
-   "f1": 938
-  },
-  {
-   "start": 31.25,
-   "end": 33.125,
-   "beat": 3,
-   "energy": "mid",
-   "role": "detail",
-   "path": "media/library/photos/m_394ec7d3a6.jpg",
-   "key": "own:m_394ec7d3a6",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "left",
-   "ai": false,
-   "f0": 938,
-   "f1": 994
-  },
-  {
-   "start": 33.125,
-   "end": 35.181,
+   "start": 18.735,
+   "end": 21.095,
    "beat": 3,
    "energy": "mid",
    "role": "detail",
@@ -401,12 +253,12 @@
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 994,
-   "f1": 1055
+   "f0": 562,
+   "f1": 633
   },
   {
-   "start": 35.181,
-   "end": 36.757,
+   "start": 21.095,
+   "end": 23.179,
    "beat": 3,
    "energy": "mid",
    "role": "detail",
@@ -417,12 +269,12 @@
    "type": "still",
    "motion": "right",
    "ai": false,
-   "f0": 1055,
-   "f1": 1103
+   "f0": 633,
+   "f1": 695
   },
   {
-   "start": 36.757,
-   "end": 39.059,
+   "start": 23.179,
+   "end": 24.587,
    "beat": 3,
    "energy": "mid",
    "role": "detail",
@@ -433,119 +285,60 @@
    "type": "still",
    "motion": "out",
    "ai": false,
-   "f0": 1103,
-   "f1": 1172
+   "f0": 695,
+   "f1": 738
   },
   {
-   "start": 39.059,
-   "end": 40.94,
+   "start": 24.587,
+   "end": 26.497,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
-   "type": "card",
-   "ghost": "TIME",
-   "key": "card",
+   "path": "media/cache/stock/unsplash_NFih26dx42Q.jpg",
+   "key": "unsplash:NFih26dx42Q",
+   "fit": false,
+   "credit": "Photo by Rama Krushna Behera (Unsplash, Unsplash License) https://unsplash.com/photos/cityscape-nestled-among-trees-and-clouds-NFih26dx42Q",
+   "type": "still",
    "motion": "left",
-   "credit": null,
    "ai": false,
-   "f0": 1172,
-   "f1": 1228
+   "f0": 738,
+   "f1": 795
   },
   {
-   "start": 40.94,
-   "end": 42.667,
+   "start": 26.497,
+   "end": 27.75,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
-   "type": "card",
-   "ghost": "TIME",
-   "key": "card",
+   "path": "media/cache/stock/unsplash_rZpGK69Dd88.jpg",
+   "key": "unsplash:rZpGK69Dd88",
+   "fit": false,
+   "credit": "Photo by Tahir Ansari (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-walking-on-a-road-with-buildings-on-either-side-rZpGK69Dd88",
+   "type": "still",
    "motion": "in",
-   "credit": null,
    "ai": false,
-   "f0": 1228,
-   "f1": 1280
+   "f0": 795,
+   "f1": 832
   },
   {
-   "start": 42.667,
-   "end": 44.375,
+   "start": 27.75,
+   "end": 29.769,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
-   "type": "card",
-   "ghost": "TIME",
-   "key": "card",
+   "path": "media/cache/stock/unsplash_kx_8T29M1eI.jpg",
+   "key": "unsplash:kx_8T29M1eI",
+   "fit": false,
+   "credit": "Photo by Tahir Ansari (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-walking-on-a-street-kx_8T29M1eI",
+   "type": "still",
    "motion": "right",
-   "credit": null,
    "ai": false,
-   "f0": 1280,
-   "f1": 1331
+   "f0": 832,
+   "f1": 893
   },
   {
-   "start": 44.375,
-   "end": 45.625,
-   "beat": 4,
-   "energy": "mid",
-   "role": "tip",
-   "type": "card",
-   "ghost": "TIME",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
-   "ai": false,
-   "f0": 1331,
-   "f1": 1369
-  },
-  {
-   "start": 45.625,
-   "end": 47.663,
-   "beat": 4,
-   "energy": "mid",
-   "role": "tip",
-   "type": "card",
-   "ghost": "TIME",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 1369,
-   "f1": 1430
-  },
-  {
-   "start": 47.663,
-   "end": 49.179,
-   "beat": 5,
-   "energy": "high",
-   "role": "detail",
-   "path": "media/library/photos/m_0c800081b4.jpg",
-   "key": "own:m_0c800081b4",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_in",
-   "ai": false,
-   "f0": 1430,
-   "f1": 1475
-  },
-  {
-   "start": 49.179,
-   "end": 50.625,
-   "beat": 5,
-   "energy": "high",
-   "role": "detail",
-   "path": "media/library/photos/m_0c800081b4.jpg",
-   "key": "own:m_0c800081b4",
-   "fit": false,
-   "credit": null,
-   "type": "still",
-   "motion": "fast_right",
-   "ai": false,
-   "f0": 1475,
-   "f1": 1519
-  },
-  {
-   "start": 50.625,
-   "end": 52.439,
+   "start": 29.769,
+   "end": 30.856,
    "beat": 5,
    "energy": "high",
    "role": "detail",
@@ -556,44 +349,44 @@
    "type": "still",
    "motion": "fast_out",
    "ai": false,
-   "f0": 1519,
-   "f1": 1573
+   "f0": 893,
+   "f1": 926
   },
   {
-   "start": 52.439,
-   "end": 53.885,
+   "start": 30.856,
+   "end": 31.875,
    "beat": 5,
    "energy": "high",
    "role": "detail",
-   "path": "media/library/photos/m_8f4c72b99d.jpg",
-   "key": "own:m_8f4c72b99d",
-   "fit": true,
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
    "credit": null,
    "type": "still",
    "motion": "fast_left",
    "ai": false,
-   "f0": 1573,
-   "f1": 1617
+   "f0": 926,
+   "f1": 956
   },
   {
-   "start": 53.885,
-   "end": 55.401,
+   "start": 31.875,
+   "end": 33.181,
    "beat": 5,
    "energy": "high",
    "role": "detail",
-   "path": "media/library/photos/m_8f4c72b99d.jpg",
-   "key": "own:m_8f4c72b99d",
-   "fit": true,
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
    "credit": null,
    "type": "still",
    "motion": "fast_in",
    "ai": false,
-   "f0": 1617,
-   "f1": 1662
+   "f0": 956,
+   "f1": 995
   },
   {
-   "start": 55.401,
-   "end": 56.638,
+   "start": 33.181,
+   "end": 34.604,
    "beat": 5,
    "energy": "high",
    "role": "detail",
@@ -604,28 +397,28 @@
    "type": "still",
    "motion": "fast_right",
    "ai": false,
-   "f0": 1662,
-   "f1": 1699
+   "f0": 995,
+   "f1": 1038
   },
   {
-   "start": 56.638,
-   "end": 58.125,
-   "beat": 6,
-   "energy": "mid",
-   "role": "cta",
-   "path": "media/library/photos/m_42c88dc7a4.jpg",
-   "key": "own:m_42c88dc7a4",
+   "start": 34.604,
+   "end": 36.241,
+   "beat": 5,
+   "energy": "high",
+   "role": "detail",
+   "path": "media/library/photos/m_8f4c72b99d.jpg",
+   "key": "own:m_8f4c72b99d",
    "fit": true,
    "credit": null,
    "type": "still",
-   "motion": "out",
+   "motion": "fast_out",
    "ai": false,
-   "f0": 1699,
-   "f1": 1744
+   "f0": 1038,
+   "f1": 1087
   },
   {
-   "start": 58.125,
-   "end": 60.625,
+   "start": 36.241,
+   "end": 38.125,
    "beat": 6,
    "energy": "mid",
    "role": "cta",
@@ -636,12 +429,12 @@
    "type": "still",
    "motion": "left",
    "ai": false,
-   "f0": 1744,
-   "f1": 1819
+   "f0": 1087,
+   "f1": 1144
   },
   {
-   "start": 60.625,
-   "end": 62.5,
+   "start": 38.125,
+   "end": 40.142380952380954,
    "beat": 6,
    "energy": "mid",
    "role": "cta",
@@ -652,31 +445,15 @@
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 1819,
-   "f1": 1875
-  },
-  {
-   "start": 62.5,
-   "end": 64.35043083900226,
-   "beat": 6,
-   "energy": "mid",
-   "role": "cta",
-   "path": "media/library/photos/m_42c88dc7a4.jpg",
-   "key": "own:m_42c88dc7a4",
-   "fit": true,
-   "credit": null,
-   "type": "still",
-   "motion": "right",
-   "ai": false,
-   "f0": 1875,
-   "f1": 1931
+   "f0": 1144,
+   "f1": 1204
   }
  ],
  "overlays": [
   {
    "type": "frame",
    "start": 0.0,
-   "end": 9.214353741496598,
+   "end": 6.021768707482993,
    "tag": null,
    "onscreen": "96 किलोमीटर, 102 टनल",
    "progress": 14
@@ -684,7 +461,7 @@
   {
    "type": "caption",
    "start": 0.0,
-   "end": 1.899,
+   "end": 1.232,
    "words": [
     [
      "शिमला",
@@ -702,8 +479,8 @@
   },
   {
    "type": "caption",
-   "start": 1.899,
-   "end": 4.097,
+   "start": 1.232,
+   "end": 2.659,
    "words": [
     [
      "किलोमीटर",
@@ -721,8 +498,8 @@
   },
   {
    "type": "caption",
-   "start": 4.097,
-   "end": 5.347,
+   "start": 2.659,
+   "end": 3.47,
    "words": [
     [
      "पर",
@@ -740,8 +517,8 @@
   },
   {
    "type": "caption",
-   "start": 5.347,
-   "end": 7.196,
+   "start": 3.47,
+   "end": 4.67,
    "words": [
     [
      "102",
@@ -759,8 +536,8 @@
   },
   {
    "type": "caption",
-   "start": 7.196,
-   "end": 8.995,
+   "start": 4.67,
+   "end": 5.942,
    "words": [
     [
      "होकर",
@@ -778,16 +555,16 @@
   },
   {
    "type": "frame",
-   "start": 9.214353741496598,
-   "end": 18.726712018140592,
+   "start": 6.021768707482993,
+   "end": 12.103537414965986,
    "tag": null,
    "onscreen": "यूनेस्को लाइन, 5-6 घंटे",
    "progress": 29
   },
   {
    "type": "caption",
-   "start": 9.214,
-   "end": 10.948,
+   "start": 6.022,
+   "end": 7.123,
    "words": [
     [
      "1903",
@@ -805,8 +582,8 @@
   },
   {
    "type": "caption",
-   "start": 10.948,
-   "end": 11.863,
+   "start": 7.123,
+   "end": 7.704,
    "words": [
     [
      "रही",
@@ -820,8 +597,8 @@
   },
   {
    "type": "caption",
-   "start": 11.863,
-   "end": 14.271,
+   "start": 7.704,
+   "end": 9.232,
    "words": [
     [
      "यूनेस्को",
@@ -839,8 +616,8 @@
   },
   {
    "type": "caption",
-   "start": 14.271,
-   "end": 14.705,
+   "start": 9.232,
+   "end": 9.507,
    "words": [
     [
      "है,",
@@ -850,8 +627,8 @@
   },
   {
    "type": "caption",
-   "start": 14.705,
-   "end": 16.391,
+   "start": 9.507,
+   "end": 10.577,
    "words": [
     [
      "और",
@@ -869,8 +646,8 @@
   },
   {
    "type": "caption",
-   "start": 16.391,
-   "end": 17.499,
+   "start": 10.577,
+   "end": 11.281,
    "words": [
     [
      "5",
@@ -888,8 +665,8 @@
   },
   {
    "type": "caption",
-   "start": 17.499,
-   "end": 18.521,
+   "start": 11.281,
+   "end": 12.039,
    "words": [
     [
      "घंटे",
@@ -903,16 +680,16 @@
   },
   {
    "type": "frame",
-   "start": 18.72671201814059,
-   "end": 29.06931972789116,
+   "start": 12.103537414965986,
+   "end": 18.73530612244898,
    "tag": "HACK",
    "onscreen": "शताब्दी + हिमालयन क्वीन",
    "progress": 43
   },
   {
    "type": "caption",
-   "start": 18.727,
-   "end": 19.366,
+   "start": 12.104,
+   "end": 12.511,
    "words": [
     [
      "हैक:",
@@ -922,8 +699,8 @@
   },
   {
    "type": "caption",
-   "start": 19.366,
-   "end": 20.735,
+   "start": 12.511,
+   "end": 13.383,
    "words": [
     [
      "सुबह",
@@ -941,8 +718,8 @@
   },
   {
    "type": "caption",
-   "start": 20.735,
-   "end": 22.287,
+   "start": 13.383,
+   "end": 14.371,
    "words": [
     [
      "कालका",
@@ -956,8 +733,8 @@
   },
   {
    "type": "caption",
-   "start": 22.287,
-   "end": 23.884,
+   "start": 14.371,
+   "end": 15.389,
    "words": [
     [
      "और",
@@ -975,8 +752,8 @@
   },
   {
    "type": "caption",
-   "start": 23.884,
-   "end": 25.938,
+   "start": 15.389,
+   "end": 16.697,
    "words": [
     [
      "हिमालयन",
@@ -994,8 +771,8 @@
   },
   {
    "type": "caption",
-   "start": 25.938,
-   "end": 27.444,
+   "start": 16.697,
+   "end": 17.656,
    "words": [
     [
      "जाती",
@@ -1013,8 +790,8 @@
   },
   {
    "type": "caption",
-   "start": 27.444,
-   "end": 28.885,
+   "start": 17.656,
+   "end": 18.683,
    "words": [
     [
      "तक",
@@ -1028,16 +805,16 @@
   },
   {
    "type": "frame",
-   "start": 29.069319727891155,
-   "end": 39.058684807256235,
+   "start": 18.73530612244898,
+   "end": 24.58707482993197,
    "tag": null,
    "onscreen": "हमारी 2019 की ट्रिप",
    "progress": 57
   },
   {
    "type": "caption",
-   "start": 29.069,
-   "end": 31.368,
+   "start": 18.735,
+   "end": 20.07,
    "words": [
     [
      "2019",
@@ -1055,8 +832,8 @@
   },
   {
    "type": "caption",
-   "start": 31.368,
-   "end": 33.219,
+   "start": 20.07,
+   "end": 21.145,
    "words": [
     [
      "यही",
@@ -1074,8 +851,8 @@
   },
   {
    "type": "caption",
-   "start": 33.219,
-   "end": 35.181,
+   "start": 21.145,
+   "end": 22.285,
    "words": [
     [
      "छोटे",
@@ -1093,8 +870,8 @@
   },
   {
    "type": "caption",
-   "start": 35.181,
-   "end": 36.807,
+   "start": 22.285,
+   "end": 23.229,
    "words": [
     [
      "रुक-रुक",
@@ -1108,8 +885,8 @@
   },
   {
    "type": "caption",
-   "start": 36.807,
-   "end": 38.79,
+   "start": 23.229,
+   "end": 24.506,
    "words": [
     [
      "चाय",
@@ -1127,16 +904,16 @@
   },
   {
    "type": "frame",
-   "start": 39.058684807256235,
-   "end": 47.66337868480725,
+   "start": 24.58707482993197,
+   "end": 29.768843537414966,
    "tag": "TIME",
    "onscreen": "वापसी रोड से: 3-4 घंटे",
    "progress": 71
   },
   {
    "type": "caption",
-   "start": 39.059,
-   "end": 40.99,
+   "start": 24.587,
+   "end": 25.739,
    "words": [
     [
      "टाइम",
@@ -1154,8 +931,8 @@
   },
   {
    "type": "caption",
-   "start": 40.99,
-   "end": 42.717,
+   "start": 25.739,
+   "end": 26.769,
    "words": [
     [
      "ऊपर",
@@ -1173,8 +950,8 @@
   },
   {
    "type": "caption",
-   "start": 42.717,
-   "end": 44.444,
+   "start": 26.769,
+   "end": 27.8,
    "words": [
     [
      "वापस",
@@ -1192,8 +969,8 @@
   },
   {
    "type": "caption",
-   "start": 44.444,
-   "end": 45.613,
+   "start": 27.8,
+   "end": 28.497,
    "words": [
     [
      "3",
@@ -1211,8 +988,8 @@
   },
   {
    "type": "caption",
-   "start": 45.613,
-   "end": 47.437,
+   "start": 28.497,
+   "end": 29.706,
    "words": [
     [
      "घंटे",
@@ -1230,16 +1007,16 @@
   },
   {
    "type": "frame",
-   "start": 47.663378684807256,
-   "end": 56.638412698412694,
+   "start": 29.768843537414966,
+   "end": 36.24061224489795,
    "tag": null,
    "onscreen": "कुफ़री: पहली बर्फ़, 17 दिसंबर",
    "progress": 86
   },
   {
    "type": "caption",
-   "start": 47.663,
-   "end": 49.179,
+   "start": 29.769,
+   "end": 30.856,
    "words": [
     [
      "17",
@@ -1257,8 +1034,8 @@
   },
   {
    "type": "caption",
-   "start": 49.179,
-   "end": 50.575,
+   "start": 30.856,
+   "end": 31.858,
    "words": [
     [
      "कुफ़री",
@@ -1276,8 +1053,8 @@
   },
   {
    "type": "caption",
-   "start": 50.575,
-   "end": 51.771,
+   "start": 31.858,
+   "end": 32.716,
    "words": [
     [
      "की",
@@ -1295,8 +1072,8 @@
   },
   {
    "type": "caption",
-   "start": 51.771,
-   "end": 53.287,
+   "start": 32.716,
+   "end": 33.803,
    "words": [
     [
      "पड़ी।",
@@ -1314,8 +1091,8 @@
   },
   {
    "type": "caption",
-   "start": 53.287,
-   "end": 54.404,
+   "start": 33.803,
+   "end": 34.604,
    "words": [
     [
      "के",
@@ -1333,8 +1110,8 @@
   },
   {
    "type": "caption",
-   "start": 54.404,
-   "end": 55.8,
+   "start": 34.604,
+   "end": 35.606,
    "words": [
     [
      "दिन",
@@ -1352,8 +1129,8 @@
   },
   {
    "type": "caption",
-   "start": 55.8,
-   "end": 56.499,
+   "start": 35.606,
+   "end": 36.192,
    "words": [
     [
      "करो।",
@@ -1363,16 +1140,16 @@
   },
   {
    "type": "frame",
-   "start": 56.638412698412694,
-   "end": 64.35043083900226,
+   "start": 36.24061224489796,
+   "end": 40.142380952380954,
    "tag": null,
    "onscreen": "ट्रेन या कैब? कमेंट करो",
    "progress": 100
   },
   {
    "type": "caption",
-   "start": 56.638,
-   "end": 59.167,
+   "start": 36.241,
+   "end": 37.461,
    "words": [
     [
      "पूरी",
@@ -1390,8 +1167,8 @@
   },
   {
    "type": "caption",
-   "start": 59.167,
-   "end": 60.74,
+   "start": 37.461,
+   "end": 38.22,
    "words": [
     [
      "में",
@@ -1409,8 +1186,8 @@
   },
   {
    "type": "caption",
-   "start": 60.74,
-   "end": 62.426,
+   "start": 38.22,
+   "end": 39.034,
    "words": [
     [
      "ट्रेन",
@@ -1428,8 +1205,8 @@
   },
   {
    "type": "caption",
-   "start": 62.426,
-   "end": 63.85,
+   "start": 39.034,
+   "end": 39.876,
    "words": [
     [
      "या",
@@ -1448,7 +1225,10 @@
  ],
  "chapters": [],
  "credits": [
-  "Map data © OpenStreetMap contributors (ODbL)"
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Rama Krushna Behera (Unsplash, Unsplash License) https://unsplash.com/photos/cityscape-nestled-among-trees-and-clouds-NFih26dx42Q",
+  "Photo by Tahir Ansari (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-walking-on-a-road-with-buildings-on-either-side-rZpGK69Dd88",
+  "Photo by Tahir Ansari (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-walking-on-a-street-kx_8T29M1eI"
  ],
  "ai_used": false,
  "ai_video_used": false
