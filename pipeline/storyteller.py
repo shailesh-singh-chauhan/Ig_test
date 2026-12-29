@@ -275,8 +275,8 @@ def segment(a: float, b: float, cands: list[tuple[float, float]], T: float, mn: 
 
 # ------------------------------------------------------------------ 5/6. cast + trim
 class Caster:
-    def __init__(self, s: Story, offline: bool):
-        self.s, self.f, self.offline = s, fmt(s.format), offline
+    def __init__(self, s: Story, offline: bool, build: Path):
+        self.s, self.f, self.offline, self.build = s, fmt(s.format), offline, build
         self.recent: list[str] = []
         self.used: dict[str, int] = {}
         self.credits: dict[str, str] = {}
@@ -369,6 +369,19 @@ class Caster:
                 dur = a.duration or media_duration(path)
                 start, speed, loop = self._video_in(dur, L, reuse, None)
                 return {**base, "type": "video", "in": start, "speed": speed, "loop": loop}
+            if kind == "video":
+                # If every licensed clip misses, try Pexels' direct endpoint then Higgsfield image-to-video.
+                from . import broll
+                used_pexels = {int(x.split(":", 1)[1]) for x in self.used if x.startswith("pexels:") and x.split(":", 1)[1].isdigit()}
+                clip = broll.find_clip(q, self.build, used_pexels)
+                if clip:
+                    is_ai = clip.name.startswith("hf_ai_")
+                    key = ("ai-video:" if is_ai else "pexels:") + clip.stem
+                    self._note(key)
+                    if is_ai:
+                        self.ai_video_used = True
+                    return {"path": str(clip), "key": key, "fit": False, "credit": None,
+                            "type": "video", "in": 0.0, "speed": 1.0, "loop": True, "ai_clip": is_ai}
         return None
 
     def ai(self, prompt: str, energy: str) -> dict | None:
@@ -502,7 +515,7 @@ def plan(s: Story, sid: str, allow_silent: bool = False, offline: bool = False) 
         grid = musicgen.grid(info["bpm"], total)
         print(f"  music: generated {info['mood']} loop in {info['key']}, {info['bpm']:.0f} BPM")
 
-    caster = Caster(s, offline)
+    caster = Caster(s, offline, build)
     shots, overlays = [], []
     n = len(s.beats)
     for bt, b in zip(beats, s.beats):
