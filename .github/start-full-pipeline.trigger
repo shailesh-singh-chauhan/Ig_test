@@ -1,0 +1,1 @@
+Run full pipeline: refresh seasonal research, collect trends, draft weekly carousels and video scripts, render assets, sync approval queue, and notify the owner for review. Publishing remains disabled. 2026-12-29T21:30 IST.
