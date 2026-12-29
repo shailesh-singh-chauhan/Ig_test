@@ -34,8 +34,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - name: Check out selected branch
+      - name: Check out application code from development branch
         uses: actions/checkout@v4
+        with:
+          ref: studio-v2-foundation
 
       - name: Set up Python
         uses: actions/setup-python@v5
