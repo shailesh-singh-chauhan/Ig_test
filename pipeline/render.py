@@ -118,7 +118,7 @@ def uses_ai(car: Carousel, pid: str | None = None) -> bool:
 
 
 def ai_disclosure() -> str:
-    return "Illustrations in this post are AI-generated; photos are our own."
+    return "Some visuals are AI-generated illustrations; other images are owned or licensed media."
 
 
 def render_html(car: Carousel, pid: str) -> list[Path]:
