@@ -13,6 +13,8 @@ on:
   pull_request:
     paths:
       - 'studio/**'
+      - 'pipeline/**'
+      - 'requirements.txt'
       - 'tests/**'
       - 'docs/AI_STUDIO_ARCHITECTURE.md'
 
