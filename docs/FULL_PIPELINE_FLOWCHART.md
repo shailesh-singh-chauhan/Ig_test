@@ -91,3 +91,6 @@ flowchart TD
 - The Google Sheet is the review/approval surface. Approval is not the same as publishing.
 - Publishing commands fail closed unless `PUBLISHING_ENABLED=true`; the current `daily-publish.yml` is a review-only workflow.
 - GitHub Actions workflow history is separate from repository source files and branches. Deleting run history does not remove workflow definitions or content.
+
+
+<!-- Final maintenance sweep trigger: keep the flowchart aligned with the current workflow inventory. -->
