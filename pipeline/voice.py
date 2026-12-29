@@ -60,6 +60,9 @@ def provider() -> str | None:
         return "elevenlabs" if configured() else None
     if want == "gemini":
         return "gemini" if env("GEMINI_API_KEY") else None
+    if want == "local":
+        from . import local_tts
+        return "local" if local_tts.available() else None
     if configured():
         return "elevenlabs"
     return "gemini" if env("GEMINI_API_KEY") else None
@@ -196,6 +199,12 @@ def synthesize(text: str, out_wav: Path, allow_silent: bool = False) -> tuple[fl
 
     if provider() == "gemini":
         gemini_tts(text, out_wav)
+        cache.write_text(text, encoding="utf-8")
+        return wav_duration(out_wav), False
+
+    if provider() == "local":
+        from . import local_tts
+        local_tts.synthesize(text, out_wav)
         cache.write_text(text, encoding="utf-8")
         return wav_duration(out_wav), False
 
