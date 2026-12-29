@@ -10,9 +10,6 @@ on:
   schedule:
     - cron: "30 2 * * 1"   # Monday 08:00 IST
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/resume-week.trigger"]
 
 permissions:
   contents: write
@@ -22,7 +19,7 @@ concurrency: weekly-plan
 
 jobs:
   week:
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[resume-week-batch]'))
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -54,14 +51,9 @@ jobs:
       - name: Check the writer
         run: python run.py writer-check
       - name: Seasonal calendar (monthly refresh)
-        if: github.event_name != 'push'
         run: python run.py seasons-refresh || echo "calendar refresh failed; using the existing calendar"
       - name: Trend research + plan + carousels
-        if: github.event_name != 'push'
         run: python run.py week
-      - name: Resume the saved 28 December plan (skip already generated carousels)
-        if: github.event_name == 'push'
-        run: python run.py generate --plan 2026-12-28
       - name: Shorts + long video scripts
         run: python run.py stories
       - name: Commit the week
