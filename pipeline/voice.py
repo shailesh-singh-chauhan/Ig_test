@@ -59,7 +59,10 @@ def provider() -> str | None:
     if want == "elevenlabs":
         return "elevenlabs" if configured() else None
     if want == "gemini":
-        return "gemini" if env("GEMINI_API_KEY") else None
+        if env("GEMINI_API_KEY"):
+            return "gemini"
+        from . import local_tts
+        return "local" if local_tts.available() else None
     if want == "local":
         from . import local_tts
         return "local" if local_tts.available() else None
