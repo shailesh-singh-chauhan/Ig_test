@@ -42,9 +42,9 @@ The title, logline, narration, descriptions, captions, tags and hashtags must be
 The first beat role must be hook and last beat role must be cta.
 Short: {minimum_beats}-{maximum_beats} beats, {min_words}-{max_words} spoken words total, hook <=15 words.
 Long: {minimum_beats}+ beats, {min_words}-{max_words} spoken words, promise in first 3 beats and at least 3 distinct chapter titles.
-Every beat must have at least one visual. Prefer concrete licensed-stock queries; do not claim that stock footage depicts the exact location unless supported. Use route maps only when the narration names a genuine sequence of stops.
+Every Short beat must have 2-4 DIFFERENT visuals; long-video beats need 1-4. Each Visual must use exactly ONE source field: media_id OR query OR ai_image_prompt OR route. Prefer query. A stock query must be 2-5 natural English words (example: 'Rajasthan stepwell aerial', never hyphenated slugs such as 'rajasthan-stepwell'). Give each visual a different concrete subject and query so the edit has enough distinct shots. Never repeat one query across beats. Use specific visible subjects (stepwell, lake, fort, market, desert train), not vague words like 'travel' or 'booking'. If the topic names a region/state, keep every named place inside that region; do not substitute another city or state. Never invent a place name. Use route maps only when narration names a genuine sequence of stops.
 Do not invent current prices, schedules, opening hours, road conditions, permits or statistics. If the brief does not provide verified facts, use cautious general language and list what needs verification in fact_check_notes.
-Never create realistic AI images of real places or people. Use ai_image_prompt only for abstract concepts/maps that cannot be filmed.
+Never create realistic AI images of real places or people. Use ai_image_prompt only for abstract concepts or clearly labelled route/locator maps, never a realistic cityscape, market, landmark or destination. Prefer real licensed photos from stock queries. Write natural, grammatical Hindi narration; do not transliterate English place names into incorrect Hindi words.
 No fake source URLs. No claims of first-hand travel.
 Do not use these clichés: hidden gem, paradise, breathtaking, bucket list, wanderlust, vibes.
 Return only JSON conforming exactly to the supplied schema.
@@ -52,6 +52,29 @@ Return only JSON conforming exactly to the supplied schema.
     if feedback:
         guide += "\nYour previous draft failed these validation checks. Fix all of them:\n- " + "\n- ".join(feedback)
     return guide
+
+
+def _visual_problems(story: Story) -> list[str]:
+    problems = []
+    seen_queries = set()
+    for beat_no, beat in enumerate(story.beats, 1):
+        if story.format == "short" and not 2 <= len(beat.visuals) <= 4:
+            problems.append(f"beat {beat_no} needs 2-4 distinct visuals for a Short")
+        for visual_no, visual in enumerate(beat.visuals, 1):
+            sources = [bool(visual.media_id), bool(visual.query), bool(visual.ai_image_prompt), bool(visual.route)]
+            if sum(sources) != 1:
+                problems.append(f"beat {beat_no} visual {visual_no} must use exactly one source field")
+            if visual.query:
+                query = " ".join(visual.query.split())
+                if "-" in query or "_" in query or not 2 <= len(query.split()) <= 5:
+                    problems.append(f"beat {beat_no} visual {visual_no} query must be 2-5 natural English words, not a slug")
+                key = query.casefold()
+                if key in seen_queries:
+                    problems.append(f"duplicate stock query across beats: {query}")
+                seen_queries.add(key)
+            if visual.ai_image_prompt and not any(word in visual.ai_image_prompt.lower() for word in ("abstract", "concept", "map", "diagram", "infographic")):
+                problems.append(f"beat {beat_no} visual {visual_no} AI prompt must be an abstract concept or map, not a realistic destination")
+    return problems
 
 
 def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
@@ -83,7 +106,7 @@ def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
             story = Story.model_validate(raw)
             story.format = fmt
             story.slug = _slug(topic) + ("-long" if fmt == "long" else "")
-            problems = validate(story)
+            problems = validate(story) + _visual_problems(story)
             if not problems:
                 sid = f"{date.today():%Y%m%d}-{story.slug}"
                 target = story_dir(sid)
