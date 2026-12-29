@@ -79,7 +79,7 @@ carousel:
     accent: "#C27A55"
     text: "#F6F1E7"
     muted: "#C6C9B8"
-    font: "'Lora', Georgia, 'Noto Sans Devanagari', 'Noto Sans', sans-serif"
+    font: "'Poppins', 'Noto Sans Devanagari', 'Noto Sans', Arial, sans-serif"
 
 # Shorts / Reels (Phase 2). Scripts are written by the Monday routine, rendered by GitHub Actions.
 shorts:
