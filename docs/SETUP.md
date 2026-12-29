@@ -1,10 +1,13 @@
 # Chalain Ghoomne: setup (everything runs on GitHub, laptop can stay off)
 
-GitHub's free servers (and a weekly Claude task) do all the work on a schedule: writing scripts, Hinglish voice-over,
-editing, rendering and posting to YouTube and Instagram. You only:
+GitHub's servers and the Claude Code **Team Lead** coordinate research, scripts, Hinglish voice-over,
+editing, rendering and review preparation. You only:
 
-1. drop photos/videos into Google Drive (your own trips, plus clips you make in Kling),
-2. watch the previews and set **approved** in your Google Sheet (works on your phone).
+1. add your own photos/videos to the repository's `media/inbox`,
+2. review the preview and draft pack in your Google Sheet,
+3. upload manually to Instagram and choose **Save draft** or use Instagram's scheduler.
+
+**Nothing is automatically uploaded or published.** Queue status `approved` is an internal tracking label only.
 
 Everything below is done in a web browser. No installing on your Mac.
 Keys and passwords go only into **GitHub → Ig_test → Settings → Secrets and variables → Actions →
@@ -16,18 +19,19 @@ New repository secret**, never into a chat or a file.
 
 | When (IST) | What happens | Your part |
 |---|---|---|
-| Every morning 06:00 | New files from your Drive folders are pulled in | Drop files any time |
-| Monday | This week's topics, Hinglish scripts, voice-over and videos are made | – |
-| After rendering | New items appear in the Sheet as **pending**, each with a preview link | Watch, set **approved** or **rejected**, add a note if you like |
-| Every day 18:30 | The next approved item that is due is posted to YouTube + Instagram | – |
+| Every morning 06:00 | Files in `media/inbox` are ingested | Add new photos and clips |
+| Monday | Team Lead coordinates research, scripts, fact-checking, editing and QA | – |
+| Daily 07:45 | Videos/carousels are rendered and review packs prepared; 13:50 catch-up handles quota delays | Review WhatsApp alert (when configured) |
+| After rendering | New items appear in the Sheet with preview, suggested time and Draft pack links | Review, then set internal status |
+| When ready | You upload manually to Instagram and Save draft or use its scheduler | Nothing is auto-published |
 | Sunday | Stats are collected and next week's plan learns from them | – |
 
-## Step 1: Google Drive folders (done)
+## Step 1: Add your own media
 
-Your folders are already listed in `config/brand.yaml` → `drive.folders`. Each folder's job comes
-from its name: a name with **Music** = background music, with **AI** or **Kling** = AI clips
-(labelled automatically), anything else = your own photos and videos. To add a folder later,
-paste its id (the last part of its link) into that list.
+Google Drive media ingestion is currently disconnected. Add photos and clips to the repository's
+`media/inbox/` folder and push them to `main`; the 06:00 IST media-ingest workflow processes them
+into the library. The repository is public, so only add media you are happy to make public. Keep
+private originals out of GitHub.
 
 ## Step 2: The approval Sheet (created for you)
 
@@ -133,3 +137,11 @@ clouds and water, natural colours, no people, smooth camera"* → 9:16, 5 s → 
 
 *(Running it on a computer with Docker instead is described in [SETUP_MAC.md](SETUP_MAC.md); it
 needs macOS 14 or newer for current Docker Desktop, so it isn't used on the 2015 MacBook Air.)*
+
+## Step 8: WhatsApp review-ready alerts (optional)
+
+See [WHATSAPP_SETUP.md](WHATSAPP_SETUP.md) for Meta WhatsApp Cloud API setup. Once an approved
+Utility template, recipient opt-in and GitHub Actions secrets/variables are configured, the
+render workflow sends one aggregated WhatsApp alert after new Reels/Shorts or carousels have been
+rendered and pushed. The alert contains review links and suggested IST times. A failed WhatsApp
+send falls back to the GitHub Actions summary and configured Telegram alert.
