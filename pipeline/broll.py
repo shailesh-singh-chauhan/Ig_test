@@ -37,7 +37,7 @@ def find_clip(query: str, dest_dir: Path, used: set[int]) -> Path | None:
                                 if chunk:
                                     fh.write(chunk)
                     (dest_dir / "broll_credits.txt").open("a", encoding="utf-8").write(
-                        f"{dest.name}: video by {v.get('user', {}).get('name', '?')} on Pexels {v.get('url', '')}\\n")
+                        f"{dest.name}: video by {v.get('user', {}).get('name', '?')} on Pexels {v.get('url', '')}\n")
                 used.add(v["id"])
                 return dest
         except Exception as e:  # noqa: BLE001
