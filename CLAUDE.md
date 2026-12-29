@@ -10,13 +10,31 @@ Actions and never involves you.
 Setup in any fresh checkout:
     pip install -r requirements.txt && python -m playwright install --with-deps chromium
 
+## Team Lead: single point of coordination
+
+**Always delegate project-level tasks, the weekly content batch and incidents to `team-lead` first.**
+Team Lead is accountable for directing the specialist agents, checking their work, diagnosing failures,
+asking `pipeline-engineer` for safe repairs, validating the fix and reporting only the owner-only
+blockers. The main Claude session is the owner-facing entry point; do not make the owner coordinate
+the individual specialists.
+
+Team Lead may spawn only the allowlisted specialists declared in its frontmatter. It should run
+independent research/diagnostics in parallel but never let agents edit the same JSON/code files
+concurrently. It may retry a safe code repair once after the first repair attempt; after two failures
+for the same root cause it must stop, preserve diagnostics and escalate.
+
+Team Lead cannot read or modify secrets, billing, permissions, WhatsApp recipient/opt-in, or the
+manual-only publishing switch. It must never approve, upload, schedule or publish posts. Quota,
+credential, Meta template, external service and account-owner problems are escalated with an exact
+next action rather than hidden or repeatedly retried.
+
 ## Specialist agent team
 
-Use the specialist Claude Code sub-agents in `.claude/agents/` as part of the weekly and Sunday routines. You are the orchestrator: choose topics, provide each specialist the relevant context, verify the handoff and resolve disagreements. Full roster, deliverables and workflow: `docs/AGENT_TEAM.md`.
+Use the specialist Claude Code sub-agents in `.claude/agents/` through **team-lead**. Team Lead chooses the sequence, gives specialists their context and acceptance criteria, checks handoffs and resolves disagreements. The main session should review Team Lead's final report rather than coordinating specialists directly. Full roster, deliverables and workflow: `docs/AGENT_TEAM.md`.
 
-For the Monday content batch, use this order:
-1. **travel-researcher** — prepare `content/research/<week_of>/research-brief.md` from current travel sources.
-2. You choose the final editorial topics and brief **travel-story-writer** to create the carousel and story JSON first drafts.
+Team Lead owns the Monday content batch in this order:
+1. Team Lead delegates to **travel-researcher** — prepare `content/research/<week_of>/research-brief.md` from current travel sources.
+2. Team Lead chooses the final editorial topics and briefs **travel-story-writer** to create carousel and story JSON first drafts.
 3. **travel-fact-checker** — independently verify claims. If it reports FIX REQUIRED, send corrections to the writer and re-check until critical claims are resolved. Never leave invented facts in place.
 4. **hinglish-editor** — polish language only after factual review; it must preserve every checked number, date, route and caveat.
 5. **visual-director** — inspect the media library and align every visual with the actual place/story beat.
@@ -168,7 +186,7 @@ GitHub Actions has already run `python run.py analytics --collect-only`, which c
 `content/analytics/insights_<date>.json`. Pull first (`git pull`). Delegate the analysis to
 **performance-analyst**; it writes `content/analytics/summary_<same date>.md` (max 300 words)
 with top performers, underperformers, evidence limitations, next-week recommendations and one
-experiment. Then use the existing **best-time-planner** when an explanation or sanity check of the
+experiment. Then have Team Lead use the existing **best-time-planner** when an explanation or sanity check of the
 posting schedule is needed; the Python scorer `agents/best_time/agent.py` is still what writes
 `config/posting_schedule.json`. Commit and push the summary.
 
