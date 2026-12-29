@@ -133,3 +133,14 @@ The unique code changes are summarized rather than duplicated in full here; the 
 - Only main remains as a remote branch.
 - The unique branch changes from all three divergent branches are described above.
 - The current main implementation was not overwritten by these branch changes.
+
+
+## Full file snapshots
+
+In addition to the diffs above, complete branch-tip copies of every changed file are preserved under:
+
+- gemini-35: [daily-publish.yml snapshot](snapshots/gemini-35/dotgithub__workflows__daily-publish.yml.txt)
+- hindi-videos: [brand.yaml snapshot](snapshots/hindi-videos/config__brand.yaml.txt), [writer.py snapshot](snapshots/hindi-videos/pipeline__writer.py.txt)
+- mac-n8n-setup: [environment example](snapshots/mac-n8n-setup/dotenv.example.txt), [content-render workflow](snapshots/mac-n8n-setup/dotgithub__workflows__content-render.yml.txt), [brand config](snapshots/mac-n8n-setup/config__brand.yaml.txt), [setup guide](snapshots/mac-n8n-setup/docs__SETUP.md.txt), [voice pipeline source](snapshots/mac-n8n-setup/pipeline__voice.py.txt)
+
+These are archival snapshots, not active runtime files. They preserve the exact versions from the deleted branch tips and are not imported into the live pipeline.
