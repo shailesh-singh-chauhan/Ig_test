@@ -111,8 +111,10 @@ def slide_image(slide, cover_photo: Path | None) -> tuple[Path | None, bool]:
     return None, False
 
 
-def uses_ai(car: Carousel) -> bool:
-    return any(s.ai_image_prompt and not s.photo_id for s in car.slides)
+def uses_ai(car: Carousel, pid: str | None = None) -> bool:
+    explicit = any(s.ai_image_prompt and not s.photo_id for s in car.slides)
+    marker = POSTS_DIR / pid / ".ai_generated" if pid else None
+    return explicit or bool(marker and marker.exists())
 
 
 def ai_disclosure() -> str:
@@ -137,12 +139,14 @@ def render_html(car: Carousel, pid: str) -> list[Path]:
     tpl = _env.get_template("carousel.html")
     total = len(car.slides)
     paths = []
+    any_ai = False
     for i, slide in enumerate(car.slides, start=1):
         img, is_ai = slide_image(slide, photo)
         if img is None and pool:
             img = pool[nxt % len(pool)]
             is_ai = img.parent == (Path(__file__).resolve().parents[1] / "media" / "generated")
             nxt += 1
+        any_ai = any_ai or is_ai
         html = tpl.render(
             slide=slide,
             index=i,
@@ -158,6 +162,10 @@ def render_html(car: Carousel, pid: str) -> list[Path]:
         p = d / f"slide_{i:02d}.html"
         p.write_text(html, encoding="utf-8")
         paths.append(p)
+    if any_ai:
+        (d / ".ai_generated").write_text("This post contains AI-generated illustration(s).\\n", encoding="utf-8")
+    else:
+        (d / ".ai_generated").unlink(missing_ok=True)
     return paths
 
 
