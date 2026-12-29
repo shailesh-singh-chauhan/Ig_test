@@ -1,0 +1,27 @@
+name: Studio foundation checks
+
+on:
+  push:
+    branches: [main, studio-v2-foundation]
+    paths:
+      - 'studio/**'
+      - 'tests/test_studio_foundation.py'
+      - 'docs/AI_STUDIO_ARCHITECTURE.md'
+      - '.github/workflows/studio-foundation-check.yml'
+  pull_request:
+    paths:
+      - 'studio/**'
+      - 'tests/test_studio_foundation.py'
+      - 'docs/AI_STUDIO_ARCHITECTURE.md'
+      - '.github/workflows/studio-foundation-check.yml'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run studio foundation tests
+        run: python -m unittest tests.test_studio_foundation -v
