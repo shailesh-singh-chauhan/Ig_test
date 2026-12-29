@@ -526,6 +526,10 @@ def cmd_short_render(a):
             continue
         print(f"rendering {sid} ...")
         mp4, secs, silent = render_short(s, sid, allow_silent=a.allow_silent)
+        from pipeline import editor
+        editor.short_thumbnail(s.title, s.scenes[0].onscreen if s.scenes else None,
+                               s.scenes[0].tag if s.scenes else None,
+                               mp4, SHORTS_DIR / sid / f"{sid}_thumb.jpg")
         size = mp4.stat().st_size / 1e6
         print(f"  {mp4.relative_to(SHORTS_DIR.parent.parent)}  {secs:.1f} s  {size:.1f} MB{'  (SILENT preview)' if silent else ''}")
         if silent:
