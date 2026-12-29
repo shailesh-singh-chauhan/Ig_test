@@ -1,7 +1,7 @@
 {
   "slug": "magazine-cover",
-  "name": "Field notes",
-  "summary": "Modern editorial travel journal: confident clean Poppins headlines, airy lightweight labels, and occasional literary Lora italic captions.",
+  "name": "The Roamer",
+  "summary": "Bold, fashion-editorial travel typography: condensed Anton display headlines, delicate Poppins labels, and restrained Lora italic details.",
   "why_trending": "A calm, tactile editorial system makes destination guides feel like pages from a well-kept travel journal rather than generic social templates.",
   "sources": [],
   "updated": "2026-12-29",
@@ -37,7 +37,7 @@
     "landscape"
   ],
   "fonts": {
-    "title": "Poppins-Medium.ttf",
+    "title": "Anton-Regular.ttf",
     "label": "Poppins-Light.ttf",
     "body": "Lora-Italic.ttf"
   },
@@ -47,7 +47,7 @@
     "ink": "#203C34",
     "accent": "#B96F4E"
   },
-  "uppercase_titles": false,
+  "uppercase_titles": true,
   "cover": "framed_magazine",
   "slide": "framed",
   "cta": "solid_text",
