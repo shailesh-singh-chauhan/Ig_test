@@ -311,6 +311,11 @@ def synthesize_timed(text: str, out_wav: Path, allow_silent: bool = False) -> tu
         gemini_tts(text, out_wav)
         secs = wav_duration(out_wav)
         words, silent = _estimate_words(text, secs), False
+    elif provider() == "local":
+        from . import local_tts
+        local_tts.synthesize(text, out_wav)
+        secs = wav_duration(out_wav)
+        words, silent = _estimate_words(text, secs), False
     elif allow_silent:
         cfg = load_brand().get("shorts", {})
         secs = max(1.2, len(text.split()) / float(cfg.get("words_per_second", 2.6)))
