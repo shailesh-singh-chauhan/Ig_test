@@ -208,38 +208,61 @@ def render(edl: dict, out_mp4: Path, progress: bool = True) -> Path:
     return out_mp4
 
 
-# ------------------------------------------------------------------ thumbnail (long videos)
-def thumbnail(story, edl: dict, mp4: Path, out: Path) -> Path:
-    """1280x720 JPEG: the strongest early picture + 2-5 big words. Real footage frame when possible."""
+# ------------------------------------------------------------------ thumbnails
+def _thumbnail_from_frame(text: str, tag: str | None, mp4: Path, out: Path,
+                          width: int, height: int, frame_at: float) -> Path:
+    """Render a branded cover from a real frame of the final video."""
     import base64
     import re
     from playwright.sync_api import sync_playwright
     from .media import run_ffmpeg
+
     brand = load_brand()
-    pic = None
-    for sh in edl["shots"]:                       # first real picture in the first 30 s
-        if sh["start"] > 30:
-            break
-        if sh["type"] in ("video", "still") and not sh.get("ai"):
-            pic = out.with_name("thumb_src.jpg")
-            run_ffmpeg(["-ss", f"{(sh['start'] + sh['end']) / 2:.2f}", "-i", str(mp4), "-frames:v", "1",
-                        "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720", "-q:v", "2", str(pic)])
-            break
-    text = story.thumbnail_text or (story.beats[0].onscreen or story.title)
-    words = [[w, bool(re.search(r"[0-9₹]", w))] for w in text.split()][:6]
-    uri = "data:image/jpeg;base64," + base64.b64encode(pic.read_bytes()).decode() if pic else None
+    pic = out.with_name("thumb_src.jpg")
+    pic.unlink(missing_ok=True)
+    run_ffmpeg(["-ss", f"{max(frame_at, 0):.2f}", "-i", str(mp4), "-frames:v", "1",
+                "-vf", f"scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height}",
+                "-q:v", "2", str(pic)])
+    text = (text or "CHALAIN GHOOMNE").strip()
+    max_words = 5 if height > width else 6
+    words = [[w, bool(re.search(r"[0-9₹]", w))] for w in text.split()][:max_words]
+    uri = "data:image/jpeg;base64," + base64.b64encode(pic.read_bytes()).decode() if pic.exists() else None
     tpl = _env.get_template("video_layer.html")
     png = out.with_suffix(".png")
     with sync_playwright() as pw:
-        b = pw.chromium.launch()
-        page = b.new_page(viewport={"width": 1280, "height": 720})
-        page.set_content(tpl.render(W=1280, H=720, theme=brand["carousel"]["theme"], handle=brand["handle"],
-                                    mode="thumb", photo=uri, words=words, tag=story.beats[0].tag))
+        browser = pw.chromium.launch()
+        page = browser.new_page(viewport={"width": width, "height": height})
+        page.set_content(tpl.render(W=width, H=height, theme=brand["carousel"]["theme"],
+                                    handle=brand["handle"], mode="thumb", photo=uri,
+                                    words=words, tag=tag or "TRAVEL GUIDE"))
         page.screenshot(path=str(png))
-        b.close()
+        browser.close()
     from PIL import Image
-    Image.open(png).convert("RGB").save(out, "JPEG", quality=90)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    Image.open(png).convert("RGB").save(out, "JPEG", quality=91, optimize=True)
     png.unlink(missing_ok=True)
-    if pic:
-        pic.unlink(missing_ok=True)
+    pic.unlink(missing_ok=True)
     return out
+
+
+def thumbnail(story, edl: dict, mp4: Path, out: Path) -> Path:
+    """Create a landscape 1280x720 long-video cover or portrait 1080x1920 Short/Reel cover."""
+    is_short = edl.get("format") == "short"
+    width, height = (1080, 1920) if is_short else (1280, 720)
+    frame_at = 1.0
+    if not is_short:
+        # Prefer a real, non-AI picture from the opening 30 seconds.
+        for sh in edl["shots"]:
+            if sh["start"] > 30:
+                break
+            if sh["type"] in ("video", "still") and not sh.get("ai"):
+                frame_at = (sh["start"] + sh["end"]) / 2
+                break
+    text = story.thumbnail_text or (story.beats[0].onscreen or story.title)
+    return _thumbnail_from_frame(text, story.beats[0].tag, mp4, out, width, height, frame_at)
+
+
+def short_thumbnail(title: str, onscreen: str | None, tag: str | None,
+                    mp4: Path, out: Path) -> Path:
+    """Create the portrait cover for the legacy ShortScript renderer."""
+    return _thumbnail_from_frame(onscreen or title, tag, mp4, out, 1080, 1920, 1.0)
