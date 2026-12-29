@@ -27,6 +27,8 @@ A clean orchestration layer is being developed alongside the existing production
 
 Architecture and implementation phases: [docs/AI_STUDIO_ARCHITECTURE.md](docs/AI_STUDIO_ARCHITECTURE.md).
 
+Local-first quick start (no Higgsfield or cloud AI key required): install [Ollama](https://ollama.com/), run `ollama pull qwen2.5:7b`, then `python -m studio.cli doctor`. Create a video script with `python -m studio.cli write-story --topic "Rajasthan by train" --format short`, or attempt the full local render with `python -m studio.cli produce --topic "Rajasthan by train" --format short`. For the browser dashboard, set `STUDIO_TOKEN` in `.env`, run `python studio/server.py`, and open `http://localhost:8765/dashboard`. Paid generation and public publishing remain disabled.
+
 Create a planning manifest (no external API calls): `python -m studio.cli plan --topic "Rajasthan hidden gems"`.
 
 ## Specialist agent team
