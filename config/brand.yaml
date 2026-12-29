@@ -91,9 +91,9 @@ shorts:
   max_words: 140
   words_per_second: 2.6        # only for the silent preview and estimates
   voice:
-    # auto = ElevenLabs (your cloned voice) if its keys are set, else free Google Gemini TTS
+    # auto = ElevenLabs if configured, else Gemini TTS if configured, else local Piper/macOS say when available
     provider: auto
-    long_provider: gemini            # long videos: free Gemini voice, so ElevenLabs credits go to Shorts
+    long_provider: gemini            # prefers Gemini; falls back to local Piper/macOS say when no Gemini key is set
                                      # (set to auto once you have enough ElevenLabs credits, e.g. Creator plan)
     gemini:                          # free tier with a GEMINI_API_KEY from aistudio.google.com
       models: ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]   # first that works is used
