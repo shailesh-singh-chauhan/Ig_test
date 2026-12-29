@@ -1,13 +1,13 @@
 name: Render content
 
-# Runs when the Monday routine pushes new carousels (post.json) or Short scripts (short.json).
-# Carousels -> slide PNGs + approval queue. Shorts -> voiced MP4s in the "shorts-media" release.
+# Runs when new scripts are pushed, plus a morning catch-up after the 06:00 media-ingest run.
+# Renders videos, then prepares Instagram Reel review packs. This workflow never publishes.
 on:
   push:
     branches: [main]
     paths: ["content/posts/*/post.json", "content/posts/*/.rerender", "content/shorts/*/short.json", "content/videos/*/story.json"]
   schedule:
-    - cron: "20 8 * * *"   # 13:50 IST daily, just after the free Gemini quota resets (midnight Pacific): renders anything left over
+    - cron: "15 2 * * *"   # 07:45 IST daily: morning render + Instagram review-pack preparation
   workflow_dispatch:
 
 permissions:
@@ -92,6 +92,9 @@ jobs:
               gh release upload shorts-media "content/shorts/$id/$id.mp4" --clobber
             done < content/shorts/.rendered
           fi
+      - name: Prepare Instagram Reel review packs (captions + recommended time; no upload)
+        if: success() || failure()
+        run: python run.py reel-drafts
       - name: Show new items in the Google Sheet (and pick up any approvals made there)
         if: success() || failure()
         run: python run.py sheet-sync
@@ -100,7 +103,7 @@ jobs:
         run: |
           git config user.name "ig-bot"
           git config user.email "ig-bot@users.noreply.github.com"
-          git add content/posts content/queue.csv content/shorts/queue.csv content/videos media/library/catalog.json media/generated 2>/dev/null || true
+          git add content/posts content/queue.csv content/shorts/queue.csv content/videos content/drafts/instagram media/library/catalog.json media/generated 2>/dev/null || true
           git diff --cached --quiet || git commit -m "render: $(date -u +%F)"
           git pull --rebase --autostash && git push
       - name: Tell me what's waiting for approval
