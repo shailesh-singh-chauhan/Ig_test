@@ -26,6 +26,9 @@ class AgentResult:
         if not self.success and not self.error:
             self.error = "Agent reported an unsuccessful result"
 
+class RetryableAgentError(RuntimeError):
+    """An error known to be safe to retry (e.g. a rejected transient request)."""
+
 class AgentHandler(Protocol):
     def run(self, context: AgentContext) -> AgentResult: ...
 
