@@ -126,9 +126,9 @@ def generate_image(prompt: str, aspect: str = "4:5") -> tuple[Path, str]:
         "No text, labels, watermarks or logos. Premium travel magazine art direction."
     )
     dest = GENERATED / f"hf_ai_{_key(full_prompt, ratio, 'image')}.jpg"
+    url_file = dest.with_suffix(".url")
     if dest.exists() and dest.stat().st_size:
-        # The source URL is not needed when the cached still is used alone.
-        return dest, ""
+        return dest, url_file.read_text(encoding="utf-8").strip() if url_file.exists() else ""
     payload = {"prompt": full_prompt, "resolution": "2k", "aspect_ratio": ratio}
     handle = _submit(IMAGE_ENDPOINT, payload)
     result = _wait(handle)
@@ -137,6 +137,7 @@ def generate_image(prompt: str, aspect: str = "4:5") -> tuple[Path, str]:
     if not url:
         raise HiggsfieldUnavailable("Higgsfield completed without an image URL")
     _download(url, dest)
+    url_file.write_text(url, encoding="utf-8")
     # Normalise to JPEG for the existing render pipeline.
     try:
         from PIL import Image
@@ -169,6 +170,12 @@ def generate_video_from_image(prompt: str, image_url: str, duration: int = 5) ->
     return _download(url, dest)
 
 
+def video_prompt(query: str) -> str:
+    return (
+        f"Animate this editorial travel illustration of {query}: gentle natural movement, "
+        "slow cinematic push-in, subtle environmental motion, preserve the original composition."
+    )
+
+
 def cached_video_path(query: str) -> Path:
-    prompt = f"Travel b-roll inspired by: {query}. Slow, natural cinematic motion."
-    return GENERATED / f"hf_ai_{_key(prompt, '9:16', 'video')}.mp4"
+    return GENERATED / f"hf_ai_{_key(video_prompt(query), '9:16', 'video')}.mp4"
