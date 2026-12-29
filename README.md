@@ -21,6 +21,14 @@ trends + seasons ─────────────────────
                                                 ─► insights (Sun) ─► API-writer summary ─► next week
 ```
 
+## AI Studio v2 foundation
+
+A clean orchestration layer is being developed alongside the existing production pipeline. It defines the multi-agent production graph, durable run manifests and fail-closed cost/publishing policies without replacing the current renderer or enabling paid services.
+
+Architecture and implementation phases: [docs/AI_STUDIO_ARCHITECTURE.md](docs/AI_STUDIO_ARCHITECTURE.md).
+
+Create a planning manifest (no external API calls): `python -m studio.cli plan --topic "Rajasthan hidden gems"`.
+
 ## Specialist agent team
 
 The Claude Code team is led by **Team Lead**, which directs the specialist agents, coordinates safe
