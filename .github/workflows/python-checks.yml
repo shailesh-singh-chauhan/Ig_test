@@ -6,10 +6,12 @@ on:
     paths:
       - 'pipeline/**/*.py'
       - 'run.py'
+      - '.github/workflows/python-checks.yml'
   pull_request:
     paths:
       - 'pipeline/**/*.py'
       - 'run.py'
+      - '.github/workflows/python-checks.yml'
 
 permissions:
   contents: read
@@ -24,3 +26,17 @@ jobs:
           python-version: '3.12'
       - name: Compile all pipeline modules
         run: python -m compileall -q pipeline run.py
+      - name: Install minimal schema-test dependencies
+        run: python -m pip install pydantic pyyaml python-dotenv requests
+      - name: Verify Gemini schema retains Slide.title
+        run: |
+          python - <<'PY'
+          from pipeline.models import Carousel
+          from pipeline.writer import _inline
+
+          schema = _inline(Carousel.model_json_schema())
+          slide = schema["properties"]["slides"]["items"]
+          assert "title" in slide["properties"], "Slide.title was removed from Gemini schema"
+          assert slide["properties"]["title"]["type"] == "string"
+          print("OK: Slide.title is preserved in the Gemini structured-output schema")
+          PY
