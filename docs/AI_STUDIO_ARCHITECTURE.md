@@ -28,7 +28,7 @@ Strategy → Research → Fact check → Bilingual scripts → Visual plan → M
 ## Provider strategy
 
 - **Ollama local:** default for Studio agents and script writing. Set `STUDIO_LOCAL_MODEL` or pass `--model`.
-- **Existing pipeline integrations:** stock sources, voice, media library and FFmpeg renderer are reused where their configured dependencies and credentials are available.
+- **Existing pipeline integrations:** stock sources, voice, media library and FFmpeg renderer are reused where their configured dependencies and credentials are available. For voice without cloud keys, set `VOICE_PROVIDER=local` and either configure `PIPER_MODEL` with a downloaded Piper voice, or use macOS built-in `say` (optional `STUDIO_SAY_VOICE`).
 - **No silent provider fallback:** if a local model or required renderer is unavailable, the command reports failure instead of invoking a paid service.
 - **Higgsfield:** optional paid adapter. No key is required for script writing or offline previews.
 
