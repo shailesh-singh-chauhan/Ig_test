@@ -15,6 +15,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[start-full-pipeline]')
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Dispatch weekly research, planning, writing and rendering
         env:
           GH_TOKEN: ${{ github.token }}
