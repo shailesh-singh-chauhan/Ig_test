@@ -28,7 +28,7 @@ Shorts / Reels / YouTube:
   python run.py short-publish [--dry-run]    upload the next approved Short (requires PUBLISHING_ENABLED=true)
   python run.py short-demo                   offline: render a sample Short (silent narration, no keys)
   python run.py youtube-auth                 one-time OAuth on a personal computer -> YT_REFRESH_TOKEN
-  python run.py writer-check                 which AI writes in API mode (WRITER=gemini|claude) + a test request
+  python run.py writer-check                 which AI writes in API mode (WRITER=openai|claude|gemini) + a test request
   python run.py stories                      API mode: write this week's Shorts + long video scripts for the plan
   python run.py seasons-due                  is the learned seasonal calendar due for its monthly refresh?
   python run.py seasons-context              evidence for the refresh (search data by month, our best places, schema)
@@ -868,7 +868,7 @@ def cmd_writer_check(_a):
     from pipeline import writer
     print("writer:", writer.describe(), "| key present:", writer.available())
     if not writer.available():
-        sys.exit("Set GEMINI_API_KEY (free, aistudio.google.com) or ANTHROPIC_API_KEY.")
+        sys.exit("Set OPENAI_API_KEY, ANTHROPIC_API_KEY or GEMINI_API_KEY for the selected WRITER.")
 
     class Ping(BaseModel):
         place: str
