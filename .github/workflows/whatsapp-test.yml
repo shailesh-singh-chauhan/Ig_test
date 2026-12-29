@@ -25,8 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install WhatsApp API dependency
-        run: python -m pip install requests
+      - name: Install minimal WhatsApp test dependencies
+        run: python -m pip install requests pyyaml python-dotenv
       - name: Send one clearly labelled WhatsApp test
         run: |
           python -c 'from pipeline.whatsapp import send_test_message; raise SystemExit(0 if send_test_message() else 1)'
