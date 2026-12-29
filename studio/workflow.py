@@ -1,21 +1,21 @@
 from __future__ import annotations
 from .models import TaskDefinition
 
-# AI/provider-backed stages are explicitly marked as external and potentially billable.
-# Local editing, packaging and analytics bookkeeping can remain local adapters.
+# Default execution uses a local Ollama model and is zero-cost. Paid media adapters
+# are separate and must enforce their own quotes and explicit budgets.
 BASE_WORKFLOW: tuple[TaskDefinition, ...] = (
-    TaskDefinition("brief", "strategy", "Turn the topic into a content brief.", requires_external_provider=True, may_incur_cost=True),
-    TaskDefinition("research", "research", "Research destinations, logistics and source-backed facts.", ("brief",), True, True),
-    TaskDefinition("fact_check", "fact_checker", "Verify claims and flag uncertainty.", ("research",), True, True),
-    TaskDefinition("scripts", "scriptwriter", "Write Hindi and English scripts and platform hooks.", ("fact_check",), True, True),
-    TaskDefinition("visual_plan", "visual_director", "Create a shot list and asset requirements.", ("scripts",), True, True),
-    TaskDefinition("media_assets", "media_producer", "Source or generate approved visual assets.", ("visual_plan",), True, True),
-    TaskDefinition("motion", "motion_designer", "Identify shots that benefit from animation and prepare motion jobs.", ("media_assets",), True, True),
+    TaskDefinition("brief", "strategy", "Turn the topic into a content brief."),
+    TaskDefinition("research", "research", "Research destinations, logistics and source-backed facts.", ("brief",)),
+    TaskDefinition("fact_check", "fact_checker", "Verify claims and flag uncertainty.", ("research",)),
+    TaskDefinition("scripts", "scriptwriter", "Write Hindi and English scripts and platform hooks.", ("fact_check",)),
+    TaskDefinition("visual_plan", "visual_director", "Create a shot list and asset requirements.", ("scripts",)),
+    TaskDefinition("media_assets", "media_producer", "Source or generate approved visual assets.", ("visual_plan",)),
+    TaskDefinition("motion", "motion_designer", "Identify shots that benefit from animation and prepare motion jobs.", ("media_assets",)),
     TaskDefinition("edit", "editor", "Assemble platform-specific edits, narration and captions.", ("scripts", "media_assets", "motion")),
-    TaskDefinition("thumbnails", "thumbnail_designer", "Create covers and thumbnails for each target platform.", ("edit",), True, True),
-    TaskDefinition("quality_review", "quality_reviewer", "Check factual, editorial, rights and technical quality.", ("edit", "thumbnails"), True, True),
+    TaskDefinition("thumbnails", "thumbnail_designer", "Create covers and thumbnails for each target platform.", ("edit",)),
+    TaskDefinition("quality_review", "quality_reviewer", "Check factual, editorial, rights and technical quality.", ("edit", "thumbnails")),
     TaskDefinition("delivery_pack", "publisher_coordinator", "Prepare exports, captions and upload-ready metadata.", ("quality_review",)),
-    TaskDefinition("analytics_plan", "analyst", "Define performance measures for the published content.", ("delivery_pack",), True, True),
+    TaskDefinition("analytics_plan", "analyst", "Define performance measures for the published content.", ("delivery_pack",)),
 )
 
 def validate_workflow(tasks: tuple[TaskDefinition, ...] = BASE_WORKFLOW) -> None:
