@@ -783,10 +783,11 @@ def cmd_whatsapp_review_notify(_a):
     for item in items[:10]:
         kind = "Carousel" if item["kind"] == "carousel" else "Reel"
         lines.append(f"- {kind}: {item['title']} ({item['scheduled_for']})")
-    lines.append("Review queue: https://docs.google.com/spreadsheets/d/" + str(
-        __import__("pipeline.settings", fromlist=["env"]).env("SHEET_ID")
-    ) if __import__("pipeline.settings", fromlist=["env"]).env("SHEET_ID") else
-        "Review queue: https://github.com/shailesh-singh-chauhan/Ig_test/tree/main/content")
+    from pipeline.settings import env
+    sheet_id = env("SHEET_ID")
+    queue_url = (f"https://docs.google.com/spreadsheets/d/{sheet_id}" if sheet_id else
+                 "https://github.com/shailesh-singh-chauhan/Ig_test/tree/main/content")
+    lines.append(f"Review queue: {queue_url}")
     send("\n".join(lines))
 
 
