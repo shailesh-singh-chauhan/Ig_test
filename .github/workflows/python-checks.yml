@@ -1,0 +1,26 @@
+name: Python syntax checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/**/*.py'
+      - 'run.py'
+  pull_request:
+    paths:
+      - 'pipeline/**/*.py'
+      - 'run.py'
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile all pipeline modules
+        run: python -m compileall -q pipeline run.py
