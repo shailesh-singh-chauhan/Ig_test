@@ -1,12 +1,12 @@
 # Chalain Ghoomne specialist agent team
 
-The project now has a small specialist team for research, writing, review and learning. These are **Claude Code sub-agent profiles**, not independent always-on services. The main Claude session / weekly Claude routine is the orchestrator: it delegates a defined task, checks the handoff and owns the final decision.
+The project now has a specialist team for research, writing, review, reliability and learning. These are **Claude Code sub-agent profiles**, not independent always-on services. **Team Lead is the single accountable orchestrator**: it delegates work, coordinates recovery and verifies the handoffs. The main Claude session is the owner-facing entry point and should delegate routine work to Team Lead rather than coordinating each specialist itself.
 
 ## Roster
 
 | Specialist | Definition | Main responsibility | Handoff |
 |---|---|---|---|
-| Travel researcher | `.claude/agents/travel-researcher.md` | Destination, route, season, transport, permit and cost research | `content/research/<week>/research-brief.md` |
+| **Team Lead** | `.claude/agents/team-lead.md` | Directs all specialists, triages incidents, coordinates safe repairs, verifies completion and escalates owner-only blockers | End-to-end status, verified fixes and owner action report |\n| Pipeline engineer | `.claude/agents/pipeline-engineer.md` | Diagnoses/fixes Python, GitHub Actions, rendering, API and integration failures | Minimal code fix + tests + root-cause report |\n| Travel researcher | `.claude/agents/travel-researcher.md` | Destination, route, season, transport, permit and cost research | `content/research/<week>/research-brief.md` |
 | Travel fact-checker | `.claude/agents/travel-fact-checker.md` | Independent verification of prices, dates, schedules, access and safety claims | `content/research/<week>/fact-check.md` |
 | Travel story writer | `.claude/agents/travel-story-writer.md` | Carousel and Shorts/Reels/long-video first drafts | `content/posts/` and `content/videos/` |
 | Hinglish editor | `.claude/agents/hinglish-editor.md` | Natural Hinglish/Hindi, clarity, rhythm and brand voice | Edited content files + validation results |
@@ -18,41 +18,46 @@ The project now has a small specialist team for research, writing, review and le
 
 The existing executable posting-time scorer remains at `agents/best_time/agent.py`. It reads Instagram insights and recent post results, then writes `config/posting_schedule.json`. The Best-time Planner sub-agent is its Claude Code companion.
 
-**Count:** 9 Claude Code sub-agent profiles (8 new + the existing Best-time Planner) and 1 executable Python best-time agent = **10 defined agent components**.
+**Count:** 11 Claude Code sub-agent profiles (including Team Lead and Pipeline Engineer) plus 1 executable Python best-time agent = **12 defined agent components**. Team Lead is the only coordinator allowed to spawn the other specialist profiles.
 
 ## Weekly operating sequence
 
 ### Monday: plan and create
-1. The orchestrator pulls the latest repository state, processes new media and reads trends, analytics, brand settings and the content schemas.
-2. Delegate destination research to **Travel researcher**. The orchestrator chooses the final weekly topics and makes the editorial trade-offs; the researcher supplies evidence, route options and open questions.
-3. Delegate first drafts to **Travel story writer**.
-4. Send the drafts to **Travel fact-checker**. Any `FIX REQUIRED` result goes back to the writer for correction, then to the fact-checker for re-check. Unsupported facts must be removed or caveated, not guessed.
-5. After facts pass, delegate to **Hinglish editor**. It may improve language but cannot change validated facts or numbers.
-6. Delegate to **Visual director** to match real owner media, precise licensed-stock queries and concept-only AI illustrations.
-7. Delegate to **Content quality reviewer**. Resolve blocking items and obtain a PASS before committing the batch for rendering.
-8. The orchestrator commits content and research reports. GitHub Actions renders and queues the media; no sub-agent publishes anything.
+1. Team Lead pulls the latest repository state, processes/inspects new media and reads trends, analytics, brand settings and content schemas.
+2. Team Lead assigns destination research to **Travel researcher**, chooses the final editorial brief and delegates first drafts to **Travel story writer**.
+3. Team Lead sends drafts to **Travel fact-checker**. Any `FIX REQUIRED` result goes back to the writer for correction, then to the fact-checker for re-check.
+4. Once facts pass, Team Lead assigns **Hinglish editor**, then **Visual director**, then **Content quality reviewer**. The quality reviewer must PASS before the batch is committed for rendering.
+5. Team Lead verifies the diff, tests and reports, then commits/pushes if repository write access is available. GitHub Actions renders and queues the media; no agent publishes anything.
 
 ### Morning: prepare for the owner's review
-- GitHub Actions runs the render workflow at 07:45 IST and creates the Reel review packs; the 13:50 IST run is a quota-reset catch-up.
+- GitHub Actions runs the render workflow at 07:45 IST and creates Reel review packs; the 13:50 IST run is a quota-reset catch-up.
+- After a successful render and GitHub push, the workflow sends one aggregated WhatsApp notification for newly rendered Reels/Shorts and carousels when Meta Cloud API credentials, recipient opt-in and the approved message template are configured. See [WhatsApp setup](WHATSAPP_SETUP.md).
 - When a manual audit is needed, delegate to **Publishing-prep coordinator**. It checks the video link, caption, planned date, recommended time and confidence note.
 - The review pack in the repository is **not** an Instagram in-app Draft. The owner must upload it in Instagram and use Save draft or Instagram's scheduler manually.
 - Queue status `approved` is only an internal review label. The project is configured not to publish automatically.
 
 ### Sunday: learn and adjust
-1. After the Insights workflow commits the latest JSON, delegate analysis to **Performance analyst**.
+1. After the Insights workflow commits the latest JSON, Team Lead delegates analysis to **Performance analyst**.
 2. It writes a concise summary with evidence limits, strongest items, weak items, next-week ideas and one measurable experiment.
 3. The **Best-time planner** / `agents/best_time/agent.py` separately reviews posting-time recommendations. Do not mix content-performance interpretation with the time-scoring calculation.
 
+## Incident response and owner escalation
+
+- Team Lead is first responder for routine code/content/workflow incidents. It classifies the first failing step, gathers current logs and delegates code repair to Pipeline engineer.
+- Safe fixes are limited to two attempts for the same root cause. After a fix, Team Lead verifies compilation, validators, diff and the next render outcome before closure.
+- Quota, billing, expired credentials, missing permissions, rejected WhatsApp templates, opt-in, business-account ownership and platform outages are owner/external blockers. Team Lead must not fake a fix or retry costly work indefinitely; it sends the exact required owner action and preserves the logs.
+- A failed WhatsApp send does not block rendering; GitHub Actions summary and configured Telegram fallback remain available.
+
 ## Handoff and quality rules
 
-- Each specialist gets one bounded task and the relevant files; the orchestrator owns sequencing and final integration.
+- Team Lead gets the end-to-end task and delegates bounded jobs; specialists return evidence, artifacts and blockers to Team Lead.
 - Research and fact-check reports live under `content/research/<week_of>/` and are committed with the weekly content for traceability.
 - Do not let the same agent write and independently approve its own factual claims.
 - Keep factual verification ahead of language polish and final quality review.
 - A quality PASS means ready for rendering, not owner approval and not permission to publish.
 - No agent may enable `PUBLISHING_ENABLED`, call an Instagram publish endpoint, edit secrets, or bypass the manual review boundary.
-- Avoid running agents in parallel when they edit the same JSON files. Research can run while media inventory is inspected; writer, editor, visual director and quality gate should follow the handoff order.
+- Avoid parallel edits to shared JSON files. Team Lead may run independent research and diagnostics in parallel; writer, editor, visual director and quality gate must follow the handoff order.
 
 ## Runtime boundary
 
-The profiles in `.claude/agents/` are available to Claude Code when it orchestrates this project. They are not automatically called by GitHub Actions. In particular, `.github/workflows/weekly-plan.yml` is the optional API-writer route: it calls the Python writer and renderer, not these Claude Code sub-agents. To get the full specialist review sequence, use the Claude Code weekly routine described in `CLAUDE.md`. The scheduled render, review-pack preparation and Insights workflows continue to run as GitHub Actions jobs.
+The profiles in `.claude/agents/` are available to Claude Code. Invoke **Team Lead** for project work and incidents; it may invoke the allowlisted specialist agents as nested sub-agents. The profiles are not automatically called by GitHub Actions. In particular, `.github/workflows/weekly-plan.yml` is the optional API-writer route: it calls the Python writer and renderer, not these Claude Code sub-agents. To get the full specialist review sequence and incident handling, use the Team Lead through the Claude Code routines described in `CLAUDE.md`. The scheduled render, review-pack preparation and Insights workflows continue to run as GitHub Actions jobs.
