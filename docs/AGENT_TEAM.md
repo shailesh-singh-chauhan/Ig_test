@@ -20,7 +20,7 @@ The project now has a specialist team for research, writing, review, reliability
 
 The existing executable posting-time scorer remains at `agents/best_time/agent.py`. It reads Instagram insights and recent post results, then writes `config/posting_schedule.json`. The Best-time Planner sub-agent is its Claude Code companion.
 
-**Count:** 11 Claude Code sub-agent profiles (including Team Lead and Pipeline Engineer) plus 1 executable Python best-time agent = **12 defined agent components**. Team Lead is the only coordinator allowed to spawn the other specialist profiles.
+**Count:** 14 Claude Code sub-agent profiles (including Team Lead and Pipeline Engineer) plus 1 executable Python best-time agent = **15 defined agent components**. Team Lead is the only coordinator allowed to spawn the other specialist profiles.
 
 ## Weekly operating sequence
 
@@ -63,3 +63,20 @@ The existing executable posting-time scorer remains at `agents/best_time/agent.p
 ## Runtime boundary
 
 The profiles in `.claude/agents/` are available to Claude Code. Invoke **Team Lead** for project work and incidents; it may invoke the allowlisted specialist agents as nested sub-agents. The profiles are not automatically called by GitHub Actions. In particular, `.github/workflows/weekly-plan.yml` is the optional API-writer route: it calls the Python writer and renderer, not these Claude Code sub-agents. To get the full specialist review sequence and incident handling, use the Team Lead through the Claude Code routines described in `CLAUDE.md`. The scheduled render, review-pack preparation and Insights workflows continue to run as GitHub Actions jobs.
+
+
+## Thumbnail and motion production
+
+The media-production specialists extend the core editorial team:
+
+| Specialist | Definition | Main responsibility | Handoff |
+|---|---|---|---|
+| Motion Designer | `.claude/agents/motion-designer.md` | Selects the lightest useful movement treatment and writes shot-level Higgsfield motion plans | `content/videos/<story-id>/motion_plan.json` |
+| Higgsfield Executor | `.claude/agents/higgsfield-executor.md` | Executes only the repository's explicitly owner-approved Higgsfield API jobs | Verified generated MP4 + AI-generated media-library record |
+| Thumbnail Designer | `.claude/agents/thumbnail-designer.md` | Designs and checks Shorts/Reels and long-form YouTube covers | `thumbnail_text`, thumbnail-plan and rendered JPG QA |
+
+The Visual Director identifies candidate shots and cover frames. Team Lead then delegates motion planning and cover design to the specialists, and the Content Quality Reviewer checks the integrated result before it enters the normal review queue.
+
+**Higgsfield authority:** Team Lead coordinates; Motion Designer plans; Higgsfield Executor operates the repository API workflow. The owner alone confirms the exact media upload, likeness permission where relevant, per-job spend ceiling, execution switch and paid run. See [Thumbnail and AI motion operations](AI_MEDIA_OPERATIONS.md) for supported effects, commands, cost gates and current limitations.
+
+**Important runtime distinction:** the ChatGPT-connected Higgsfield MCP is not automatically available inside Claude Code or GitHub Actions. This repository's executor uses its own Higgsfield API credentials and funded API balance. The workflow is manual-dispatch only and does not run as part of routine content rendering.
