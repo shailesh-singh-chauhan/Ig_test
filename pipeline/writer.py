@@ -1,18 +1,13 @@
-"""The writer: which AI writes plans, carousels, video scripts, the seasonal calendar and the
-weekly summary when they are written on GitHub Actions (not by a Claude Code routine).
+"""Shared API writer for plans, carousels, video scripts, seasonal calendar and analytics.
 
-Providers
-  gemini   Google Gemini API, free tier (key from aistudio.google.com, no card needed).
-           Plain REST, no extra package. Fact-checking uses Google Search grounding in a
-           separate research call, then a second call writes the structured JSON.
-  claude   Anthropic API (needs ANTHROPIC_API_KEY).
-Choose with the WRITER env var / repo variable (gemini | claude), or `writer.provider` in
-brand.yaml; "auto" picks whichever key is present (Gemini first if both are missing Anthropic).
+Providers:
+  openai  OpenAI Responses API (OPENAI_API_KEY; default GPT model configured in brand.yaml).
+          Uses Structured Outputs and the built-in web_search tool for research.
+  claude  Anthropic Messages API (ANTHROPIC_API_KEY; Opus 5.5 is the configured model).
+  gemini  Google Gemini REST API (GEMINI_API_KEY; useful as an explicit fallback).
 
-Free-tier notes: requests per minute/day are limited, so calls are spaced and 429s are retried
-with Google's suggested delay; if a model is unavailable the next one in `writer.gemini_models`
-is tried. On the free tier Google may use prompts to improve its products: fine for public
-travel content, but don't send anything private through it.
+Select with WRITER / WRITER_PROVIDER or writer.provider in brand.yaml. "auto" prefers
+OpenAI, then Claude, then Gemini, based on which API key is present.
 """
 from __future__ import annotations
 
@@ -28,6 +23,8 @@ from .settings import cfg, env, load_brand
 
 T = TypeVar("T", bound=BaseModel)
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+OPENAI_URL = "https://api.openai.com/v1/responses"
+DEFAULT_OPENAI_MODEL = "gpt-6.3-astra"
 DEFAULT_GEMINI_MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
 _last_call = 0.0
 
@@ -38,28 +35,43 @@ class WriterError(RuntimeError):
 
 # ------------------------------------------------------------------ selection
 def provider() -> str:
-    p = (env("WRITER") or cfg("writer.provider", "auto") or "auto").strip().lower()
+    p = (env("WRITER") or cfg("writer.provider", "openai") or "openai").strip().lower()
+    if p in ("chatgpt", "gpt", "openai-api"):
+        p = "openai"
     if p in ("claude-api", "anthropic"):
         p = "claude"
     if p == "auto":
-        if env("GEMINI_API_KEY") and not env("ANTHROPIC_API_KEY"):
-            return "gemini"
-        return "claude" if env("ANTHROPIC_API_KEY") else "gemini"
-    if p not in ("gemini", "claude"):
-        raise WriterError(f"unknown WRITER '{p}' (use gemini or claude)")
+        if env("OPENAI_API_KEY"):
+            return "openai"
+        if env("ANTHROPIC_API_KEY"):
+            return "claude"
+        return "gemini"
+    if p not in ("openai", "gemini", "claude"):
+        raise WriterError(f"unknown WRITER '{p}' (use openai, claude or gemini)")
     return p
+
+
+def openai_model() -> str:
+    return env("OPENAI_MODEL") or cfg("writer.openai_model", DEFAULT_OPENAI_MODEL)
 
 
 def available() -> bool:
     try:
-        return bool(env("GEMINI_API_KEY") if provider() == "gemini" else env("ANTHROPIC_API_KEY"))
+        p = provider()
+        return bool({"openai": env("OPENAI_API_KEY"),
+                     "claude": env("ANTHROPIC_API_KEY"),
+                     "gemini": env("GEMINI_API_KEY")}[p])
     except WriterError:
         return False
 
 
 def describe() -> str:
     p = provider()
-    return f"gemini ({gemini_models()[0]})" if p == "gemini" else f"claude ({env('CLAUDE_MODEL', 'claude-opus-5-5')})"
+    if p == "openai":
+        return f"openai ({openai_model()})"
+    if p == "claude":
+        return f"claude ({env('CLAUDE_MODEL', 'claude-opus-5-5')})"
+    return f"gemini ({gemini_models()[0]})"
 
 
 def system_prompt() -> str:
@@ -90,13 +102,21 @@ def structured(user: str, schema: type[T], *, search: bool = False, max_searches
                max_tokens: int = 16000) -> T:
     """One object of `schema`, written from `user`. search=True lets the writer verify
     time-sensitive facts on the web first."""
-    if provider() == "claude":
+    p = provider()
+    if p == "openai":
+        return _openai_structured(user, schema, search, max_searches, max_tokens)
+    if p == "claude":
         return _claude_structured(user, schema, search, max_searches, max_tokens)
     return _gemini_structured(user, schema, search, max_searches, max_tokens)
 
 
 def text(user: str, max_tokens: int = 4000) -> str:
-    if provider() == "claude":
+    p = provider()
+    if p == "openai":
+        body = {"model": openai_model(), "instructions": system_prompt(),
+                "input": user, "max_output_tokens": max_tokens}
+        return _openai_output_text(_openai_call(body))
+    if p == "claude":
         from .claude_client import client, model
         resp = client().messages.create(model=model(), max_tokens=max_tokens, system=system_prompt(),
                                         messages=[{"role": "user", "content": user}])
@@ -105,6 +125,150 @@ def text(user: str, max_tokens: int = 4000) -> str:
             "contents": [{"role": "user", "parts": [{"text": user}]}],
             "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.7}}
     return _gemini_text(_gemini_call(body))
+
+
+# ------------------------------------------------------------------ OpenAI Responses API
+def _openai_call(body: dict, retries: int = 3) -> dict:
+    key = env("OPENAI_API_KEY", required=True)
+    last_error = ""
+    for attempt in range(retries):
+        try:
+            response = requests.post(
+                OPENAI_URL,
+                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                json=body,
+                timeout=(15, 300),
+            )
+        except requests.RequestException as exc:
+            raise WriterError(f"OpenAI network error: {exc}") from exc
+        if response.status_code == 200:
+            return response.json()
+        last_error = f"{response.status_code} {response.text[:500]}"
+        if response.status_code not in (429, 500, 502, 503, 504):
+            raise WriterError(f"OpenAI error {last_error}")
+        if "insufficient_quota" in response.text or "billing_hard_limit" in response.text:
+            raise WriterError(f"OpenAI quota/billing limit: {last_error}")
+        retry_after = response.headers.get("retry-after")
+        try:
+            delay = float(retry_after) if retry_after else 10 * (attempt + 1)
+        except ValueError:
+            delay = 10 * (attempt + 1)
+        if attempt < retries - 1:
+            time.sleep(min(max(delay, 1), 60))
+    raise WriterError(f"OpenAI failed after {retries} attempts ({last_error})")
+
+
+def _openai_output_text(response: dict) -> str:
+    if response.get("status") not in (None, "completed"):
+        details = response.get("incomplete_details") or response.get("error") or {}
+        raise WriterError(f"OpenAI response status={response.get('status')}: {details}")
+    if isinstance(response.get("output_text"), str) and response["output_text"].strip():
+        return response["output_text"].strip()
+    parts = []
+    for item in response.get("output") or []:
+        for part in item.get("content") or []:
+            if part.get("type") == "refusal":
+                raise WriterError(f"OpenAI declined: {part.get('refusal', '')[:300]}")
+            if part.get("type") == "output_text" and part.get("text"):
+                parts.append(part["text"])
+    result = "".join(parts).strip()
+    if not result:
+        raise WriterError("OpenAI returned no output text")
+    return result
+
+
+def _openai_schema(schema: dict) -> tuple[dict, bool]:
+    """Prepare a Pydantic schema for OpenAI Structured Outputs; map/dict schemas use non-strict mode."""
+    base = _inline(schema)
+
+    def remove_defaults(node):
+        if isinstance(node, dict):
+            return {k: remove_defaults(v) for k, v in node.items()
+                    if k not in ("default", "examples")}
+        if isinstance(node, list):
+            return [remove_defaults(x) for x in node]
+        return node
+
+    cleaned = remove_defaults(base)
+
+    def make_strict(node):
+        if isinstance(node, dict):
+            out = {k: make_strict(v) for k, v in node.items()}
+            if out.get("type") == "object" or "properties" in out:
+                props = out.get("properties")
+                extra = out.get("additionalProperties")
+                if extra not in (None, False):
+                    raise ValueError("dynamic object-key mapping requires non-strict JSON schema mode")
+                if props is None:
+                    props = {}
+                    out["properties"] = props
+                out["required"] = list(props.keys())
+                out["additionalProperties"] = False
+            return out
+        if isinstance(node, list):
+            return [make_strict(x) for x in node]
+        return node
+
+    try:
+        return make_strict(cleaned), True
+    except ValueError:
+        return cleaned, False
+
+
+def _openai_research(user: str, max_searches: int) -> str:
+    """Best-effort web research before structured writing."""
+    body = {
+        "model": openai_model(),
+        "instructions": system_prompt(),
+        "input": (
+            "Research the time-sensitive facts this task depends on (festival dates this year, "
+            "road/pass/park opening dates, train or flight changes, entry fees and permits). "
+            f"Use web search for no more than {max_searches} focused searches. Return short notes "
+            "with the fact, date checked and source URL/site. Mark anything not confirmed as unverified.\n\n"
+            "TASK:\n" + user
+        ),
+        "tools": [{"type": "web_search"}],
+        "max_output_tokens": 3000,
+    }
+    try:
+        return _openai_output_text(_openai_call(body))
+    except Exception as exc:  # noqa: BLE001 - research is best-effort; facts are flagged instead
+        print(f"  writer: OpenAI web research skipped ({str(exc)[:100]})")
+        return ""
+
+
+def _openai_structured(user, schema, search, max_searches, max_tokens):
+    notes = _openai_research(user, max_searches) if search else ""
+    prompt = user + (f"\n\nRESEARCH NOTES (prefer these over memory; flag anything unverified "
+                     f"in fact_check_notes):\n{notes}" if notes else "")
+    schema_doc, strict = _openai_schema(schema.model_json_schema())
+    body = {
+        "model": openai_model(),
+        "instructions": system_prompt(),
+        "input": prompt,
+        "max_output_tokens": max_tokens,
+        "text": {"format": {
+            "type": "json_schema",
+            "name": re.sub(r"[^a-zA-Z0-9_-]", "_", schema.__name__.lower())[:64],
+            "strict": strict,
+            "schema": schema_doc,
+        }},
+    }
+    raw = _openai_output_text(_openai_call(body))
+    for attempt in range(2):
+        try:
+            return schema.model_validate_json(_strip_fences(raw))
+        except ValidationError as exc:
+            if attempt:
+                raise WriterError(
+                    f"OpenAI output did not match {schema.__name__}: {str(exc)[:400]}"
+                ) from exc
+            body["input"] = (
+                prompt + "\n\nYOUR PREVIOUS DRAFT:\n" + raw
+                + "\n\nThat JSON failed validation. Fix these issues and return the complete corrected JSON only:\n"
+                + str(exc)[:1500]
+            )
+            raw = _openai_output_text(_openai_call(body))
 
 
 # ------------------------------------------------------------------ Claude
