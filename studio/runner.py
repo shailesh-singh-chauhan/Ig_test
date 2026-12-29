@@ -1,9 +1,9 @@
-"""Dependency-aware execution engine with retries and fail-closed cost controls."""
+"""Dependency-aware execution engine with bounded, explicitly safe retries."""
 from __future__ import annotations
 import time
 from datetime import datetime, timezone
 from typing import Callable
-from .agents import AgentContext, AgentRegistry, AgentResult
+from .agents import AgentContext, AgentRegistry, AgentResult, RetryableAgentError
 from .models import TaskRecord, TaskStatus, WorkflowRun
 
 def _now() -> str:
@@ -11,14 +11,15 @@ def _now() -> str:
 
 class WorkflowRunner:
     def __init__(self, registry: AgentRegistry, *, max_attempts: int = 2,
-                 retry_delay_seconds: float = 0.0, paid_generation_enabled: bool = False,
-                 approved_budget_usd: float | None = None,
+                 retry_delay_seconds: float = 0.0, external_providers_enabled: bool = False,
+                 paid_generation_enabled: bool = False, approved_budget_usd: float | None = None,
                  sleep: Callable[[float], None] = time.sleep) -> None:
         if max_attempts < 1:
             raise ValueError("max_attempts must be at least 1")
         self.registry = registry
         self.max_attempts = max_attempts
         self.retry_delay_seconds = max(0.0, retry_delay_seconds)
+        self.external_providers_enabled = external_providers_enabled
         self.paid_generation_enabled = paid_generation_enabled
         self.approved_budget_usd = approved_budget_usd
         self.sleep = sleep
@@ -58,7 +59,7 @@ class WorkflowRunner:
                 record.idempotency_key = "{}:{}".format(workflow.run_id, definition.id)
                 dependency_outputs = {d.definition.id: d.output for d in dependencies}
                 context = AgentContext(workflow, definition, dependency_outputs, 1, record.idempotency_key)
-                if definition.requires_external_provider and not self.paid_generation_enabled:
+                if definition.requires_external_provider and not self.external_providers_enabled:
                     self._block(record, "External provider execution is disabled.")
                     made_progress = True
                     if save: save(workflow)
@@ -98,18 +99,24 @@ class WorkflowRunner:
                         if not result.success:
                             raise RuntimeError(result.error or "Agent failed")
                         if result.cost_usd > estimate and definition.may_incur_cost:
-                            raise RuntimeError("Actual cost exceeded approved estimate; reconcile provider billing before retry.")
+                            raise RuntimeError("Actual cost exceeded approved estimate; reconcile provider billing.")
                         record.output = result.output
                         record.cost_usd = result.cost_usd
                         workflow.total_cost_usd += result.cost_usd
                         record.status = TaskStatus.SUCCEEDED
                         record.error = None
                         break
-                    except Exception as exc:
+                    except RetryableAgentError as exc:
                         record.error = f"{type(exc).__name__}: {exc}"
                         if attempt < self.max_attempts and self.retry_delay_seconds:
                             self.sleep(self.retry_delay_seconds * attempt)
-                else:
+                        elif attempt == self.max_attempts:
+                            record.status = TaskStatus.FAILED
+                    except Exception as exc:
+                        record.error = f"{type(exc).__name__}: {exc}"
+                        record.status = TaskStatus.FAILED
+                        break
+                if record.status == TaskStatus.RUNNING:
                     record.status = TaskStatus.FAILED
                 record.finished_at = _now()
                 made_progress = True
