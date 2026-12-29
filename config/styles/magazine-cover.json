@@ -1,7 +1,7 @@
 {
   "slug": "magazine-cover",
   "name": "Field notes",
-  "summary": "Premium travel-journal editorial: warm paper, forest-green ink, restrained terracotta accents, generous margins, framed photography and literary serif headlines.",
+  "summary": "Modern editorial travel journal: confident clean Poppins headlines, airy lightweight labels, and occasional literary Lora italic captions.",
   "why_trending": "A calm, tactile editorial system makes destination guides feel like pages from a well-kept travel journal rather than generic social templates.",
   "sources": [],
   "updated": "2026-12-29",
@@ -37,8 +37,8 @@
     "landscape"
   ],
   "fonts": {
-    "title": "Lora.ttf",
-    "label": "Poppins-Medium.ttf",
+    "title": "Poppins-Medium.ttf",
+    "label": "Poppins-Light.ttf",
     "body": "Lora-Italic.ttf"
   },
   "colors": {
