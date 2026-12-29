@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Destructive repository cleanup: keep only main and delete all Actions run records.
 # Dry-run by default. Execute only with: bash scripts/cleanup-github-history.sh --execute
+# Uses GitHub CLI; no LLM/API provider key is required.
 set -euo pipefail
 
 REPO="shailesh-singh-chauhan/Ig_test"
@@ -20,8 +21,16 @@ if [[ "$DEFAULT_BRANCH" != "main" ]]; then
   exit 1
 fi
 
-mapfile -t BRANCHES < <(gh api --paginate "repos/$REPO/branches?per_page=100" --jq '.[].name' | sort -u)
-mapfile -t RUN_IDS < <(gh api --paginate "repos/$REPO/actions/runs?per_page=100" --jq '.workflow_runs[].id' | sort -u)
+# Bash 3.2-compatible arrays (the version bundled with older macOS releases).
+BRANCHES=()
+while IFS= read -r branch; do
+  [[ -n "$branch" ]] && BRANCHES+=("$branch")
+done < <(gh api --paginate "repos/$REPO/branches?per_page=100" --jq '.[].name' | sort -u)
+
+RUN_IDS=()
+while IFS= read -r run_id; do
+  [[ -n "$run_id" ]] && RUN_IDS+=("$run_id")
+done < <(gh api --paginate "repos/$REPO/actions/runs?per_page=100" --jq '.workflow_runs[].id' | sort -u)
 
 DELETE_BRANCHES=()
 for branch in "${BRANCHES[@]}"; do
@@ -37,19 +46,33 @@ echo "Workflow run records to delete: ${#RUN_IDS[@]}"
 if [[ "$MODE" == "--dry-run" ]]; then
   echo
   echo "DRY RUN ONLY — nothing was deleted."
-  echo "Review the branch-only commits before executing. Then run:"
+  echo "The following branches have branch-only commits: gemini-35, hindi-videos, mac-n8n-setup."
+  echo "Review them before executing. Then run:"
   echo "  bash scripts/cleanup-github-history.sh --execute"
   exit 0
 fi
 
 echo
 echo "WARNING: this permanently deletes the listed remote branches and Actions run history."
-echo "Three branches are known to have commits not contained in main: gemini-35, hindi-videos, mac-n8n-setup."
+echo "A local patch backup of branch-only changes will be saved under your home folder first."
 read -r -p "Type DELETE to continue: " CONFIRM
 [[ "$CONFIRM" == "DELETE" ]] || { echo "Cancelled."; exit 0; }
 
+BACKUP_DIR="$HOME/ig_test-branch-backup-$(date +%Y%m%d-%H%M%S)"
+mkdir -p "$BACKUP_DIR"
 for branch in "${DELETE_BRANCHES[@]}"; do
-  encoded_branch="$(jq -rn --arg value "$branch" '$value | @uri')"
+  compare_json="$(gh api "repos/$REPO/compare/main...$branch")"
+  ahead="$(printf '%s' "$compare_json" | gh api --input - --jq '.ahead_by' 2>/dev/null || true)"
+  if [[ "${ahead:-0}" != "0" ]]; then
+    safe_name="$(printf '%s' "$branch" | tr '/ ' '__')"
+    printf '%s' "$compare_json" | gh api --input - --jq '{branch: .head.ref, ahead_by: .ahead_by, commits: [.commits[] | {sha: .sha, message: .commit.message}], files: [.files[] | {filename: .filename, patch: (.patch // "Patch not supplied by GitHub")}]} ' > "$BACKUP_DIR/$safe_name.json"
+    echo "Saved branch-only diff: $branch"
+  fi
+done
+
+for branch in "${DELETE_BRANCHES[@]}"; do
+  # Current branch names are simple; encode slash for GitHub's ref path if present.
+  encoded_branch="${branch//\//%2F}"
   echo "Deleting branch: $branch"
   gh api --method DELETE "repos/$REPO/git/refs/heads/$encoded_branch" >/dev/null
 done
@@ -61,5 +84,6 @@ done
 
 echo
 echo "Cleanup requests completed."
-echo "Verify: gh api 'repos/$REPO/branches?per_page=100' --jq '.[].name'"
-echo "Verify: gh api 'repos/$REPO/actions/runs?per_page=100' --jq '.total_count'"
+echo "Branch-only patch backups: $BACKUP_DIR"
+echo "Verify branches: gh api 'repos/$REPO/branches?per_page=100' --jq '.[].name'"
+echo "Verify run count: gh api 'repos/$REPO/actions/runs?per_page=100' --jq '.total_count'"
