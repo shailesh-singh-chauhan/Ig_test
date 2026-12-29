@@ -2,12 +2,16 @@ name: WhatsApp connection test
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/whatsapp-test.yml"]
 
 permissions:
   contents: read
 
 jobs:
   send-test:
+    if: contains(github.event.head_commit.message, '[whatsapp-test]')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
