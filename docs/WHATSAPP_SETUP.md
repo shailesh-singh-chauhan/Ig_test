@@ -56,6 +56,7 @@ Add these repository variables:
 | Variable | Value |
 |---|---|
 | `WHATSAPP_NOTIFICATIONS_ENABLED` | `true` |
+| `WHATSAPP_RECIPIENT_OPTED_IN` | `true` only after you've explicitly opted in this number to receive these alerts |
 | `WHATSAPP_TEMPLATE_NAME` | `chalain_review_ready` |
 | `WHATSAPP_TEMPLATE_LANGUAGE` | `en_US` |
 | `WHATSAPP_GRAPH_API_VERSION` | `v27.0` (or another currently supported version) |
