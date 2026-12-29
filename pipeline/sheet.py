@@ -23,7 +23,7 @@ from .settings import CONFIG_DIR, cfg, env
 
 API = "https://sheets.googleapis.com/v4/spreadsheets"
 TAB = "Queue"
-HEADERS = ["Type", "ID", "Post date", "Status", "Title", "Preview", "Your notes", "YouTube", "Instagram", "Updated"]
+HEADERS = ["Type", "ID", "Post date", "Recommended time (IST)", "Status", "Title", "Preview", "Draft pack", "Your notes", "YouTube", "Instagram", "Updated"]
 EDITABLE_STATUSES = ("pending", "approved", "rejected")
 QUEUES = (("Carousel", approval.CAROUSELS), ("Short/Reel", approval.SHORTS), ("Long video", approval.LONG))
 
@@ -125,7 +125,7 @@ def setup() -> str:
 
 
 def read_sheet() -> list[dict]:
-    res = _req("GET", f"{API}/{_sheet_id()}/values/{TAB}!A1:J2000")
+    res = _req("GET", f"{API}/{_sheet_id()}/values/{TAB}!A1:L2000")
     values = res.get("values", [])
     if not values:
         return []
@@ -179,6 +179,26 @@ def apply_changes(sheet_rows: list[dict]) -> list[str]:
     return log
 
 
+def _draft_pack_link(kind: str, pid: str) -> str:
+    if kind != "Short/Reel":
+        return ""
+    repo = _repo()
+    return f"https://github.com/{repo}/blob/main/content/drafts/instagram/{pid}.md" if repo else ""
+
+
+def _recommended_time(kind: str, scheduled_for: str) -> str:
+    from . import schedule
+    from datetime import date
+    fmt = {"Carousel": "carousel", "Short/Reel": "short", "Long video": "long"}.get(kind)
+    if not fmt:
+        return ""
+    try:
+        rec = schedule.recommendation(fmt, date.fromisoformat(scheduled_for))
+        return f"{rec['time_ist']} · {rec['confidence']} confidence"
+    except (ValueError, KeyError, TypeError):
+        return ""
+
+
 def build_rows() -> list[list[str]]:
     out = []
     for kind, q in QUEUES:
@@ -187,17 +207,18 @@ def build_rows() -> list[list[str]]:
                 continue
             yt = f"https://youtu.be/{r['yt_video_id']}" if r.get("yt_video_id") else ""
             ig = "posted" if r.get("ig_media_id") else ""
-            out.append([kind, r["id"], r["scheduled_for"], r["status"], r.get("hook", ""),
-                        preview_link(kind, r["id"]), r.get("notes", ""), yt, ig, r.get("published_at", "")])
+            out.append([kind, r["id"], r["scheduled_for"], _recommended_time(kind, r["scheduled_for"]),
+                        r["status"], r.get("hook", ""), preview_link(kind, r["id"]),
+                        _draft_pack_link(kind, r["id"]), r.get("notes", ""), yt, ig, r.get("published_at", "")])
     # what needs you first: pending, then approved, then the rest; each by date
     order = {"pending": 0, "approved": 1, "rejected": 2, "published": 3}
-    out.sort(key=lambda row: (order.get(row[3], 9), row[2] if row[3] != "published" else "~" + row[2]))
+    out.sort(key=lambda row: (order.get(row[4], 9), row[2] if row[4] != "published" else "~" + row[2]))
     return out
 
 
 def write_rows(rows: list[list[str]]) -> None:
     sid = _sheet_id()
-    _req("POST", f"{API}/{sid}/values/{TAB}!A1:J2000:clear", json={})
+    _req("POST", f"{API}/{sid}/values/{TAB}!A1:L2000:clear", json={})
     _req("PUT", f"{API}/{sid}/values/{TAB}!A1", params={"valueInputOption": "RAW"},
          json={"values": [HEADERS] + rows})
 
