@@ -67,7 +67,8 @@
         "delhi itinerary 2 days",
         "delhi itinerary 1 day",
         "delhi itinerary for 5 days",
-        "delhi itinerary 7 days"
+        "delhi tourist places guide",
+        "delhi tour itinerary"
       ]
     },
     {
@@ -98,8 +99,8 @@
       "pillar": "costs_hacks",
       "query": "delhi budget",
       "suggestions": [
-        "delhi budget trip",
         "delhi budget friendly cafe",
+        "delhi budget trip",
         "delhi budget hotels",
         "delhi budget last 10 years"
       ]
@@ -113,8 +114,8 @@
         "delhi budget hotels",
         "delhi budget friendly cafe",
         "delhi budget stay",
-        "delhi budget cafe",
         "delhi budget tour",
+        "delhi budget cafe",
         "delhi budget friendly room"
       ]
     },
@@ -177,7 +178,8 @@
       "pillar": "mistakes",
       "query": "chopta tips",
       "suggestions": [
-        "chopta tips and tricks"
+        "chopta tips and tricks",
+        "chopta tips today"
       ]
     },
     {
@@ -213,8 +215,8 @@
         "rann of kutch 3 days itinerary",
         "2 day itinerary rann of kutch",
         "rann of kutch sightseeing",
-        "rann of kutch travel",
-        "rann of kutch from delhi"
+        "rann of kutch from delhi",
+        "rann of kutch travel"
       ]
     },
     {
@@ -287,9 +289,9 @@
       "query": "shimla, kufri and narkanda itinerary",
       "suggestions": [
         "shimla kufri narkanda trip",
+        "how to visit kufri from shimla",
         "shimla kufri tour guide",
-        "shimla kufri tour plan",
-        "how to visit kufri from shimla"
+        "shimla kufri tour plan"
       ]
     },
     {
@@ -299,8 +301,8 @@
       "suggestions": [
         "shimla kufri narkanda trip",
         "kufri and narkanda tour",
-        "shimla kufri tour guide",
-        "shimla kufri tour plan"
+        "shimla kufri tour plan",
+        "shimla kufri tour guide"
       ]
     },
     {
@@ -332,9 +334,10 @@
       "suggestions": [
         "chopta tungnath chandrashila itinerary",
         "chopta tungnath chandrashila trekking itinerary",
-        "chopta tungnath chandrashila trekking",
         "chopta tungnath chandrashila trek",
-        "chopta tungnath itinerary"
+        "chopta tungnath chandrashila trekking",
+        "chopta tungnath itinerary",
+        "chopta tungnath chandrashila trekking in june"
       ]
     },
     {
@@ -361,14 +364,14 @@
       "pillar": "itinerary",
       "query": "goa itinerary",
       "suggestions": [
-        "goa itinerary for 4 days",
         "goa itinerary for 3 days",
-        "goa itinerary for 5 days",
+        "goa itinerary for 4 days",
         "goa itinerary for 3 days with family",
-        "goa itinerary for 5 days for family",
-        "goa itinerary for 5 nights 6 days",
         "goa itinerary for 4 days 3 nights",
-        "goa itinerary for 4 days family"
+        "goa itinerary for 2 days",
+        "goa itinerary for 3 days with friends",
+        "goa itinerary for 5 days for family",
+        "goa itinerary for 2 days with friends"
       ]
     },
     {
@@ -377,8 +380,8 @@
       "query": "goa itinerary",
       "suggestions": [
         "goa itinerary for 4 days",
-        "goa itinerary for 2 days",
         "goa itinerary for 5 days",
+        "goa itinerary for 2 days",
         "goa itinerary for 3 days",
         "goa itinerary for 7 days",
         "goa itinerary for 6 days",
@@ -392,9 +395,9 @@
       "query": "goa alternative",
       "suggestions": [
         "goa alternatives",
-        "goa alternative in india",
-        "goa alternative places",
+        "goa alternatives in india",
         "goa alternative in maharashtra",
+        "goa alternative places",
         "goa alternatives outside india",
         "goa alternative name",
         "goa alternative places in india",
@@ -475,7 +478,8 @@
       "query": "gulmarg offbeat places",
       "suggestions": [
         "what is gulmarg famous for",
-        "gulmarg activities price"
+        "gulmarg activities price",
+        "gulmarg offbeat places to visit"
       ]
     },
     {
@@ -547,7 +551,9 @@
         "can you swim in kerala backwaters",
         "kerala backwaters history",
         "famous backwaters in kerala",
-        "kerala backwaters tour packages price"
+        "kerala backwaters tour packages price",
+        "kerala backwaters best time to visit in may",
+        "kerala backwaters best time to visit in june"
       ]
     },
     {
@@ -556,8 +562,9 @@
       "query": "kerala backwaters best time to visit",
       "suggestions": [
         "kerala tour best time",
-        "kerala visit best time",
-        "kerala tourist places best time to visit"
+        "kerala tourism best time",
+        "kerala best time to visit",
+        "kerala trip best time"
       ]
     },
     {
@@ -644,9 +651,9 @@
     {
       "source": "youtube_top",
       "query": "india travel",
-      "title": "The Dark Reality of Goa Tourism ft. Medha | Jist",
-      "channel": "Jist",
-      "published": "2026-12-19"
+      "title": "Long Weekends 2027 India: Full List (Save This!) #newyear",
+      "channel": "Travel Theory",
+      "published": "2026-12-26"
     },
     {
       "source": "youtube_top",
@@ -707,16 +714,16 @@
     {
       "source": "youtube_top",
       "query": "india trip budget",
-      "title": "5 Mistakes to Avoid Before Visiting Kashmir! ❄️🏔️ | Kashmir Winter Travel Guide | Travel With Aryan",
-      "channel": "Travelwitharyann",
-      "published": "2026-12-15"
+      "title": "Vietnam Trip Budget Breakdown 🇻🇳 | How much does a Vietnam trip from India actually cost",
+      "channel": "TEJASWI ANUMOLE",
+      "published": "2026-12-26"
     },
     {
       "source": "youtube_top",
       "query": "india trip budget",
-      "title": "Vietnam Trip Budget Breakdown 🇻🇳 | How much does a Vietnam trip from India actually cost",
-      "channel": "TEJASWI ANUMOLE",
-      "published": "2026-12-26"
+      "title": "Varkala 3 Days Budget Trip Under ₹5,000 | Kerala Travel Guide  #travelindia #trending #travel",
+      "channel": "GoWith_Nikhil",
+      "published": "2026-12-24"
     }
   ],
   "google_trends": [],
@@ -757,12 +764,12 @@
         "places to visit in december in india with family",
         "places to visit in december in india for 3 days",
         "places to visit in december in india with kids",
+        "places to visit in december in india with less crowd",
         "places to visit in december in india for snowfall",
-        "places to visit in december in india with baby",
+        "places to visit in december in india near delhi",
         "places to visit in december in india with friends",
-        "places to visit in december in india for 4 days",
-        "places to visit in december in india budget friendly",
-        "places to visit in december in india in winter"
+        "places to visit in december in india with baby",
+        "places to visit in december in india for couples"
       ]
     },
     {
@@ -770,7 +777,6 @@
       "source": "youtube_search",
       "query": "places to visit in december in india",
       "suggestions": [
-        "places to visit in december in india 2026",
         "places to visit in december in india with family",
         "places to visit in december in india under budget",
         "places to visit in december in india for 3 days",
@@ -778,7 +784,8 @@
         "places to explore in december in india",
         "places to visit in december in south india",
         "places to visit in november december in india",
-        "best places to visit in december in india for snowfall"
+        "best places to visit in december in india for snowfall",
+        "offbeat places to visit in december in india"
       ]
     },
     {
@@ -791,10 +798,10 @@
         "best places to visit in india in december with family",
         "best places to visit in india in december january",
         "best places to visit in india in december end",
-        "best places to visit in india in december last week",
         "best places to visit in india in december with kids",
-        "best places to visit in india in december for honeymoon",
-        "best places to visit in india in december for snowfall"
+        "best places to visit in india in december last week",
+        "best places to visit in india in december with friends",
+        "best places to visit in india in december for honeymoon"
       ]
     },
     {
@@ -804,6 +811,7 @@
       "suggestions": [
         "best places to visit in india in december in low budget",
         "best places to visit in india in december january",
+        "best places to visit in india in december end",
         "best places to visit in india in december month",
         "best places to visit in india in december 2026",
         "best places to visit in india in dec",
@@ -835,8 +843,7 @@
         "december travel india",
         "winter trip india",
         "december trip in south india",
-        "december trip indiana",
-        "december trip indianapolis"
+        "december trip indiana"
       ]
     },
     {
@@ -860,8 +867,7 @@
       "source": "youtube_search",
       "query": "festivals in december india",
       "suggestions": [
-        "festivals in december indiana",
-        "festivals in december indian"
+        "festivals in december indiana"
       ]
     },
     {
@@ -871,13 +877,13 @@
       "suggestions": [
         "places to visit in january in india with family",
         "places to visit in january in india with kids",
-        "places to visit in january in india with friends",
         "places to visit in january in india for snow",
-        "places to visit in january in india for couples",
-        "places to visit in january in india with toddler",
         "places to visit in january in india for 3 days",
+        "places to visit in january in india for 2 days",
+        "places to visit in january in india near delhi",
         "places to visit in january in india with infant",
-        "places to visit in january in india for 4 days"
+        "places to visit in january in india for couples",
+        "places to visit in january in india with friends"
       ]
     },
     {
@@ -902,14 +908,14 @@
       "query": "best places to visit in india in january",
       "suggestions": [
         "best places to visit in india in january in low budget",
-        "best places to visit in india in january with family",
-        "best places to visit in india in january month",
         "best places to visit in india in january february",
+        "best places to visit in india in january month",
         "best places to visit in india in january end",
-        "best places to visit in india in january for couples",
         "best places to visit in india in january first week",
         "best places to visit in india in january for honeymoon",
-        "best places to visit in india in january with kids"
+        "best places to visit in india in january with kids",
+        "best places to visit in india in january last week",
+        "best places to visit in india in january with family"
       ]
     },
     {
@@ -950,8 +956,7 @@
       "suggestions": [
         "january trip in india",
         "january trip plan in india",
-        "january trip indiana",
-        "january trip indianapolis"
+        "january trip indiana"
       ]
     },
     {
@@ -959,15 +964,15 @@
       "source": "google_search",
       "query": "festivals in january india",
       "suggestions": [
+        "festivals in jan india",
         "festivals in india january 2026",
         "festivals in india january 2027",
         "festivals in india jan 2026",
-        "festivals in january 2026 indian",
         "upcoming festivals in india january 2026",
         "music festivals in india january 2026",
         "upcoming festivals in india january",
         "festivals in jan 2027 in india",
-        "indian festivals in january"
+        "festivals on 14 january in india"
       ]
     },
     {
@@ -986,10 +991,10 @@
         "places to visit in february in india with family",
         "places to visit in february in india for honeymoon",
         "places to visit in february in india for couples",
-        "places to visit in february in india for snowfall",
         "places to visit in february in india near delhi",
-        "places to visit in february in india with friends",
         "places to visit in february in india with kids",
+        "places to visit in february in india for snowfall",
+        "places to visit in february in india with friends",
         "places to visit in february in india for 3 days",
         "places to visit in february in india 2026"
       ]
@@ -1017,8 +1022,8 @@
       "suggestions": [
         "best places to visit in india in february with friends",
         "best places to visit in india in february and march",
-        "best places to visit in india in february with family",
         "best places to visit in india in february end",
+        "best places to visit in india in february with family",
         "best places to visit in india in february 2027",
         "best places to visit in india in february for couples",
         "best places to visit in india in february in low budget",
@@ -1054,8 +1059,8 @@
         "visiting india in february",
         "is february a good time to visit india",
         "what to wear in india in february",
-        "february trip indiana",
-        "february trip indianapolis"
+        "february trip indianapolis",
+        "february trip indiana"
       ]
     },
     {
@@ -1064,8 +1069,8 @@
       "query": "february trip india",
       "suggestions": [
         "february trips in india",
-        "february trip indiana",
-        "february trip indianapolis"
+        "february trip indianapolis",
+        "february trip indiana"
       ]
     },
     {
@@ -1089,8 +1094,7 @@
       "source": "youtube_search",
       "query": "festivals in february india",
       "suggestions": [
-        "festivals in february indiana",
-        "festivals in february indianapolis"
+        "festivals in february indiana"
       ]
     }
   ],
