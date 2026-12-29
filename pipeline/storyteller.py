@@ -367,19 +367,19 @@ class Caster:
                 dur = a.duration or media_duration(path)
                 start, speed, loop = self._video_in(dur, L, reuse, None)
                 return {**base, "type": "video", "in": start, "speed": speed, "loop": loop}
-            if kind == "video":
-                # If every licensed clip misses, try Pexels' direct endpoint then Higgsfield image-to-video.
-                from . import broll
-                used_pexels = {int(x.split(":", 1)[1]) for x in self.used if x.startswith("pexels:") and x.split(":", 1)[1].isdigit()}
-                clip = broll.find_clip(q, self.build, used_pexels)
-                if clip:
-                    is_ai = clip.name.startswith("hf_ai_")
-                    key = ("ai-video:" if is_ai else "pexels:") + (clip.stem.replace("broll_", "") if not is_ai else clip.stem)
-                    self._note(key)
-                    if is_ai:
-                        self.ai_video_used = True
-                    return {"path": str(clip), "key": key, "fit": False, "credit": None,
-                            "type": "video", "in": 0.0, "speed": 1.0, "loop": True, "ai_clip": is_ai, "ai": is_ai}
+        # Last resort after both licensed video and photo searches have been tried.
+        if "video" in kinds:
+            from . import broll
+            used_pexels = {int(x.split(":", 1)[1]) for x in self.used if x.startswith("pexels:") and x.split(":", 1)[1].isdigit()}
+            clip = broll.find_clip(q, self.build, used_pexels)
+            if clip:
+                is_ai = clip.name.startswith("hf_ai_")
+                key = ("ai-video:" if is_ai else "pexels:") + (clip.stem.replace("broll_", "") if not is_ai else clip.stem)
+                self._note(key)
+                if is_ai:
+                    self.ai_video_used = True
+                return {"path": str(clip), "key": key, "fit": False, "credit": None,
+                        "type": "video", "in": 0.0, "speed": 1.0, "loop": True, "ai_clip": is_ai, "ai": is_ai}
         return None
 
     def ai(self, prompt: str, energy: str) -> dict | None:
