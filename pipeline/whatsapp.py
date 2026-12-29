@@ -148,23 +148,27 @@ def send_test_message() -> bool:
     recipient = re.sub(r"\\D", "", env("WHATSAPP_RECIPIENT"))
     template_name = env("WHATSAPP_TEMPLATE_NAME", "chalain_review_ready")
     language = env("WHATSAPP_TEMPLATE_LANGUAGE", "en_US")
+    template = {
+        "name": template_name,
+        "language": {"code": language},
+    }
+    # Meta's sample hello_world template has no variables or components.
+    # Custom Chalain Ghoomne review templates use the four placeholders documented above.
+    if template_name != "hello_world":
+        template["components"] = [{
+            "type": "body",
+            "parameters": [
+                {"type": "text", "text": "TEST: WhatsApp review alerts are connected"},
+                {"type": "text", "text": "This is a test message from Chalain Ghoomne. No Reel or carousel was published."},
+                {"type": "text", "text": "Connectivity test only; no posting time is planned."},
+                {"type": "text", "text": _sheet_url()},
+            ],
+        }]
     payload = {
         "messaging_product": "whatsapp",
         "to": recipient,
         "type": "template",
-        "template": {
-            "name": template_name,
-            "language": {"code": language},
-            "components": [{
-                "type": "body",
-                "parameters": [
-                    {"type": "text", "text": "TEST: WhatsApp review alerts are connected"},
-                    {"type": "text", "text": "This is a test message from Chalain Ghoomne. No Reel or carousel was published."},
-                    {"type": "text", "text": "Connectivity test only; no posting time is planned."},
-                    {"type": "text", "text": _sheet_url()},
-                ],
-            }],
-        },
+        "template": template,
     }
     try:
         response = requests.post(
