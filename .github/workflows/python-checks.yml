@@ -28,15 +28,28 @@ jobs:
         run: python -m compileall -q pipeline run.py
       - name: Install minimal schema-test dependencies
         run: python -m pip install pydantic pyyaml python-dotenv requests
-      - name: Verify Gemini schema retains Slide.title
+      - name: Verify OpenAI provider and structured schemas
         run: |
           python - <<'PY'
-          from pipeline.models import Carousel
-          from pipeline.writer import _inline
+          from pipeline import writer
+          from pipeline.models import Carousel, Story, SeasonCalendar
 
-          schema = _inline(Carousel.model_json_schema())
-          slide = schema["properties"]["slides"]["items"]
-          assert "title" in slide["properties"], "Slide.title was removed from Gemini schema"
-          assert slide["properties"]["title"]["type"] == "string"
-          print("OK: Slide.title is preserved in the Gemini structured-output schema")
+          assert writer.provider() == "openai", f"expected OpenAI default, got {writer.provider()}"
+          assert writer.openai_model() == "gpt-6.3-astra"
+
+          carousel_schema, carousel_strict = writer._openai_schema(Carousel.model_json_schema())
+          assert carousel_strict, "Carousel should use strict Structured Outputs"
+          slide = carousel_schema["properties"]["slides"]["items"]
+          assert "title" in slide["properties"], "Slide.title missing from OpenAI schema"
+          assert "title" in slide["required"], "Slide.title must be required in strict mode"
+          assert slide["additionalProperties"] is False
+
+          story_schema, story_strict = writer._openai_schema(Story.model_json_schema())
+          assert story_strict, "Story should use strict Structured Outputs"
+          assert "beats" in story_schema["required"]
+
+          # SeasonCalendar contains a dynamic month-keyed mapping; use non-strict schema mode.
+          _, calendar_strict = writer._openai_schema(SeasonCalendar.model_json_schema())
+          assert not calendar_strict, "dynamic month mapping must use non-strict JSON schema mode"
+          print("OK: OpenAI provider default and schema-mode checks passed")
           PY
