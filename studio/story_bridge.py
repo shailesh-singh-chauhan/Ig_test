@@ -42,7 +42,7 @@ The title, logline, narration, descriptions, captions, tags and hashtags must be
 The first beat role must be hook and last beat role must be cta.
 Short: {minimum_beats}-{maximum_beats} beats, {min_words}-{max_words} spoken words total, hook <=15 words.
 Long: {minimum_beats}+ beats, {min_words}-{max_words} spoken words, promise in first 3 beats and at least 3 distinct chapter titles.
-Every Short beat must have 2-4 DIFFERENT visuals; long-video beats need 1-4. Each Visual must use exactly ONE source field: media_id OR query OR ai_image_prompt OR route. Prefer query. A stock query must be 2-5 natural English words (example: 'Rajasthan stepwell aerial', never hyphenated slugs such as 'rajasthan-stepwell'). Give each visual a different concrete subject and query so the edit has enough distinct shots. Never repeat one query across beats. Use specific visible subjects (stepwell, lake, fort, market, desert train), not vague words like 'travel' or 'booking'. If the topic names a region/state, keep every named place inside that region; do not substitute another city or state. Never invent a place name. Use route maps only when narration names a genuine sequence of stops.
+Every Short beat must have 3-4 DIFFERENT visuals; long-video beats need 1-4. Each Visual must use exactly ONE source field: media_id OR query OR ai_image_prompt OR route. Prefer query. A stock query must be 2-5 natural English words (example: 'Rajasthan stepwell aerial', never hyphenated slugs such as 'rajasthan-stepwell'). Give each visual a different concrete subject and query so the edit has enough distinct shots. Never repeat one query across beats. Use specific visible subjects (stepwell, lake, fort, market, desert train), not vague words like 'travel' or 'booking'. If the topic names a region/state, keep every named place inside that region; do not substitute another city or state. Never invent a place name. Use route maps only when narration names a genuine sequence of stops.
 Do not invent current prices, schedules, opening hours, road conditions, permits or statistics. If the brief does not provide verified facts, use cautious general language and list what needs verification in fact_check_notes.
 Never create realistic AI images of real places or people. Use ai_image_prompt only for abstract concepts or clearly labelled route/locator maps, never a realistic cityscape, market, landmark or destination. Prefer real licensed photos from stock queries. Write natural, grammatical Hindi narration; do not transliterate English place names into incorrect Hindi words.
 No fake source URLs. No claims of first-hand travel.
@@ -58,8 +58,8 @@ def _visual_problems(story: Story) -> list[str]:
     problems = []
     seen_queries = set()
     for beat_no, beat in enumerate(story.beats, 1):
-        if story.format == "short" and not 2 <= len(beat.visuals) <= 4:
-            problems.append(f"beat {beat_no} needs 2-4 distinct visuals for a Short")
+        if story.format == "short" and not 3 <= len(beat.visuals) <= 4:
+            problems.append(f"beat {beat_no} needs 3-4 distinct visuals for a Short")
         for visual_no, visual in enumerate(beat.visuals, 1):
             sources = [bool(visual.media_id), bool(visual.query), bool(visual.ai_image_prompt), bool(visual.route)]
             if sum(sources) != 1:
