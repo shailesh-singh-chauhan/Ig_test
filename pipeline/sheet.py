@@ -181,7 +181,7 @@ def apply_changes(sheet_rows: list[dict]) -> list[str]:
 
 
 def _draft_pack_link(kind: str, pid: str) -> str:
-    if kind != "Short/Reel":
+    if kind != "Short/Reel" or pid.startswith("external-"):
         return ""
     repo = _repo()
     return f"https://github.com/{repo}/blob/main/content/drafts/instagram/{pid}.md" if repo else ""
@@ -219,7 +219,8 @@ def build_rows() -> list[list[str]]:
                 notes = f"{notes} | {visibility}" if notes else visibility
             out.append([kind, r["id"], r["scheduled_for"], r["status"], r.get("hook", ""),
                         preview, notes, yt, ig, r.get("published_at", ""),
-                        _recommended_time(kind, r["scheduled_for"]), _draft_pack_link(kind, r["id"])])
+                        "" if r["status"] == "published" else _recommended_time(kind, r["scheduled_for"]),
+                        _draft_pack_link(kind, r["id"])])
     # what needs you first: pending, then approved, then the rest; each by date
     order = {"pending": 0, "approved": 1, "rejected": 2, "published": 3}
     out.sort(key=lambda row: (order.get(row[3], 9), row[2] if row[3] != "published" else "~" + row[2]))
