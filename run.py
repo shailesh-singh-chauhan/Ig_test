@@ -7,7 +7,7 @@
   python run.py review               show pending posts
   python run.py approve <id|all>     approve post(s)
   python run.py reject <id> [note]   reject a post
-  python run.py publish [--dry-run]  publish the next approved post due today (daily workflow)
+  python run.py publish [--dry-run]  publish the next approved post (requires PUBLISHING_ENABLED=true)
   python run.py analytics            pull insights + Claude summary (weekly workflow)
   python run.py render <id>          re-render one post's PNGs (after editing post.json)
   python run.py demo                 offline: render a sample carousel without any API keys
@@ -24,7 +24,8 @@ Shorts / Reels / YouTube:
   python run.py short-render <id|all> [--allow-silent]   render MP4(s) and queue them as pending
   python run.py short-review                 list pending Shorts
   python run.py short-approve <id|all>       approve Short(s)
-  python run.py short-publish [--dry-run]    upload the next approved Short to YouTube + Instagram Reels
+  python run.py reel-drafts                  build review packs with captions + recommended time (never uploads)
+  python run.py short-publish [--dry-run]    upload the next approved Short (requires PUBLISHING_ENABLED=true)
   python run.py short-demo                   offline: render a sample Short (silent narration, no keys)
   python run.py youtube-auth                 one-time OAuth on a personal computer -> YT_REFRESH_TOKEN
   python run.py writer-check                 which AI writes in API mode (WRITER=gemini|claude) + a test request
@@ -211,6 +212,10 @@ def cmd_schedule(_a):
 
 
 def cmd_publish(a):
+    from pipeline.settings import env_bool
+    if not a.dry_run and not env_bool("PUBLISHING_ENABLED", False):
+        print("Publishing is disabled (PUBLISHING_ENABLED is not true). Nothing was uploaded.")
+        return
     from pipeline.generate import load_carousel
     from pipeline.publish import IG, story_repost_enabled
     row = approval.due_for_publish()
@@ -585,6 +590,10 @@ def _story_texts(sid):
 
 
 def cmd_short_publish(a):
+    from pipeline.settings import env_bool
+    if not a.dry_run and not env_bool("PUBLISHING_ENABLED", False):
+        print("Publishing is disabled (PUBLISHING_ENABLED is not true). Nothing was uploaded.")
+        return
     from pipeline import youtube
     from pipeline.settings import load_brand
     from pipeline.shorts import load_short
@@ -684,6 +693,10 @@ def cmd_long_approve(a):
 
 def cmd_long_publish(a):
     """Next approved long video due today -> YouTube, with subtitles and custom thumbnail."""
+    from pipeline.settings import env_bool
+    if not a.dry_run and not env_bool("PUBLISHING_ENABLED", False):
+        print("Publishing is disabled (PUBLISHING_ENABLED is not true). Nothing was uploaded.")
+        return
     from pipeline import youtube
     from pipeline.settings import load_brand
     from pipeline.storyteller import story_dir
@@ -731,6 +744,13 @@ def cmd_notify(a):
     from pipeline.notify import run_url, send
     url = run_url()
     send(a.text + (f"\n{url}" if url and a.with_run else ""))
+
+
+def cmd_reel_drafts(_a):
+    """Build review-ready caption packs and recommended times for pending/approved Reels."""
+    from pipeline.instagram_drafts import build
+    made = build()
+    print(f"Prepared {len(made)} Instagram Reel review pack(s). No Instagram API upload or publish was called.")
 
 
 def cmd_status(a):
@@ -1093,6 +1113,7 @@ def main():
     sv = sub.add_parser("short-validate"); sv.add_argument("id"); sv.set_defaults(fn=cmd_short_validate)
     sr = sub.add_parser("short-render"); sr.add_argument("id"); sr.add_argument("--allow-silent", action="store_true"); sr.set_defaults(fn=cmd_short_render)
     sub.add_parser("short-review").set_defaults(fn=cmd_short_review)
+    sub.add_parser("reel-drafts").set_defaults(fn=cmd_reel_drafts)
     sa = sub.add_parser("short-approve"); sa.add_argument("id"); sa.set_defaults(fn=cmd_short_approve)
     sp = sub.add_parser("short-publish"); sp.add_argument("--dry-run", action="store_true"); sp.set_defaults(fn=cmd_short_publish)
     sub.add_parser("short-demo").set_defaults(fn=cmd_short_demo)
