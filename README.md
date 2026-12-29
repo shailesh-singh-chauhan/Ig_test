@@ -27,6 +27,7 @@ trends + seasons ─────────────────────
 | Daily 06:00 | Action *Ingest media* | Copies new photos/clips from `media/inbox` into `media/library` (EXIF/GPS removed) |
 | Mon 07:51 | Claude scheduled task | Describes new media, reads trends, writes the plan, 5 carousels, 7 Shorts and 1 long video in Hinglish (`CLAUDE.md`), pushes to `main` |
 | On push + daily 07:45 | Action *Render content* | Morning slides, Shorts/Reels, voice-over, music and video; creates Reel review packs with captions and suggested times |
+| Daily 13:50 | Action *Render content* | Quota-reset catch-up for items not completed in the morning |
 | Every 3 h | Action *Sheet sync* | Your Sheet edits (status, date, notes) → queue CSVs; new items → Sheet |
 | No automatic publisher | — | Publishing workflows are disabled; `approved` is an internal review status only |
 | Sun 06:30 | Action *Weekly insights* | Collects Instagram/YouTube stats, checks the Instagram token, then the **best-time agent** updates the posting schedule |
@@ -82,11 +83,9 @@ Story image (`story.png`): slide 1 as a card, "NEW POST" above, "Pura post profi
 - Colour grading, transitions, synthesised sound effects, animated route maps (OpenStreetMap).
 - **Music:** tracks from a Drive "Music" folder if present, else original royalty-free music
   generated per video (`pipeline/musicgen.py`: upbeat for Shorts, calm for long videos).
-- **Instagram music on Reels:** the Reel uses a voice-only copy and attaches a song from
-  Instagram's licensed library via the Audio API (travel/Hindi/lofi searches, then trending), at
-  volume 25 under the voice. Falls back to our own music. Only tracks Instagram licenses for apps
-  are available (no big Bollywood hits), and the API offers music for Reels only, not carousels
-  or Stories. Settings: `instagram_music` in `config/brand.yaml`.
+- **Instagram music on Reels:** choose licensed audio manually when you upload/save the Reel in
+  Instagram. The review pack contains the rendered video and caption; it does not create a native
+  Instagram draft or select audio inside the app.
 - AI clips (made by hand in Kling, dropped in a Drive "AI" folder) are marked `ai_generated`,
   used only for scenery/hooks, and disclosed in captions automatically.
 
@@ -163,5 +162,5 @@ The free Gemini voice quota covers a few videos a day, so a full week may take 2
 
 - No automatic publishing: `publish`, `short-publish` and `long-publish` commands fail closed unless `PUBLISHING_ENABLED=true` is explicitly set.
 - Instagram's official API cannot create a native in-app Draft or hold a Reel for a future time; the pipeline prepares a repository review pack instead.
-- The morning render is scheduled for 07:45 IST (after the 06:00 media-ingest window); GitHub can start scheduled runs late.
+- The morning render is scheduled for 07:45 IST (after the 06:00 media-ingest window), with a 13:50 IST quota-reset catch-up; GitHub can start scheduled runs late.
 - Planned: comment-reply drafts, fact-checker and Hinglish-editor sub-agents.
