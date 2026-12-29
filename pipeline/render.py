@@ -79,6 +79,18 @@ def background_pool(car: Carousel, d: Path, limit: int = 6) -> tuple[list[Path],
                 print(f"  stock photo skipped: {e}")
     except Exception as e:  # noqa: BLE001
         print(f"  stock search failed: {e}")
+    # If neither the owner's library nor licensed stock has a match, create one
+    # clearly stylised illustration. The brand style forbids fake documentary photos.
+    if not paths and car.photo_query:
+        from . import aiimage
+        generated = aiimage.try_generate(
+            f"Editorial travel illustration inspired by {car.photo_query}; recognisable travel mood, "
+            "generic scenery only, no claim to depict an exact landmark",
+            "4:5",
+        )
+        if generated:
+            paths.append(generated)
+            credits.append(f"AI-generated illustration: {car.photo_query}")
     return paths, credits
 
 
@@ -95,7 +107,7 @@ def slide_image(slide, cover_photo: Path | None) -> tuple[Path | None, bool]:
         if p:
             return p, True
     if slide.kind in ("cover", "cta"):
-        return cover_photo, False
+        return cover_photo, bool(cover_photo and cover_photo.parent == (library.ROOT / "media" / "generated"))
     return None, False
 
 
@@ -129,6 +141,7 @@ def render_html(car: Carousel, pid: str) -> list[Path]:
         img, is_ai = slide_image(slide, photo)
         if img is None and pool:
             img = pool[nxt % len(pool)]
+            is_ai = img.parent == (Path(__file__).resolve().parents[1] / "media" / "generated")
             nxt += 1
         html = tpl.render(
             slide=slide,
