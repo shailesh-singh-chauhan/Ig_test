@@ -48,3 +48,8 @@ Strategy → Research → Fact check → Bilingual scripts → Visual plan → M
 - Never assume generated claims are true; independently verify destinations, prices, schedules, access and safety details.
 - Do not auto-approve generated content or publish without owner approval.
 - Do not send identifiable people to face/motion/lip-sync tools without appropriate permission.
+
+
+## Browser dashboard
+
+Start the token-protected local service with `STUDIO_TOKEN` set in `.env`, then open `http://localhost:8765/dashboard`. The dashboard can create workflow plans, run the 12-role local workflow, write a Story-schema video script, and render a silent offline preview. Jobs execute on the machine hosting the service. Do not expose the port publicly without a trusted reverse proxy and authentication.
