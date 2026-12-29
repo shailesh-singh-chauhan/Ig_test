@@ -47,3 +47,31 @@ def due_now(fmt: str, now: datetime | None = None) -> bool:
     now = now or datetime.now(IST)
     start = slot_time(fmt, now)
     return start <= now and not published_today(fmt, now)
+
+def recommendation(fmt: str, on_date) -> dict:
+    """Return the configured IST slot plus a transparent confidence note for review drafts."""
+    data = load()
+    day = datetime(on_date.year, on_date.month, on_date.day, tzinfo=IST)
+    chosen = slot_time(fmt, day)
+    weights = data.get("weights", {}).get(KEY.get(fmt, fmt), {})
+    posts_used = int(weights.get("posts_used", 0) or 0)
+    online_weight = float(weights.get("online_followers", 0) or 0)
+    own_weight = float(weights.get("own_posts", 0) or 0)
+    assumption_weight = float(weights.get("assumption", 1) or 0)
+    followers = int(data.get("followers", 0) or 0)
+
+    if not data:
+        confidence = "Very low"
+        basis = "No learned schedule is available; using the fallback time in brand.yaml."
+    elif online_weight >= 0.30:
+        confidence = "Higher"
+        basis = f"Uses Instagram follower-online data (followers: {followers}) and recent post results."
+    elif posts_used >= 10 and own_weight >= 0.20:
+        confidence = "Medium"
+        basis = f"Uses {posts_used} recent posts; follower-online data is not available."
+    else:
+        confidence = "Low"
+        basis = (f"Only {posts_used} recent posts inform the model and the account has {followers} followers; "
+                 f"about {assumption_weight:.0%} of the timing score is the general audience assumption.")
+    return {"time_ist": chosen.strftime("%H:%M"), "confidence": confidence, "basis": basis}
+
