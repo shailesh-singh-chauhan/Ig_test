@@ -19,6 +19,9 @@ from .settings import ROOT, env
 
 API = "https://api.higgsfield.ai"
 GENERATED = ROOT / "media" / "generated"
+VIDEO_CACHE = ROOT / "media" / "cache" / "higgsfield"
+_RUN_GENERATIONS = 0
+_RUN_SPEND_USD = 0.0
 IMAGE_ENDPOINT = "meta/muse-image-2.0/text-to-image"
 VIDEO_ENDPOINT = "kling-video/v4.5-preview/image-to-video"
 
@@ -54,19 +57,29 @@ def _estimate(endpoint: str, payload: dict) -> float:
         raise HiggsfieldUnavailable("Higgsfield estimate response did not include USD cost; refusing to spend")
     cost = float(value)
     cap = float(env("HIGGSFIELD_MAX_USD_PER_ASSET") or "1.25")
+    run_cap = float(env("HIGGSFIELD_MAX_USD_PER_RUN") or "3.00")
+    max_jobs = int(env("HIGGSFIELD_MAX_GENERATIONS_PER_RUN") or "4")
     if cost > cap:
-        raise HiggsfieldUnavailable(f"Estimated cost ${cost:.3f} exceeds per-asset cap ${cap:.2f}")
+        raise HiggsfieldUnavailable("Estimated cost {:.3f} exceeds per-asset cap {:.2f}".format(cost, cap))
+    if _RUN_GENERATIONS >= max_jobs:
+        raise HiggsfieldUnavailable("Per-run generation limit reached ({})".format(max_jobs))
+    if _RUN_SPEND_USD + cost > run_cap:
+        raise HiggsfieldUnavailable("Estimated run spend {:.2f} exceeds run cap {:.2f}".format(_RUN_SPEND_USD + cost, run_cap))
     return cost
 
 
 def _submit(endpoint: str, payload: dict) -> dict:
-    _estimate(endpoint, payload)
+    global _RUN_GENERATIONS, _RUN_SPEND_USD
+    cost = _estimate(endpoint, payload)
     r = requests.post(f"{API}/{endpoint}", json=payload,
                       headers=_headers(str(uuid.uuid4())), timeout=45)
     r.raise_for_status()
     data = r.json()
     if not data.get("request_id") or not data.get("status_url"):
         raise HiggsfieldUnavailable("Higgsfield did not return a request handle")
+    _RUN_GENERATIONS += 1
+    _RUN_SPEND_USD += cost
+    print("  Higgsfield request accepted; estimated {:.3f} (run total {:.3f})".format(cost, _RUN_SPEND_USD))
     return data
 
 
@@ -166,7 +179,7 @@ def generate_video_from_image(prompt: str, image_url: str, duration: int = 5) ->
     url = video.get("url") or result.get("video_url")
     if not url:
         raise HiggsfieldUnavailable("Higgsfield completed without a video URL")
-    dest = GENERATED / f"hf_ai_{_key(prompt, '9:16', 'video')}.mp4"
+    dest = VIDEO_CACHE / f"hf_ai_{_key(prompt, '9:16', 'video')}.mp4"
     return _download(url, dest)
 
 
@@ -178,4 +191,4 @@ def video_prompt(query: str) -> str:
 
 
 def cached_video_path(query: str) -> Path:
-    return GENERATED / f"hf_ai_{_key(video_prompt(query), '9:16', 'video')}.mp4"
+    return VIDEO_CACHE / f"hf_ai_{_key(video_prompt(query), '9:16', 'video')}.mp4"
