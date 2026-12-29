@@ -1,0 +1,46 @@
+{
+  "week_of": "2026-12-28",
+  "summary": "Search trends show a sharp rise in January snow trips to Himachal and Uttarakhand, alongside high demand for West India winter trips like Rann of Kutch and Ahmedabad Uttarayan. This week's mix targets early January planners with practical snow itineraries, real expense breakdowns, offbeat desert routes, and winter trekking safety warnings.",
+  "topics": [
+    {
+      "slug": "narkanda-winter-3-days-plan",
+      "title": "Delhi Se Narkanda: 3 Din Ka Snow Plan Under ₹8,000",
+      "pillar": "itinerary",
+      "why_now": "High search interest for Himachal snow destinations in January with travellers looking to avoid overcrowded Shimla Mall Road.",
+      "angle": "Bypasses Shimla traffic completely by routing straight to Narkanda and Hatu Peak, giving exact HRTC bus timings, stay costs, and gear tips.",
+      "photo_query": "Narkanda snow valley Himachal"
+    },
+    {
+      "slug": "dholavira-road-to-heaven-guide",
+      "title": "Rann Of Kutch Offbeat: Dholavira Aur Road To Heaven 2 Din Plan",
+      "pillar": "offbeat",
+      "why_now": "Rann Utsav peaks in January, driving travellers to seek quiet salt flat alternatives outside commercialized Dhordo.",
+      "angle": "Focuses on driving the scenic highway through salt plains to ancient Harappan ruins with actual Bhuj taxi rates and local homestay pricing.",
+      "photo_query": "Dholavira road to heaven Kutch"
+    },
+    {
+      "slug": "auli-winter-trip-cost-breakdown",
+      "title": "Auli Skiing Trip Ka Sachha Kharcha: Budget vs Reality Math",
+      "pillar": "costs_hacks",
+      "why_now": "Skiing season in Auli starts in January and travellers need realistic cost breakdowns before booking high-priced stays and cable cars.",
+      "angle": "Uses direct line-item math comparing Joshimath stays vs Auli slopes, equipment rentals, shared cab rates from Rishikesh, and chairlift tickets.",
+      "photo_query": "Auli ropeway snow mountains"
+    },
+    {
+      "slug": "ahmedabad-kite-festival-january-guide",
+      "title": "January Mein Ahmedabad: Uttarayan Kite Festival 2 Din Plan",
+      "pillar": "seasonal",
+      "why_now": "International Kite Festival occurs mid-January, requiring advance planning for city stays and heritage pol visits.",
+      "angle": "Combines Old City rooftop festival viewpoints with night market food circuits and logistics on getting around during peak festival days.",
+      "photo_query": "Ahmedabad kite festival uttarayan"
+    },
+    {
+      "slug": "uttarakhand-winter-trek-mistakes",
+      "title": "Winter Snow Trekking In Uttarakhand: 4 Big Mistakes To Avoid",
+      "pillar": "mistakes",
+      "why_now": "First-time winter trekkers heading to high altitudes in January often face sudden snow closures, frostbite, and equipment failures.",
+      "angle": "Provides actionable fixes for layering, microspikes rentals in Rishikesh, managing battery drain in sub-zero temp, and hydration at high elevation.",
+      "photo_query": "Winter snow trek Uttarakhand"
+    }
+  ]
+}
