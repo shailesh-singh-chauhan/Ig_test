@@ -466,7 +466,7 @@ def render(car, d: Path) -> list[Path]:
     slides = car.slides
     paths = [pick.get(
         s.photo_id,
-        s.stock_query or (f"{car.photo_query} {s.title}" if s.kind in ("cover", "cta", "photo") else None),
+        s.stock_query or f"{car.photo_query} {s.title}",
     ) for s in slides]
     pool = [p for p in paths if p]
     if not pool:
