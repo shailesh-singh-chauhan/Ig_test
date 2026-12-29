@@ -208,7 +208,7 @@ class Picker:
                                  sources=stock.configured_sources(), long_edge=1350)[:10]
         except Exception as e:  # noqa: BLE001
             print(f"  stock search '{query}' failed: {e}")
-            return None
+            found = []
         best, best_s = None, -1.0
         for a in found:
             if a.key in self.used:
@@ -464,8 +464,10 @@ def render(car, d: Path) -> list[Path]:
     handle = str(load_brand().get("handle", "")).strip()
     pick = Picker(st)
     slides = car.slides
-    paths = [pick.get(s.photo_id, s.stock_query or (car.photo_query if s.kind in ("cover", "cta", "photo") else None))
-             for s in slides]
+    paths = [pick.get(
+        s.photo_id,
+        s.stock_query or (f"{car.photo_query} {s.title}" if s.kind in ("cover", "cta", "photo") else None),
+    ) for s in slides]
     pool = [p for p in paths if p]
     if not pool:
         raise RuntimeError(f"{car.slug}: no photos found (library ids or stock queries)")
@@ -520,6 +522,17 @@ def render(car, d: Path) -> list[Path]:
             img = slide_diptych(p, pick.get(s.photo_id_2, s.stock_query_2), label, st)
         else:
             img = slide_full_bleed(p, label, st)
+        # Keep AI provenance visible on every generated frame, not just in the caption.
+        if (p and p.parent == (ROOT / "media" / "generated")) or (s.kind == "cover" and pick.ai_generated):
+            badge = "AI ILLUSTRATION"
+            bf = _font("Poppins-Light.ttf", 18)
+            bd = ImageDraw.Draw(img)
+            bb = bd.textbbox((0, 0), badge, font=bf)
+            bw, bh = bb[2] - bb[0], bb[3] - bb[1]
+            bx, by = W - bw - 88, 42
+            bd.rounded_rectangle((bx - 14, by - 8, bx + bw + 14, by + bh + 10),
+                                 radius=10, fill=_rgb(st.colors.get("ink", "#203c34")))
+            bd.text((bx, by), badge, font=bf, fill=_rgb(st.colors.get("text", "#f8f5ed")))
         f = d / f"slide_{i:02d}.png"
         img.save(f, "PNG", optimize=True)
         out.append(f)
