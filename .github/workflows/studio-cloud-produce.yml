@@ -1,0 +1,93 @@
+name: Chalain Ghoomne — Cloud Video Production
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: Travel video topic
+        required: true
+        type: string
+      format:
+        description: Video format
+        required: true
+        default: short
+        type: choice
+        options:
+          - short
+          - long
+      model:
+        description: Ollama model
+        required: true
+        default: qwen2.5:7b
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: studio-cloud-production
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    name: Generate script, narration, video and thumbnail
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Check out development branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install rendering and offline narration tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Install and start Ollama on the GitHub runner
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve > "$RUNNER_TEMP/ollama.log" 2>&1 &)
+          for attempt in $(seq 1 30); do
+            if ollama list >/dev/null 2>&1; then
+              echo "Ollama is ready"
+              break
+            fi
+            sleep 2
+          done
+          ollama list
+
+      - name: Download local scriptwriting model
+        run: ollama pull "${{ inputs.model }}"
+
+      - name: Produce video without paid APIs
+        env:
+          STUDIO_LOCAL_MODEL: ${{ inputs.model }}
+          VOICE_PROVIDER: local
+          STUDIO_ESPEAK_VOICE: hi
+          PUBLISHING_ENABLED: 'false'
+          AUTO_APPROVE: 'false'
+          HIGGSFIELD_ENABLED: 'false'
+          HIGGSFIELD_MOTION_API_ENABLED: 'false'
+          HIGGSFIELD_MOTION_EXECUTION_ENABLED: 'false'
+        run: |
+          python -m studio.cli doctor --model "${{ inputs.model }}"
+          python -m studio.cli produce --topic "${{ inputs.topic }}" --format "${{ inputs.format }}" --model "${{ inputs.model }}"
+
+      - name: Upload video, script, captions and thumbnail artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chalain-ghoomne-production-${{ github.run_number }}
+          path: |
+            content/videos/
+            media/generated/
+          if-no-files-found: warn
+          retention-days: 14
