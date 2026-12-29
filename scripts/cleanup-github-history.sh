@@ -61,11 +61,10 @@ read -r -p "Type DELETE to continue: " CONFIRM
 BACKUP_DIR="$HOME/ig_test-branch-backup-$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$BACKUP_DIR"
 for branch in "${DELETE_BRANCHES[@]}"; do
-  compare_json="$(gh api "repos/$REPO/compare/main...$branch")"
-  ahead="$(printf '%s' "$compare_json" | gh api --input - --jq '.ahead_by' 2>/dev/null || true)"
+  ahead="$(gh api "repos/$REPO/compare/main...$branch" --jq '.ahead_by')"
   if [[ "${ahead:-0}" != "0" ]]; then
     safe_name="$(printf '%s' "$branch" | tr '/ ' '__')"
-    printf '%s' "$compare_json" | gh api --input - --jq '{branch: .head.ref, ahead_by: .ahead_by, commits: [.commits[] | {sha: .sha, message: .commit.message}], files: [.files[] | {filename: .filename, patch: (.patch // "Patch not supplied by GitHub")}]} ' > "$BACKUP_DIR/$safe_name.json"
+    gh api "repos/$REPO/compare/main...$branch" --jq '{branch: .head.ref, ahead_by: .ahead_by, commits: [.commits[] | {sha: .sha, message: .commit.message}], files: [.files[] | {filename: .filename, patch: (.patch // "Patch not supplied by GitHub")}]} ' > "$BACKUP_DIR/$safe_name.json"
     echo "Saved branch-only diff: $branch"
   fi
 done
