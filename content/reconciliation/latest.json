@@ -1,0 +1,70 @@
+{
+  "reconciled_at": "2026-12-29T23:26:32+05:30",
+  "archive_tab": "Archive 20261229-175630",
+  "instagram_items": 5,
+  "youtube_videos": 1,
+  "matched_by_platform_id": 4,
+  "matched_by_title": 1,
+  "imported_from_social_platforms": 1,
+  "removed_from_source_queues": {
+    "Carousel": 17,
+    "Short/Reel": 11,
+    "Long video": 0
+  },
+  "retained_in_queue_and_sheet": {
+    "Carousel": 4,
+    "Short/Reel": 4,
+    "Long video": 0
+  },
+  "inventory": [
+    {
+      "platform": "Instagram",
+      "kind": "Short/Reel",
+      "title": "My Travelling 2026",
+      "id": "17918963412288465",
+      "url": "https://www.instagram.com/reel/DhhWsHFRIZB/",
+      "published_at": "2026-12-29T05:45:37+0000"
+    },
+    {
+      "platform": "Instagram",
+      "kind": "Carousel",
+      "title": "White Rann full moon: 1 chhutti, 5 din Kutch.",
+      "id": "17919245019281136",
+      "url": "https://www.instagram.com/p/DhQWySpD2fX/",
+      "published_at": "2026-12-22T15:17:44+0000"
+    },
+    {
+      "platform": "Instagram",
+      "kind": "Carousel",
+      "title": "Shimla jao toy train se, road se nahi.",
+      "id": "17873711766663235",
+      "url": "https://www.instagram.com/p/DhN-jajkcnK/",
+      "published_at": "2026-12-21T17:07:29+0000"
+    },
+    {
+      "platform": "Instagram",
+      "kind": "Carousel",
+      "title": "Shimla winter ka 2 din ka simple plan, bina bhaag-daud ke.",
+      "id": "18123122950800466",
+      "url": "https://www.instagram.com/p/DhLa16HDaH7/",
+      "published_at": "2026-12-20T17:16:59+0000"
+    },
+    {
+      "platform": "Instagram",
+      "kind": "Carousel",
+      "title": "Chandrashila sunrise: Delhi se sirf 3 din.",
+      "id": "18086183426733426",
+      "url": "https://www.instagram.com/p/DhI3eE7j-EL/",
+      "published_at": "2026-12-19T17:29:31+0000"
+    },
+    {
+      "platform": "YouTube",
+      "kind": "Short/Reel",
+      "title": "5 km chalo, 4,000 m pe sunrise: Chandrashila, Delhi se 3 din #Shorts",
+      "id": "aYR-D2M41HM",
+      "url": "https://youtu.be/aYR-D2M41HM",
+      "privacy": "public",
+      "published_at": "2026-12-20T16:49:56Z"
+    }
+  ]
+}
