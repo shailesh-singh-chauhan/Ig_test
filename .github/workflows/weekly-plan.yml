@@ -2,10 +2,10 @@ name: Weekly plan + write (API writer)
 
 # Writes the whole week on GitHub Actions with an API writer instead of a Claude Code routine:
 # seasonal calendar (monthly), plan, carousels, Shorts and the long video script.
-#   Gemini (free): secret GEMINI_API_KEY + repo variable WRITER=gemini
-#   Claude API:    secret ANTHROPIC_API_KEY + repo variable WRITER=claude
-# The Monday schedule only runs when the WRITER variable is set, so it never competes with a
-# Claude Code routine. Run it by hand any time from the Actions tab.
+# Default writer: OpenAI GPT (secret OPENAI_API_KEY).
+# Switch later with repository variable WRITER_PROVIDER=claude and secret ANTHROPIC_API_KEY.
+# Gemini remains available with WRITER_PROVIDER=gemini and secret GEMINI_API_KEY.
+# The API-writer workflow is separate from the Claude Code specialist-agent routine.
 on:
   schedule:
     - cron: "30 2 * * 1"   # Monday 08:00 IST
@@ -22,14 +22,17 @@ concurrency: weekly-plan
 
 jobs:
   week:
-    if: github.event_name == 'workflow_dispatch' || vars.WRITER != '' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[resume-week-batch]'))
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[resume-week-batch]'))
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      WRITER: ${{ vars.WRITER }}
+      WRITER: ${{ vars.WRITER_PROVIDER || 'openai' }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.3-astra' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-opus-5-5' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
