@@ -27,6 +27,21 @@ class LocalTTSProviderTests(unittest.TestCase):
              patch("pipeline.local_tts.available", return_value=False):
             self.assertIsNone(voice.provider())
 
+    def test_timed_narration_uses_local_tts_and_estimated_word_timings(self):
+        import tempfile
+        from pathlib import Path
+
+        with tempfile.TemporaryDirectory() as folder, \
+             patch("pipeline.voice.provider", return_value="local"), \
+             patch("pipeline.local_tts.synthesize") as synthesize, \
+             patch("pipeline.voice.wav_duration", return_value=2.5):
+            output = Path(folder) / "narration.wav"
+            seconds, words, silent = voice.synthesize_timed("Hello Rajasthan friends", output)
+            synthesize.assert_called_once_with("Hello Rajasthan friends", output)
+            self.assertEqual(seconds, 2.5)
+            self.assertEqual([item[0] for item in words], ["Hello", "Rajasthan", "friends"])
+            self.assertFalse(silent)
+
 
 if __name__ == "__main__":
     unittest.main()
