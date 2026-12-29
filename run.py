@@ -1132,6 +1132,71 @@ def cmd_story_demo(a):
     cmd_story_render(a)
 
 
+
+# ------------------------------------------------------------------ Owner-gated Higgsfield motion
+def cmd_motion_plan(a):
+    from pipeline.motion import create_plan, status
+    path = create_plan(a.id, max_jobs=a.max_jobs)
+    print(f"Draft motion plan created: {path}")
+    print("No media was uploaded and no generation was submitted.")
+    status(a.id)
+
+
+def cmd_motion_add_genjutsu(a):
+    from pipeline.motion import add_genjutsu_job
+    job = add_genjutsu_job(
+        a.id, a.video, a.reference_image, a.prompt, a.resolution,
+        target_media_id=a.target_media_id,
+        non_person_reference=a.non_person_reference,
+    )
+    print(f"Added {job['id']} to content/videos/{a.id}/motion_plan.json")
+
+
+def cmd_motion_prepare(a):
+    from pipeline.motion import prepare
+    messages = prepare(
+        a.id, confirm_upload=a.confirm_upload,
+        confirm_likeness_rights=a.confirm_likeness_rights,
+    )
+    print("\n".join(messages) if messages else "All job inputs were already prepared.")
+
+
+def cmd_motion_quote(a):
+    from pipeline.motion import quote
+    rows = quote(a.id, a.job)
+    for job_id, cost in rows:
+        print(f"{job_id}: estimated {cost:.4f} USD (no generation submitted)")
+    if not rows:
+        print("No unfinished jobs to quote.")
+
+
+def cmd_motion_approve(a):
+    from pipeline.motion import approve
+    approve(
+        a.id, a.job, a.max_usd,
+        confirm_likeness_rights=a.confirm_likeness_rights,
+    )
+    print(f"Owner approval recorded for {a.job}; ceiling {a.max_usd:.2f} USD.")
+
+
+def cmd_motion_run(a):
+    from pipeline.motion import run
+    rows = run(a.id, a.job)
+    if not rows:
+        print("No approved unfinished jobs were executed.")
+
+
+def cmd_motion_apply(a):
+    from pipeline.motion import apply
+    count = apply(a.id, a.job)
+    print(f"Applied {a.job} to {count} Story visual(s). Review and rerender before publishing.")
+
+
+def cmd_motion_status(a):
+    from pipeline.motion import status
+    status(a.id)
+
+
 def main():
     for stream in (sys.stdout, sys.stderr):   # Windows consoles default to cp1252 (no ₹)
         if hasattr(stream, "reconfigure"):
@@ -1201,6 +1266,23 @@ def main():
     lp = sub.add_parser("long-publish"); lp.add_argument("--dry-run", action="store_true"); lp.set_defaults(fn=cmd_long_publish)
     sd = sub.add_parser("story-demo"); sd.add_argument("which", choices=["short", "long"]); sd.add_argument("--offline", action="store_true")
     sd.set_defaults(fn=cmd_story_demo)
+    mp = sub.add_parser("motion-plan"); mp.add_argument("id"); mp.add_argument("--max-jobs", type=int, default=2); mp.set_defaults(fn=cmd_motion_plan)
+    mg = sub.add_parser("motion-add-genjutsu"); mg.add_argument("id"); mg.add_argument("--video", required=True)
+    mg.add_argument("--reference-image", action="append", required=True); mg.add_argument("--target-media-id")
+    mg.add_argument("--prompt", default=""); mg.add_argument("--resolution", choices=["480p", "720p", "1080p"], default="480p")
+    mg.add_argument("--non-person-reference", action="store_true", help="reference is an object/place, not a person")
+    mg.set_defaults(fn=cmd_motion_add_genjutsu)
+    mprep = sub.add_parser("motion-prepare"); mprep.add_argument("id")
+    mprep.add_argument("--confirm-upload", action="store_true", help="confirm sending media to Higgsfield temporary storage")
+    mprep.add_argument("--confirm-likeness-rights", action="store_true")
+    mprep.set_defaults(fn=cmd_motion_prepare)
+    mq = sub.add_parser("motion-quote"); mq.add_argument("id"); mq.add_argument("--job"); mq.set_defaults(fn=cmd_motion_quote)
+    ma = sub.add_parser("motion-approve"); ma.add_argument("id"); ma.add_argument("--job", required=True)
+    ma.add_argument("--max-usd", required=True, type=float); ma.add_argument("--confirm-likeness-rights", action="store_true")
+    ma.set_defaults(fn=cmd_motion_approve)
+    mr = sub.add_parser("motion-run"); mr.add_argument("id"); mr.add_argument("--job"); mr.set_defaults(fn=cmd_motion_run)
+    mapl = sub.add_parser("motion-apply"); mapl.add_argument("id"); mapl.add_argument("--job", required=True); mapl.set_defaults(fn=cmd_motion_apply)
+    mst = sub.add_parser("motion-status"); mst.add_argument("id"); mst.set_defaults(fn=cmd_motion_status)
     a = p.parse_args()
     a.fn(a)
 

@@ -1,0 +1,74 @@
+name: Higgsfield motion
+
+# Manual-only. A committed owner-approved plan and two explicit enablement gates are required.
+on:
+  workflow_dispatch:
+    inputs:
+      story_id:
+        description: Story folder ID under content/videos
+        required: true
+        type: string
+      job_id:
+        description: Optional single job ID; blank runs all approved jobs
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: higgsfield-motion-${{ inputs.story_id }}
+  cancel-in-progress: false
+
+jobs:
+  motion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HIGGSFIELD_ENABLED: ${{ vars.HIGGSFIELD_ENABLED }}
+      HIGGSFIELD_MOTION_EXECUTION_ENABLED: ${{ vars.HIGGSFIELD_MOTION_EXECUTION_ENABLED }}
+      HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
+      HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
+      STORY_ID: ${{ inputs.story_id }}
+      JOB_ID: ${{ inputs.job_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Verify owner gates
+        run: |
+          test "$GITHUB_REF_NAME" = "main" || { echo "Run this workflow from main"; exit 1; }
+          test -n "$STORY_ID" || { echo "story_id is required"; exit 1; }
+          test "${HIGGSFIELD_ENABLED,,}" = "true" || { echo "HIGGSFIELD_ENABLED must be true"; exit 1; }
+          test "${HIGGSFIELD_MOTION_EXECUTION_ENABLED,,}" = "true" || { echo "HIGGSFIELD_MOTION_EXECUTION_ENABLED must be true"; exit 1; }
+          test -n "$HF_API_KEY_ID" && test -n "$HF_API_KEY_SECRET" || { echo "Higgsfield API secrets are missing"; exit 1; }
+          test -f "content/videos/$STORY_ID/motion_plan.json" || { echo "Committed motion plan not found"; exit 1; }
+      - name: Execute only approved jobs
+        run: |
+          if [ -n "$JOB_ID" ]; then
+            python run.py motion-run "$STORY_ID" --job "$JOB_ID"
+          else
+            python run.py motion-run "$STORY_ID"
+          fi
+      - name: Upload generated AI media to the library release
+        run: |
+          if [ -s media/.to_upload ]; then
+            gh release view media-library >/dev/null 2>&1 || \
+              gh release create media-library --prerelease --title "Media library" --notes "Original and AI-generated media assets."
+            while read -r f; do gh release upload media-library "$f" --clobber; done < media/.to_upload
+            rm media/.to_upload
+          fi
+      - name: Commit job state and media catalogue
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "ig-bot@users.noreply.github.com"
+          git add "content/videos/$STORY_ID/motion_plan.json" media/library
+          git diff --cached --quiet || git commit -m "motion: save Higgsfield output for $STORY_ID"
+          git push
