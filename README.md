@@ -9,7 +9,7 @@ clips, and prepares review packs in a Google Sheet. Reels get a caption, video p
 posting time each morning. **Nothing is uploaded or published automatically.**
 
 **Setup guide (browser only):** [docs/SETUP.md](docs/SETUP.md).
-Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md).
+Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md). WhatsApp review alerts: [docs/WHATSAPP_SETUP.md](docs/WHATSAPP_SETUP.md).
 
 ```
 media/inbox photos/clips ─► ingest ─► library ─┐
@@ -22,14 +22,15 @@ trends + seasons ─────────────────────
 
 ## Specialist agent team
 
-The Claude Code routine now has a defined specialist team for destination research, independent
-fact-checking, travel-story writing, Hinglish editing, visual direction, content quality review,
-Reel review preparation and performance analysis. The existing best-time planner remains in place.
-The main Claude routine coordinates handoffs; these are not always-on background services.
+The Claude Code team is led by **Team Lead**, which directs the specialist agents, coordinates safe
+repairs through Pipeline Engineer, verifies checks and escalates only owner-only blockers. The team
+covers travel research, fact-checking, writing, Hinglish editing, visual direction, quality review,
+Reel review preparation, performance analysis and best-time planning. These are nested Claude Code
+sub-agents, not always-on background services.
 
-[Agent roster, responsibilities and handoff workflow](docs/AGENT_TEAM.md). For the full specialist
-review sequence, use the Claude Code routine in `CLAUDE.md`; the optional GitHub API-writer workflow
-does not invoke Claude Code sub-agents.
+[Agent roster, responsibilities and recovery workflow](docs/AGENT_TEAM.md). Use the Team Lead through
+the Claude Code routine in `CLAUDE.md`; the optional GitHub API-writer workflow does not invoke
+Claude Code sub-agents.
 
 ## How a week runs
 
@@ -115,8 +116,9 @@ Story image (`story.png`): slide 1 as a card, "NEW POST" above, "Pura post profi
 
 Variables (optional): `YT_PRIVACY` (`public` after Google's API audit; until then uploads are
 private), `AUTO_APPROVE` (`false`, internal queue only), `PUBLISHING_ENABLED` (`false`), and
-`STORY_REPOST` (`true`). Keep `PUBLISHING_ENABLED=false` for review-only operation. Never paste keys
-in chat or commit `.env`.
+`STORY_REPOST` (`true`). Optional WhatsApp review alerts use `WHATSAPP_NOTIFICATIONS_ENABLED=false`
+until Meta setup is complete. Keep `PUBLISHING_ENABLED=false` for review-only operation. Never paste
+keys in chat or commit `.env`.
 
 ## Instagram setup (done; for reference)
 
@@ -144,8 +146,8 @@ shots 5+ s, name files by place (`kaza-monastery.jpg`), turn off camera watermar
 | `config/brand.yaml` | Name, handle, Hinglish voice, pillars, slots, theme, music, Drive folders, Sheet id |
 | `config/seasons.json` | Seasonal calendar, refreshed monthly |
 | `config/posting_schedule.json` | Posting time per weekday and format (written by the best-time agent) |
-| `agents/best_time/` | Executable best-time scoring agent ([README](agents/best_time/README.md)) |\n| `docs/AGENT_TEAM.md` | Specialist agent roster, handoffs and runtime boundaries |
-| `.claude/agents/` | Claude Code specialist team (research, fact-check, writing, editing, visuals, QA, Reel prep, performance, best-time) |
+| `agents/best_time/` | Executable best-time scoring agent ([README](agents/best_time/README.md)) |\n| `docs/AGENT_TEAM.md` | Team Lead, specialist roster, handoffs and recovery boundaries |\n| `docs/WHATSAPP_SETUP.md` | Meta WhatsApp Cloud API setup for ready-for-review alerts |
+| `.claude/agents/` | Team Lead + specialist sub-agents (research, fact-check, writing, editing, visuals, QA, Pipeline Engineer, Reel prep, performance, best-time) |
 | `content/posts/<id>/` | `post.json`, `slide_NN.png`, `story.png`, `caption.txt` |
 | `content/videos/<id>/` | `story.json` (+ renders in the `shorts-media` / `video-media` releases) |
 | `content/queue.csv`, `content/shorts/queue.csv`, `content/videos/long_queue.csv` | Approval queues (mirrored in the Sheet) |
