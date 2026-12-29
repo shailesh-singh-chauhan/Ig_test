@@ -1,4 +1,4 @@
-"""Writes the week's video scripts (story.json) in API mode (Gemini or Claude via writer.py).
+"""Writes the week's video scripts (story.json) in API mode (OpenAI, Claude or Gemini via writer.py).
 
 In routine mode a Claude Code agent writes these by following CLAUDE.md. Here the same
 instructions are used: the "Story videos" section of CLAUDE.md is read at runtime and sent to
