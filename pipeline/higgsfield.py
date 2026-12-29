@@ -7,7 +7,7 @@ Every request is estimated before submission and rejected above HIGGSFIELD_MAX_U
 from __future__ import annotations
 
 import hashlib
-import os
+import json
 import time
 import uuid
 from pathlib import Path
@@ -71,8 +71,9 @@ def _estimate(endpoint: str, payload: dict) -> float:
 def _submit(endpoint: str, payload: dict) -> dict:
     global _RUN_GENERATIONS, _RUN_SPEND_USD
     cost = _estimate(endpoint, payload)
+    idem = str(uuid.uuid5(uuid.NAMESPACE_URL, endpoint + json.dumps(payload, sort_keys=True)))
     r = requests.post(f"{API}/{endpoint}", json=payload,
-                      headers=_headers(str(uuid.uuid4())), timeout=45)
+                      headers=_headers(idem), timeout=45)
     r.raise_for_status()
     data = r.json()
     if not data.get("request_id") or not data.get("status_url"):
@@ -139,9 +140,9 @@ def generate_image(prompt: str, aspect: str = "4:5") -> tuple[Path, str]:
         "No text, labels, watermarks or logos. Premium travel magazine art direction."
     )
     dest = GENERATED / f"hf_ai_{_key(full_prompt, ratio, 'image')}.jpg"
-    url_file = dest.with_suffix(".url")
-    if dest.exists() and dest.stat().st_size:
-        return dest, url_file.read_text(encoding="utf-8").strip() if url_file.exists() else ""
+    url_file = VIDEO_CACHE / (dest.stem + ".url")
+    if dest.exists() and dest.stat().st_size and url_file.exists():
+        return dest, url_file.read_text(encoding="utf-8").strip()
     payload = {"prompt": full_prompt, "resolution": "2k", "aspect_ratio": ratio}
     handle = _submit(IMAGE_ENDPOINT, payload)
     result = _wait(handle)
@@ -150,6 +151,7 @@ def generate_image(prompt: str, aspect: str = "4:5") -> tuple[Path, str]:
     if not url:
         raise HiggsfieldUnavailable("Higgsfield completed without an image URL")
     _download(url, dest)
+    url_file.parent.mkdir(parents=True, exist_ok=True)
     url_file.write_text(url, encoding="utf-8")
     # Normalise to JPEG for the existing render pipeline.
     try:
