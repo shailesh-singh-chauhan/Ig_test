@@ -72,13 +72,14 @@ carousel:
   max_slides: 9
   width: 1080
   height: 1350
+  # Travel-journal palette: forest green, warm paper, terracotta and sage.
   theme:
-    bg_from: "#0f172a"
-    bg_to: "#1e293b"
-    accent: "#f59e0b"
-    text: "#f8fafc"
-    muted: "#cbd5e1"
-    font: "'Segoe UI', Inter, 'Noto Sans', 'Noto Sans Devanagari', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif"
+    bg_from: "#183B32"
+    bg_to: "#294B40"
+    accent: "#C27A55"
+    text: "#F6F1E7"
+    muted: "#C6C9B8"
+    font: "'Lora', 'Noto Serif', Georgia, 'Noto Sans Devanagari', serif"
 
 # Shorts / Reels (Phase 2). Scripts are written by the Monday routine, rendered by GitHub Actions.
 shorts:
