@@ -25,6 +25,10 @@ jobs:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      HIGGSFIELD_ENABLED: ${{ vars.HIGGSFIELD_ENABLED }}
+      HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
+      HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
+      HIGGSFIELD_MAX_USD_PER_ASSET: "1.25"
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}          # Google OAuth, also used to fetch Drive originals
