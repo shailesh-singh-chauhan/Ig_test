@@ -104,8 +104,9 @@ Story image (`story.png`): slide 1 as a card, "NEW POST" above, "Pura post profi
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Phone alerts | optional |
 
 Variables (optional): `YT_PRIVACY` (`public` after Google's API audit; until then uploads are
-private), `AUTO_APPROVE` (`false`), `STORY_REPOST` (`true`). Never paste keys in chat or commit
-`.env`.
+private), `AUTO_APPROVE` (`false`, internal queue only), `PUBLISHING_ENABLED` (`false`), and
+`STORY_REPOST` (`true`). Keep `PUBLISHING_ENABLED=false` for review-only operation. Never paste keys
+in chat or commit `.env`.
 
 ## Instagram setup (done; for reference)
 
