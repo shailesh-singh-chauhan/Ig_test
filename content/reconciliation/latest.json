@@ -1,19 +1,19 @@
 {
-  "reconciled_at": "2026-12-29T23:26:32+05:30",
-  "archive_tab": "Archive 20261229-175630",
+  "reconciled_at": "2026-12-29T23:28:33+05:30",
+  "archive_tab": "Archive 20261229-175832",
   "instagram_items": 5,
   "youtube_videos": 1,
-  "matched_by_platform_id": 4,
-  "matched_by_title": 1,
-  "imported_from_social_platforms": 1,
+  "matched_by_platform_id": 6,
+  "matched_by_title": 0,
+  "imported_from_social_platforms": 0,
   "removed_from_source_queues": {
-    "Carousel": 17,
-    "Short/Reel": 11,
+    "Carousel": 0,
+    "Short/Reel": 2,
     "Long video": 0
   },
   "retained_in_queue_and_sheet": {
     "Carousel": 4,
-    "Short/Reel": 4,
+    "Short/Reel": 2,
     "Long video": 0
   },
   "inventory": [
