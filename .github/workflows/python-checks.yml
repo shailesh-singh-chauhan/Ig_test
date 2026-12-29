@@ -33,6 +33,12 @@ jobs:
           python - <<'PY'
           from pipeline import writer
           from pipeline.models import Carousel, Story, SeasonCalendar
+          from pipeline.reconcile import _duration_seconds, _title_score
+
+          assert _duration_seconds("PT1M45S") == 105
+          assert _duration_seconds("PT1H2M3S") == 3723
+          assert _title_score("Chandrashila sunrise: Delhi se sirf 3 din", "Chandrashila sunrise: Delhi se sirf 3 din #Shorts") == 1.0
+          assert _title_score("unrelated travel topic", "a completely different script") == 0.0
 
           assert writer.provider() == "openai", f"expected OpenAI default, got {writer.provider()}"
           assert writer.openai_model() == "gpt-6.3-astra"
