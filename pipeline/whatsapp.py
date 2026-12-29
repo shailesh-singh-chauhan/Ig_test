@@ -135,3 +135,62 @@ def send_review_ready(items: list[dict] | None = None) -> bool:
     except requests.RequestException as exc:
         print(f"[whatsapp] network error: {exc.__class__.__name__}")
         return False
+
+def send_test_message() -> bool:
+    """Send one clearly labelled test notification using the configured approved template."""
+    if not configured():
+        print("[whatsapp] test blocked: configuration or explicit opt-in is missing")
+        return False
+
+    version = env("WHATSAPP_GRAPH_API_VERSION", "v27.0")
+    phone_id = env("WHATSAPP_PHONE_NUMBER_ID")
+    token = env("WHATSAPP_ACCESS_TOKEN")
+    recipient = re.sub(r"\\D", "", env("WHATSAPP_RECIPIENT"))
+    template_name = env("WHATSAPP_TEMPLATE_NAME", "chalain_review_ready")
+    language = env("WHATSAPP_TEMPLATE_LANGUAGE", "en_US")
+    payload = {
+        "messaging_product": "whatsapp",
+        "to": recipient,
+        "type": "template",
+        "template": {
+            "name": template_name,
+            "language": {"code": language},
+            "components": [{
+                "type": "body",
+                "parameters": [
+                    {"type": "text", "text": "TEST: WhatsApp review alerts are connected"},
+                    {"type": "text", "text": "This is a test message from Chalain Ghoomne. No Reel or carousel was published."},
+                    {"type": "text", "text": "Connectivity test only; no posting time is planned."},
+                    {"type": "text", "text": _sheet_url()},
+                ],
+            }],
+        },
+    }
+    try:
+        response = requests.post(
+            f"{GRAPH}/{version}/{phone_id}/messages",
+            headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+            json=payload,
+            timeout=30,
+        )
+        if response.status_code >= 400:
+            try:
+                detail = response.json().get("error", {})
+                message = str(detail.get("message") or response.text[:240])
+                code = detail.get("code", response.status_code)
+            except ValueError:
+                message, code = response.text[:240], response.status_code
+            print(f"[whatsapp] test send failed ({code}): {message}")
+            return False
+        try:
+            data = response.json()
+        except ValueError:
+            print("[whatsapp] test send failed: Meta returned a non-JSON response")
+            return False
+        msg_id = (data.get("messages") or [{}])[0].get("id", "")
+        print(f"[whatsapp] test notification accepted by Meta ({msg_id or 'message id unavailable'})")
+        return True
+    except requests.RequestException as exc:
+        print(f"[whatsapp] test network error: {exc.__class__.__name__}")
+        return False
+
