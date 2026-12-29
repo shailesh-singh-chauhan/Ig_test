@@ -424,11 +424,15 @@ def cmd_enqueue(_a):
         row = next((r for r in approval.CAROUSELS.all_rows() if r["id"] == pid), None)
         if row and row["status"] == "published":
             d.unlink(); continue
-        pngs = render_pngs(load_carousel(pid), pid)
+        car = load_carousel(pid)
+        pngs = render_pngs(car, pid)
         for old in d.parent.glob("slide_*.png"):
             if old not in pngs:
                 old.unlink()
         d.unlink()
+        if row:
+            from pipeline.review_manifest import add as manifest_add
+            manifest_add("carousel", pid, car.hook, row["scheduled_for"])
         print(f"{pid}: re-rendered {len(pngs)} slides")
     todo = sorted(d for d in POSTS_DIR.iterdir() if (d / "post.json").exists() and not list(d.glob("slide_*.png")))
     if not todo:
@@ -441,6 +445,8 @@ def cmd_enqueue(_a):
         pngs = render_pngs(car, pid)
         approval.add(pid, car.pillar, car.hook, len(pngs), when, notes=car.fact_check_notes[:200])
         if auto: approval.set_status(pid, "approved")
+        from pipeline.review_manifest import add as manifest_add
+        manifest_add("carousel", pid, car.hook, when.isoformat())
         print(f"{pid}: {len(pngs)} slides, scheduled {when}{' (auto-approved)' if auto else ''}")
 
 # ------------------------------------------------------------------ Media library
@@ -525,6 +531,8 @@ def cmd_short_render(a):
         if silent:
             continue  # previews never enter the queue
         approval.SHORTS.add(sid, s.pillar, s.title, len(s.scenes), when, notes=s.fact_check_notes[:200])
+        from pipeline.review_manifest import add as manifest_add
+        manifest_add("reel", sid, s.title, when.isoformat())
         with open(rendered_list, "a", encoding="utf-8") as fh:
             fh.write(sid + "\n")
         print(f"  queued for {when} (pending review)")
@@ -751,6 +759,35 @@ def cmd_reel_drafts(_a):
     from pipeline.instagram_drafts import build
     made = build()
     print(f"Prepared {len(made)} Instagram Reel review pack(s). No Instagram API upload or publish was called.")
+
+
+def cmd_review_manifest_init(_a):
+    from pipeline.review_manifest import reset
+    reset()
+    print("Reset this run's review-ready manifest.")
+
+
+def cmd_whatsapp_review_notify(_a):
+    from pipeline.review_manifest import load
+    from pipeline.whatsapp import send_review_ready
+    items = load()
+    if not items:
+        print("No new review-ready carousels or Reels.")
+        return
+    if send_review_ready(items):
+        return
+
+    # Keep the existing Telegram / GitHub Actions summary as a fallback.
+    from pipeline.notify import send
+    lines = ["WhatsApp notification was not delivered; review items are still ready:"]
+    for item in items[:10]:
+        kind = "Carousel" if item["kind"] == "carousel" else "Reel"
+        lines.append(f"- {kind}: {item['title']} ({item['scheduled_for']})")
+    lines.append("Review queue: https://docs.google.com/spreadsheets/d/" + str(
+        __import__("pipeline.settings", fromlist=["env"]).env("SHEET_ID")
+    ) if __import__("pipeline.settings", fromlist=["env"]).env("SHEET_ID") else
+        "Review queue: https://github.com/shailesh-singh-chauhan/Ig_test/tree/main/content")
+    send("\n".join(lines))
 
 
 def cmd_status(a):
@@ -1018,6 +1055,9 @@ def cmd_story_render(a):
         when = q.next_slots(1)[0]
         q.add(sid, s.format, s.title, len(edl["shots"]), when,
               notes=s.fact_check_notes[:200])
+        if s.format == "short":
+            from pipeline.review_manifest import add as manifest_add
+            manifest_add("reel", sid, s.title, when.isoformat())
         with open(listing, "a", encoding="utf-8") as fh:
             fh.write(f"{sid} {s.format}\n")
         print(f"  queued {s.format} {sid} for {when} (pending review)")
@@ -1114,6 +1154,8 @@ def main():
     sr = sub.add_parser("short-render"); sr.add_argument("id"); sr.add_argument("--allow-silent", action="store_true"); sr.set_defaults(fn=cmd_short_render)
     sub.add_parser("short-review").set_defaults(fn=cmd_short_review)
     sub.add_parser("reel-drafts").set_defaults(fn=cmd_reel_drafts)
+    sub.add_parser("review-manifest-init").set_defaults(fn=cmd_review_manifest_init)
+    sub.add_parser("whatsapp-review-notify").set_defaults(fn=cmd_whatsapp_review_notify)
     sa = sub.add_parser("short-approve"); sa.add_argument("id"); sa.set_defaults(fn=cmd_short_approve)
     sp = sub.add_parser("short-publish"); sp.add_argument("--dry-run", action="store_true"); sp.set_defaults(fn=cmd_short_publish)
     sub.add_parser("short-demo").set_defaults(fn=cmd_short_demo)
