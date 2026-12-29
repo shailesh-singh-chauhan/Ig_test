@@ -4,7 +4,8 @@ Instagram [@chalain.ghoomne](https://instagram.com/chalain.ghoomne) ·
 YouTube [@ChalainGhoomne](https://youtube.com/@ChalainGhoomne)
 
 An automated pipeline for a Hinglish India-travel channel. Every week it plans topics, writes
-carousels, Shorts/Reels and one long YouTube video, renders them with the owner's own photos and
+carousels, Shorts/Reels and one long YouTube video with a configurable API writer (OpenAI GPT by
+default; Claude Opus 5.5 and Gemini are switchable), renders them with the owner's own photos and
 clips, and prepares review packs in a Google Sheet. Reels get a caption, video preview and recommended
 posting time each morning. **Nothing is uploaded or published automatically.**
 
@@ -13,11 +14,11 @@ Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not u
 
 ```
 media/inbox photos/clips ─► ingest ─► library ─┐
-trends + seasons ────────────────────────┼─► Claude writes the week (Mon) ─► render (Actions)
+trends + seasons ────────────────────────┼─► API writer creates the week (Mon) ─► render (Actions)
                                          │      carousels · Shorts · long video
                                          └─► Google Sheet + Reel review pack: pending → you review
                                                 ─► manually save as Instagram draft / schedule in app
-                                                ─► insights (Sun) ─► Claude summary ─► next week
+                                                ─► insights (Sun) ─► API-writer summary ─► next week
 ```
 
 ## Specialist agent team
@@ -29,21 +30,22 @@ Reel review preparation, performance analysis and best-time planning. These are 
 sub-agents, not always-on background services.
 
 [Agent roster, responsibilities and recovery workflow](docs/AGENT_TEAM.md). Use the Team Lead through
-the Claude Code routine in `CLAUDE.md`; the optional GitHub API-writer workflow does not invoke
-Claude Code sub-agents.
+the Claude Code routine in `CLAUDE.md`; the GitHub API-writer workflow uses the selected OpenAI,
+Anthropic or Gemini API directly and does not invoke Claude Code sub-agents.
+[API writer setup and provider switching](docs/WRITER_PROVIDERS.md).
 
 ## How a week runs
 
 | When (IST) | Who | What |
 |---|---|---|
 | Daily 06:00 | Action *Ingest media* | Copies new photos/clips from `media/inbox` into `media/library` (EXIF/GPS removed) |
-| Mon 07:51 | Claude scheduled task | Describes new media, reads trends, writes the plan, 5 carousels, 7 Shorts and 1 long video in Hinglish (`CLAUDE.md`), pushes to `main` |
+| Mon 08:00 | Weekly plan + write workflow | Uses the configured API writer (OpenAI by default) for the plan, carousels, 7 Shorts and 1 long video; pushes to `main` |
 | On push + daily 07:45 | Action *Render content* | Morning slides, Shorts/Reels, voice-over, music and video; creates Reel review packs with captions and suggested times |
 | Daily 13:50 | Action *Render content* | Quota-reset catch-up for items not completed in the morning |
 | Every 3 h | Action *Sheet sync* | Your Sheet edits (status, date, notes) → queue CSVs; new items → Sheet |
 | No automatic publisher | — | Publishing workflows are disabled; `approved` is an internal review status only |
 | Sun 06:30 | Action *Weekly insights* | Collects Instagram/YouTube stats, checks the Instagram token, then the **best-time agent** updates the posting schedule |
-| Sun 07:48 | Claude scheduled task | Writes `content/analytics/summary_<date>.md`, which shapes next week |
+| Sun 07:48 | Weekly insights workflow | Uses the configured API writer for `content/analytics/summary_<date>.md`, which shapes next week |
 
 **Your part:** open the [approval Sheet](https://docs.google.com/spreadsheets/d/1M4ljPa7UXkfgOZcpKWYWS4_aJUO1QcmjcVOyZrJmfeM)
 (Queue tab), watch via **Preview**, open the **Draft pack** link for the caption and recommended time,
@@ -107,16 +109,18 @@ Story image (`story.png`): slide 1 as a card, "NEW POST" above, "Pura post profi
 |---|---|---|
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | YouTube uploads (channel account) | set |
 | `DRIVE_REFRESH_TOKEN_1`, `DRIVE_REFRESH_TOKEN_2` | Drive folders + Sheet (personal accounts, read-only Drive) | set |
-| `GEMINI_API_KEY` | Free voice-over (and optional AI images) | set |
+| `OPENAI_API_KEY` | Default API writer for plans, carousels and video scripts | add |
+| `ANTHROPIC_API_KEY` | Optional switch to Claude Opus 5.5 | when ready |
+| `GEMINI_API_KEY` | Gemini writer fallback, free voice-over and optional AI images | set |
 | `IG_USER_ID`, `IG_ACCESS_TOKEN` | Instagram insights / best-time analysis; publishing remains disabled | set |
 | `PIXABAY_API_KEY` | Better stock photos/clips | add when possible |
 | `UNSPLASH_ACCESS_KEY` | More stock photos | optional |
 | `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID` | Your cloned voice (~$6/month) | later |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Phone alerts | optional |
 
-Variables (optional): `YT_PRIVACY` (`public` after Google's API audit; until then uploads are
-private), `AUTO_APPROVE` (`false`, internal queue only), `PUBLISHING_ENABLED` (`false`), and
-`STORY_REPOST` (`true`). Optional WhatsApp review alerts use `WHATSAPP_NOTIFICATIONS_ENABLED=false`
+Variables (optional): `WRITER_PROVIDER` (`openai` by default; set to `claude` to use Opus 5.5 once
+`ANTHROPIC_API_KEY` is added, or `gemini`), `OPENAI_MODEL`, `CLAUDE_MODEL`, `YT_PRIVACY`,
+`AUTO_APPROVE` (`false`, internal queue only), `PUBLISHING_ENABLED` (`false`), and `STORY_REPOST` (`true`). Optional WhatsApp review alerts use `WHATSAPP_NOTIFICATIONS_ENABLED=false`
 until Meta setup is complete. Keep `PUBLISHING_ENABLED=false` for review-only operation. Never paste
 keys in chat or commit `.env`.
 
@@ -159,8 +163,9 @@ Try locally without keys: `python run.py demo` (carousel), `python run.py story-
 
 ## Costs
 
-Claude: your plan (two scheduled tasks a week). GitHub Actions: free (public repo). Gemini TTS,
-YouTube API, Instagram API, generated music: free. Optional: ElevenLabs Starter ~$6/month.
+OpenAI and Anthropic API usage is billed separately from ChatGPT and Claude subscriptions. GitHub
+Actions: free (public repo). Gemini TTS, YouTube API, Instagram API, generated music: free.
+Optional: ElevenLabs Starter ~$6/month.
 The free Gemini voice quota covers a few videos a day, so a full week may take 2–3 days to render.
 
 ## Rules
