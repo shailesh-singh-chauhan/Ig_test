@@ -5,6 +5,8 @@ on:
     branches: [main, studio-v2-foundation]
     paths:
       - 'studio/**'
+      - 'pipeline/**'
+      - 'requirements.txt'
       - 'tests/**'
       - 'docs/AI_STUDIO_ARCHITECTURE.md'
       - '.github/workflows/studio-foundation-check.yml'
