@@ -1,6 +1,6 @@
 """AI illustrations, only for things you can't photograph (maps, packing lists, concepts).
 
-Uses Google's Gemini image model (GEMINI_API_KEY from aistudio.google.com). The brand style
+Uses Google Gemini first, then optional Higgsfield API if Gemini is unavailable. The brand style
 from brand.yaml (media.ai_image.style) is appended to every prompt so the result is clearly an
 illustration, never a fake photo of a real place. Anything that uses one gets an
 "AI illustration" badge on the image and a disclosure line in the caption.
