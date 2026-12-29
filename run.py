@@ -1029,7 +1029,9 @@ def cmd_story_render(a):
     """One id, or 'all' = every story not yet queued: render, then queue as pending with a slot."""
     from pipeline.storyteller import VIDEOS_DIR
     if a.id != "all":
-        _render_one_story(a.id, a.allow_silent, a.offline)
+        result = _render_one_story(a.id, a.allow_silent, a.offline)
+        if result is None:
+            sys.exit(1)  # a blocked/invalid render must fail CI, not look like a successful production
         return
     listing = VIDEOS_DIR / ".rendered"
     listing.write_text("", encoding="utf-8")
