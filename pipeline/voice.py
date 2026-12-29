@@ -65,7 +65,10 @@ def provider() -> str | None:
         return "local" if local_tts.available() else None
     if configured():
         return "elevenlabs"
-    return "gemini" if env("GEMINI_API_KEY") else None
+    if env("GEMINI_API_KEY"):
+        return "gemini"
+    from . import local_tts
+    return "local" if local_tts.available() else None
 
 
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
