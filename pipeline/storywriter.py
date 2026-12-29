@@ -34,7 +34,9 @@ def _brief(fmt: str, topic, slot, related: str | None, b: dict) -> str:
     lib = library.summary()
     sh = b["shorts"]
     length = (f"60-150 spoken words, <= {sh['max_seconds']} s, hook <= 15 words, 4-8 beats"
-              if fmt == "short" else "800-1900 spoken words (6-12 min), 3+ chapters, cold-open hook, thumbnail_text")
+              if fmt == "short" else "800-1900 spoken words (6-12 min), 3+ chapters, cold-open hook")
+    cover_brief = ("For BOTH Shorts and long videos, write thumbnail_text: 2-5 punchy words, readable on a phone, not a repeat of the title. "
+                   "For Shorts/Reels, keep the headline inside the central safe area of a 9:16 cover.")
     return f"""Write one {'YouTube Short / Instagram Reel' if fmt == 'short' else 'long YouTube video'} script as a Story object.
 
 format: {fmt}
@@ -46,6 +48,7 @@ Why now: {topic.why_now}
 Publishes on: {slot.isoformat()}
 {f'related_post: {related} (the carousel on the same topic; end by pointing to it / the full video)' if related else ''}
 Length: {length}.
+{cover_brief}
 Include route visuals (`route`) on journey/itinerary beats where a route helps.
 Write narration for the ear: short sentences, numbers as words a voice reads naturally.
 Every beat needs 1-4 visuals with concrete stock queries; use media_id only from the library below.
