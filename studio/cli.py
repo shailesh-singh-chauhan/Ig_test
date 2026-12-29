@@ -25,6 +25,12 @@ def main() -> int:
     story.add_argument("--endpoint", default=None)
     preview = sub.add_parser("render-preview", help="render a silent offline MP4 preview; never publishes")
     preview.add_argument("--id", required=True)
+    produce = sub.add_parser("produce", help="write a script and attempt a real local render; never auto-publishes")
+    produce.add_argument("--topic", required=True)
+    produce.add_argument("--format", choices=("short", "long"), default="short")
+    produce.add_argument("--model", default=None)
+    doctor = sub.add_parser("doctor", help="check local model, renderer and narration readiness")
+    doctor.add_argument("--model", default=None)
     args = parser.parse_args()
     orchestrator = Orchestrator()
     if args.command == "plan":
@@ -60,6 +66,38 @@ def main() -> int:
     if args.command == "render-preview":
         from .story_bridge import render_preview
         return render_preview(args.id)
+    if args.command == "produce":
+        import subprocess, sys
+        from .story_bridge import write_story
+        sid, result = write_story(args.topic, args.format, model=args.model)
+        print(f"Story created: content/videos/{sid}/story.json")
+        print("Starting existing media, narration, editing and thumbnail pipeline…")
+        completed = subprocess.run([sys.executable, "run.py", "story-render", sid], check=False)
+        print(f"Story ID: {sid}")
+        print(f"Output folder: content/videos/{sid}/")
+        if completed.returncode:
+            print("Render did not complete. The script is preserved; check local TTS, stock/media sources and FFmpeg dependencies.")
+        print("Nothing was published. Any eligible render enters the existing pending-review queue only.")
+        return completed.returncode
+    if args.command == "doctor":
+        import json, os, shutil
+        from urllib.request import urlopen
+        from pipeline import local_tts
+        model = args.model or os.getenv("STUDIO_LOCAL_MODEL", "qwen2.5:7b")
+        endpoint = os.getenv("OLLAMA_TAGS_URL", "http://127.0.0.1:11434/api/tags")
+        print("Chalain Ghoomne AI Studio — local readiness")
+        try:
+            with urlopen(endpoint, timeout=3) as response:
+                tags = json.loads(response.read().decode("utf-8")).get("models", [])
+            found = any(m.get("name", "").split(":")[0] == model.split(":")[0] for m in tags)
+            print(f"Ollama service: reachable; requested model {model}: {'available' if found else 'not pulled'}")
+        except Exception as exc:
+            print(f"Ollama service: unavailable ({exc})")
+        print(f"Local TTS: {'available' if local_tts.available() else 'not configured (silent preview still works)'}")
+        print(f"FFmpeg executable: {shutil.which('ffmpeg') or 'not on PATH (imageio-ffmpeg may still be available)'}")
+        print("Higgsfield: optional; no API key required for local script generation or silent previews")
+        print("Publishing: unchanged; owner approval required")
+        return 0
     return 2
 
 
