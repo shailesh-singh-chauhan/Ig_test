@@ -119,7 +119,7 @@ class Story(BaseModel):
     tags: List[str]
     hashtags: List[str]
     ig_caption: Optional[str] = None
-    thumbnail_text: Optional[str] = Field(default=None, description="long videos: 2-5 big words for the thumbnail (not the title repeated), e.g. 'SPITI FOR ₹12K'")
+    thumbnail_text: Optional[str] = Field(default=None, description="cover headline for both formats: 2-5 big words, concise and curiosity-led; do not repeat the title, e.g. 'SPITI FOR ₹12K'")
     fact_check_notes: str = ""
     related_post: Optional[str] = None
 
