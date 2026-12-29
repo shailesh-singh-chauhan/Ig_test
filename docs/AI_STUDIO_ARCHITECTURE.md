@@ -2,65 +2,55 @@
 
 ## Operating contract
 
-- Autonomy: autonomous production workflow within explicit policy limits.
-- Control plane: chat commands plus a web dashboard (dashboard is a later UI adapter).
+- Autonomy: autonomous workflow execution within explicit policy limits.
+- Control plane: CLI first; token-protected HTTP job service is available for a dashboard/n8n adapter.
 - Channels: Instagram Reels, YouTube Shorts, YouTube long-form and Facebook Reels.
-- Language: Hindi + English; scripts and metadata may be localized per platform.
-- Publishing: no automatic public publishing in the foundation release. Publishing requires a future explicit owner-controlled enablement, passing quality checks and an approval record.
-- Paid generation: disabled by default. A provider adapter must check an approved per-run budget and a hard maximum before any paid call.
-
-## Architecture decisions
-
-1. **Keep the current production engine.** The existing `pipeline/` modules already handle media ingest, story planning, rendering, voice, captions, music, queues and platform integrations. v2 orchestrates these capabilities through adapters rather than replacing them in one rewrite.
-2. **Separate orchestration from execution.** `studio/` owns run state, task dependencies, policy and provider interfaces. Existing pipeline commands remain the initial execution adapters.
-3. **Use a dependency graph.** Tasks declare dependencies; the orchestrator validates unique IDs, unknown dependencies and cycles before a run is created.
-4. **Provider-neutral agents.** Research, writing, visual, motion, editing and QA agents are logical roles. They can use different model or media providers without changing workflow contracts.
-5. **Fail closed on cost and publishing.** Missing budgets, disabled switches, failed QA or missing owner approval block the relevant action.
-6. **Keep durable run records.** Each run has a JSON manifest under `studio/runs/`. A database-backed store can replace this for multi-user or always-on deployment without changing agent contracts.
+- Language: Hindi + English.
+- Default model: local Ollama. No cloud API key or per-request provider charge is required.
+- Higgsfield: optional. The default path does not require a Higgsfield key. Higgsfield-specific image-to-video and motion-transfer jobs remain unavailable until API credentials are configured.
+- Paid generation: disabled by default. A configured key is not approval to spend.
+- Publishing: public upload remains behind existing approval queues and owner approval.
 
 ## Production graph
 
-`Strategy brief → Research → Fact check → Bilingual scripts → Visual plan → Media assets → Motion plan/generation → Edit → Platform thumbnails → Quality review → Delivery pack → Analytics plan`
-
-Editing waits for both scripts, assets and motion outputs. The analytics plan is created from the delivery pack and later joined to platform performance after publication.
+Strategy brief → Research → Fact check → Bilingual scripts → Visual plan → Media assets → Motion plan → Edit → Platform thumbnails → Quality review → Delivery pack → Analytics plan.
 
 ## Agent roles
 
-- Strategy: topic selection, audience and content angle.
-- Research: destination facts, travel logistics, sources and freshness.
-- Fact checker: evidence quality, uncertainty and corrections.
-- Scriptwriter: Hindi/English narration, hooks, CTA and platform variants.
-- Visual director: shot list, framing, asset brief and continuity.
-- Media producer: owner media, licensed stock and generated assets.
-- Motion designer: identify suitable motion treatments and write prompts.
-- Higgsfield executor: provider-specific paid job submission, polling and artifact retrieval; always policy-gated.
-- Editor: assemble vertical and landscape variants, narration, music and captions.
-- Thumbnail designer: vertical cover and 16:9 YouTube thumbnail.
-- Quality reviewer: factual, visual, audio, rights, disclosure and technical checks.
-- Publisher coordinator: metadata and delivery packs; not an implicit publisher.
-- Analyst: collect post-publication metrics and feed learnings into future briefs.
+Strategy, research, fact checker, scriptwriter, visual director, media producer, motion designer, editor, thumbnail designer, quality reviewer, publisher coordinator and analyst are registered as distinct specialist roles.
 
-## Execution engine contract\n\n- Agent handlers implement `run(context)` and return a validated `AgentResult` object.\n- The registry maps logical agent names to handlers; unregistered agents are blocked, never silently simulated.\n- A task runs only after every dependency succeeds. Failed or blocked prerequisites block downstream tasks.\n- Retry is opt-in: only `RetryableAgentError` is retried. Unknown errors are not retried because a remote provider may have accepted a request before the connection failed. Retries retain the same task idempotency key.\n- Paid tasks require an enabled paid-generation switch, an explicit approved budget and a handler-provided cost estimate. External provider execution is independently disabled by default.\n- Run manifests are written atomically after state transitions.\n- The engine currently executes ready tasks sequentially; parallel scheduling, database-backed leases and distributed workers are later hardening work.\n\n## Runtime plan
+## Provider strategy
 
-- Phase 1: graph, run manifest, policy gates, CLI and tests. No API calls or spending. Implemented on the studio-v2-foundation branch.
-- Phase 2: provider-neutral agent contracts, registry, dependency-aware runner, durable task transitions, bounded safe retries and idempotency keys. Implemented as an execution foundation; real specialist adapters and artifact lineage are still pending.
-- Phase 3: model/provider adapters for research and bilingual scripts, with source citations and schema validation.
-- Phase 4: media and motion adapters (including Higgsfield), with cost quotes, budgets, and explicit execution switches.
-- Phase 5: editing, thumbnail generation and automated QA adapters.
-- Phase 6: dashboard and chat interface, durable database/queue and notifications.
-- Phase 7: platform analytics and controlled publishing integration.
+1. **Local model (default):** `studio run-local` uses Ollama at `http://127.0.0.1:11434/api/chat`. Set `STUDIO_LOCAL_MODEL` or pass `--model`. It does not call cloud APIs and reports zero provider cost.
+2. **Existing pipeline providers:** The legacy pipeline retains its configured writer, voice and licensed-stock integrations. Those are separate from the Studio local adapter and may require their own credentials.
+3. **Higgsfield:** optional paid adapter. The existing integration requires API key ID/secret and its explicit enable switch. A web subscription or ChatGPT connector is not interchangeable with API credentials.
+4. **Fallback:** if Ollama is unavailable, the local workflow fails closed with setup guidance. It never silently switches to a paid cloud provider.
 
-## Deployment shape
+## Phases and acceptance criteria
 
-- GitHub Actions: scheduled and event-driven batch jobs, CI and lightweight tasks.
-- Cloud worker: long-running orchestration, provider callbacks, queues and dashboard backend.
-- Chat: natural-language intake and status/approval interface.
-- Dashboard: run status, artifacts, cost ledger, agent logs, retry and policy settings.
+- Phase 1 — workflow graph, manifest, policy and CI: implemented.
+- Phase 2 — dependency runner, safe retries, idempotency and durable state: implemented.
+- Phase 3 — local specialist registry and zero-cost Ollama adapter: implemented in this branch. A model response alone is not evidence; research claims still require source verification.
+- Phase 4 — media and motion planning: workflow roles are present. Actual Higgsfield generation is optional and unavailable without API credentials. Use owner media and configured licensed-stock sources through the existing pipeline where supported.
+- Phase 5 — editing and thumbnails: reuse existing `pipeline/storyteller.py`, `pipeline/editor.py` and render templates. A Studio task manifest is not itself a rendered MP4; final rendering still requires the legacy story schema and its local dependencies.
+- Phase 6 — HTTP job service: existing `studio/server.py` is the token-protected local job API. A polished browser dashboard and durable multi-user queue are not included in this milestone.
+- Phase 7 — analytics and controlled publishing: existing analytics and approval queues remain authoritative. Studio does not enable public uploads.
 
-## Secrets and safety
+## Run locally
 
-- Keep API credentials in GitHub Actions secrets or a cloud secret manager; never in source, manifests or logs.
-- Paid media generation remains off until provider keys are configured and spend limits are explicitly chosen.
+1. Install Ollama and start its local service.
+2. Pull a model, for example: `ollama pull qwen2.5:7b`.
+3. Run:
+   ```bash
+   python -m studio.cli plan --topic "Rajasthan hidden gems"
+   python -m studio.cli run-local --topic "Rajasthan hidden gems"
+   ```
+4. Review `studio/runs/<run-id>.json`. Verify factual claims and sources before publishing.
+
+## Safety and credentials
+
+- Never put keys in Git or run manifests.
+- Never enable paid generation without an explicit approved budget.
+- Never publish without owner approval.
 - Do not send identifiable people to face/motion/lip-sync tools without the necessary permission.
-- Generated or materially altered assets must be recorded for disclosure and provenance.
-- Public publishing is a separate capability and remains disabled by default.
+- Keep provenance and AI disclosure metadata with generated assets.
