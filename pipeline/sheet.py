@@ -14,7 +14,8 @@ from __future__ import annotations
 
 import os
 import re
-from datetime import date
+from datetime import date, datetime
+from urllib.parse import quote
 
 import requests
 
@@ -206,14 +207,49 @@ def build_rows() -> list[list[str]]:
             if approval.is_test_id(r["id"]):
                 continue
             yt = f"https://youtu.be/{r['yt_video_id']}" if r.get("yt_video_id") else ""
-            ig = "posted" if r.get("ig_media_id") else ""
+            ig = r.get("ig_permalink") or ("posted" if r.get("ig_media_id") else "")
+            preview = preview_link(kind, r["id"])
+            if r.get("ig_permalink"):
+                preview = r["ig_permalink"]
+            elif yt and r["id"].startswith("external-"):
+                preview = yt
+            notes = r.get("notes", "")
+            if r.get("yt_privacy") and r["yt_privacy"] != "public":
+                visibility = f"YouTube visibility: {r['yt_privacy']}."
+                notes = f"{notes} | {visibility}" if notes else visibility
             out.append([kind, r["id"], r["scheduled_for"], r["status"], r.get("hook", ""),
-                        preview_link(kind, r["id"]), r.get("notes", ""), yt, ig, r.get("published_at", ""),
+                        preview, notes, yt, ig, r.get("published_at", ""),
                         _recommended_time(kind, r["scheduled_for"]), _draft_pack_link(kind, r["id"])])
     # what needs you first: pending, then approved, then the rest; each by date
     order = {"pending": 0, "approved": 1, "rejected": 2, "published": 3}
     out.sort(key=lambda row: (order.get(row[3], 9), row[2] if row[3] != "published" else "~" + row[2]))
     return out
+
+
+def archive_current_queue() -> str:
+    """Copy the current Queue tab into a dated archive tab before destructive reconciliation."""
+    sid = _sheet_id()
+    values = _req("GET", f"{API}/{sid}/values/{TAB}!A1:L2000").get("values", [])
+    if not values:
+        raise RuntimeError("Queue tab is empty; refusing to perform destructive reconciliation without a backup.")
+
+    meta = _req("GET", f"{API}/{sid}", params={"fields": "sheets.properties"})
+    existing = {x["properties"]["title"] for x in meta.get("sheets", [])}
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    title = f"Archive {stamp}"
+    suffix = 2
+    while title in existing:
+        title = f"Archive {stamp}-{suffix}"
+        suffix += 1
+
+    created = _req("POST", f"{API}/{sid}:batchUpdate",
+                   json={"requests": [{"addSheet": {"properties": {"title": title}}}]})
+    if not created.get("replies"):
+        raise RuntimeError("Google Sheets did not confirm creation of the archive tab; Queue was not changed.")
+    a1 = quote(f"'{title}'!A1", safe="")
+    _req("PUT", f"{API}/{sid}/values/{a1}", params={"valueInputOption": "RAW"},
+         json={"values": values})
+    return title
 
 
 def write_rows(rows: list[list[str]]) -> None:
