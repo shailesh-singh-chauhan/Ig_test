@@ -851,6 +851,12 @@ def cmd_sheet_sync(_a):
     print("\n".join(log) if log else "no changes from the Sheet")
 
 
+def cmd_sheet_reconcile(_a):
+    """Reverse-check Instagram and YouTube; archive then keep only confirmed uploads in the Sheet."""
+    from pipeline.reconcile import reconcile
+    reconcile()
+
+
 def cmd_stories(_a):
     """API mode: write this week's Shorts + long video scripts for the latest plan."""
     from pipeline.plan import load_plan
