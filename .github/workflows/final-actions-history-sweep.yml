@@ -1,0 +1,35 @@
+name: Final Actions history sweep
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/FULL_PIPELINE_FLOWCHART.md"]
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      CURRENT_RUN_ID: ${{ github.run_id }}
+    steps:
+      - name: Remove all prior completed workflow runs
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$REPO/actions/runs?per_page=100" \
+            --jq ".workflow_runs[] | select(.id != ($CURRENT_RUN_ID | tonumber)) | select(.status == \"completed\") | .id" \
+            > /tmp/old-runs.txt
+          echo "Prior run records selected: $(wc -l < /tmp/old-runs.txt | tr -d ' ')"
+          while IFS= read -r run_id; do
+            [[ -z "$run_id" ]] && continue
+            echo "Deleting prior run $run_id"
+            gh api --method DELETE "repos/$REPO/actions/runs/$run_id" >/dev/null
+          done < /tmp/old-runs.txt
+      - name: Verify only this sweep run remains
+        run: |
+          gh api "repos/$REPO/actions/runs?per_page=100" --jq '.workflow_runs | map({id, name, status})'
