@@ -244,6 +244,18 @@ def reconcile() -> dict:
     state = {kind: queue.all_rows() for kind, queue in queue_map.items()}
     before = {kind: len(rows) for kind, rows in state.items()}
     original_ids = {kind: {row["id"] for row in rows} for kind, rows in state.items()}
+    verified_ig_ids = {item["id"] for item in instagram}
+    verified_yt_ids = {item["id"] for item in youtube_items}
+    # Clear stale IDs before title matching so an old deleted/unavailable upload
+    # cannot block a replacement match or keep a ghost row alive.
+    for rows in state.values():
+        for row in rows:
+            if row.get("ig_media_id") not in verified_ig_ids:
+                row["ig_media_id"] = ""
+                row["ig_permalink"] = ""
+            if row.get("yt_video_id") not in verified_yt_ids:
+                row["yt_video_id"] = ""
+                row["yt_privacy"] = ""
     matched_by_id = 0
     matched_by_title = 0
     imported = 0
@@ -291,7 +303,10 @@ def reconcile() -> dict:
         })
 
     kept = {
-        kind: [row for row in rows if row.get("ig_media_id") or row.get("yt_video_id")]
+        kind: [
+            row for row in rows
+            if row.get("ig_media_id") in verified_ig_ids or row.get("yt_video_id") in verified_yt_ids
+        ]
         for kind, rows in state.items()
     }
     removed = {
