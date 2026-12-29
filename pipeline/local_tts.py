@@ -19,7 +19,9 @@ def available() -> bool:
     model = os.getenv("PIPER_MODEL", "").strip()
     if model and Path(model).is_file() and shutil.which(os.getenv("PIPER_BIN", "piper")):
         return True
-    return sys.platform == "darwin" and bool(shutil.which("say"))
+    if sys.platform == "darwin" and shutil.which("say"):
+        return True
+    return bool(shutil.which("espeak-ng") or shutil.which("espeak"))
 
 
 def synthesize(text: str, out_wav: Path) -> None:
@@ -54,4 +56,17 @@ def synthesize(text: str, out_wav: Path) -> None:
         finally:
             aiff.unlink(missing_ok=True)
         return
-    raise RuntimeError("Local TTS unavailable. Configure PIPER_MODEL + Piper, or use macOS with the built-in say command.")
+    espeak = shutil.which("espeak-ng") or shutil.which("espeak")
+    if espeak:
+        raw = out_wav.with_name(out_wav.stem + ".espeak.wav")
+        voice = os.getenv("STUDIO_ESPEAK_VOICE", "hi")
+        result = subprocess.run([espeak, "-v", voice, "-s", "150", "-w", str(raw), text],
+                                capture_output=True, text=True, timeout=180)
+        if result.returncode:
+            raise RuntimeError(f"eSpeak TTS failed: {result.stderr[-800:]}")
+        try:
+            run_ffmpeg(["-i", str(raw), "-ar", "44100", "-ac", "1", "-sample_fmt", "s16", str(out_wav)])
+        finally:
+            raw.unlink(missing_ok=True)
+        return
+    raise RuntimeError("Local TTS unavailable. Configure Piper, or install eSpeak NG / use macOS say.")
