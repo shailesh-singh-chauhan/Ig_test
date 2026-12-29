@@ -25,7 +25,10 @@ import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
 TOKEN = os.getenv("STUDIO_TOKEN", "")
 PORT = int(os.getenv("STUDIO_PORT", "8765"))
 MAX_OUTPUT = 20_000          # characters of output kept per job
