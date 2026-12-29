@@ -36,6 +36,8 @@ jobs:
     steps:
       - name: Check out development branch
         uses: actions/checkout@v4
+        with:
+          ref: studio-v2-foundation
 
       - name: Set up Python
         uses: actions/setup-python@v5
