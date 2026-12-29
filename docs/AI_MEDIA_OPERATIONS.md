@@ -83,8 +83,9 @@ The executor re-estimates immediately before submission and requires the amount 
 
 These settings are optional and must be configured by the owner only when ready:
 
-- Variable `HIGGSFIELD_ENABLED=true` enables the existing API fallback and the motion executor.
-- Variable `HIGGSFIELD_MOTION_EXECUTION_ENABLED=true` is a separate motion-only kill switch. Leave it false until an approved job is ready to execute.
+- Variable `HIGGSFIELD_MOTION_API_ENABLED=true` allows the motion workflow to upload media and request quotes. It does not turn on the older illustration fallback.
+- Variable `HIGGSFIELD_MOTION_EXECUTION_ENABLED=true` is a separate paid-generation kill switch. Leave it false until an approved job is ready to execute.
+- Keep `HIGGSFIELD_ENABLED=false` unless you separately want the legacy illustration/video fallback in the normal render pipeline.
 - Secrets `HF_API_KEY_ID` and `HF_API_KEY_SECRET` are Higgsfield API keys.
 - The API account needs a funded USD balance; a Higgsfield website subscription is separate.
 - Existing global caps remain in force: `HIGGSFIELD_MAX_USD_PER_ASSET`, `HIGGSFIELD_MAX_USD_PER_RUN`, and `HIGGSFIELD_MAX_GENERATIONS_PER_RUN`. They are not increased by this change.

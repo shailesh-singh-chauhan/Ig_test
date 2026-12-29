@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
-      HIGGSFIELD_ENABLED: ${{ vars.HIGGSFIELD_ENABLED }}
+      HIGGSFIELD_MOTION_API_ENABLED: ${{ vars.HIGGSFIELD_MOTION_API_ENABLED }}
       HIGGSFIELD_MOTION_EXECUTION_ENABLED: ${{ vars.HIGGSFIELD_MOTION_EXECUTION_ENABLED }}
       HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
       HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
@@ -46,7 +46,7 @@ jobs:
         run: |
           test "$GITHUB_REF_NAME" = "main" || { echo "Run this workflow from main"; exit 1; }
           test -n "$STORY_ID" || { echo "story_id is required"; exit 1; }
-          test "${HIGGSFIELD_ENABLED,,}" = "true" || { echo "HIGGSFIELD_ENABLED must be true"; exit 1; }
+          test "${HIGGSFIELD_MOTION_API_ENABLED,,}" = "true" || { echo "HIGGSFIELD_MOTION_API_ENABLED must be true"; exit 1; }
           test "${HIGGSFIELD_MOTION_EXECUTION_ENABLED,,}" = "true" || { echo "HIGGSFIELD_MOTION_EXECUTION_ENABLED must be true"; exit 1; }
           test -n "$HF_API_KEY_ID" && test -n "$HF_API_KEY_SECRET" || { echo "Higgsfield API secrets are missing"; exit 1; }
           test -f "content/videos/$STORY_ID/motion_plan.json" || { echo "Committed motion plan not found"; exit 1; }

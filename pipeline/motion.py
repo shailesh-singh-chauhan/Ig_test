@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 import requests
 
 from . import higgsfield as hf, library
-from .settings import ROOT, env_bool
+from .settings import ROOT, env, env_bool
 
 API = "https://api.higgsfield.ai"
 IMAGE_TO_VIDEO = "kling-video/v4.5-preview/image-to-video"
@@ -73,10 +73,15 @@ def _get_job(plan: dict, job_id: str) -> dict:
 
 
 def _api_ready() -> None:
-    if not hf.configured():
+    if not env_bool("HIGGSFIELD_MOTION_API_ENABLED", False):
         raise MotionError(
-            "Higgsfield API is not configured. Set HIGGSFIELD_ENABLED=true and "
-            "HF_API_KEY_ID / HF_API_KEY_SECRET. Website subscription credits are separate."
+            "Motion API access is disabled. Set HIGGSFIELD_MOTION_API_ENABLED=true "
+            "when you intend to upload media or request a quote. This does not enable the "
+            "separate legacy HIGGSFIELD_ENABLED illustration fallback."
+        )
+    if not env("HF_API_KEY_ID") or not env("HF_API_KEY_SECRET"):
+        raise MotionError(
+            "Higgsfield API credentials are missing: HF_API_KEY_ID / HF_API_KEY_SECRET."
         )
 
 
