@@ -1,11 +1,11 @@
 # India Travel IG — instructions for Claude Code (local sessions and cloud routines)
 
-This repo is an Instagram + YouTube pipeline for India travel: carousels, Shorts/Reels, built
-around the owner's own photos and clips (media/library), with AI illustrations only where a
-camera can't help. In **agent-driven mode** there is no Anthropic
-API key: *you* (the Claude Code agent) do the planning and writing, and the Python scripts do
-trends, rendering, queueing, publishing and insights. Instagram publishing runs on GitHub
-Actions and never involves you.
+This repo is an Instagram + YouTube content pipeline for India travel: carousels, Shorts/Reels
+and long videos, built around the owner's own photos and clips (media/library), with AI
+illustrations only where a camera can't help. In **agent-driven mode** there is no Anthropic
+API key: Claude Code's **Team Lead** coordinates research, writing, fact-checking, editing and
+quality review; Python and GitHub Actions handle trends, rendering, queueing, review packs and
+insights. Publishing is manual-only: GitHub Actions never uploads or publishes social posts.
 
 Setup in any fresh checkout:
     pip install -r requirements.txt && python -m playwright install --with-deps chromium
