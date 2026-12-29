@@ -290,6 +290,7 @@ def prepare(story_id: str, confirm_upload: bool = False, confirm_likeness_rights
         if job["operation"] == "image_to_video":
             if not job.get("image_url"):
                 job["image_url"] = _to_url(job["source_image_path"], "image")
+                _save(story_id, plan)
                 messages.append(job["id"] + ": source image uploaded")
         elif job["operation"] == "motion_transfer":
             if not job.get("video_url"):
@@ -297,19 +298,25 @@ def prepare(story_id: str, confirm_upload: bool = False, confirm_likeness_rights
                 if not source:
                     raise MotionError(job["id"] + ": driving video is missing.")
                 job["video_url"] = _to_url(source, "video")
+                _save(story_id, plan)
                 messages.append(job["id"] + ": driving video uploaded")
             urls = []
             for ref in job.get("reference_images", []):
                 if ref.get("url"):
                     urls.append(ref["url"])
                 elif ref.get("path"):
-                    urls.append(_to_url(ref["path"], "image"))
+                    uploaded_url = _to_url(ref["path"], "image")
+                    ref["url"] = uploaded_url
+                    ref.pop("path", None)
+                    urls.append(uploaded_url)
+                    _save(story_id, plan)
                 else:
                     raise MotionError(job["id"] + ": reference image path or URL missing.")
             if not 1 <= len(urls) <= 8:
                 raise MotionError(job["id"] + ": Genjutsu requires 1-8 reference images.")
             job["image_urls"] = urls
-            messages.append(job["id"] + ": reference images uploaded")
+            _save(story_id, plan)
+            messages.append(job["id"] + ": reference images ready")
         else:
             raise MotionError("Unsupported operation: " + str(job.get("operation")))
         job["upload_likeness_rights_confirmed"] = bool(
