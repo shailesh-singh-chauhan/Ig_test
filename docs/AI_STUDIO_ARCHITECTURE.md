@@ -40,10 +40,10 @@ Editing waits for both scripts, assets and motion outputs. The analytics plan is
 - Publisher coordinator: metadata and delivery packs; not an implicit publisher.
 - Analyst: collect post-publication metrics and feed learnings into future briefs.
 
-## Runtime plan
+## Execution engine contract\n\n- Agent handlers implement `run(context)` and return a validated `AgentResult` object.\n- The registry maps logical agent names to handlers; unregistered agents are blocked, never silently simulated.\n- A task runs only after every dependency succeeds. Failed or blocked prerequisites block downstream tasks.\n- Retry is opt-in: only `RetryableAgentError` is retried. Unknown errors are not retried because a remote provider may have accepted a request before the connection failed. Retries retain the same task idempotency key.\n- Paid tasks require an enabled paid-generation switch, an explicit approved budget and a handler-provided cost estimate. External provider execution is independently disabled by default.\n- Run manifests are written atomically after state transitions.\n- The engine currently executes ready tasks sequentially; parallel scheduling, database-backed leases and distributed workers are later hardening work.\n\n## Runtime plan
 
-- Phase 1 (this foundation): graph, run manifest, policy gates, CLI and tests. No API calls or spending.
-- Phase 2: agent adapter contracts and connect existing pipeline commands; add retries, idempotency and artifact lineage.
+- Phase 1: graph, run manifest, policy gates, CLI and tests. No API calls or spending. Implemented on the studio-v2-foundation branch.
+- Phase 2: provider-neutral agent contracts, registry, dependency-aware runner, durable task transitions, bounded safe retries and idempotency keys. Implemented as an execution foundation; real specialist adapters and artifact lineage are still pending.
 - Phase 3: model/provider adapters for research and bilingual scripts, with source citations and schema validation.
 - Phase 4: media and motion adapters (including Higgsfield), with cost quotes, budgets, and explicit execution switches.
 - Phase 5: editing, thumbnail generation and automated QA adapters.
