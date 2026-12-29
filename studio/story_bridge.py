@@ -9,6 +9,7 @@ import re
 from datetime import date
 from pathlib import Path
 from urllib.request import Request, urlopen
+from uuid import uuid4
 
 from pipeline.models import Story
 from pipeline.settings import ROOT, load_brand
@@ -86,7 +87,10 @@ def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
             if not problems:
                 sid = f"{date.today():%Y%m%d}-{story.slug}"
                 target = story_dir(sid)
-                target.mkdir(parents=True, exist_ok=True)
+                if target.exists():
+                    sid = f"{sid}-{uuid4().hex[:6]}"
+                    target = story_dir(sid)
+                target.mkdir(parents=True, exist_ok=False)
                 path = target / "story.json"
                 temporary = path.with_suffix(".json.tmp")
                 temporary.write_text(story.model_dump_json(indent=2, exclude_none=True), encoding="utf-8")
