@@ -29,6 +29,19 @@ Architecture and implementation phases: [docs/AI_STUDIO_ARCHITECTURE.md](docs/AI
 
 Local-first quick start (no Higgsfield or cloud AI key required): install [Ollama](https://ollama.com/), run `ollama pull qwen2.5:7b`, then `python -m studio.cli doctor`. Create a video script with `python -m studio.cli write-story --topic "Rajasthan by train" --format short`, or attempt the full local render with `python -m studio.cli produce --topic "Rajasthan by train" --format short`. For the browser dashboard, set `STUDIO_TOKEN` in `.env`, run `python studio/server.py`, and open `http://localhost:8765/dashboard`. Paid generation and public publishing remain disabled.
 
+### Run production entirely on GitHub (no Mac setup)
+
+Use the **Actions** tab → **Chalain Ghoomne — Cloud Video Production** → **Run workflow**.
+Enter a travel topic, choose Short or Long, and start the run. GitHub provisions a temporary
+Ubuntu runner, installs FFmpeg and eSpeak NG, starts Ollama, downloads the selected model,
+writes the script, renders the video, and uploads the output folder as a downloadable workflow
+artifact. No Higgsfield, Pexels, Gemini, ElevenLabs or publishing credentials are required for
+this basic cloud run. Without a stock API key or your own media, the renderer may use branded
+graphic backgrounds rather than destination footage. The GitHub runner is temporary; the model
+is downloaded again on later runs. Artifacts are retained for 14 days. Nothing is published.
+
+Workflow file: [studio-cloud-produce.yml](.github/workflows/studio-cloud-produce.yml).
+
 Create a planning manifest (no external API calls): `python -m studio.cli plan --topic "Rajasthan hidden gems"`.
 
 ## Specialist agent team
