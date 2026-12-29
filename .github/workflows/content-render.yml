@@ -44,8 +44,9 @@ jobs:
       AUTO_APPROVE: ${{ vars.AUTO_APPROVE }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      WHATSAPP_NOTIFICATIONS_ENABLED: ${{ vars.WHATSAPP_NOTIFICATIONS_ENABLED }}
-      WHATSAPP_RECIPIENT_OPTED_IN: ${{ vars.WHATSAPP_RECIPIENT_OPTED_IN }}
+      # Defaults enable WhatsApp review alerts; set either repository variable to "false" to disable.
+      WHATSAPP_NOTIFICATIONS_ENABLED: ${{ vars.WHATSAPP_NOTIFICATIONS_ENABLED || 'true' }}
+      WHATSAPP_RECIPIENT_OPTED_IN: ${{ vars.WHATSAPP_RECIPIENT_OPTED_IN || 'true' }}
       WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
       WHATSAPP_ACCESS_TOKEN: ${{ secrets.WHATSAPP_ACCESS_TOKEN }}
       WHATSAPP_RECIPIENT: ${{ secrets.WHATSAPP_RECIPIENT }}
@@ -98,7 +99,7 @@ jobs:
           if [ -s content/shorts/.rendered ]; then
             gh release view shorts-media >/dev/null 2>&1 || \
               gh release create shorts-media --prerelease --title "Shorts media" \
-                --notes "Rendered Shorts. Watch them here, then approve them in your Google Sheet."
+                --notes "Rendered Shorts. Watch them there, then approve them in your Google Sheet."
             while read -r id; do
               gh release upload shorts-media "content/shorts/$id/$id.mp4" --clobber
             done < content/shorts/.rendered
