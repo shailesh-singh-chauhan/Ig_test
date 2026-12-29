@@ -16,7 +16,7 @@
 3. Execute the local specialist workflow: `python -m studio.cli run-local --topic "Rajasthan by train"`.
 4. Create a script in the legacy pipeline's actual Pydantic Story schema: `python -m studio.cli write-story --topic "Rajasthan by train" --format short`.
 5. Validate it: `python run.py story-validate <story-id>`.
-6. Render a no-API silent preview: `python -m studio.cli render-preview --id <story-id>`.
+6. Render a no-API silent preview: `python -m studio.cli render-preview --id <story-id>`. For a real render attempt using available local TTS and configured stock/owner media, run `python -m studio.cli produce --topic "Rajasthan by train" --format short`.
 7. Review `content/videos/<story-id>/story.json`, `<story-id>.mp4` and `<story-id>_thumb.jpg`. This preview does not enter an approval queue and cannot publish.
 
 The local story bridge uses Ollama structured JSON output and the repository's existing `pipeline.models.Story` schema, then validates with `pipeline.storyteller.validate`. It writes directly into `content/videos/`, so the existing EDL/editor/thumbnail pipeline can consume it.
@@ -52,4 +52,4 @@ Strategy → Research → Fact check → Bilingual scripts → Visual plan → M
 
 ## Browser dashboard
 
-Start the token-protected local service with `STUDIO_TOKEN` set in `.env`, then open `http://localhost:8765/dashboard`. The dashboard can create workflow plans, run the 12-role local workflow, write a Story-schema video script, and render a silent offline preview. Jobs execute on the machine hosting the service. Do not expose the port publicly without a trusted reverse proxy and authentication.
+Start the token-protected local service with `STUDIO_TOKEN` set in `.env`, then open `http://localhost:8765/dashboard`. The dashboard can create workflow plans, run the 12-role local workflow, write a Story-schema video script, attempt a full render, and render a silent offline preview. `python -m studio.cli doctor` checks the local model, TTS and renderer readiness. Jobs execute on the machine hosting the service. Do not expose the port publicly without a trusted reverse proxy and authentication.
