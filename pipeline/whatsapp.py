@@ -7,7 +7,6 @@ from __future__ import annotations
 import os
 import re
 from datetime import date
-from pathlib import Path
 
 import requests
 
@@ -124,7 +123,12 @@ def send_review_ready(items: list[dict] | None = None) -> bool:
                 message, code = response.text[:240], response.status_code
             print(f"[whatsapp] send failed ({code}): {message}")
             return False
-        msg_id = (response.json().get("messages") or [{}])[0].get("id", "")
+        try:
+            data = response.json()
+        except ValueError:
+            print("[whatsapp] Meta accepted an HTTP response but returned non-JSON content")
+            return False
+        msg_id = (data.get("messages") or [{}])[0].get("id", "")
         print(f"[whatsapp] review-ready notification accepted by Meta ({msg_id or 'message id unavailable'})")
         return True
     except requests.RequestException as exc:
