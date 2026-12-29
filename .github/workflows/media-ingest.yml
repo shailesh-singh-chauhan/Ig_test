@@ -1,14 +1,14 @@
 name: Ingest media
 
-# Pulls your own photos/videos from media/inbox (repo upload) and the Google Drive folder
-# into media/library (AI clips from the DRIVE_AI_CLIPS_FOLDER_ID folder are marked ai_generated). Videos' originals go to the "media-library" release (inbox) or stay in Drive.
+# Pulls photos/videos uploaded to media/inbox in this repository into media/library.
+# Google Drive ingestion is disconnected; existing integration code is retained.
 # The next Monday routine looks at the thumbnails and describes each item.
 on:
   push:
     branches: [main]
     paths: ["media/inbox/**"]
   schedule:
-    - cron: "30 0 * * *"   # 06:00 IST daily, picks up new Drive files
+    - cron: "30 0 * * *"   # 06:00 IST daily, processes repository inbox uploads
   workflow_dispatch:
 
 permissions:
@@ -24,11 +24,6 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
-      DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
-      DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
-      DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
-      DRIVE_AI_CLIPS_FOLDER_ID: ${{ secrets.DRIVE_AI_CLIPS_FOLDER_ID }}   # Kling clips: marked AI-generated
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
