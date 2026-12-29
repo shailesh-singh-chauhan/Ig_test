@@ -6,7 +6,9 @@ The project now has a specialist team for research, writing, review, reliability
 
 | Specialist | Definition | Main responsibility | Handoff |
 |---|---|---|---|
-| **Team Lead** | `.claude/agents/team-lead.md` | Directs all specialists, triages incidents, coordinates safe repairs, verifies completion and escalates owner-only blockers | End-to-end status, verified fixes and owner action report |\n| Pipeline engineer | `.claude/agents/pipeline-engineer.md` | Diagnoses/fixes Python, GitHub Actions, rendering, API and integration failures | Minimal code fix + tests + root-cause report |\n| Travel researcher | `.claude/agents/travel-researcher.md` | Destination, route, season, transport, permit and cost research | `content/research/<week>/research-brief.md` |
+| **Team Lead** | `.claude/agents/team-lead.md` | Directs all specialists, triages incidents, coordinates safe repairs, verifies completion and escalates owner-only blockers | End-to-end status, verified fixes and owner action report |
+| Pipeline engineer | `.claude/agents/pipeline-engineer.md` | Diagnoses/fixes Python, GitHub Actions, rendering, API and integration failures | Minimal code fix + tests + root-cause report |
+| Travel researcher | `.claude/agents/travel-researcher.md` | Destination, route, season, transport, permit and cost research | `content/research/<week>/research-brief.md` |
 | Travel fact-checker | `.claude/agents/travel-fact-checker.md` | Independent verification of prices, dates, schedules, access and safety claims | `content/research/<week>/fact-check.md` |
 | Travel story writer | `.claude/agents/travel-story-writer.md` | Carousel and Shorts/Reels/long-video first drafts | `content/posts/` and `content/videos/` |
 | Hinglish editor | `.claude/agents/hinglish-editor.md` | Natural Hinglish/Hindi, clarity, rhythm and brand voice | Edited content files + validation results |
