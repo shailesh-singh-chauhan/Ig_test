@@ -42,6 +42,29 @@ def find_clip(query: str, dest_dir: Path, used: set[int]) -> Path | None:
                     f"{dest.name}: video by {v.get('user', {}).get('name', '?')} on Pexels {v.get('url', '')}\n")
             used.add(v["id"])
             return dest
-    except Exception as e:  # noqa: BLE001 - fall back to a still card
+    except Exception as e:  # noqa: BLE001 - continue to other fallback providers
         print(f"  pexels video skipped for '{query}': {e}")
+    # Last resort: create a stylised still with Higgsfield, then animate it.
+    # No exact landmark reconstruction: this is illustrative travel b-roll.
+    try:
+        from . import higgsfield
+        if higgsfield.configured():
+            cached = higgsfield.cached_video_path(query)
+            if cached.exists() and cached.stat().st_size:
+                return cached
+            image_path, image_url = higgsfield.generate_image(
+                f"Editorial travel illustration inspired by {query}; generic scenery, no text or logos",
+                "9:16",
+            )
+            if image_url:
+                clip = higgsfield.generate_video_from_image(
+                    f"Animate this editorial travel illustration of {query}: gentle natural movement, "
+                    "slow cinematic push-in, subtle environmental motion, preserve the original composition.",
+                    image_url,
+                    duration=5,
+                )
+                return clip
+            print(f"  Higgsfield image cached locally but no source URL available for image-to-video: {image_path}")
+    except Exception as e:  # noqa: BLE001
+        print(f"  Higgsfield image-to-video fallback skipped: {e}")
     return None
