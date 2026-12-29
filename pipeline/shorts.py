@@ -182,7 +182,8 @@ def scene_background(sc, build: Path, used: set) -> dict | None:
     if sc.broll_query:
         clip = broll.find_clip(sc.broll_query, build, used)
         if clip:
-            return {"kind": "video", "path": clip, "start": 0.0, "fit": False, "ai": False, "loop": True}
+            is_ai = clip.name.startswith("hf_ai_")
+            return {"kind": "video", "path": clip, "start": 0.0, "fit": False, "ai": is_ai, "loop": True}
     return None
 
 
@@ -269,4 +270,9 @@ def render_short(s: ShortScript, sid: str, allow_silent: bool = False) -> tuple[
 
 
 def uses_ai(s: ShortScript) -> bool:
-    return any(sc.ai_image_prompt and not sc.media_id for sc in s.scenes)
+    from . import broll, higgsfield
+    return any(
+        (sc.ai_image_prompt and not sc.media_id)
+        or (sc.broll_query and not sc.media_id and higgsfield.cached_video_path(sc.broll_query).exists())
+        for sc in s.scenes
+    )
