@@ -349,10 +349,8 @@ class Caster:
         for kind in kinds:
             res = stock.search(q, kind=kind, orientation=self.f["orientation"], min_duration=L,
                                long_edge=max(self.f["W"], self.f["H"]))
-            if not res:
-                continue
             # fresh assets first, then least-used; never one of the last 3 shots if avoidable
-            fresh = sorted(res, key=lambda a: (a.key in self.recent, self.used.get(a.key, 0), -a.score))
+            fresh = sorted(res, key=lambda a: (a.key in self.recent, self.used.get(a.key, 0), -a.score)) if res else []
             fresh = [a for a in fresh if not self._spent(a.key, "still" if a.kind == "photo" else "video")]
             for a in fresh[:6]:
                 try:
@@ -376,12 +374,12 @@ class Caster:
                 clip = broll.find_clip(q, self.build, used_pexels)
                 if clip:
                     is_ai = clip.name.startswith("hf_ai_")
-                    key = ("ai-video:" if is_ai else "pexels:") + clip.stem
+                    key = ("ai-video:" if is_ai else "pexels:") + (clip.stem.replace("broll_", "") if not is_ai else clip.stem)
                     self._note(key)
                     if is_ai:
                         self.ai_video_used = True
                     return {"path": str(clip), "key": key, "fit": False, "credit": None,
-                            "type": "video", "in": 0.0, "speed": 1.0, "loop": True, "ai_clip": is_ai}
+                            "type": "video", "in": 0.0, "speed": 1.0, "loop": True, "ai_clip": is_ai, "ai": is_ai}
         return None
 
     def ai(self, prompt: str, energy: str) -> dict | None:
