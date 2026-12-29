@@ -69,6 +69,14 @@ def build() -> list[Path]:
         post_date = date.fromisoformat(row["scheduled_for"])
         rec = schedule.recommendation("short", post_date)
         video_url = f"https://github.com/{repo}/releases/download/shorts-media/{sid}.mp4"
+        cover_path = CONTENT_DIR / "videos" / sid / f"{sid}_thumb.jpg"
+        if not cover_path.exists():
+            cover_path = SHORTS_DIR / sid / f"{sid}_thumb.jpg"
+        cover_line = (
+            f"- **Cover image:** [Download portrait cover](https://github.com/{repo}/releases/download/shorts-media/{sid}_thumb.jpg)\\n"
+            if cover_path.exists() else
+            "- **Cover image:** Not generated — rerun the render step before review.\\n"
+        )
         md_path = DRAFT_DIR / f"{sid}.md"
         txt_path = DRAFT_DIR / f"{sid}_caption.txt"
         txt_path.write_text(caption.strip() + "\n", encoding="utf-8")
@@ -83,13 +91,15 @@ def build() -> list[Path]:
             f"- **Timing confidence:** {confidence}\n"
             f"- **Why this time:** {basis}\n"
             f"- **Video:** [Watch / download the Reel]({video_url})\n"
+            f"{cover_line}"
             f"- **Caption file:** [{txt_path.name}]({txt_path.name})\n\n"
             "## Instagram caption\n\n"
             f"{caption.strip()}\n\n"
             "## Before saving in Instagram\n\n"
             "1. Watch the complete video and check the facts/visuals.\n"
-            "2. Upload the MP4 in Instagram, paste the caption, and choose any licensed Instagram audio manually.\n"
-            "3. Use **Save draft** in Instagram, or its native scheduler if you decide to schedule it.\n\n"
+            "2. In Instagram, select **Edit cover** and choose the supplied portrait cover from your device.\n"
+            "3. Upload the MP4, paste the caption, and choose any licensed Instagram audio manually.\n"
+            "4. Use **Save draft** in Instagram, or its native scheduler if you decide to schedule it. For YouTube Shorts, use the same cover in YouTube Studio where custom Shorts thumbnails are available.\n\n"
             "> This is a review pack in the repository, not an Instagram in-app draft. "
             "Nothing is uploaded, scheduled, or published by this workflow.\n"
         )
