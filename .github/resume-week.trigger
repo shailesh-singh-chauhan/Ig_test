@@ -1,1 +1,2 @@
 Resume the saved content plan for the week beginning 2026-12-28. Complete the missing carousel, generate the matching 7 Shorts and one long-video script, commit and launch rendering. Do not publish anything.
+Retry the 2026-12-28 saved plan after the Gemini schema fix. Complete the missing carousel and generate its Shorts and long-video scripts, then render. No publishing.
