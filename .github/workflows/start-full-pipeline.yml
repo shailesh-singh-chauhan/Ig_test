@@ -1,0 +1,23 @@
+name: Start full content pipeline
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/start-full-pipeline.trigger"]
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  start:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[start-full-pipeline]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch weekly research, planning, writing and rendering
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run weekly-plan.yml --ref main
+      - name: Report handoff
+        run: echo "Started Weekly plan + write. That workflow will trigger Render content after the content batch is committed."
