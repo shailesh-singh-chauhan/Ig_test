@@ -1,6 +1,6 @@
-"""Weekly planner: trend signals -> Claude -> N topic ideas for the week.
+"""Weekly planner: trend signals -> configured API writer -> N topic ideas for the week.
 
-The writer (Gemini or Claude, see writer.py) can search the web so it can check anything the
+The writer (OpenAI, Claude or Gemini; see writer.py) can search the web to verify anything the
 free signals hint at (a new rail line, a festival date, a road closure).
 Output: content/plans/<week_of>.json
 """
