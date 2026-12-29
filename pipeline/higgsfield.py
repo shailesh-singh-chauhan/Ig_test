@@ -20,8 +20,6 @@ from .settings import ROOT, env
 API = "https://api.higgsfield.ai"
 GENERATED = ROOT / "media" / "generated"
 VIDEO_CACHE = ROOT / "media" / "cache" / "higgsfield"
-_RUN_GENERATIONS = 0
-_RUN_SPEND_USD = 0.0
 IMAGE_ENDPOINT = "meta/muse-image-2.0/text-to-image"
 VIDEO_ENDPOINT = "kling-video/v4.5-preview/image-to-video"
 
@@ -48,6 +46,30 @@ def _headers(idempotency_key: str | None = None) -> dict:
     return h
 
 
+def _usage_path() -> Path:
+    # GitHub keeps one workspace across the workflow's separate Python steps.
+    run_id = str(env("GITHUB_RUN_ID") or "local").replace("/", "_")
+    return VIDEO_CACHE / ("usage_" + run_id + ".json")
+
+
+def _usage() -> dict:
+    path = _usage_path()
+    if not path.exists():
+        return {"generations": 0, "spend_usd": 0.0}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return {"generations": int(data.get("generations", 0)),
+                "spend_usd": float(data.get("spend_usd", 0.0))}
+    except Exception:
+        raise HiggsfieldUnavailable("Could not read Higgsfield spend ledger; refusing to generate")
+
+
+def _save_usage(data: dict) -> None:
+    path = _usage_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2) + "\\n", encoding="utf-8")
+
+
 def _estimate(endpoint: str, payload: dict) -> float:
     r = requests.post(f"{API}/estimate/{endpoint}", json=payload, headers=_headers(), timeout=30)
     r.raise_for_status()
@@ -61,15 +83,15 @@ def _estimate(endpoint: str, payload: dict) -> float:
     max_jobs = int(env("HIGGSFIELD_MAX_GENERATIONS_PER_RUN") or "4")
     if cost > cap:
         raise HiggsfieldUnavailable("Estimated cost {:.3f} exceeds per-asset cap {:.2f}".format(cost, cap))
-    if _RUN_GENERATIONS >= max_jobs:
+    usage = _usage()
+    if usage["generations"] >= max_jobs:
         raise HiggsfieldUnavailable("Per-run generation limit reached ({})".format(max_jobs))
-    if _RUN_SPEND_USD + cost > run_cap:
-        raise HiggsfieldUnavailable("Estimated run spend {:.2f} exceeds run cap {:.2f}".format(_RUN_SPEND_USD + cost, run_cap))
+    if usage["spend_usd"] + cost > run_cap:
+        raise HiggsfieldUnavailable("Estimated run spend {:.2f} exceeds run cap {:.2f}".format(usage["spend_usd"] + cost, run_cap))
     return cost
 
 
 def _submit(endpoint: str, payload: dict) -> dict:
-    global _RUN_GENERATIONS, _RUN_SPEND_USD
     cost = _estimate(endpoint, payload)
     idem = str(uuid.uuid5(uuid.NAMESPACE_URL, endpoint + json.dumps(payload, sort_keys=True)))
     r = requests.post(f"{API}/{endpoint}", json=payload,
@@ -78,9 +100,11 @@ def _submit(endpoint: str, payload: dict) -> dict:
     data = r.json()
     if not data.get("request_id") or not data.get("status_url"):
         raise HiggsfieldUnavailable("Higgsfield did not return a request handle")
-    _RUN_GENERATIONS += 1
-    _RUN_SPEND_USD += cost
-    print("  Higgsfield request accepted; estimated {:.3f} (run total {:.3f})".format(cost, _RUN_SPEND_USD))
+    usage = _usage()
+    usage["generations"] += 1
+    usage["spend_usd"] += cost
+    _save_usage(usage)
+    print("  Higgsfield request accepted; estimated {:.3f} (workflow total {:.3f})".format(cost, usage["spend_usd"]))
     return data
 
 
