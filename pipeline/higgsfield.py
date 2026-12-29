@@ -67,7 +67,7 @@ def _usage() -> dict:
 def _save_usage(data: dict) -> None:
     path = _usage_path()
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 
 def _estimate(endpoint: str, payload: dict) -> float:
