@@ -5,8 +5,8 @@ YouTube [@ChalainGhoomne](https://youtube.com/@ChalainGhoomne)
 
 An automated pipeline for a Hinglish India-travel channel. Every week it plans topics, writes
 carousels, Shorts/Reels and one long YouTube video, renders them with the owner's own photos and
-clips, lists everything in a Google Sheet for approval, and posts what is approved. Everything
-runs on GitHub Actions and scheduled Claude tasks, so the laptop can stay off.
+clips, and prepares review packs in a Google Sheet. Reels get a caption, video preview and recommended
+posting time each morning. **Nothing is uploaded or published automatically.**
 
 **Setup guide (browser only):** [docs/SETUP.md](docs/SETUP.md).
 Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md).
@@ -15,8 +15,8 @@ Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not u
 media/inbox photos/clips ─► ingest ─► library ─┐
 trends + seasons ────────────────────────┼─► Claude writes the week (Mon) ─► render (Actions)
                                          │      carousels · Shorts · long video
-                                         └─► Google Sheet: pending → you set "approved"
-                                                ─► daily publish 18:30 IST ─► Instagram + YouTube
+                                         └─► Google Sheet + Reel review pack: pending → you review
+                                                ─► manually save as Instagram draft / schedule in app
                                                 ─► insights (Sun) ─► Claude summary ─► next week
 ```
 
@@ -26,17 +26,17 @@ trends + seasons ─────────────────────
 |---|---|---|
 | Daily 06:00 | Action *Ingest media* | Copies new photos/clips from `media/inbox` into `media/library` (EXIF/GPS removed) |
 | Mon 07:51 | Claude scheduled task | Describes new media, reads trends, writes the plan, 5 carousels, 7 Shorts and 1 long video in Hinglish (`CLAUDE.md`), pushes to `main` |
-| On push + daily 13:50 | Action *Render content* | Slides, Story frames, voice-over, music, video edit; queues everything as `pending` |
+| On push + daily 07:45 | Action *Render content* | Morning slides, Shorts/Reels, voice-over, music and video; creates Reel review packs with captions and suggested times |
 | Every 3 h | Action *Sheet sync* | Your Sheet edits (status, date, notes) → queue CSVs; new items → Sheet |
-| Every 30 min, 07:00–23:30 | Action *Daily publish* | At each format's slot from the posting schedule: carousel + Story, Short → YouTube + Reel, long video → YouTube (approved and due only) |
+| No automatic publisher | — | Publishing workflows are disabled; `approved` is an internal review status only |
 | Sun 06:30 | Action *Weekly insights* | Collects Instagram/YouTube stats, checks the Instagram token, then the **best-time agent** updates the posting schedule |
 | Sun 07:48 | Claude scheduled task | Writes `content/analytics/summary_<date>.md`, which shapes next week |
 
 **Your part:** open the [approval Sheet](https://docs.google.com/spreadsheets/d/1M4ljPa7UXkfgOZcpKWYWS4_aJUO1QcmjcVOyZrJmfeM)
-(Queue tab), watch/look via **Preview**, read **Your notes** (fact-check flags), set **Status** to
-`approved` or `rejected`, change **Post date** if you like. Nothing is posted without approval.
-Approve before the day's slot; a manual **Run workflow** on *Daily publish* posts approved items
-right away.
+(Queue tab), watch via **Preview**, open the **Draft pack** link for the caption and recommended time,
+read **Your notes** (fact-check flags), then set **Status** to `approved` or `rejected` for your own
+tracking. To put a Reel into Instagram, upload it in the app and choose **Save draft** or use Instagram's
+native scheduler yourself. The GitHub workflow does not upload, schedule or publish it.
 
 ## Posting times: the best-time agent
 
@@ -48,12 +48,11 @@ assumption for an Indian audience (evening peak) that fades out as real data arr
 schedule: `python run.py schedule`. Claude Code sub-agent for reviewing/explaining it:
 `.claude/agents/best-time-planner.md`.
 
-Starting schedule (IST, assumption until data comes in):
-
-| | Carousel | Reel / Short | Long video |
-|---|---|---|---|
-| Mon–Fri | 20:30 | 18:30 | (22:30) |
-| Sat–Sun | 20:30 | 11:00 | 18:30 (Sat) |
+The Sheet's **Recommended time (IST)** is calculated from this schedule for each item's planned date.
+The current model has only 2 followers and 4 recent posts in its sample, so its Reel timing is marked
+**low confidence** and is still mostly a general-audience assumption. Instagram's follower-online
+insight is not available until the account reaches 100 followers. Treat the slot as a starting point,
+not a guaranteed best time.
 
 ## What gets made
 
@@ -98,7 +97,7 @@ Story image (`story.png`): slide 1 as a card, "NEW POST" above, "Pura post profi
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | YouTube uploads (channel account) | set |
 | `DRIVE_REFRESH_TOKEN_1`, `DRIVE_REFRESH_TOKEN_2` | Drive folders + Sheet (personal accounts, read-only Drive) | set |
 | `GEMINI_API_KEY` | Free voice-over (and optional AI images) | set |
-| `IG_USER_ID`, `IG_ACCESS_TOKEN` | Instagram (Page token, never expires) | set |
+| `IG_USER_ID`, `IG_ACCESS_TOKEN` | Instagram insights / best-time analysis; publishing remains disabled | set |
 | `PIXABAY_API_KEY` | Better stock photos/clips | add when possible |
 | `UNSPLASH_ACCESS_KEY` | More stock photos | optional |
 | `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID` | Your cloned voice (~$6/month) | later |
@@ -161,8 +160,7 @@ The free Gemini voice quota covers a few videos a day, so a full week may take 2
 
 ## Known limits / next steps
 
-- YouTube uploads stay private until Google approves the API audit.
-- Only one *Daily publish* runs at a time (a second one waits), and each format posts at most once
-  per day on the schedule.
-- GitHub can start scheduled runs 5–30 minutes late.
+- No automatic publishing: `publish`, `short-publish` and `long-publish` commands fail closed unless `PUBLISHING_ENABLED=true` is explicitly set.
+- Instagram's official API cannot create a native in-app Draft or hold a Reel for a future time; the pipeline prepares a repository review pack instead.
+- The morning render is scheduled for 07:45 IST (after the 06:00 media-ingest window); GitHub can start scheduled runs late.
 - Planned: comment-reply drafts, fact-checker and Hinglish-editor sub-agents.
