@@ -33,8 +33,6 @@ jobs:
       DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
       DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
       DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
-      DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
-      DRIVE_AI_CLIPS_FOLDER_ID: ${{ secrets.DRIVE_AI_CLIPS_FOLDER_ID }}
       SHEET_ID: ${{ secrets.SHEET_ID }}
       AUTO_APPROVE: ${{ vars.AUTO_APPROVE }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -48,7 +46,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-core
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
-      - name: Fetch background music from your Drive music folder
+      - name: Optional Drive music sync (skips while Drive media is disconnected)
         run: python run.py music-sync || echo "music sync failed; rendering without new tracks"
       - name: Render new carousels
         if: success() || failure()
