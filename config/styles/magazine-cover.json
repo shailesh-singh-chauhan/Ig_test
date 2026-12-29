@@ -1,18 +1,59 @@
 {
   "slug": "magazine-cover",
-  "name": "Travel magazine",
-  "summary": "Editorial look: cream background, photo framed with margins, serif headline and italic captions like a print travel magazine.",
-  "why_trending": "Editorial, magazine-style carousels read as premium and get saved as reference; serif type and generous white space stand out in a feed of bold sans-serif slides.",
+  "name": "Field notes",
+  "summary": "Premium travel-journal editorial: warm paper, forest-green ink, restrained terracotta accents, generous margins, framed photography and literary serif headlines.",
+  "why_trending": "A calm, tactile editorial system makes destination guides feel like pages from a well-kept travel journal rather than generic social templates.",
   "sources": [],
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "grade": "clean_bright",
-  "palette": {"brightness": [0.4, 0.8], "saturation": [0.15, 0.55], "warmth": [-0.05, 0.2], "contrast": [0.12, 0.3]},
-  "prefer_light": ["morning", "clouds", "colonial", "church", "street", "view"],
-  "fonts": {"title": "Lora.ttf", "label": "Poppins-Regular.ttf", "body": "Lora-Italic.ttf"},
-  "colors": {"bg": "#f3efe7", "text": "#ffffff", "ink": "#16181d", "accent": "#9a5b2b"},
+  "palette": {
+    "brightness": [
+      0.38,
+      0.82
+    ],
+    "saturation": [
+      0.12,
+      0.48
+    ],
+    "warmth": [
+      -0.02,
+      0.22
+    ],
+    "contrast": [
+      0.1,
+      0.28
+    ]
+  },
+  "prefer_light": [
+    "morning",
+    "golden hour",
+    "market",
+    "heritage",
+    "architecture",
+    "street",
+    "coast",
+    "village",
+    "cafe",
+    "landscape"
+  ],
+  "fonts": {
+    "title": "Lora.ttf",
+    "label": "Poppins-Medium.ttf",
+    "body": "Lora-Italic.ttf"
+  },
+  "colors": {
+    "bg": "#F3EFE5",
+    "text": "#F8F5ED",
+    "ink": "#203C34",
+    "accent": "#B96F4E"
+  },
   "uppercase_titles": false,
-  "cover": "framed_magazine", "slide": "framed", "cta": "solid_text", "label": "under_photo",
-  "min_slides": 6, "max_slides": 9,
-  "use_for": "Heritage towns, architecture, 'a weekend in ...', slow-travel guides.",
-  "avoid": "Dark night photos."
+  "cover": "framed_magazine",
+  "slide": "framed",
+  "cta": "solid_text",
+  "label": "under_photo",
+  "min_slides": 6,
+  "max_slides": 9,
+  "use_for": "All-purpose destination diaries, slow travel, heritage towns, road trips, practical itineraries and photo-led guides.",
+  "avoid": "Very dark night-only photo sets; use cinematic-title for those."
 }
