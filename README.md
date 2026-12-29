@@ -9,10 +9,10 @@ clips, lists everything in a Google Sheet for approval, and posts what is approv
 runs on GitHub Actions and scheduled Claude tasks, so the laptop can stay off.
 
 **Setup guide (browser only):** [docs/SETUP.md](docs/SETUP.md).
-Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used).
+Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md).
 
 ```
-Drive photos/clips ─► ingest ─► library ─┐
+media/inbox photos/clips ─► ingest ─► library ─┐
 trends + seasons ────────────────────────┼─► Claude writes the week (Mon) ─► render (Actions)
                                          │      carousels · Shorts · long video
                                          └─► Google Sheet: pending → you set "approved"
@@ -24,7 +24,7 @@ trends + seasons ─────────────────────
 
 | When (IST) | Who | What |
 |---|---|---|
-| Daily 06:00 | Action *Ingest media* | Copies new photos/clips from the Drive folders into `media/library` (EXIF/GPS removed) |
+| Daily 06:00 | Action *Ingest media* | Copies new photos/clips from `media/inbox` into `media/library` (EXIF/GPS removed) |
 | Mon 07:51 | Claude scheduled task | Describes new media, reads trends, writes the plan, 5 carousels, 7 Shorts and 1 long video in Hinglish (`CLAUDE.md`), pushes to `main` |
 | On push + daily 13:50 | Action *Render content* | Slides, Story frames, voice-over, music, video edit; queues everything as `pending` |
 | Every 3 h | Action *Sheet sync* | Your Sheet edits (status, date, notes) → queue CSVs; new items → Sheet |
