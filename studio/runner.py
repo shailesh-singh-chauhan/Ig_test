@@ -98,11 +98,11 @@ class WorkflowRunner:
                         result.validate()
                         if not result.success:
                             raise RuntimeError(result.error or "Agent failed")
-                        if result.cost_usd > estimate and definition.may_incur_cost:
-                            raise RuntimeError("Actual cost exceeded approved estimate; reconcile provider billing.")
                         record.output = result.output
                         record.cost_usd = result.cost_usd
                         workflow.total_cost_usd += result.cost_usd
+                        if result.cost_usd > estimate and definition.may_incur_cost:
+                            raise RuntimeError("Actual cost exceeded approved estimate; reconcile provider billing.")
                         record.status = TaskStatus.SUCCEEDED
                         record.error = None
                         break
