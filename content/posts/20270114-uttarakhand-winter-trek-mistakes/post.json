@@ -1,0 +1,128 @@
+{
+  "slug": "uttarakhand-winter-trek-mistakes",
+  "pillar": "mistakes",
+  "hook": "Uttarakhand Winter Trek: 4 Mistakes To Avoid",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Uttarakhand Winter Trek: 4 Mistakes To Avoid",
+      "body": "Kedarkantha ya Kuari Pass ja rahe ho? Yeh mat bhoolna.",
+      "bullets": [],
+      "tag": "TREK GUIDE",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": "Kedarkantha winter trek snow peak",
+      "photo_id_2": null,
+      "stock_query_2": null
+    },
+    {
+      "kind": "content",
+      "title": "Mistake 1: Wearing One Heavy Jacket",
+      "body": "Trekking ke waqt sweating hoti hai. Heavy jacket skin par sweat freeze kar deti hai.",
+      "bullets": [
+        "Base layer: Synthetic thermal without cotton",
+        "Mid layer: Fleece jacket for insulation",
+        "Outer layer: Windproof waterproof jacket"
+      ],
+      "tag": "LAYERING",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": "Himalayan trekker snow jacket layering",
+      "photo_id_2": null,
+      "stock_query_2": null
+    },
+    {
+      "kind": "content",
+      "title": "Mistake 2: Buying Gear Instead Of Renting",
+      "body": "Naya khareedne ki zaroorat nahi hai. Basecamps aur Rishikesh mein cheap rentals milte hain.",
+      "bullets": [
+        "Microspikes rent for 100-150 per day",
+        "Gaiters rent for 50-80 per day at basecamps",
+        "Check rubber grip flexibility before renting"
+      ],
+      "tag": "GEAR HACK",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": "Trekking poles and microspikes snow",
+      "photo_id_2": null,
+      "stock_query_2": null
+    },
+    {
+      "kind": "content",
+      "title": "Mistake 3: Phone In Outer Pocket",
+      "body": "Sub-zero temperatures battery instant drain kar dete hain. Phone dead ho jaayega.",
+      "bullets": [
+        "Keep phone in inner pocket near body heat",
+        "Wrap power bank inside sleeping bag at night",
+        "Keep flight mode ON while walking"
+      ],
+      "tag": "BATTERY HACK",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": "Power bank cold weather camp tent snow",
+      "photo_id_2": null,
+      "stock_query_2": null
+    },
+    {
+      "kind": "content",
+      "title": "Mistake 4: Skipping Water In Cold Weather",
+      "body": "Thand mein pyaas nahi lagti par dry cold air body ko fast dehydrate karti hai.",
+      "bullets": [
+        "Cold air dehydrates body faster than summer",
+        "Carry insulated flask for lukewarm water",
+        "Add ORS packets to prevent altitude sickness"
+      ],
+      "tag": "HYDRATION",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": "Thermos bottle snow mountain trekker",
+      "photo_id_2": null,
+      "stock_query_2": null
+    },
+    {
+      "kind": "cta",
+      "title": "Save This For Your Winter Trip",
+      "body": "Trek plan kar rahe ho? @chalain.ghoomne ko follow karo real tips ke liye. Konsa trek ja rahe ho is winter?",
+      "bullets": [
+        "Share with your trek gang",
+        "Save for quick packing checklist"
+      ],
+      "tag": "CHALAIN GHOOMNE",
+      "photo_id": null,
+      "ai_image_prompt": null,
+      "stock_query": "Trekkers sitting in snow mountains sunlight",
+      "photo_id_2": null,
+      "stock_query_2": null
+    }
+  ],
+  "caption": "Uttarakhand Winter Trek: 4 Mistakes To Avoid\n\nPahadon mein snow season full swing mein hai. Kedarkantha, Kuari Pass aur Dayara Bugyal par frostbite aur equipment failures simple mistakes ki wajah se hote hain.\n\nCotton t-shirts bilkul mat pehna kyunki sweat absorb karke temperature drop hote hi severe cold stroke de sakti hain. Rent gear from Tapovan Rishikesh or basecamps like Sankri/Joshimath instead of spending 3k-4k on new microspikes.\n\nAlways drink water every 30 minutes even if not thirsty. Dehydration increases chances of acute mountain sickness (AMS) significantly at higher altitudes.\n\nSave this post for your winter trip and share with your trekking partner!",
+  "hashtags": [
+    "#indiatravel",
+    "#incredibleindia",
+    "#travelindia",
+    "#uttarakhandtourism",
+    "#kedarkantha",
+    "#kuaripass",
+    "#dayarabugyal",
+    "#wintertrek",
+    "#uttarakhandtraildiaries",
+    "#trekindia",
+    "#himalayantrek",
+    "#snowtrek",
+    "#rishikesh",
+    "#trekkinggear",
+    "#himalayas",
+    "#trekkersofindia",
+    "#uttarakhanddiaries",
+    "#travelhacks"
+  ],
+  "alt_text": "A guide showing four common winter trekking mistakes in Uttarakhand like bad layering, buying expensive gear, battery drain, and dehydration, with practical solutions.",
+  "photo_query": "Winter snow trek Uttarakhand",
+  "fact_check_notes": "Gear rental costs in Rishikesh/Sankri/Joshimath range between INR 50 to 150 per day depending on condition. Verify weather windows and trail permits before travel as snow closures occur frequently in January.",
+  "layout": "guide",
+  "style": null,
+  "cover_word": null,
+  "cover_words": [],
+  "cover_photo_ids": [],
+  "cover_stock_queries": []
+}

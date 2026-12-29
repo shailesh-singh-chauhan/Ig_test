@@ -1,0 +1,145 @@
+{
+  "slug": "20270104-narkanda-winter-3-days-plan",
+  "format": "short",
+  "title": "Delhi Se Narkanda: 3 Din Ka Snow Plan Under ₹8,000",
+  "logline": "For budget travellers wanting a 3-day snow trip from Delhi to Narkanda while bypassing Shimla traffic completely.",
+  "beats": [
+    {
+      "role": "hook",
+      "chapter": null,
+      "narration": "शिमला छोड़ो! सिर्फ आठ हजार में नारकंडा का स्नो प्लान देख लो।",
+      "onscreen": "शिमला छोड़ो, नारकंडा चलो",
+      "tag": "HOOK",
+      "emphasis": [
+        "आठ हजार",
+        "नारकंडा"
+      ],
+      "visuals": [
+        {
+          "media_id": "m_0c800081b4",
+          "query": null,
+          "ai_image_prompt": null,
+          "prefer": "any",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "नारकंडा"
+        }
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "setup",
+      "chapter": null,
+      "narration": "दिल्ली से सीधे एचआरटीसी बस पकड़ो या शिमला बाईपास करके नारकंडा पहुंचो।",
+      "onscreen": "दिल्ली से रूट",
+      "tag": "ROUTE",
+      "emphasis": [
+        "दिल्ली",
+        "नारकंडा"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Himachal winding road winter",
+          "ai_image_prompt": null,
+          "prefer": "any",
+          "route": [
+            "Delhi",
+            "Shimla, Himachal Pradesh",
+            "Narkanda, Himachal Pradesh"
+          ],
+          "route_mode": "road",
+          "anchor": "नारकंडा"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": null,
+      "narration": "होटल का खर्चा बारह सौ रुपये प्रति रात है और लोकल खाना चार सौ रुपये में मिल जाएगा।",
+      "onscreen": "रहना और खाना",
+      "tag": "COSTS",
+      "emphasis": [
+        "बारह सौ",
+        "चार सौ"
+      ],
+      "visuals": [
+        {
+          "media_id": "m_10ed8a994f",
+          "query": null,
+          "ai_image_prompt": null,
+          "prefer": "any",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "बारह सौ"
+        }
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "payoff",
+      "chapter": null,
+      "narration": "हाटू पीक पर बर्फ मिलेगी और भीड़ बिल्कुल नहीं होगी।",
+      "onscreen": "हाटू पीक स्नो",
+      "tag": "VIEW",
+      "emphasis": [
+        "हाटू पीक",
+        "बर्फ"
+      ],
+      "visuals": [
+        {
+          "media_id": "m_310f676027",
+          "query": "Hatu Peak Narkanda snow winter",
+          "ai_image_prompt": null,
+          "prefer": "any",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "हाटू पीक"
+        }
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "cta",
+      "chapter": null,
+      "narration": "पूरा दिन का हिसाब कैप्शन में है। सेव कर लो?",
+      "onscreen": "कैप्शन देखो",
+      "tag": "SAVE",
+      "emphasis": [
+        "कैप्शन",
+        "सेव"
+      ],
+      "visuals": [
+        {
+          "media_id": "m_42c88dc7a4",
+          "query": null,
+          "ai_image_prompt": null,
+          "prefer": "any",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "कैप्शन"
+        }
+      ],
+      "energy": "mid"
+    }
+  ],
+  "music": null,
+  "yt_description": "Delhi se Narkanda 3-day winter itinerary under Rs 8,000. Skip Shimla traffic, take the HRTC bus, stay cheap, and head straight to Hatu Peak for snow.\n\nFull guide and day-wise breakdown available on @chalain.ghoomne.",
+  "tags": [
+    "narkanda winter trip",
+    "delhi to narkanda budget",
+    "himachal snow trip",
+    "hatu peak winter",
+    "skip shimla traffic"
+  ],
+  "hashtags": [
+    "#Narkanda",
+    "#HimachalPradesh",
+    "#WinterTravel"
+  ],
+  "ig_caption": "Shimla ka traffic chordho, seedha Narkanda chalo! Yeh raha 3 din ka poora snow plan 8,000 ke andar.\n\nDay 1: Delhi se evening HRTC bus lo Kashmiri Gate se (approx ₹700). Subah Narkanda pahuncho.\nDay 2: Hatu Peak trek karo, wahan full snow milegi bina kisi bheed ke. Stay: ₹1,200 per night local homestay.\nDay 3: Local market explore karke wapas Delhi.\n\nTotal budget roughly ₹7,000 - ₹8,000 banega agar public transport use karo toh. Save this reel for your next weekend snow plan!\n\nCheck out our full detailed guide linked in related posts.",
+  "thumbnail_text": "NARKANDA UNDER ₹8K",
+  "fact_check_notes": "HRTC bus fares from Delhi to Narkanda range between ₹650-₹800 depending on bus type. Budget homestay in Narkanda ranges from ₹1000-₹1500 per night in winter.",
+  "related_post": "20270108-narkanda-winter-3-days-plan"
+}

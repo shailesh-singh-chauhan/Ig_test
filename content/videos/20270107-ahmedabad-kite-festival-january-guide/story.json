@@ -1,0 +1,193 @@
+{
+  "slug": "20270107-ahmedabad-kite-festival-january-guide",
+  "format": "short",
+  "title": "January Mein Ahmedabad: Uttarayan Kite Festival 2 Din Plan",
+  "logline": "For travellers planning a January trip to Ahmedabad, this guide shows exact rooftop festival spots and night food circuits for Uttarayan.",
+  "beats": [
+    {
+      "role": "hook",
+      "chapter": null,
+      "narration": "जनवरी में अहमदाबाद आ रहे हो?",
+      "onscreen": "January Mein Ahmedabad",
+      "tag": "HOOK",
+      "emphasis": [
+        "जनवरी",
+        "अहमदाबाद"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Ahmedabad old city skyline aerial view",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "अहमदाबाद"
+        }
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "promise",
+      "chapter": null,
+      "narration": "दो दिन में ओल्ड सिटी की छतों से पतंगबाजी और नाइट मार्केट का पूरा मजा लो।",
+      "onscreen": "2 Days Uttarayan Plan",
+      "tag": "PROMISE",
+      "emphasis": [
+        "दो दिन",
+        "नाइट मार्केट"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "people flying kites on rooftop Ahmedabad",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "दो दिन"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "setup",
+      "chapter": null,
+      "narration": "सुबह सुबह सीधे पहुंचो कालूपुर पतंग मार्केट।",
+      "onscreen": "Day One: Kite Market",
+      "tag": "DAY 1",
+      "emphasis": [
+        "सुबह",
+        "पतंग मार्केट"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "man selling colorful kites in market India",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": [
+            "Ahmedabad Railway Station",
+            "Kalupur",
+            "Manek Chowk"
+          ],
+          "route_mode": "road",
+          "anchor": "पतंग मार्केट"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": null,
+      "narration": "फिर पुरानी पोल की छतों पर जाओ जहाँ एंट्री का खर्च तीन सौ से पांच सौ रुपये है।",
+      "onscreen": "Rooftop Entry 300-500 INR",
+      "tag": "COST",
+      "emphasis": [
+        "तीन सौ",
+        "रुपये"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "heritage pol house Ahmedabad old city",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "पुरानी पोल"
+        }
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "tension",
+      "chapter": null,
+      "narration": "ध्यान रहे, चौदह और पंद्रह जनवरी को गाड़ियां बंद होती हैं, इसलिए पैदल चलो।",
+      "onscreen": "Walk During Festival",
+      "tag": "TIP",
+      "emphasis": [
+        "चौदह",
+        "पंद्रह जनवरी"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "crowded narrow street old city India",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "चौदह"
+        }
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "payoff",
+      "chapter": null,
+      "narration": "रात को मानेक चौक जाकर मलाई मक्खन और फलूदा जरूर ट्राई करना।",
+      "onscreen": "Manek Chowk Food",
+      "tag": "FOOD",
+      "emphasis": [
+        "मानेक चौक",
+        "मलाई मक्खन"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "night street food market India crowded",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "मानेक चौक"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "cta",
+      "chapter": null,
+      "narration": "इस बार उत्तरायण में कौन सी छत पर जा रहे हो? कैप्शन में पूरा गाइड चेक करो।",
+      "onscreen": "Check Caption for Guide",
+      "tag": "CTA",
+      "emphasis": [
+        "उत्तरायण",
+        "कैप्शन"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "kite flying festival India colorful sky",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "उत्तरायण"
+        }
+      ],
+      "energy": "high"
+    }
+  ],
+  "music": null,
+  "yt_description": "Planning to visit Ahmedabad for Uttarayan in mid-January? This 2-day guide covers the best rooftop viewpoints in the heritage pols, exact kite market locations, and the Manek Chowk night food circuit. Make sure to walk during peak festival days on January 14th and 15th as vehicle access is restricted in the old city. Rooftop entry ranges from 300 to 500 INR. Check the full carousel guide linked in our posts for more details.",
+  "tags": [
+    "Ahmedabad travel guide",
+    "Uttarayan festival",
+    "International Kite Festival Ahmedabad",
+    "January travel India",
+    "Manek Chowk food"
+  ],
+  "hashtags": [
+    "#Ahmedabad",
+    "#Uttarayan",
+    "#KiteFestival",
+    "#IndiaTravel",
+    "#JanuaryTrip"
+  ],
+  "ig_caption": "Uttarayan mein Ahmedabad jaana hai? Toh suno, 14-15 January ko Old City ki galiyon mein gaadi nahi chalti, toh pehle se taiyaari rakhna. Day 1: Subah Kalupur kite market jao, fir kisi heritage pol ki rooftop par 300-500 INR dekar entry lo. Day 2: Raat ko Manek Chowk mein malai makhan aur falooda try karo. Full details check the carousel on our profile. Save this reel for your Jan trip!",
+  "thumbnail_text": "AHMEDABAD IN JANUARY",
+  "fact_check_notes": "Uttarayan takes place annually on January 14-15. Old city vehicular traffic is severely restricted during the festival days, requiring walking. Rooftop entry fees range from 300 to 500 INR depending on the location in the pols.",
+  "related_post": "20270112-ahmedabad-kite-festival-january-guide"
+}

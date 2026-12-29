@@ -1,0 +1,144 @@
+{
+  "slug": "20270109-narkanda-winter-3-days-plan",
+  "format": "short",
+  "title": "Delhi Se Narkanda: 3 Din Ka Snow Plan Under ₹8,000",
+  "logline": "Skip Shimla traffic and plan a three day winter snow trip to Narkanda and Hatu Peak under 8000 rupees.",
+  "beats": [
+    {
+      "role": "hook",
+      "chapter": null,
+      "narration": "शिमला का ट्रैफिक छोड़ो! नर्कंडा का बर्फ वाला प्लान देख लो।",
+      "onscreen": "शिमला का ट्रैफिक छोड़ो",
+      "tag": "PLAN",
+      "emphasis": [
+        "शिमला",
+        "नर्कंडा"
+      ],
+      "visuals": [
+        {
+          "media_id": "m_310f676027",
+          "query": null,
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": null
+        }
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "journey",
+      "chapter": null,
+      "narration": "दिल्ली से सीधे एचआरटीसी बस पकड़ो जो नर्कंडा दस घंटे में पहुंचा देगी।",
+      "onscreen": "दिल्ली से नर्कंडा बस",
+      "tag": "ROUTE",
+      "emphasis": [
+        "दिल्ली",
+        "नर्कंडा",
+        "दस घंटे"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": null,
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": [
+            "New Delhi",
+            "Shimla",
+            "Narkanda, Himachal Pradesh"
+          ],
+          "route_mode": "road",
+          "anchor": "दिल्ली से सीधे एचआरटीसी बस पकड़ो"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": null,
+      "narration": "यहाँ होटल और होमस्टे एक हजार से पंद्रह सौ रुपये प्रति रात में आसानी से मिल जाते हैं।",
+      "onscreen": "स्टे ₹1000 से शुरू",
+      "tag": "COST",
+      "emphasis": [
+        "पंद्रह सौ रुपये"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Himachal winter homestay room",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": null
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": null,
+      "narration": "हाटू पीक तक छह किलोमीटर की ट्रेकिंग या कैब करके पहुंचो जहाँ चारों तरफ बर्फ मिलेगी।",
+      "onscreen": "हाटू पीक स्नो पॉइंट",
+      "tag": "HATU PEAK",
+      "emphasis": [
+        "हाटू पीक",
+        "बर्फ"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Hatu Peak Narkanda snow",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": null
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "cta",
+      "chapter": null,
+      "narration": "पूरा खर्चा आठ हजार से कम आएगा। डिटेल कैप्शन में है, सेव कर लो!",
+      "onscreen": "खर्चा ₹8000 से कम",
+      "tag": "BUDGET",
+      "emphasis": [
+        "आठ हजार"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Himachal winter road snow mountains",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": null
+        }
+      ],
+      "energy": "high"
+    }
+  ],
+  "music": null,
+  "yt_description": "Delhi se Narkanda 3 din ka winter snow plan under 8000 rupees. Skip Shimla traffic, take HRTC bus, explore Hatu Peak snow, and stay cheap. Complete breakdown inside. Check related post for more details.",
+  "tags": [
+    "Narkanda winter trip",
+    "Himachal snow itinerary",
+    "Delhi to Narkanda budget",
+    "Hatu Peak snow"
+  ],
+  "hashtags": [
+    "#Narkanda",
+    "#Himachal",
+    "#WinterTrip",
+    "#Snow"
+  ],
+  "ig_caption": "Delhi se Narkanda: 3 din ka snow plan under ₹8,000.\n\nSkip Shimla Mall Road ka bheed aur traffic. Yeh raha exact plan:\n1. Day 1: Delhi se evening HRTC bus lo, next morning Narkanda pahuncho. Cost: ₹800 - ₹1,000.\n2. Day 2: Hatu Peak ke liye local cab ya trek karo (6 km). Full snow views bina kisi crowd ke.\n3. Stay: Local homestays easily ₹1,000 - ₹1,500 per night mil jaate hain.\n\nTotal budget easily 8k ke andar ho jaayega. Full details ke liye related post dekho aur save karlo!\n\n#narkanda #himachal #wintertrip #snow",
+  "thumbnail_text": "NARKANDA UNDER ₹8K",
+  "fact_check_notes": "HRTC bus timings from Delhi to Narkanda are regular via Shimla or Rampur route. Accommodation prices around ₹1,000-1,500 are standard for off-season/budget stays in Narkanda. Distance from Narkanda to Hatu Peak is approx 7-8 km.",
+  "related_post": "20270108-narkanda-winter-3-days-plan"
+}

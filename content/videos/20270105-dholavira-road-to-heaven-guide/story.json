@@ -1,0 +1,146 @@
+{
+  "slug": "20270105-dholavira-road-to-heaven-guide",
+  "format": "short",
+  "title": "Dholavira aur Road to Heaven: 2 Days in Kutch Without the Crowds",
+  "logline": "Plan a 2-day offbeat trip to Dholavira and the Road to Heaven with exact Bhuj taxi rates and local homestay pricing.",
+  "beats": [
+    {
+      "role": "hook",
+      "chapter": null,
+      "narration": "धोर्डो की भीड़ छोड़ो! कच्छ में सीधे ढोलावीरा आ जाओ।",
+      "onscreen": "धोर्डो छोड़ो, ढोलावीरा जाओ!",
+      "tag": "OFFBEAT",
+      "emphasis": [
+        "धोर्डो",
+        "ढोलावीरा"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Rann of Kutch salt desert aerial view",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "धोर्डो"
+        }
+      ],
+      "energy": "high"
+    },
+    {
+      "role": "promise",
+      "chapter": null,
+      "narration": "सिर्फ चार हजार रुपये में रोड टू हेवन और चार हजार साल पुराने हड़प्पा खंडर घूम सकते हो।",
+      "onscreen": "₹4,000 में 2 दिन",
+      "tag": "BUDGET",
+      "emphasis": [
+        "चार हजार रुपये",
+        "हड़प्पा"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Road to Heaven Kutch straight highway salt flats",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "रोड टू हेवन"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "journey",
+      "chapter": null,
+      "narration": "भुज से कैब का खर्चा छह से आठ हजार है, तो दोस्तों के साथ रोड ट्रिप प्लान करो।",
+      "onscreen": "भुज से ढोलावीरा रूट",
+      "tag": "ROUTE",
+      "emphasis": [
+        "भुज",
+        "छह से आठ हजार"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Car driving on straight road salt flats India",
+          "ai_image_prompt": null,
+          "prefer": "video",
+          "route": [
+            "Bhuj",
+            "Khavda",
+            "Dholavira"
+          ],
+          "route_mode": "road",
+          "anchor": "भुज"
+        }
+      ],
+      "energy": "mid"
+    },
+    {
+      "role": "detail",
+      "chapter": null,
+      "narration": "रात को लोकल होमस्टे बारह सौ रुपये में मिल जाएगा, जिसमें घर का बना खाना भी मिलेगा।",
+      "onscreen": "होमस्टे ₹1200",
+      "tag": "STAY",
+      "emphasis": [
+        "बारह सौ रुपये"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Traditional Kutchi mud house village Gujarat",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "होमस्टे"
+        }
+      ],
+      "energy": "low"
+    },
+    {
+      "role": "cta",
+      "chapter": null,
+      "narration": "जनवरी में कच्छ जाने का प्लान है? पूरा बजट और इटिनररी नीचे कैप्शन में चेक करो।",
+      "onscreen": "कैप्शन देखो!",
+      "tag": "PLAN",
+      "emphasis": [
+        "जनवरी",
+        "कैप्शन"
+      ],
+      "visuals": [
+        {
+          "media_id": null,
+          "query": "Dholavira Harappan site ruins Gujarat",
+          "ai_image_prompt": null,
+          "prefer": "photo",
+          "route": null,
+          "route_mode": "road",
+          "anchor": "कैप्शन"
+        }
+      ],
+      "energy": "high"
+    }
+  ],
+  "music": null,
+  "yt_description": "Skip crowded Dhordo and head to Dholavira and the Road to Heaven this January. Here is your exact 2-day budget breakdown, Bhuj taxi rates, and local homestay pricing.\n\nCheck the full guide linked below and read our detailed carousel post for day-by-day plans.\n\n#Dholavira #RannOfKutch #RoadToHeaven #GujaratTourism #OffbeatIndia",
+  "tags": [
+    "Dholavira",
+    "Road to Heaven",
+    "Rann of Kutch",
+    "Bhuj taxi fare",
+    "Gujarat offbeat travel",
+    "Kutch in January"
+  ],
+  "hashtags": [
+    "#Dholavira",
+    "#RoadToHeaven",
+    "#Kutch",
+    "#OffbeatTravel"
+  ],
+  "ig_caption": "Dhordo mein bheed se thak gaye ho? Toh seedha Dholavira niklo. January mein Rann of Kutch ka asli maza yahi hai.\n\nBudget breakdown for 2 days:\n- Cab from Bhuj: INR 6,000 - 8,000 (best split among 3-4 friends)\n- Local Homestay: INR 1,200 per night including home-cooked meals\n- Entry tickets & snacks: INR 800\n\nTotal roughly under INR 4,000 per person if travelling in a group. Check out the related carousel post for the complete day-by-day itinerary.\n\nSave this for your next Gujarat road trip.",
+  "thumbnail_text": "DHOLAVIRA FOR ₹4K",
+  "fact_check_notes": "Bhuj to Dholavira cab rates range between 6000 to 8000 INR depending on the season (peak in January). Homestays in Dholavira village/Pav Gadh area generally charge 1000-1500 INR per night.",
+  "related_post": "20270110-dholavira-road-to-heaven-guide"
+}
