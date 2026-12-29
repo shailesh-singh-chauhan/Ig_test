@@ -40,7 +40,7 @@ jobs:
       DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
       DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
       DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
-      SHEET_ID: ${{ secrets.SHEET_ID }}
+      SHEET_ID: ${{ secrets.SHEET_ID || vars.SHEET_ID || '1M4ljPa7UXkfgOZcpKWYWS4_aJUO1QcmjcVOyZrJmfeM' }}
       AUTO_APPROVE: ${{ vars.AUTO_APPROVE }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -111,6 +111,7 @@ jobs:
         if: success() || failure()
         run: python run.py sheet-sync
       - name: Commit slides, queues and media usage
+        id: commit_queue
         if: success() || failure()
         run: |
           git config user.name "ig-bot"
@@ -119,7 +120,7 @@ jobs:
           git diff --cached --quiet || git commit -m "render: $(date -u +%F)"
           git pull --rebase --autostash && git push
       - name: Send WhatsApp notification when new Reels or carousels are ready
-        if: success()
+        if: always() && steps.commit_queue.outcome == 'success'
         run: python run.py whatsapp-review-notify
       - name: Tell me what's waiting for approval
         if: success() || failure()
