@@ -1016,8 +1016,7 @@ def _render_one_story(sid, allow_silent=False, offline=False, quiet=False):
         print(f"{sid} NOT queued, quality too low: " + "; ".join(weak))
         return None
     out = editor.render(edl, story_dir(sid) / f"{sid}.mp4", progress=not quiet)
-    if s.format == "long":
-        editor.thumbnail(s, edl, out, story_dir(sid) / f"{sid}_thumb.jpg")
+    editor.thumbnail(s, edl, out, story_dir(sid) / f"{sid}_thumb.jpg")
     print(f"rendered {out.name} ({edl['total']:.0f} s, {out.stat().st_size / 1e6:.1f} MB){' SILENT preview' if edl['silent'] else ''}")
     return s, edl
 
