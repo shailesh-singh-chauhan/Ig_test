@@ -163,7 +163,7 @@ def render_html(car: Carousel, pid: str) -> list[Path]:
         p.write_text(html, encoding="utf-8")
         paths.append(p)
     if any_ai:
-        (d / ".ai_generated").write_text("This post contains AI-generated illustration(s).\\n", encoding="utf-8")
+        (d / ".ai_generated").write_text("This post contains AI-generated illustration(s).\n", encoding="utf-8")
     else:
         (d / ".ai_generated").unlink(missing_ok=True)
     return paths
