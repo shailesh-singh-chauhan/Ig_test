@@ -243,6 +243,7 @@ def reconcile() -> dict:
     queue_map = _queues()
     state = {kind: queue.all_rows() for kind, queue in queue_map.items()}
     before = {kind: len(rows) for kind, rows in state.items()}
+    original_ids = {kind: {row["id"] for row in rows} for kind, rows in state.items()}
     matched_by_id = 0
     matched_by_title = 0
     imported = 0
@@ -293,11 +294,10 @@ def reconcile() -> dict:
         kind: [row for row in rows if row.get("ig_media_id") or row.get("yt_video_id")]
         for kind, rows in state.items()
     }
-    removed = {kind: before[kind] - sum(1 for row in kept[kind] if not row["id"].startswith("external-"))
-               for kind in before}
-    removed = {kind: max(0, before[kind] - sum(1 for row in kept[kind] if row in state[kind] and not row["id"].startswith("external-"))
-                          - sum(1 for row in state[kind] if row["id"].startswith("external-") and row in kept[kind]))
-               for kind in before}
+    removed = {
+        kind: before[kind] - sum(1 for row in kept[kind] if row["id"] in original_ids[kind])
+        for kind in before
+    }
 
     # Archive the old Queue tab first. If backup creation fails, do not rewrite anything.
     archive_tab = sheet.archive_current_queue()
@@ -316,9 +316,7 @@ def reconcile() -> dict:
         "matched_by_platform_id": matched_by_id,
         "matched_by_title": matched_by_title,
         "imported_from_social_platforms": imported,
-        "removed_from_source_queues": {kind: max(0, before[kind] - len(kept[kind]) + sum(
-            1 for row in kept[kind] if row["id"].startswith("external-")
-        )) for kind in before},
+        "removed_from_source_queues": removed,
         "retained_in_queue_and_sheet": {kind: len(rows) for kind, rows in kept.items()},
         "inventory": inventory_report,
     }
