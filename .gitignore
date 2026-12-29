@@ -25,3 +25,6 @@ content/shorts/demo-*/
 # background music comes from your Drive music folder at render time (licences: never commit)
 media/music/*
 !media/music/README.txt
+
+# Transient per-run notification manifests (never commit)
+.run_artifacts/
