@@ -188,6 +188,7 @@ class Picker:
 
     def __init__(self, style: StyleSpec):
         self.style, self.used, self.hashes, self.credits = style, set(), [], []
+        self.ai_generated = False
 
     def library(self, pid: str | None) -> Path | None:
         from . import library
@@ -224,6 +225,17 @@ class Picker:
             if s > best_s:
                 best, best_s = (a, p, f), s
         if not best:
+            # Styled layouts also get an illustrated fallback when the licensed search is empty.
+            from . import aiimage
+            generated = aiimage.try_generate(
+                f"Editorial travel illustration inspired by {query}; generic scenery, not an exact depiction of a real landmark",
+                "4:5",
+            )
+            if generated:
+                self.ai_generated = True
+                self.credits.append(f"AI-generated illustration: {query}")
+                self.hashes.append(features(generated)["dhash"])
+                return generated
             return None
         a, p, f = best
         self.used.add(a.key)
@@ -452,7 +464,8 @@ def render(car, d: Path) -> list[Path]:
     handle = str(load_brand().get("handle", "")).strip()
     pick = Picker(st)
     slides = car.slides
-    paths = [pick.get(s.photo_id, s.stock_query) for s in slides]
+    paths = [pick.get(s.photo_id, s.stock_query or (car.photo_query if s.kind in ("cover", "cta", "photo") else None))
+             for s in slides]
     pool = [p for p in paths if p]
     if not pool:
         raise RuntimeError(f"{car.slug}: no photos found (library ids or stock queries)")
@@ -513,4 +526,9 @@ def render(car, d: Path) -> list[Path]:
     cf = d / "photo_credit.txt"
     if pick.credits:
         cf.write_text("\n".join(dict.fromkeys(pick.credits)) + "\n", encoding="utf-8")
+    marker = d / ".ai_generated"
+    if pick.ai_generated:
+        marker.write_text("This post contains AI-generated illustration(s).\n", encoding="utf-8")
+    else:
+        marker.unlink(missing_ok=True)
     return out
