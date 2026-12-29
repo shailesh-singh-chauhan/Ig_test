@@ -38,7 +38,7 @@ private originals out of GitHub.
 After Step 3, run **Actions → Set up approval Sheet (run once) → Run workflow**. It creates
 **Chalain Ghoomne – Content** in your Google account with a Status dropdown. Find it in Google
 Drive / Sheets. Change **Status** (pending / approved / rejected), **Post date** (e.g. 25/12/2026)
-or **Your notes**; changes are picked up every 3 hours and right before posting.
+or **Your notes**; changes are picked up every 3 hours.
 
 ## Step 3: Google login (YouTube + Drive + Sheet), one time
 
