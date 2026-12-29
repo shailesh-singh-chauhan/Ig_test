@@ -7,7 +7,8 @@ on:
     branches: [main]
     paths: ["content/posts/*/post.json", "content/posts/*/.rerender", "content/shorts/*/short.json", "content/videos/*/story.json"]
   schedule:
-    - cron: "15 2 * * *"   # 07:45 IST daily: morning render + Instagram review-pack preparation
+    - cron: "15 2 * * *"   # 07:45 IST daily: morning Shorts/Reels and review-pack preparation
+    - cron: "20 8 * * *"   # 13:50 IST catch-up after the Gemini quota reset for anything left over
   workflow_dispatch:
 
 permissions:
