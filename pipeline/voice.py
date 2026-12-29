@@ -1,9 +1,9 @@
 """Narration: ElevenLabs (your cloned voice) or Google Gemini TTS (free tier, AI Studio key).
 
-Which one is used: brand.yaml shorts.voice.provider = auto | elevenlabs | gemini.
-auto = ElevenLabs when ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID are set, else Gemini when
-GEMINI_API_KEY is set. Gemini gives no word timestamps, so caption timing is estimated from
-the trimmed audio (close, not frame-exact).
+Which one is used: brand.yaml shorts.voice.provider = auto | local | elevenlabs | gemini.
+auto = ElevenLabs when configured, else Gemini when configured, else local Piper/macOS say
+when available. Gemini and local TTS do not provide word timestamps, so caption timing is
+estimated from the trimmed audio (close, not frame-exact).
 
 One request per scene, so scene timing is exact. Results are cached next to
 the WAV (same text -> no second request), which saves characters on re-renders.
@@ -47,7 +47,7 @@ def use_format(fmt: str | None) -> None:
 
 
 def provider() -> str | None:
-    """'elevenlabs', 'gemini' or None (nothing configured). Long videos use
+    """'elevenlabs', 'gemini', 'local' or None (nothing configured). Long videos use
     shorts.voice.long_provider when set (e.g. gemini, to keep ElevenLabs credits for Shorts).
     If ElevenLabs refused this run (free plan, quota, bad key), Gemini takes over."""
     cfg = _vcfg()
