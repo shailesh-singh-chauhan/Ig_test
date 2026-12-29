@@ -58,6 +58,12 @@ FORMATS = {
 }
 ENERGY = {"high": 0.72, "mid": 1.0, "low": 1.35}
 MOTIONS = ["in", "right", "out", "left"]
+# Quality rules for Shorts (the picture comes first: no weak own shots, no repeats, no filler)
+MIN_OWN_QUALITY = 4        # library rating 1-5; anything lower is replaced by licensed stock
+MAX_USES = {"still": 1, "video": 2}
+MAX_CARD_SHARE = 0.15
+NO_CARD_BEFORE = 3.0       # seconds
+MIN_DISTINCT = 9           # different photos / clips in one Short
 ROUTE_MIN = {"short": 3.6, "long": 5.0}   # seconds a route map stays on screen (video_style.route_seconds)
 
 
@@ -293,6 +299,10 @@ class Caster:
         self.recent = (self.recent + [key])[-3:]
         self.used[key] = self.used.get(key, 0) + 1
 
+    def _spent(self, key: str, kind: str) -> bool:
+        """Shorts only: this picture has been shown enough, or was on screen just now."""
+        return self.s.format == "short" and (self.used.get(key, 0) >= MAX_USES[kind] or key in self.recent[-1:])
+
     def _video_in(self, dur: float, L: float, k: int, segs: list[dict] | None) -> tuple[float, float, bool]:
         """in-point, speed, loop"""
         if segs:
@@ -312,6 +322,10 @@ class Caster:
         it = library.get(mid)
         if not it or it["status"] != "ready":
             return None
+        if self.s.format == "short":
+            kind = "still" if it["kind"] == "photo" else "video"
+            if (it.get("quality") or 0) < MIN_OWN_QUALITY or self._spent(f"own:{mid}", kind):
+                return None
         try:
             path = library.fetch_original(it)
         except Exception as e:  # noqa: BLE001
@@ -331,7 +345,7 @@ class Caster:
     def stock(self, q: str, prefer: str, L: float, k: int, energy: str) -> dict | None:
         if self.offline:
             return None
-        kinds = ["video", "photo"] if prefer in ("video", "any") else ["photo", "video"]
+        kinds = ["video", "photo"] if self.s.format == "short" or prefer in ("video", "any") else ["photo", "video"]
         for kind in kinds:
             res = stock.search(q, kind=kind, orientation=self.f["orientation"], min_duration=L,
                                long_edge=max(self.f["W"], self.f["H"]))
@@ -339,6 +353,7 @@ class Caster:
                 continue
             # fresh assets first, then least-used; never one of the last 3 shots if avoidable
             fresh = sorted(res, key=lambda a: (a.key in self.recent, self.used.get(a.key, 0), -a.score))
+            fresh = [a for a in fresh if not self._spent(a.key, "still" if a.kind == "photo" else "video")]
             for a in fresh[:6]:
                 try:
                     path = stock.download(a)
@@ -383,7 +398,7 @@ class Caster:
     def cast(self, v, L: float, k: int, beat) -> dict:
         src = None
         if v is not None:
-            if v.route and len(v.route) >= 2:
+            if v.route and len(v.route) >= 2 and (k == 0 or self.s.format != "short"):
                 src = self.route_map(v, L, k)
             if not src and v.media_id:
                 src = self.own(v.media_id, L, k, beat.energy)
@@ -391,6 +406,13 @@ class Caster:
                 src = self.stock(v.query, v.prefer, L, k, beat.energy)
             if not src and v.ai_image_prompt:
                 src = self.ai(v.ai_image_prompt, beat.energy)
+        if not src and self.s.format == "short":
+            # more footage of the same beat, then of the hook, before giving up
+            for alt in [*beat.visuals, *self.s.beats[0].visuals]:
+                if alt.query:
+                    src = self.stock(alt.query, alt.prefer, L, k, beat.energy)
+                if src:
+                    break
         if not src:  # last resort: branded card showing the beat's key words
             ghost = beat.tag or beat.onscreen or self.s.title
             ghost = ghost if len(ghost) <= 22 else ghost[:22].rsplit(" ", 1)[0]
@@ -398,6 +420,24 @@ class Caster:
                    "motion": self._motion("low"), "credit": None}
         src.setdefault("ai", False)
         return src
+
+
+# ------------------------------------------------------------------ quality gate
+def quality_problems(edl: dict) -> list[str]:
+    """Why a Short is too weak to queue ([] = good enough). Long videos are not checked."""
+    if edl["format"] != "short":
+        return []
+    cards = [x for x in edl["shots"] if x["type"] == "card"]
+    share = sum(x["end"] - x["start"] for x in cards) / edl["total"]
+    pictures = {x["key"] for x in edl["shots"] if x["type"] != "card" and not str(x["key"]).startswith("map:")}
+    p = []
+    if share > MAX_CARD_SHARE:
+        p.append(f"text cards fill {share:.0%} of the video (limit {MAX_CARD_SHARE:.0%})")
+    if any(x["start"] < NO_CARD_BEFORE for x in cards):
+        p.append(f"a text card shows in the first {NO_CARD_BEFORE:.0f} seconds")
+    if len(pictures) < MIN_DISTINCT:
+        p.append(f"only {len(pictures)} different photos/clips (need {MIN_DISTINCT})")
+    return p
 
 
 # ------------------------------------------------------------------ 7. overlays + subtitles
