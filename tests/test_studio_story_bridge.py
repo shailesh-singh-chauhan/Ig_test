@@ -18,7 +18,7 @@ class StoryBridgeTests(unittest.TestCase):
 
     def test_short_prompt_requires_distinct_visuals_and_natural_queries(self):
         prompt = _prompt("Rajasthan by train", "short")
-        self.assertIn("2-4 DIFFERENT visuals", prompt)
+        self.assertIn("3-4 DIFFERENT visuals", prompt)
         self.assertIn("never hyphenated slugs", prompt)
         self.assertIn("keep every named place inside that region", prompt)
 
@@ -34,7 +34,7 @@ class StoryBridgeTests(unittest.TestCase):
         problems = _visual_problems(story)
         self.assertTrue(any("not a slug" in p for p in problems))
         self.assertTrue(any("duplicate stock query" in p for p in problems))
-        self.assertTrue(any("2-4 distinct visuals" in p for p in problems))
+        self.assertTrue(any("3-4 distinct visuals" in p for p in problems))
 
     def test_long_prompt_requires_chapters(self):
         prompt = _prompt("Himachal road trip", "long")
