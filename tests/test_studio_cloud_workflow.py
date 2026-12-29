@@ -7,7 +7,7 @@ import yaml
 class StudioCloudWorkflowTests(unittest.TestCase):
     def test_cloud_production_is_manual_and_uploads_outputs(self):
         path = Path(__file__).resolve().parents[1] / ".github" / "workflows" / "studio-cloud-produce.yml"
-        workflow = yaml.safe_load(path.read_text(encoding="utf-8"))
+        workflow = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
         self.assertIn("workflow_dispatch", workflow)
         job = workflow["jobs"]["produce"]
         self.assertEqual(job["runs-on"], "ubuntu-latest")
