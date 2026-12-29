@@ -177,7 +177,14 @@ def _inline(schema: dict) -> dict:
         if isinstance(node, dict):
             if "$ref" in node:
                 return walk(defs[node["$ref"].split("/")[-1]])
-            return {k: walk(v) for k, v in node.items() if k not in ("$defs", "title")}
+            # "title" is JSON Schema metadata on schema objects, but it is also
+            # a legitimate field name inside a model's properties map (e.g. Slide.title).
+            # Strip only metadata; never remove user-defined property names.
+            is_schema_object = any(k in node for k in ("type", "properties", "items", "anyOf", "oneOf", "allOf", "enum"))
+            return {
+                k: walk(v) for k, v in node.items()
+                if k != "$defs" and not (k == "title" and is_schema_object)
+            }
         if isinstance(node, list):
             return [walk(x) for x in node]
         return node
