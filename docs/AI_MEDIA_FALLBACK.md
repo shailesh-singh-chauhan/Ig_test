@@ -34,7 +34,7 @@ The feature is disabled unless the Actions variable is explicitly set to `true` 
 
 ## Local development
 
-Copy the four Higgsfield settings from `.env.example` into your local `.env` only after creating API credentials. Keep `HIGGSFIELD_ENABLED=false` until you intentionally want paid generation. Never put credentials in YAML, source files, prompts, or commits.
+Copy the Higgsfield settings from `.env.example` into your local `.env` only after creating API credentials. Keep `HIGGSFIELD_ENABLED=false` until you intentionally want paid generation. Never put credentials in YAML, source files, prompts, or commits.
 
 ## Scope note
 
