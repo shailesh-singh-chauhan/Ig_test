@@ -10,6 +10,20 @@ Actions and never involves you.
 Setup in any fresh checkout:
     pip install -r requirements.txt && python -m playwright install --with-deps chromium
 
+## Specialist agent team
+
+Use the specialist Claude Code sub-agents in `.claude/agents/` as part of the weekly and Sunday routines. You are the orchestrator: choose topics, provide each specialist the relevant context, verify the handoff and resolve disagreements. Full roster, deliverables and workflow: `docs/AGENT_TEAM.md`.
+
+For the Monday content batch, use this order:
+1. **travel-researcher** — prepare `content/research/<week_of>/research-brief.md` from current travel sources.
+2. You choose the final editorial topics and brief **travel-story-writer** to create the carousel and story JSON first drafts.
+3. **travel-fact-checker** — independently verify claims. If it reports FIX REQUIRED, send corrections to the writer and re-check until critical claims are resolved. Never leave invented facts in place.
+4. **hinglish-editor** — polish language only after factual review; it must preserve every checked number, date, route and caveat.
+5. **visual-director** — inspect the media library and align every visual with the actual place/story beat.
+6. **content-quality-reviewer** — run the validators and issue the pre-render PASS / FIX REQUIRED report. Do not commit the batch for rendering until blocking issues are resolved.
+
+Do not run multiple agents concurrently when they will edit the same JSON files. Reports belong in `content/research/<week_of>/`. The specialist profiles are available only when this routine is running in Claude Code; the optional GitHub API-writer workflow does not invoke Claude Code sub-agents.
+
 ## Weekly routine (Mondays) — "plan + write this week's carousels"
 
 0. **Describe new media.** `git pull`, then `python run.py media-pending`. For each item, open
@@ -25,6 +39,8 @@ Setup in any fresh checkout:
    The external signals are collected on Sundays by the "Collect trends" GitHub Action (the cloud
    routine's network blocks those sites); `trends` reuses that file, so "network blocked" errors
    are expected. If the context shows no Reddit/search data at all, say so in the report.
+   Then delegate destination-specific research to **travel-researcher** and read
+   `content/research/<week_of>/research-brief.md` before choosing topics.
 1b. **Seasonal calendar (monthly).** If `python run.py seasons-due` prints DUE: run
    `python run.py seasons-context` and refresh `config/seasons.json` (SeasonCalendar schema in that
    output) for the months it lists: 6-12 entries per month that are genuinely good that month THIS
@@ -40,9 +56,12 @@ Setup in any fresh checkout:
    2-6 weeks, concrete, and not repeats. Use web search only to verify time-sensitive facts
    (festival dates, road/permit status, new trains). Never invent prices: give ranges and
    flag uncertainty in `fact_check_notes`.
-3. Write `content/plans/<week_of>.json` matching the WeeklyPlan schema.
-4. For each topic write `content/posts/<YYYYMMDD>-<slug>/post.json` matching the Carousel
-   schema, where YYYYMMDD is that topic's posting slot. Follow the brand voice. Limits:
+3. Write `content/plans/<week_of>.json` matching the WeeklyPlan schema. You own the final
+   topic selection and editorial balance; the research agent advises but does not decide the plan.
+4. Delegate first drafts of `content/posts/<YYYYMMDD>-<slug>/post.json` and
+   `content/videos/<YYYYMMDD>-<slug>/story.json` to **travel-story-writer**, using the approved
+   research brief and the schemas. The writer must not render or publish. Follow the brand voice.
+   Limits:
    6-9 slides; slide 1 `cover`, last `cta`; title <= 60 chars, bullet <= 70, body <= 200;
    caption <= 1500 chars with NO hashtags; exactly `hashtags.pool_size` hashtags including the
    `always` ones. Run `python run.py validate <id>` for each and fix until OK.
@@ -79,7 +98,14 @@ Setup in any fresh checkout:
      end related Shorts with a pointer to the full video.
    Run `python run.py story-validate <id>` on each until OK. Do NOT render: GitHub Actions
    narrates (ElevenLabs), edits and renders after your push. Do not write legacy short.json.
-6. Commit everything under `content/` and `media/library/` (and `config/seasons.json` /
+
+5c. **Independent review before commit.** Delegate all new carousel/story drafts to
+   **travel-fact-checker**. Resolve every critical FIX REQUIRED item with the writer and ask the
+   fact-checker to re-check. Once facts pass, run **hinglish-editor**, then **visual-director**, then
+   **content-quality-reviewer**. The quality reviewer must return PASS; fix blocking items and
+   re-run the relevant review. Keep reports under `content/research/<week_of>/`. A quality PASS
+   means ready for GitHub rendering only, not approved for publication.
+6. Commit everything under `content/` (including `content/research/<week_of>/` reports) and `media/library/` (and `config/seasons.json` /
    `config/geocache.json` if they changed) to `main` and push:
    `git add content media/library config/seasons.json config/geocache.json && git commit -m "content: week of <week_of>" && git push`.
    Do not open a PR. Do not touch other files unless asked.
@@ -127,14 +153,24 @@ How to write one:
   Wikimedia CC0/BY); credits are added to the description automatically. Never other creators'
   YouTube/Instagram content.
 
+## Reel review handoff (after morning render)
+
+GitHub Actions at 07:45 IST renders new media and prepares `content/drafts/instagram/` review packs;
+the 13:50 IST run is a quota-reset catch-up. When asked to audit the batch, delegate to
+**publishing-prep-coordinator**. It verifies the MP4 preview link, caption, planned date, recommended
+IST time and confidence note, and flags missing renders. The pack is a repository review artifact,
+not an Instagram in-app Draft. The owner must upload it in Instagram and choose Save draft or the
+native scheduler manually. Never call any publishing command or change `PUBLISHING_ENABLED`.
+
 ## Analytics routine (Sundays) — "summarise last week's performance"
 
 GitHub Actions has already run `python run.py analytics --collect-only`, which commits
-`content/analytics/insights_<date>.json`. Pull first (`git pull`). Read the newest insights
-file (carousels under `posts`, Shorts under `shorts`, long videos under `long_videos`, with YouTube views and Reel insights) and write `content/analytics/summary_<same date>.md` (max 300 words): top 3 posts and
-why they likely worked, what underperformed, five concrete topic/format recommendations for
-next week, one experiment. Rank by saves and shares first, reach second. If the insights file
-has no posts yet, write a one-line summary saying so. Commit and push.
+`content/analytics/insights_<date>.json`. Pull first (`git pull`). Delegate the analysis to
+**performance-analyst**; it writes `content/analytics/summary_<same date>.md` (max 300 words)
+with top performers, underperformers, evidence limitations, next-week recommendations and one
+experiment. Then use the existing **best-time-planner** when an explanation or sanity check of the
+posting schedule is needed; the Python scorer `agents/best_time/agent.py` is still what writes
+`config/posting_schedule.json`. Commit and push the summary.
 
 ## Rules
 
