@@ -77,11 +77,21 @@
 {% elif mode == 'thumb' %}
   <div style="position:absolute;inset:0;background:linear-gradient(160deg,var(--from),var(--to))"></div>
   {% if photo %}<div style="position:absolute;inset:0;background:url('{{ photo }}') center/cover"></div>{% endif %}
-  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,0) 80%)"></div>
-  <div style="position:absolute;left:64px;top:0;bottom:0;width:760px;display:flex;flex-direction:column;justify-content:center;gap:22px">
-    {% if tag %}<div class="pill" style="align-self:flex-start;font-size:30px;padding:8px 18px">{{ tag }}</div>{% endif %}
-    <div class="outline" style="font-size:112px;line-height:.98;font-weight:900;text-transform:uppercase;text-wrap:balance">{% for w, hl in words %}{% if hl %}<span class="hl">{{ w }}</span>{% else %}{{ w }}{% endif %} {% endfor %}</div>
-  </div>
+  {% if short %}
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.12) 25%,rgba(0,0,0,.72) 52%,rgba(0,0,0,.18) 100%)"></div>
+    <div style="position:absolute;left:72px;right:170px;top:635px;bottom:500px;display:flex;flex-direction:column;justify-content:center;gap:24px">
+      <div style="font-size:26px;font-weight:800;letter-spacing:.13em;text-shadow:0 2px 12px #000">{{ handle }}</div>
+      {% if tag %}<div class="pill" style="align-self:flex-start;font-size:30px;padding:8px 18px">{{ tag }}</div>{% endif %}
+      <div class="outline" style="font-size:88px;line-height:1.0;font-weight:900;text-transform:uppercase;text-wrap:balance">{% for w, hl in words %}{% if hl %}<span class="hl">{{ w }}</span>{% else %}{{ w }}{% endif %} {% endfor %}</div>
+      <div style="font-size:26px;letter-spacing:.16em;font-weight:800;text-shadow:0 2px 12px #000">CHALAIN GHOOMNE</div>
+    </div>
+  {% else %}
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,0) 80%)"></div>
+    <div style="position:absolute;left:64px;top:0;bottom:0;width:760px;display:flex;flex-direction:column;justify-content:center;gap:22px">
+      {% if tag %}<div class="pill" style="align-self:flex-start;font-size:30px;padding:8px 18px">{{ tag }}</div>{% endif %}
+      <div class="outline" style="font-size:112px;line-height:.98;font-weight:900;text-transform:uppercase;text-wrap:balance">{% for w, hl in words %}{% if hl %}<span class="hl">{{ w }}</span>{% else %}{{ w }}{% endif %} {% endfor %}</div>
+    </div>
+  {% endif %}
 {% elif mode == 'ai' %}
   <div class="ai" style="{% if short %}left:72px;top:200px;font-size:24px;padding:6px 14px{% else %}left:56px;top:44px;font-size:22px;padding:6px 14px{% endif %}">AI ILLUSTRATION</div>
 {% endif %}
