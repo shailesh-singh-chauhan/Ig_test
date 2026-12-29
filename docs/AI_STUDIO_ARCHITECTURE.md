@@ -2,55 +2,49 @@
 
 ## Operating contract
 
-- Autonomy: autonomous workflow execution within explicit policy limits.
-- Control plane: CLI first; token-protected HTTP job service is available for a dashboard/n8n adapter.
+- Autonomous workflow within explicit policy limits.
 - Channels: Instagram Reels, YouTube Shorts, YouTube long-form and Facebook Reels.
-- Language: Hindi + English.
+- Language: Hindi + English, following the existing brand voice in `config/brand.yaml`.
 - Default model: local Ollama. No cloud API key or per-request provider charge is required.
-- Higgsfield: optional. The default path does not require a Higgsfield key. Higgsfield-specific image-to-video and motion-transfer jobs remain unavailable until API credentials are configured.
-- Paid generation: disabled by default. A configured key is not approval to spend.
-- Publishing: public upload remains behind existing approval queues and owner approval.
+- Higgsfield is optional; image-to-video and motion-transfer calls remain unavailable until API credentials are configured.
+- Paid generation and public publishing remain disabled unless separately approved.
+
+## End-to-end local path
+
+1. Install Ollama and pull a model: `ollama pull qwen2.5:7b`.
+2. Generate a production workflow manifest: `python -m studio.cli plan --topic "Rajasthan by train"`.
+3. Execute the local specialist workflow: `python -m studio.cli run-local --topic "Rajasthan by train"`.
+4. Create a script in the legacy pipeline's actual Pydantic Story schema: `python -m studio.cli write-story --topic "Rajasthan by train" --format short`.
+5. Validate it: `python run.py story-validate <story-id>`.
+6. Render a no-API silent preview: `python -m studio.cli render-preview --id <story-id>`.
+7. Review `content/videos/<story-id>/story.json`, `<story-id>.mp4` and `<story-id>_thumb.jpg`. This preview does not enter an approval queue and cannot publish.
+
+The local story bridge uses Ollama structured JSON output and the repository's existing `pipeline.models.Story` schema, then validates with `pipeline.storyteller.validate`. It writes directly into `content/videos/`, so the existing EDL/editor/thumbnail pipeline can consume it.
 
 ## Production graph
 
-Strategy brief → Research → Fact check → Bilingual scripts → Visual plan → Media assets → Motion plan → Edit → Platform thumbnails → Quality review → Delivery pack → Analytics plan.
-
-## Agent roles
-
-Strategy, research, fact checker, scriptwriter, visual director, media producer, motion designer, editor, thumbnail designer, quality reviewer, publisher coordinator and analyst are registered as distinct specialist roles.
+Strategy → Research → Fact check → Bilingual scripts → Visual plan → Media assets → Motion plan → Edit → Platform thumbnails → Quality review → Delivery pack → Analytics plan.
 
 ## Provider strategy
 
-1. **Local model (default):** `studio run-local` uses Ollama at `http://127.0.0.1:11434/api/chat`. Set `STUDIO_LOCAL_MODEL` or pass `--model`. It does not call cloud APIs and reports zero provider cost.
-2. **Existing pipeline providers:** The legacy pipeline retains its configured writer, voice and licensed-stock integrations. Those are separate from the Studio local adapter and may require their own credentials.
-3. **Higgsfield:** optional paid adapter. The existing integration requires API key ID/secret and its explicit enable switch. A web subscription or ChatGPT connector is not interchangeable with API credentials.
-4. **Fallback:** if Ollama is unavailable, the local workflow fails closed with setup guidance. It never silently switches to a paid cloud provider.
+- **Ollama local:** default for Studio agents and script writing. Set `STUDIO_LOCAL_MODEL` or pass `--model`.
+- **Existing pipeline integrations:** stock sources, voice, media library and FFmpeg renderer are reused where their configured dependencies and credentials are available.
+- **No silent provider fallback:** if a local model or required renderer is unavailable, the command reports failure instead of invoking a paid service.
+- **Higgsfield:** optional paid adapter. No key is required for script writing or offline previews.
 
-## Phases and acceptance criteria
+## Phase status
 
 - Phase 1 — workflow graph, manifest, policy and CI: implemented.
 - Phase 2 — dependency runner, safe retries, idempotency and durable state: implemented.
-- Phase 3 — local specialist registry and zero-cost Ollama adapter: implemented in this branch. A model response alone is not evidence; research claims still require source verification.
-- Phase 4 — media and motion planning: workflow roles are present. Actual Higgsfield generation is optional and unavailable without API credentials. Use owner media and configured licensed-stock sources through the existing pipeline where supported.
-- Phase 5 — editing and thumbnails: reuse existing `pipeline/storyteller.py`, `pipeline/editor.py` and render templates. A Studio task manifest is not itself a rendered MP4; final rendering still requires the legacy story schema and its local dependencies.
-- Phase 6 — HTTP job service: existing `studio/server.py` is the token-protected local job API. A polished browser dashboard and durable multi-user queue are not included in this milestone.
-- Phase 7 — analytics and controlled publishing: existing analytics and approval queues remain authoritative. Studio does not enable public uploads.
+- Phase 3 — local specialist registry and Ollama provider: implemented.
+- Phase 4 — structured Story bridge into existing pipeline: implemented.
+- Phase 5 — offline silent preview through existing renderer and thumbnail generator: wired; requires local rendering dependencies and may produce fallback title cards when no media is available.
+- Phase 6 — media sourcing, local TTS, dashboard, motion-provider adapters: integration work remains. Existing media and rendering modules are reused; provider-specific paid calls are not enabled.
+- Phase 7 — quality review, analytics and controlled publishing: existing approval queues remain authoritative. No automatic upload is enabled.
 
-## Run locally
+## Safety
 
-1. Install Ollama and start its local service.
-2. Pull a model, for example: `ollama pull qwen2.5:7b`.
-3. Run:
-   ```bash
-   python -m studio.cli plan --topic "Rajasthan hidden gems"
-   python -m studio.cli run-local --topic "Rajasthan hidden gems"
-   ```
-4. Review `studio/runs/<run-id>.json`. Verify factual claims and sources before publishing.
-
-## Safety and credentials
-
-- Never put keys in Git or run manifests.
-- Never enable paid generation without an explicit approved budget.
-- Never publish without owner approval.
-- Do not send identifiable people to face/motion/lip-sync tools without the necessary permission.
-- Keep provenance and AI disclosure metadata with generated assets.
+- Never commit API keys or put them in run manifests.
+- Never assume generated claims are true; independently verify destinations, prices, schedules, access and safety details.
+- Do not auto-approve generated content or publish without owner approval.
+- Do not send identifiable people to face/motion/lip-sync tools without appropriate permission.
