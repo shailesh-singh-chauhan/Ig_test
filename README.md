@@ -20,6 +20,17 @@ trends + seasons ─────────────────────
                                                 ─► insights (Sun) ─► Claude summary ─► next week
 ```
 
+## Specialist agent team
+
+The Claude Code routine now has a defined specialist team for destination research, independent
+fact-checking, travel-story writing, Hinglish editing, visual direction, content quality review,
+Reel review preparation and performance analysis. The existing best-time planner remains in place.
+The main Claude routine coordinates handoffs; these are not always-on background services.
+
+[Agent roster, responsibilities and handoff workflow](docs/AGENT_TEAM.md). For the full specialist
+review sequence, use the Claude Code routine in `CLAUDE.md`; the optional GitHub API-writer workflow
+does not invoke Claude Code sub-agents.
+
 ## How a week runs
 
 | When (IST) | Who | What |
@@ -133,8 +144,8 @@ shots 5+ s, name files by place (`kaza-monastery.jpg`), turn off camera watermar
 | `config/brand.yaml` | Name, handle, Hinglish voice, pillars, slots, theme, music, Drive folders, Sheet id |
 | `config/seasons.json` | Seasonal calendar, refreshed monthly |
 | `config/posting_schedule.json` | Posting time per weekday and format (written by the best-time agent) |
-| `agents/best_time/` | Best-time-to-post agent ([README](agents/best_time/README.md)) |
-| `.claude/agents/` | Claude Code sub-agents (`best-time-planner`) |
+| `agents/best_time/` | Executable best-time scoring agent ([README](agents/best_time/README.md)) |\n| `docs/AGENT_TEAM.md` | Specialist agent roster, handoffs and runtime boundaries |
+| `.claude/agents/` | Claude Code specialist team (research, fact-check, writing, editing, visuals, QA, Reel prep, performance, best-time) |
 | `content/posts/<id>/` | `post.json`, `slide_NN.png`, `story.png`, `caption.txt` |
 | `content/videos/<id>/` | `story.json` (+ renders in the `shorts-media` / `video-media` releases) |
 | `content/queue.csv`, `content/shorts/queue.csv`, `content/videos/long_queue.csv` | Approval queues (mirrored in the Sheet) |
