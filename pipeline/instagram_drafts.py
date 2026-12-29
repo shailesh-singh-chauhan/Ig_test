@@ -73,9 +73,9 @@ def build() -> list[Path]:
         if not cover_path.exists():
             cover_path = SHORTS_DIR / sid / f"{sid}_thumb.jpg"
         cover_line = (
-            f"- **Cover image:** [Download portrait cover](https://github.com/{repo}/releases/download/shorts-media/{sid}_thumb.jpg)\\n"
+            f"- **Cover image:** [Download portrait cover](https://github.com/{repo}/releases/download/shorts-media/{sid}_thumb.jpg)\n"
             if cover_path.exists() else
-            "- **Cover image:** Not generated — rerun the render step before review.\\n"
+            "- **Cover image:** Not generated — rerun the render step before review.\n"
         )
         md_path = DRAFT_DIR / f"{sid}.md"
         txt_path = DRAFT_DIR / f"{sid}_caption.txt"
