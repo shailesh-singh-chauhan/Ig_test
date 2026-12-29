@@ -8,7 +8,7 @@ class StudioDashboardTests(unittest.TestCase):
         self.assertIn("/jobs", DASHBOARD)
         self.assertIn("writeStory", DASHBOARD)
         self.assertIn("produce", DASHBOARD)
-        self.assertIn("onclick=\\\"produce()\\\"", DASHBOARD)
+        self.assertIn('onclick=\"produce()\"', DASHBOARD)
         self.assertIn("renderPreview", DASHBOARD)
 
     def test_local_commands_are_allowlisted(self):
