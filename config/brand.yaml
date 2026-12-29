@@ -216,16 +216,15 @@ hashtags:
   always: ["#indiatravel", "#incredibleindia", "#travelindia"]
   pool_size: 18          # total hashtags per caption incl. 'always'
 
-# Who writes plans, carousels, video scripts, the calendar and the weekly summary when they
-# are written on GitHub Actions (weekly-plan.yml). The WRITER repo variable overrides this.
-#   gemini: free tier, key from aistudio.google.com  ->  secret GEMINI_API_KEY
-#   claude: Anthropic API                              ->  secret ANTHROPIC_API_KEY
-#   auto:   whichever key is set
-# (With a Claude Code routine instead, leave WRITER unset: the routine writes, Actions only render.)
+# API writer for GitHub Actions. Default: OpenAI GPT. Switch without code changes by setting
+# the GitHub Actions repository variable WRITER_PROVIDER to "claude" or "gemini".
+# Required secrets: OPENAI_API_KEY (default), ANTHROPIC_API_KEY (Claude), GEMINI_API_KEY (Gemini).
 writer:
-  provider: auto
-  gemini_models: ["gemini-3.5-flash", "gemini-3.5-flash-lite"]   # first available is used; check AI Studio for newer free models
-  min_seconds_between_calls: 7      # free tier allows ~10 requests a minute
+  provider: openai
+  openai_model: gpt-6.3-astra
+  claude_model: claude-opus-5-5
+  gemini_models: ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+  min_seconds_between_calls: 7
 
 # Where the audience is: used for search suggestions, YouTube research and map lookups.
 region:
