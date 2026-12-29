@@ -1156,6 +1156,7 @@ def main():
     sub.add_parser("media-list").set_defaults(fn=cmd_media_list)
     sub.add_parser("sheet-setup").set_defaults(fn=cmd_sheet_setup)
     sub.add_parser("sheet-sync").set_defaults(fn=cmd_sheet_sync)
+    sub.add_parser("sheet-reconcile").set_defaults(fn=cmd_sheet_reconcile)
     sub.add_parser("music-sync").set_defaults(fn=cmd_music_sync)
     sv = sub.add_parser("short-validate"); sv.add_argument("id"); sv.set_defaults(fn=cmd_short_validate)
     sr = sub.add_parser("short-render"); sr.add_argument("id"); sr.add_argument("--allow-silent", action="store_true"); sr.set_defaults(fn=cmd_short_render)
