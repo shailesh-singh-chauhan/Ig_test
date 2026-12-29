@@ -72,8 +72,15 @@ def try_generate(prompt: str | None, aspect: str) -> Path | None:
         return None
     try:
         return generate(prompt, aspect)
-    except AINotConfigured:
-        print(f"  AI image skipped (no GEMINI_API_KEY): {prompt[:50]}")
     except Exception as e:  # noqa: BLE001
-        print(f"  AI image failed: {e}")
+        print(f"  Gemini image unavailable: {e}")
+    # Higgsfield is an optional paid fallback; it estimates cost before every request.
+    try:
+        from . import higgsfield
+        if higgsfield.configured():
+            path, _url = higgsfield.generate_image(prompt, aspect)
+            print(f"  Higgsfield illustration ready: {path.name}")
+            return path
+    except Exception as e:  # noqa: BLE001
+        print(f"  Higgsfield image fallback skipped: {e}")
     return None
