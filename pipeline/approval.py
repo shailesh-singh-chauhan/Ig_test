@@ -17,7 +17,7 @@ from pathlib import Path
 from .settings import LONG_QUEUE, QUEUE_CSV, SHORTS_QUEUE, load_brand
 
 FIELDS = ["id", "created", "scheduled_for", "status", "pillar", "hook", "slides",
-          "ig_media_id", "published_at", "notes", "yt_video_id"]
+          "ig_media_id", "ig_permalink", "published_at", "notes", "yt_video_id", "yt_privacy"]
 
 TEST_PREFIXES = ("demo-", "zz-")
 
