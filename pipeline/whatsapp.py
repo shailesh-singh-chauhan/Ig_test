@@ -18,13 +18,14 @@ GRAPH = "https://graph.facebook.com"
 
 
 def configured() -> bool:
-    return env_bool("WHATSAPP_NOTIFICATIONS_ENABLED", False) and all((
+    return (env_bool("WHATSAPP_NOTIFICATIONS_ENABLED", False)
+            and env_bool("WHATSAPP_RECIPIENT_OPTED_IN", False) and all((
         env("WHATSAPP_PHONE_NUMBER_ID"),
         env("WHATSAPP_ACCESS_TOKEN"),
         env("WHATSAPP_RECIPIENT"),
         env("WHATSAPP_TEMPLATE_NAME", "chalain_review_ready"),
         env("WHATSAPP_TEMPLATE_LANGUAGE", "en_US"),
-    ))
+    )))
 
 
 def _review_url(kind: str, item_id: str) -> str:
