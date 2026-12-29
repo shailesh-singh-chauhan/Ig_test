@@ -937,7 +937,7 @@ def cmd_story_plan(a):
 
 def _render_one_story(sid, allow_silent=False, offline=False, quiet=False):
     from pipeline import editor
-    from pipeline.storyteller import load_story, plan, story_dir, validate
+    from pipeline.storyteller import load_story, plan, quality_problems, story_dir, validate
     s = load_story(sid)
     probs = validate(s, check_length=not sid.startswith("demo-"))
     if probs:
@@ -947,6 +947,10 @@ def _render_one_story(sid, allow_silent=False, offline=False, quiet=False):
     edl = plan(s, sid, allow_silent=allow_silent, offline=offline)
     if not quiet:
         _print_edl(edl)
+    weak = [] if offline or allow_silent or sid.startswith("demo-") else quality_problems(edl)
+    if weak:
+        print(f"{sid} NOT queued, quality too low: " + "; ".join(weak))
+        return None
     out = editor.render(edl, story_dir(sid) / f"{sid}.mp4", progress=not quiet)
     if s.format == "long":
         editor.thumbnail(s, edl, out, story_dir(sid) / f"{sid}_thumb.jpg")
