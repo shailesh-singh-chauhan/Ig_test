@@ -228,7 +228,7 @@ def cmd_publish(a):
     if cf.exists():   # licensed stock (e.g. CC BY) must be credited
         lines = [ln.split(" http")[0].strip() for ln in cf.read_text(encoding="utf-8").splitlines() if ln.strip()]
         credits = "Photo credits: " + "; ".join(lines) if lines else ""
-    caption = (car.caption.strip() + (f"\n\n{ai_disclosure()}" if uses_ai(car) else "")
+    caption = (car.caption.strip() + (f"\n\n{ai_disclosure()}" if uses_ai(car, pid) else "")
                + (f"\n\n{credits}" if credits else "") + (f"\n\n{bio}" if bio else "")
                + "\n.\n.\n.\n" + " ".join(car.hashtags))
     if a.dry_run:
