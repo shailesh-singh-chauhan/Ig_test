@@ -16,8 +16,15 @@ def main() -> int:
     local.add_argument("--topic", required=True)
     local.add_argument("--language", default="Hindi + English")
     local.add_argument("--platform", action="append", dest="platforms")
-    local.add_argument("--model", default=None, help="local Ollama model (default: STUDIO_LOCAL_MODEL or qwen2.5:7b)")
-    local.add_argument("--endpoint", default=None, help="Ollama chat endpoint (default: localhost:11434)")
+    local.add_argument("--model", default=None)
+    local.add_argument("--endpoint", default=None)
+    story = sub.add_parser("write-story", help="write a schema-valid video script into the existing pipeline")
+    story.add_argument("--topic", required=True)
+    story.add_argument("--format", choices=("short", "long"), default="short")
+    story.add_argument("--model", default=None)
+    story.add_argument("--endpoint", default=None)
+    preview = sub.add_parser("render-preview", help="render a silent offline MP4 preview; never publishes")
+    preview.add_argument("--id", required=True)
     args = parser.parse_args()
     orchestrator = Orchestrator()
     if args.command == "plan":
@@ -41,6 +48,18 @@ def main() -> int:
             print(f"{task.definition.id}: {task.status.value}" + (f" — {task.error}" if task.error else ""))
         print("Provider: local Ollama only. Paid generation and public publishing remain disabled.")
         return 0 if result.status == "succeeded" else 2
+    if args.command == "write-story":
+        from .story_bridge import write_story
+        sid, result = write_story(args.topic, args.format, model=args.model, endpoint=args.endpoint)
+        print(f"Story created: {sid}")
+        print(f"File: content/videos/{sid}/story.json")
+        print(f"Format: {result.format}; beats: {len(result.beats)}")
+        print(f"Thumbnail headline: {result.thumbnail_text or '(not supplied)'}")
+        print("Review factual claims before rendering or publishing.")
+        return 0
+    if args.command == "render-preview":
+        from .story_bridge import render_preview
+        return render_preview(args.id)
     return 2
 
 
