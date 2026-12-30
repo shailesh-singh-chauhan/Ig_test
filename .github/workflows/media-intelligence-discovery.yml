@@ -1,0 +1,30 @@
+name: Media Intelligence Discovery
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: Destination search phrase
+        required: false
+        default: Switzerland travel destinations
+  schedule:
+    - cron: "23 3 * * 1"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: media_intelligence/requirements.txt
+      - run: pip install -r media_intelligence/requirements.txt
+      - run: pytest media_intelligence/tests -q
+      - name: Import service and MCP server
+        env:
+          MEDIA_DATA_DIR: ${{ runner.temp }}/media-intelligence
+          MEDIA_USER_AGENT: CHALAIN-GHOOMNE-media-library/0.1 (GitHub Actions test)
+        run: python -c "from media_intelligence.api.app import app; from media_intelligence.mcp.server import mcp; print(app.title, mcp.name)"
