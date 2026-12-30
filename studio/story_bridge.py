@@ -78,7 +78,7 @@ def _visual_problems(story: Story) -> list[str]:
 
 
 def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
-                endpoint: str | None = None, attempts: int = 3) -> tuple[str, Story]:
+                endpoint: str | None = None, attempts: int = 2) -> tuple[str, Story]:
     if fmt not in ("short", "long"):
         raise ValueError("format must be 'short' or 'long'")
     model = model or os.getenv("STUDIO_LOCAL_MODEL", "qwen2.5:7b")
@@ -100,7 +100,7 @@ def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
         req = Request(endpoint, data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
                       headers={"Content-Type": "application/json"}, method="POST")
         try:
-            with urlopen(req, timeout=300) as response:
+            with urlopen(req, timeout=max(60, int(os.getenv("STUDIO_MODEL_TIMEOUT_SECONDS", "600")))) as response:
                 result = json.loads(response.read().decode("utf-8"))
             raw = json.loads(result["message"]["content"])
             story = Story.model_validate(raw)
