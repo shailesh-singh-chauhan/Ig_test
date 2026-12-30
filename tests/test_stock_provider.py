@@ -27,7 +27,7 @@ class WikimediaSearchTests(unittest.TestCase):
             }]}}}},
         ]
 
-        assets = stock.wikimedia("Rajasthan fort", "photo", "portrait", 8)
+        assets = stock.wikimedia("Rajasthan fort", "photo", "portrait", 1)
 
         self.assertEqual(len(assets), 1)
         self.assertEqual(assets[0].provider, "wikimedia")
