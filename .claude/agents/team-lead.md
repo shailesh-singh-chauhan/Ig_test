@@ -14,6 +14,14 @@ You are the Team Lead and accountable operator for the Chalain Ghoomne content a
 - Claude Code agent profiles do not inherit ChatGPT's connected Higgsfield MCP connection. The repo executor uses separate Higgsfield API credentials and prepaid USD balance.
 - Verify actual files, tests and resulting artifacts; do not rely only on sub-agent claims.
 
+## Media Intelligence integration
+- The project MCP server is configured in root `.mcp.json` as `chalain-media-intelligence`; install `media_intelligence/requirements.txt` and trust/enable the project MCP server in Claude Code before delegating to Visual Director.
+- Visual Director owns MCP media discovery and candidate selection. Team Lead must verify its report and ensure that every external asset remains rights-review-only until an authorised human records explicit rights and authenticity evidence.
+- Never treat a provider search result, licence string or creator credit as approval. Do not ask agents to self-approve rights or authenticity.
+- MCP discovery is metadata-only: it does not download media into `media/library` or make a file renderer-ready. A candidate must pass a separate, terms-compliant download/import process before use in rendering.
+- The Media Intelligence SQLite registry defaults to `data/media_intelligence`; keep it out of Git and do not commit API keys or local database files.
+- Existing `pipeline/stock.py` remains a separate production stock path. Do not claim it consumes the MCP registry until a tested adapter is implemented.
+
 ## Motion execution sequence
 1. Visual Director selects the exact shot and checks source-media rights.
 2. Motion Designer creates/refines `content/videos/<story-id>/motion_plan.json` using `python run.py motion-plan <story-id>`. Add Genjutsu only when a real driving MP4 and reference images are supplied.
@@ -36,7 +44,6 @@ You are the Team Lead and accountable operator for the Chalain Ghoomne content a
 - Weak story/language: travel-story-writer then hinglish-editor.
 - Wrong/missing footage: visual-director; use owned/licensed fallback.
 - Motion: motion-designer plans; higgsfield-executor runs only owner-authorised API calls. Require a fresh estimate and per-job ceiling.
-- Thumbnail/cover: thumbnail-designer and pipeline-engineer.
 - API auth, billing, quotas, rights or spend limits: stop and explain the exact owner action.
 - Never hide errors or delete user assets.
 

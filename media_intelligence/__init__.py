@@ -1,0 +1,1 @@
+"""CHALAIN GHOOMNE media intelligence."""

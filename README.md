@@ -10,7 +10,7 @@ clips, and prepares review packs in a Google Sheet. Reels get a caption, video p
 posting time each morning. **Nothing is uploaded or published automatically.**
 
 **Setup guide (browser only):** [docs/SETUP.md](docs/SETUP.md).
-Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md). [Thumbnail and Higgsfield motion operations](docs/AI_MEDIA_OPERATIONS.md) (owner-gated). WhatsApp review alerts: [docs/WHATSAPP_SETUP.md](docs/WHATSAPP_SETUP.md). [Reconcile the Sheet against live Instagram and YouTube uploads](docs/PLATFORM_RECONCILIATION.md).
+Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md). [Thumbnail and Higgsfield motion operations](docs/AI_MEDIA_OPERATIONS.md) (owner-gated). [Media Intelligence integration](docs/MEDIA_INTELLIGENCE_INTEGRATION.md). WhatsApp review alerts: [docs/WHATSAPP_SETUP.md](docs/WHATSAPP_SETUP.md). [Reconcile the Sheet against live Instagram and YouTube uploads](docs/PLATFORM_RECONCILIATION.md).
 
 ```
 media/inbox photos/clips ─► ingest ─► library ─┐

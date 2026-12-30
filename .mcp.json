@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "chalain-media-intelligence": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "media_intelligence.mcp.server"],
+      "env": {
+        "MEDIA_DATA_DIR": "./data/media_intelligence",
+        "UNSPLASH_ACCESS_KEY": "${UNSPLASH_ACCESS_KEY}",
+        "PIXABAY_API_KEY": "${PIXABAY_API_KEY}",
+        "PEXELS_API_KEY": "${PEXELS_API_KEY}"
+      }
+    }
+  }
+}
