@@ -31,9 +31,13 @@ jobs:
           cache: pip
           cache-dependency-path: media_intelligence/requirements.txt
       - run: pip install -r media_intelligence/requirements.txt
-      - run: pytest media_intelligence/tests -q
+      - name: Run unit tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest media_intelligence/tests -q
       - name: Import service and MCP server
         env:
+          PYTHONPATH: .
           MEDIA_DATA_DIR: ${{ runner.temp }}/media-intelligence
           MEDIA_USER_AGENT: CHALAIN-GHOOMNE-media-library/0.1 (GitHub Actions test)
         run: python -c "from media_intelligence.api.app import app; from media_intelligence.mcp.server import mcp; print(app.title, mcp.name)"
