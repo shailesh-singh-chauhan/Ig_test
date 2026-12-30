@@ -1,5 +1,14 @@
 name: Media Intelligence Discovery
 on:
+  push:
+    branches: [feature/global-travel-media-library]
+    paths:
+      - "media_intelligence/**"
+      - ".github/workflows/media-intelligence-discovery.yml"
+  pull_request:
+    paths:
+      - "media_intelligence/**"
+      - ".github/workflows/media-intelligence-discovery.yml"
   workflow_dispatch:
     inputs:
       query:
