@@ -150,6 +150,19 @@ def _query_variants(q: str) -> list[str]:
         variants.append(" ".join(core))
     if len(core) >= 3:
         variants.append(" ".join(core[:3]))
+    # If a landmark-specific query has no licensed results, retain a broad regional
+    # fallback rather than silently producing text cards. Never broaden arbitrary
+    # subjects to their first word.
+    regions = {
+        "rajasthan", "india", "goa", "kerala", "himachal", "uttarakhand",
+        "kashmir", "ladakh", "gujarat", "punjab", "sikkim", "assam",
+        "meghalaya", "nagaland", "manipur", "mizoram", "tripura", "odisha",
+        "tamil", "karnataka", "maharashtra", "madhya", "uttar", "west",
+        "nepal", "bhutan", "sri", "thailand", "vietnam", "japan", "italy",
+        "france", "switzerland", "new", "zealand", "australia",
+    }
+    if core and core[0].lower() in regions:
+        variants.append(core[0])
     return list(dict.fromkeys(v for v in variants if v))
 
 
