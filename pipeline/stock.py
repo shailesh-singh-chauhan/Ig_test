@@ -177,28 +177,53 @@ def openverse(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
 
 
 def wikimedia(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
-    ft = "bitmap|drawing" if kind == "photo" else "video"
+    """Search Commons through its stable list=search API, then fetch licensed file metadata.
+
+    Avoid generator=search plus the filetype search operator: Commons has changed
+    those search semantics over time and that combination can silently return no pages.
+    """
     out, seen = [], set()
     for query in _query_variants(q):
-        # Wikimedia documents filetype:bitmap|drawing for raster/illustration searches.
-        j = _get("https://commons.wikimedia.org/w/api.php", params={
-            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": n,
-            "gsrsearch": f"filetype:{ft} {query}", "prop": "imageinfo",
-            "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920})
-        for page in (j.get("query", {}).get("pages", {}) or {}).values():
+        found = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "list": "search",
+            "srnamespace": 6, "srsearch": query, "srwhat": "text",
+            "srlimit": max(20, n * 4),
+        })
+        pages = found.get("query", {}).get("search", [])
+        pageids = [str(p.get("pageid")) for p in pages if p.get("pageid")]
+        if not pageids:
+            continue
+        details = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "pageids": "|".join(pageids),
+            "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+            "iiurlwidth": 1920,
+        })
+        for page in (details.get("query", {}).get("pages", {}) or {}).values():
             ii = (page.get("imageinfo") or [{}])[0]
+            mime = (ii.get("mime") or "").lower()
+            if kind == "photo" and not mime.startswith("image/"):
+                continue
+            if kind == "video" and not mime.startswith("video/"):
+                continue
             meta = ii.get("extmetadata", {})
             lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
             if not OK_CC.match(lic):
-                continue  # skips BY-SA, NC, ND, unknown
+                continue  # skip BY-SA, NC, ND and unknown licences
             author = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:80]
             url = ii.get("thumburl") if kind == "photo" and ii.get("thumburl") else ii.get("url")
-            if not url or page["pageid"] in seen:
+            pageid = str(page.get("pageid", ""))
+            if not url or not pageid or pageid in seen:
                 continue
-            out.append(Asset("wikimedia", str(page["pageid"]), kind, url, ii.get("descriptionurl", ""),
-                             ii.get("width", 0), ii.get("height", 0), duration=float(ii.get("duration") or 0),
-                             author=author, licence=lic, credit_required=not lic.lower().startswith(("cc0", "public", "pd"))))
-            seen.add(page["pageid"])
+            out.append(Asset(
+                "wikimedia", pageid, kind, url, ii.get("descriptionurl", ""),
+                int(ii.get("width") or ii.get("thumbwidth") or 0),
+                int(ii.get("height") or ii.get("thumbheight") or 0),
+                duration=float(ii.get("duration") or 0), author=author, licence=lic,
+                credit_required=not lic.lower().startswith(("cc0", "public", "pd")),
+            ))
+            seen.add(pageid)
+            if len(out) >= n:
+                break
         if len(out) >= n:
             break
     return out[:n]
@@ -231,6 +256,7 @@ def search(query: str, kind: str = "video", orientation: str = "portrait", per_s
         for name in sources or list(PROVIDERS):
             try:
                 res = PROVIDERS[name](query, kind, orientation, per_source)
+                print(f"  stock source {name}: {len(res)} {kind} result(s) for '{query}'")
                 for i, a in enumerate(res):
                     a.rank, a.query = i, query
                 found += res
