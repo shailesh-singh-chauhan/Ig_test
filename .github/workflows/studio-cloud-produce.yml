@@ -18,7 +18,7 @@ on:
       model:
         description: Ollama model
         required: true
-        default: qwen2.5:7b
+        default: qwen2.5:3b
         type: string
 
 permissions:
@@ -72,6 +72,7 @@ jobs:
       - name: Produce video without paid APIs
         env:
           STUDIO_LOCAL_MODEL: ${{ inputs.model }}
+          STUDIO_MODEL_TIMEOUT_SECONDS: "600"
           VOICE_PROVIDER: local
           STUDIO_ESPEAK_VOICE: hi
           PUBLISHING_ENABLED: 'false'
