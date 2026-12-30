@@ -85,6 +85,36 @@ def _visual_problems(story: Story) -> list[str]:
     return problems
 
 
+
+def _normalize_short_hook(story: Story) -> None:
+    """Keep a generated Short's opening hook within the renderer's 15-word limit.
+
+    Preserve the complete narration: move the remainder into the next beat instead
+    of deleting or silently truncating the model's writing.
+    """
+    if story.format != "short" or len(story.beats) < 2:
+        return
+    first = story.beats[0].narration.strip()
+    words = first.split()
+    if len(words) <= 15:
+        return
+
+    # Prefer a natural sentence boundary within the limit; otherwise split at 12
+    # words to leave a concise hook and move the rest into beat two.
+    sentence_end = None
+    for i, token in enumerate(words[:15], 1):
+        if token.endswith((".", "!", "?", "।")):
+            sentence_end = i
+            break
+    cut = sentence_end if sentence_end is not None else 12
+    hook = " ".join(words[:cut]).strip()
+    remainder = " ".join(words[cut:]).strip()
+    if remainder:
+        story.beats[1].narration = (remainder + " " + story.beats[1].narration.strip()).strip()
+    story.beats[0].narration = hook
+
+
+
 def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
                 endpoint: str | None = None, attempts: int = 2) -> tuple[str, Story]:
     if fmt not in ("short", "long"):
@@ -114,6 +144,7 @@ def write_story(topic: str, fmt: str = "short", *, model: str | None = None,
             story = Story.model_validate(raw)
             story.format = fmt
             _normalize_visual_sources(story)
+            _normalize_short_hook(story)
             story.slug = _slug(topic) + ("-long" if fmt == "long" else "")
             problems = validate(story) + _visual_problems(story)
             if not problems:
