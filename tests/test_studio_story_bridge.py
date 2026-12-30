@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 
 from pipeline.models import Beat, Story, Visual
-from studio.story_bridge import _slug, _prompt, _visual_problems, _normalize_visual_sources
+from studio.story_bridge import _slug, _prompt, _visual_problems, _normalize_visual_sources, _normalize_short_hook
 
 
 class StoryBridgeTests(unittest.TestCase):
@@ -35,6 +35,24 @@ class StoryBridgeTests(unittest.TestCase):
         _normalize_visual_sources(story)
         self.assertIsNone(story.beats[0].visuals[0].ai_image_prompt)
         self.assertEqual(_visual_problems(story), [])
+
+    def test_long_short_hook_is_split_without_losing_narration(self):
+        story = Story(
+            slug="rajasthan", format="short", title="Rajasthan",
+            logline="A journey through Rajasthan.",
+            beats=[
+                Beat(role="hook", narration="Rajasthan has some incredible places that most travellers never discover and you should visit them this winter.", visuals=[Visual(query="Rajasthan desert fort")]),
+                Beat(role="journey", narration="Start with the old stepwells and quiet lakes.", visuals=[Visual(query="Rajasthan stepwell lake")]),
+                Beat(role="detail", narration="Explore the local markets and historic streets.", visuals=[Visual(query="Rajasthan local market")]),
+                Beat(role="cta", narration="Save this guide for your next trip.", visuals=[Visual(query="Rajasthan travel scenery")]),
+            ],
+            yt_description="A Rajasthan travel guide.",
+            tags=["rajasthan"], hashtags=["#rajasthan", "#travel", "#india"]
+        )
+        original = " ".join(beat.narration for beat in story.beats)
+        _normalize_short_hook(story)
+        self.assertLessEqual(len(story.beats[0].narration.split()), 15)
+        self.assertEqual(" ".join(beat.narration for beat in story.beats), original)
 
     def test_long_prompt_requires_chapters(self):
         prompt = _prompt("Himachal road trip", "long")
