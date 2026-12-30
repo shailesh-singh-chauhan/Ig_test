@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 
 from pipeline.models import Beat, Story, Visual
-from studio.story_bridge import _slug, _prompt, _visual_problems
+from studio.story_bridge import _slug, _prompt, _visual_problems, _normalize_visual_sources
 
 
 class StoryBridgeTests(unittest.TestCase):
@@ -16,25 +16,25 @@ class StoryBridgeTests(unittest.TestCase):
         self.assertIn("Do not invent current prices", prompt)
         self.assertIn("60-150 spoken words", prompt)
 
-    def test_short_prompt_requires_distinct_visuals_and_natural_queries(self):
+    def test_short_prompt_allows_useful_visual_count(self):
         prompt = _prompt("Rajasthan by train", "short")
-        self.assertIn("3-4 DIFFERENT visuals", prompt)
-        self.assertIn("never hyphenated slugs", prompt)
+        self.assertIn("1-4 useful visuals", prompt)
+        self.assertIn("concrete English stock queries", prompt)
         self.assertIn("keep every named place inside that region", prompt)
 
-    def test_visual_validation_rejects_slug_and_duplicate_queries(self):
+    def test_visual_sources_are_normalized_and_repeated_queries_are_allowed(self):
         story = Story(
             slug="rajasthan", format="short", title="Rajasthan by train",
             logline="A rail journey through Rajasthan.",
             beats=[Beat(role="hook", narration="Explore Rajasthan by train.", visuals=[
-                Visual(query="rajasthan-stepwell"), Visual(query="rajasthan-stepwell")
+                Visual(query="Rajasthan train", ai_image_prompt="realistic train station"),
+                Visual(query="Rajasthan train")
             ])],
             yt_description="A Rajasthan rail journey.", tags=["rajasthan"], hashtags=["#rajasthan"]
         )
-        problems = _visual_problems(story)
-        self.assertTrue(any("not a slug" in p for p in problems))
-        self.assertTrue(any("duplicate stock query" in p for p in problems))
-        self.assertTrue(any("3-4 distinct visuals" in p for p in problems))
+        _normalize_visual_sources(story)
+        self.assertIsNone(story.beats[0].visuals[0].ai_image_prompt)
+        self.assertEqual(_visual_problems(story), [])
 
     def test_long_prompt_requires_chapters(self):
         prompt = _prompt("Himachal road trip", "long")
