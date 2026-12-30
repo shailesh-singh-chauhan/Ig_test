@@ -137,45 +137,71 @@ def unsplash(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
             for p in j.get("results", [])]
 
 
+def _query_variants(q: str) -> list[str]:
+    """Conservative search broadening: retain the named place/subject, drop only shot modifiers."""
+    words = re.findall(r"[A-Za-z0-9]+", q)
+    if not words:
+        return [q]
+    modifiers = {"aerial", "drone", "panorama", "wide", "closeup", "close", "view", "shot",
+                 "cinematic", "vertical", "portrait", "landscape", "sunset", "sunrise"}
+    core = [w for w in words if w.lower() not in modifiers]
+    variants = [q.strip()]
+    if core:
+        variants.append(" ".join(core))
+    if len(core) >= 3:
+        variants.append(" ".join(core[:3]))
+    return list(dict.fromkeys(v for v in variants if v))
+
+
 def openverse(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
     if kind != "photo":
         return []
-    j = _get("https://api.openverse.org/v1/images/", params={
-        "q": q, "license": "cc0,pdm,by", "page_size": n, "mature": "false",
-        "excluded_source": "flickr",          # Flickr's image servers refuse downloads from GitHub's runners (403)
-        "aspect_ratio": "tall" if orientation == "portrait" else "wide"})
-    out = []
-    for r in j.get("results", []):
-        lic = f"CC {r['license'].upper()} {r.get('license_version') or ''}".strip().replace("CC PDM", "Public Domain")
-        if r["license"] not in ("cc0", "pdm", "by"):
-            continue
-        out.append(Asset("openverse", r["id"], "photo", r["url"], r.get("foreign_landing_url") or r["url"],
-                         r.get("width") or 0, r.get("height") or 0, author=r.get("creator") or "",
-                         licence=lic, credit_required=r["license"] == "by", extra={"source": r.get("source")}))
-    return out
+    out, seen = [], set()
+    # Do not force portrait-only results: landscape Commons photos can be safely fitted
+    # into vertical videos with the editor's blurred-background treatment.
+    for query in _query_variants(q):
+        j = _get("https://api.openverse.org/v1/images/", params={
+            "q": query, "license": "cc0,pdm,by", "page_size": n, "mature": "false",
+            "excluded_source": "flickr"})  # Flickr image servers commonly refuse GitHub runner downloads.
+        for r in j.get("results", []):
+            if r["license"] not in ("cc0", "pdm", "by") or r["id"] in seen:
+                continue
+            lic = f"CC {r['license'].upper()} {r.get('license_version') or ''}".strip().replace("CC PDM", "Public Domain")
+            out.append(Asset("openverse", r["id"], "photo", r["url"], r.get("foreign_landing_url") or r["url"],
+                             r.get("width") or 0, r.get("height") or 0, author=r.get("creator") or "",
+                             licence=lic, credit_required=r["license"] == "by", extra={"source": r.get("source")}))
+            seen.add(r["id"])
+        if len(out) >= n:
+            break
+    return out[:n]
 
 
 def wikimedia(q: str, kind: str, orientation: str, n: int) -> list[Asset]:
-    ft = "bitmap" if kind == "photo" else "video"
-    j = _get("https://commons.wikimedia.org/w/api.php", params={
-        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": n,
-        "gsrsearch": f"{q} filetype:{ft}", "prop": "imageinfo",
-        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920})   # a standard Wikimedia thumbnail size
-    out = []
-    for page in (j.get("query", {}).get("pages", {}) or {}).values():
-        ii = (page.get("imageinfo") or [{}])[0]
-        meta = ii.get("extmetadata", {})
-        lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
-        if not OK_CC.match(lic):
-            continue  # skips BY-SA, NC, ND, unknown
-        author = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:80]
-        url = ii.get("thumburl") if kind == "photo" and ii.get("thumburl") else ii.get("url")
-        if not url:
-            continue
-        out.append(Asset("wikimedia", str(page["pageid"]), kind, url, ii.get("descriptionurl", ""),
-                         ii.get("width", 0), ii.get("height", 0), duration=float(ii.get("duration") or 0),
-                         author=author, licence=lic, credit_required=not lic.lower().startswith(("cc0", "public", "pd"))))
-    return out
+    ft = "bitmap|drawing" if kind == "photo" else "video"
+    out, seen = [], set()
+    for query in _query_variants(q):
+        # Wikimedia documents filetype:bitmap|drawing for raster/illustration searches.
+        j = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": n,
+            "gsrsearch": f"filetype:{ft} {query}", "prop": "imageinfo",
+            "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920})
+        for page in (j.get("query", {}).get("pages", {}) or {}).values():
+            ii = (page.get("imageinfo") or [{}])[0]
+            meta = ii.get("extmetadata", {})
+            lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
+            if not OK_CC.match(lic):
+                continue  # skips BY-SA, NC, ND, unknown
+            author = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:80]
+            url = ii.get("thumburl") if kind == "photo" and ii.get("thumburl") else ii.get("url")
+            if not url or page["pageid"] in seen:
+                continue
+            out.append(Asset("wikimedia", str(page["pageid"]), kind, url, ii.get("descriptionurl", ""),
+                             ii.get("width", 0), ii.get("height", 0), duration=float(ii.get("duration") or 0),
+                             author=author, licence=lic, credit_required=not lic.lower().startswith(("cc0", "public", "pd"))))
+            seen.add(page["pageid"])
+        if len(out) >= n:
+            break
+    return out[:n]
 
 
 PROVIDERS = {"pexels": pexels, "pixabay": pixabay, "unsplash": unsplash, "openverse": openverse, "wikimedia": wikimedia}
