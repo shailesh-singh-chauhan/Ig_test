@@ -5,6 +5,10 @@ from pipeline import stock
 
 
 class WikimediaSearchTests(unittest.TestCase):
+    def test_query_variants_fall_back_to_named_region(self):
+        variants = stock._query_variants("Rajasthan stepwell aerial")
+        self.assertEqual(variants[-1], "Rajasthan")
+
     @patch("pipeline.stock._get")
     def test_wikimedia_uses_search_list_and_returns_licensed_image(self, get):
         get.side_effect = [
