@@ -7,7 +7,7 @@ An automated pipeline for a Hinglish India-travel channel. Every week it plans t
 carousels, Shorts/Reels and one long YouTube video with a configurable API writer (OpenAI GPT by
 default; Claude Opus 5.5 and Gemini are switchable), renders them with the owner's own photos and
 clips, and prepares review packs in a Google Sheet. Reels get a caption, video preview and recommended
-posting time each morning. **Nothing is uploaded or published automatically.**
+posting time each morning. **Approved items are posted automatically by the *Auto publish* workflow at their best-time slot** (scenic photo Reels get a trending Instagram song and post to Instagram only).
 
 **Setup guide (browser only):** [docs/SETUP.md](docs/SETUP.md).
 Optional local Docker + n8n route: [docs/SETUP_MAC.md](docs/SETUP_MAC.md) (not used). AI image/video fallback: [docs/AI_MEDIA_FALLBACK.md](docs/AI_MEDIA_FALLBACK.md). [Thumbnail and Higgsfield motion operations](docs/AI_MEDIA_OPERATIONS.md) (owner-gated). WhatsApp review alerts: [docs/WHATSAPP_SETUP.md](docs/WHATSAPP_SETUP.md). [Reconcile the Sheet against live Instagram and YouTube uploads](docs/PLATFORM_RECONCILIATION.md).
@@ -43,7 +43,7 @@ Anthropic or Gemini API directly and does not invoke Claude Code sub-agents.
 | On push + daily 07:45 | Action *Render content* | Morning slides, Shorts/Reels, voice-over, music and video; creates Reel review packs with captions and suggested times |
 | Daily 13:50 | Action *Render content* | Quota-reset catch-up for items not completed in the morning |
 | Every 3 h | Action *Sheet sync* | Your Sheet edits (status, date, notes) → queue CSVs; new items → Sheet |
-| No automatic publisher | — | Publishing workflows are disabled; `approved` is an internal review status only |
+| Every 30 min, 07:00-23:30 IST | Action *Auto publish* | Posts what is `approved` and due; disable this workflow to stop all posting |
 | Sun 06:30 | Action *Weekly insights* | Collects Instagram/YouTube stats, checks the Instagram token, then the **best-time agent** updates the posting schedule |
 | Sun 07:48 | Weekly insights workflow | Uses the configured API writer for `content/analytics/summary_<date>.md`, which shapes next week |
 

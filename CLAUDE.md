@@ -5,7 +5,9 @@ and long videos, built around the owner's own photos and clips (media/library), 
 illustrations only where a camera can't help. In **agent-driven mode** there is no Anthropic
 API key: Claude Code's **Team Lead** coordinates research, writing, fact-checking, editing and
 quality review; Python and GitHub Actions handle trends, rendering, queueing, review packs and
-insights. Publishing is manual-only: GitHub Actions never uploads or publishes social posts.
+insights. Publishing: since 2 Jan 2027 (owner's request) the "Auto publish" workflow posts items
+that are `approved` in the Sheet/queue at their best-time slot. Agents never approve, publish or
+change that workflow or `PUBLISHING_ENABLED` unless the owner asks.
 
 Setup in any fresh checkout:
     pip install -r requirements.txt && python -m playwright install --with-deps chromium

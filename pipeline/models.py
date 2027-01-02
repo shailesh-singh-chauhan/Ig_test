@@ -80,6 +80,7 @@ class ShortScript(BaseModel):
     ig_caption: str = Field(description="Instagram Reel caption without hashtags, max 1000 chars")
     fact_check_notes: str = Field(description="Numbers or claims the owner should double-check")
     related_post: Optional[str] = Field(default=None, description="id of the carousel this Short is based on, if any")
+    instagram_only: bool = Field(default=False, description="scenic Reel made from a photo: post as an Instagram Reel only, not as a YouTube Short")
 
 
 # ------------------------------------------------------------------ Story videos (Shorts + long YouTube)

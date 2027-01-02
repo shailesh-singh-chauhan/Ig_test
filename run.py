@@ -630,13 +630,25 @@ def cmd_short_publish(a):
     yt_desc = add_to_description(yt_desc, f"{s.title} {s.yt_description} {' '.join(s.tags)}")
     ig_caption = (f"{s.ig_caption.strip()}{ai_note}\n\nWatch more on YouTube: {links.get('youtube', '')}\n.\n.\n"
                   f"{' '.join(dict.fromkeys([*s.hashtags, *brand['hashtags']['always']]))}")
-    return _publish_short(a, sid, s.title, yt_desc, ig_caption, s.tags, brand)
+    return _publish_short(a, sid, s.title, yt_desc, ig_caption, s.tags, brand, youtube_too=not s.instagram_only)
 
 
-def _publish_reel_with_music(ig, sid, mp4, caption, brand):
+def _publish_reel_with_music(ig, sid, mp4, caption, brand, scenic=False):
     """Reel with a song from Instagram's own library (the copy without our background music), else
-    the normal video with our generated music. Never fails the post over music."""
+    the normal video with our generated music. Never fails the post over music.
+    scenic=True (Instagram-only photo Reels with no voice-over): a TRENDING song is required, at full
+    volume. If none can be attached, nothing is posted and the item stays approved for the next run."""
     m = brand.get("instagram_music", {})
+    if scenic:
+        voice = _ensure_video(sid, extra=(f"{sid}_voice.mp4",)).with_name(f"{sid}_voice.mp4")
+        from pipeline.media import media_duration
+        track = ig.pick_music(media_duration(voice), sid, trending_only=True)
+        if not track:
+            raise RuntimeError("no trending Instagram song available for this Reel; not posted, will retry next run")
+        audio = {"audio_id": str(track["audio_id"]), "audio_volume": 100, "video_volume": 0}
+        rid = ig.publish_reel(voice, caption, audio=audio)
+        print(f"  trending song: {track.get('title')} - {track.get('display_artist', '')}")
+        return rid
     if m.get("enabled", True):
         try:
             voice = _ensure_video(sid, extra=(f"{sid}_voice.mp4",)).with_name(f"{sid}_voice.mp4")
@@ -654,16 +666,18 @@ def _publish_reel_with_music(ig, sid, mp4, caption, brand):
     return ig.publish_reel(mp4, caption)
 
 
-def _publish_short(a, sid, title, yt_desc, ig_caption, tags, brand):
+def _publish_short(a, sid, title, yt_desc, ig_caption, tags, brand, youtube_too=True):
     from pipeline import youtube
     if a.dry_run:
-        print(f"DRY RUN {sid}\n--- YouTube title ---\n{title}\n--- YouTube description ---\n{yt_desc}\n"
-              f"--- Instagram caption ---\n{ig_caption}")
+        print(f"DRY RUN {sid}{'' if youtube_too else ' (Instagram only)'}\n--- YouTube title ---\n{title}\n"
+              f"--- YouTube description ---\n{yt_desc}\n--- Instagram caption ---\n{ig_caption}")
         return
     mp4 = _ensure_video(sid)
     ids: dict[str, str] = {}
     errors = []
-    if youtube.configured():
+    if not youtube_too:
+        print("Instagram-only Reel: YouTube skipped")
+    elif youtube.configured():
         try:
             ids["yt_video_id"] = youtube.upload(mp4, title, yt_desc, tags)
             print(f"YouTube: https://youtube.com/shorts/{ids['yt_video_id']}")
@@ -675,7 +689,7 @@ def _publish_short(a, sid, title, yt_desc, ig_caption, tags, brand):
         try:
             from pipeline.publish import IG
             ig = IG()
-            ids["ig_media_id"] = _publish_reel_with_music(ig, sid, mp4, ig_caption, brand)
+            ids["ig_media_id"] = _publish_reel_with_music(ig, sid, mp4, ig_caption, brand, scenic=not youtube_too)
             print(f"Instagram Reel: {ids['ig_media_id']}")
         except (Exception, SystemExit) as e:  # noqa: BLE001
             errors.append(f"Instagram: {e}")

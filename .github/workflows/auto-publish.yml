@@ -1,0 +1,97 @@
+name: Auto publish (approved items only)
+
+on:
+  schedule:
+    # every 30 min from 07:00 to 23:30 IST; each item goes out at its slot from config/posting_schedule.json
+    - cron: "7,37 1-18 * * *"   # :07/:37 (GitHub skips busy :00/:30 runs)
+  workflow_dispatch:      # manual run = post everything approved and due now, whatever the time
+
+permissions:
+  contents: write
+
+concurrency:              # never two publishers at once (that double-posted once)
+  group: daily-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # Owner asked on 2 Jan 2027 to automate posting again. Only rows set to "approved" in the
+      # Sheet/queue go out. To stop all posting: Actions tab -> this workflow -> "..." -> Disable workflow.
+      PUBLISHING_ENABLED: "true"
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      SHEET_ID: ${{ secrets.SHEET_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
+      DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
+      DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Is anything due at this time?
+        id: w
+        run: python run.py publish-window ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
+      - name: Read approvals from the Google Sheet
+        if: steps.w.outputs.any == 'true'
+        run: python run.py sheet-sync
+      - name: Publish next approved post
+        if: steps.w.outputs.carousel == 'true'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          STORY_REPOST: ${{ vars.STORY_REPOST || 'true' }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/content
+        run: python run.py publish
+      - name: Publish next approved Short (YouTube + Instagram Reel)
+        if: (success() || failure()) && steps.w.outputs.short == 'true'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
+          DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
+          DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+          GH_TOKEN: ${{ github.token }}
+        run: python run.py short-publish
+      - name: Publish long YouTube video if one is due (Saturdays by default)
+        if: (success() || failure()) && steps.w.outputs.long == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}   # personal Google login(s): Drive + Sheet (read-only Drive)
+          DRIVE_REFRESH_TOKEN_1: ${{ secrets.DRIVE_REFRESH_TOKEN_1 }}
+          DRIVE_REFRESH_TOKEN_2: ${{ secrets.DRIVE_REFRESH_TOKEN_2 }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+          GH_TOKEN: ${{ github.token }}
+        run: python run.py long-publish
+      - name: Update the Google Sheet (published links)
+        if: (success() || failure()) && steps.w.outputs.any == 'true'
+        run: python run.py sheet-sync
+      - name: Commit queue update
+        if: (success() || failure()) && steps.w.outputs.any == 'true'
+        run: |
+          git config user.name "ig-bot"
+          git config user.email "ig-bot@users.noreply.github.com"
+          git add content/queue.csv content/shorts/queue.csv content/videos/long_queue.csv 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "queue: approvals + published $(date -u +%F)"
+          git pull --rebase --autostash && git push
+      - name: Warn if tomorrow has nothing approved
+        if: (success() || failure()) && steps.w.outputs.any == 'true'
+        run: python run.py status --notify
+      - name: Alert on failure
+        if: failure()
+        run: |
+          python run.py notify "FAILED: daily publish (a post, Short or long video did not go out). Open the run to see why." --with-run

@@ -109,14 +109,18 @@ class IG:
             params["search_query"] = query
         return self._get("ig_audio", **params).get("audio", [])
 
-    def pick_music(self, seconds: float, seed: str) -> dict | None:
+    def pick_music(self, seconds: float, seed: str, trending_only: bool = False) -> dict | None:
         """A track from Instagram's library that fits the Reel: travel-mood searches first, then
-        trending; long enough to cover the video; varied between Reels (seeded by the video id)."""
+        trending; long enough to cover the video; varied between Reels (seeded by the video id).
+        trending_only: use only Instagram's trending music list (empty search query)."""
         import hashlib
         cfg = load_brand().get("instagram_music", {})
         queries = list(cfg.get("search", [])) + ([""] if cfg.get("allow_trending", True) else [])
         h = int(hashlib.sha1(seed.encode()).hexdigest(), 16)
-        for q in queries[h % max(1, len(queries)):] + queries[:h % max(1, len(queries))]:
+        order = queries[h % max(1, len(queries)):] + queries[:h % max(1, len(queries))]
+        if trending_only:
+            order = [""]
+        for q in order:
             try:
                 found = [a for a in self.search_music(q)
                          if a.get("audio_id") and (a.get("duration_in_ms") or 0) >= seconds * 1000]
