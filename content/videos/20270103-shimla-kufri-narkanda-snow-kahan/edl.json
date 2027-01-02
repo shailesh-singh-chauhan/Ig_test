@@ -4,8 +4,8 @@
  "W": 1080,
  "H": 1920,
  "fps": 30,
- "total": 49.851,
- "frames": 1496,
+ "total": 49.898,
+ "frames": 1497,
  "voice": "content/videos/20270103-shimla-kufri-narkanda-snow-kahan/_build/voice.wav",
  "silent": false,
  "music": "content/videos/20270103-shimla-kufri-narkanda-snow-kahan/_build/music_upbeat.wav",
@@ -13,7 +13,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 0.693,
+   "end": 0.705,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -28,90 +28,94 @@
    "f1": 21
   },
   {
-   "start": 0.693,
-   "end": 1.854,
+   "start": 0.705,
+   "end": 1.698,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "path": "media/cache/stock/wikimedia_35249021.jpg",
-   "key": "wikimedia:35249021",
+   "path": "media/cache/stock/openverse_ce0383b5-ae19-4a31-ac26-439e2180f85b.jpg",
+   "key": "openverse:ce0383b5-ae19-4a31-ac26-439e2180f85b",
    "fit": false,
-   "credit": "Photo by Biswarup Ganguly (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Christ_Church_-_Ridge_-_Shimla_2014-05-08_1496.JPG",
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35246802",
    "type": "still",
    "motion": "fast_right",
    "ai": false,
    "f0": 21,
-   "f1": 56
+   "f1": 51
   },
   {
-   "start": 1.854,
-   "end": 2.694,
+   "start": 1.698,
+   "end": 2.264,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "type": "card",
-   "ghost": "शिमला में बर्फ नहीं",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
+   "path": "media/cache/stock/openverse_893a09ee-88db-4768-aa85-3d2276065071.jpg",
+   "key": "openverse:893a09ee-88db-4768-aa85-3d2276065071",
+   "fit": false,
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35248799",
+   "type": "still",
+   "motion": "fast_out",
    "ai": false,
-   "f0": 56,
-   "f1": 81
+   "f0": 51,
+   "f1": 68
   },
   {
-   "start": 2.694,
-   "end": 3.962,
+   "start": 2.264,
+   "end": 3.549,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "type": "card",
-   "ghost": "शिमला में बर्फ नहीं",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
+   "path": "media/cache/stock/openverse_d12516b2-1b86-4f37-aba7-04f7e8e60c42.jpg",
+   "key": "openverse:d12516b2-1b86-4f37-aba7-04f7e8e60c42",
+   "fit": false,
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35249074",
+   "type": "still",
+   "motion": "fast_left",
    "ai": false,
-   "f0": 81,
-   "f1": 119
+   "f0": 68,
+   "f1": 106
   },
   {
-   "start": 3.962,
-   "end": 5.094,
+   "start": 3.549,
+   "end": 4.528,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "type": "card",
-   "ghost": "शिमला में बर्फ नहीं",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
+   "path": "media/cache/stock/openverse_afe4e713-2776-4e62-98fa-46f5653480bf.jpg",
+   "key": "openverse:afe4e713-2776-4e62-98fa-46f5653480bf",
+   "fit": false,
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35249525",
+   "type": "still",
+   "motion": "fast_in",
    "ai": false,
-   "f0": 119,
-   "f1": 153
+   "f0": 106,
+   "f1": 136
   },
   {
-   "start": 5.094,
-   "end": 5.693,
+   "start": 4.528,
+   "end": 5.321,
    "beat": 0,
    "energy": "high",
    "role": "hook",
-   "type": "card",
-   "ghost": "शिमला में बर्फ नहीं",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
+   "path": "media/cache/stock/openverse_83f3e886-ea45-4dd5-8840-e57974b202fe.jpg",
+   "key": "openverse:83f3e886-ea45-4dd5-8840-e57974b202fe",
+   "fit": false,
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35249116",
+   "type": "still",
+   "motion": "fast_right",
    "ai": false,
-   "f0": 153,
-   "f1": 171
+   "f0": 136,
+   "f1": 160
   },
   {
-   "start": 5.693,
-   "end": 7.876,
+   "start": 5.321,
+   "end": 7.55,
    "beat": 1,
    "energy": "mid",
    "role": "journey",
    "type": "video",
-   "path": "media/cache/maps/route_44d46f287a382b.mp4",
-   "key": "map:route_44d46f287a382b.mp4",
+   "path": "media/cache/maps/route_8fbb00fe1ae290.mp4",
+   "key": "map:route_8fbb00fe1ae290.mp4",
    "fit": false,
    "in": 0.0,
    "speed": 1.0,
@@ -128,21 +132,21 @@
      "kind": "tick"
     },
     {
-     "t": 0.632,
+     "t": 0.643,
      "kind": "tick"
     },
     {
-     "t": 1.552,
+     "t": 1.584,
      "kind": "tick"
     }
    ],
    "ai": false,
-   "f0": 171,
-   "f1": 236
+   "f0": 160,
+   "f1": 226
   },
   {
-   "start": 7.876,
-   "end": 9.057,
+   "start": 7.55,
+   "end": 10.189,
    "beat": 1,
    "energy": "mid",
    "role": "journey",
@@ -153,12 +157,28 @@
    "type": "still",
    "motion": "out",
    "ai": false,
-   "f0": 236,
-   "f1": 272
+   "f0": 226,
+   "f1": 306
   },
   {
-   "start": 9.057,
-   "end": 11.321,
+   "start": 10.189,
+   "end": 11.887,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/openverse_78ab984b-b89f-4a8f-a07d-1af751b9d86e.jpg",
+   "key": "openverse:78ab984b-b89f-4a8f-a07d-1af751b9d86e",
+   "fit": false,
+   "credit": "Photo by Rijksmuseum (Openverse, CC CC0 1.0) https://commons.wikimedia.org/w/index.php?curid=85051872",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 306,
+   "f1": 357
+  },
+  {
+   "start": 11.887,
+   "end": 13.421,
    "beat": 1,
    "energy": "mid",
    "role": "journey",
@@ -167,14 +187,14 @@
    "fit": false,
    "credit": "Photo by Rohit Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-forest-filled-with-lots-of-trees-covered-in-snow-WHySWTmq2Cg",
    "type": "still",
-   "motion": "left",
+   "motion": "in",
    "ai": false,
-   "f0": 272,
-   "f1": 340
+   "f0": 357,
+   "f1": 403
   },
   {
-   "start": 11.321,
-   "end": 12.574,
+   "start": 13.421,
+   "end": 15.0,
    "beat": 1,
    "energy": "mid",
    "role": "journey",
@@ -183,14 +203,14 @@
    "fit": false,
    "credit": "Photo by Calvin Ong (Unsplash, Unsplash License) https://unsplash.com/photos/a-rocky-mountain-with-trees-qAgtDKgN8sE",
    "type": "still",
-   "motion": "in",
+   "motion": "right",
    "ai": false,
-   "f0": 340,
-   "f1": 377
+   "f0": 403,
+   "f1": 450
   },
   {
-   "start": 12.574,
-   "end": 13.921,
+   "start": 15.0,
+   "end": 17.887,
    "beat": 1,
    "energy": "mid",
    "role": "journey",
@@ -199,226 +219,158 @@
    "fit": false,
    "credit": "Photo by Aurora Song (Unsplash, Unsplash License) https://unsplash.com/photos/a-white-stupa-sits-on-a-snowy-hillside-with-trees-UgOvkmSj8Ps",
    "type": "still",
-   "motion": "right",
+   "motion": "out",
    "ai": false,
-   "f0": 377,
-   "f1": 418
+   "f0": 450,
+   "f1": 537
   },
   {
-   "start": 13.921,
-   "end": 15.117,
-   "beat": 1,
-   "energy": "mid",
-   "role": "journey",
-   "path": "media/cache/stock/unsplash_UgQRKL6-ddk.jpg",
-   "key": "unsplash:UgQRKL6-ddk",
+   "start": 17.887,
+   "end": 19.245,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_XyobrxDeSR0.jpg",
+   "key": "unsplash:XyobrxDeSR0",
    "fit": false,
-   "credit": "Photo by Sonya Maria (Unsplash, Unsplash License) https://unsplash.com/photos/railings-lamppost-and-bare-trees-during-winter-UgQRKL6-ddk",
+   "credit": "Photo by Kunal Goswami (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-with-houses-in-the-foreground-XyobrxDeSR0",
    "type": "still",
-   "motion": "out",
+   "motion": "fast_left",
    "ai": false,
-   "f0": 418,
-   "f1": 454
+   "f0": 537,
+   "f1": 577
   },
   {
-   "start": 15.117,
-   "end": 17.655,
-   "beat": 1,
-   "energy": "mid",
-   "role": "journey",
-   "path": "media/cache/stock/unsplash_fi4SiCZrExw.jpg",
-   "key": "unsplash:fi4SiCZrExw",
+   "start": 19.245,
+   "end": 20.821,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_70F9M0YdDbc.jpg",
+   "key": "unsplash:70F9M0YdDbc",
    "fit": false,
-   "credit": "Photo by Donat Khachirov (Unsplash, Unsplash License) https://unsplash.com/photos/brown-house-on-snow-covered-ground-during-daytime-fi4SiCZrExw",
+   "credit": "Photo by Anmol Arora (Unsplash, Unsplash License) https://unsplash.com/photos/an-aerial-view-of-a-forested-area-with-a-mountain-in-the-background-70F9M0YdDbc",
    "type": "still",
-   "motion": "left",
+   "motion": "fast_in",
    "ai": false,
-   "f0": 454,
-   "f1": 530
+   "f0": 577,
+   "f1": 625
   },
   {
-   "start": 17.655,
-   "end": 19.103,
+   "start": 20.821,
+   "end": 22.642,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_pA2PNv2qvXM.jpg",
+   "key": "unsplash:pA2PNv2qvXM",
+   "fit": false,
+   "credit": "Photo by shivam srivastava (Unsplash, Unsplash License) https://unsplash.com/photos/a-city-in-the-fog-pA2PNv2qvXM",
+   "type": "still",
+   "motion": "fast_right",
    "ai": false,
-   "f0": 530,
-   "f1": 573
+   "f0": 625,
+   "f1": 679
   },
   {
-   "start": 19.103,
-   "end": 20.554,
+   "start": 22.642,
+   "end": 23.774,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_NqNNGOB8XYU.jpg",
+   "key": "unsplash:NqNNGOB8XYU",
+   "fit": false,
+   "credit": "Photo by Shubhankar Sharma (Unsplash, Unsplash License) https://unsplash.com/photos/a-cloudy-sky-with-mountains-in-the-background-NqNNGOB8XYU",
+   "type": "still",
+   "motion": "fast_out",
    "ai": false,
-   "f0": 573,
-   "f1": 617
+   "f0": 679,
+   "f1": 713
   },
   {
-   "start": 20.554,
-   "end": 21.831,
+   "start": 23.774,
+   "end": 24.906,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_i3sQM35NuCE.jpg",
+   "key": "unsplash:i3sQM35NuCE",
+   "fit": false,
+   "credit": "Photo by Aniket Tonpe (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-in-the-middle-of-a-foggy-day-i3sQM35NuCE",
+   "type": "still",
+   "motion": "fast_left",
    "ai": false,
-   "f0": 617,
-   "f1": 655
+   "f0": 713,
+   "f1": 747
   },
   {
-   "start": 21.831,
-   "end": 22.899,
+   "start": 24.906,
+   "end": 26.604,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_NFih26dx42Q.jpg",
+   "key": "unsplash:NFih26dx42Q",
+   "fit": false,
+   "credit": "Photo by Rama Krushna Behera (Unsplash, Unsplash License) https://unsplash.com/photos/cityscape-nestled-among-trees-and-clouds-NFih26dx42Q",
+   "type": "still",
+   "motion": "fast_in",
    "ai": false,
-   "f0": 655,
-   "f1": 687
+   "f0": 747,
+   "f1": 798
   },
   {
-   "start": 22.899,
-   "end": 24.025,
+   "start": 26.604,
+   "end": 27.729,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_58k6eosQ7sA.jpg",
+   "key": "unsplash:58k6eosQ7sA",
+   "fit": false,
+   "credit": "Photo by Reubx (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-58k6eosQ7sA",
+   "type": "still",
+   "motion": "fast_right",
    "ai": false,
-   "f0": 687,
-   "f1": 721
+   "f0": 798,
+   "f1": 832
   },
   {
-   "start": 24.025,
-   "end": 25.472,
+   "start": 27.729,
+   "end": 29.434,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_6xq63x8JdBc.jpg",
+   "key": "unsplash:6xq63x8JdBc",
+   "fit": false,
+   "credit": "Photo by Upbeat Nomad (Unsplash, Unsplash License) https://unsplash.com/photos/a-scenic-view-of-a-city-with-mountains-in-the-background-6xq63x8JdBc",
+   "type": "still",
+   "motion": "fast_out",
    "ai": false,
-   "f0": 721,
-   "f1": 764
+   "f0": 832,
+   "f1": 883
   },
   {
-   "start": 25.472,
-   "end": 27.334,
+   "start": 29.434,
+   "end": 30.732,
    "beat": 2,
    "energy": "high",
    "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
+   "path": "media/cache/stock/unsplash_Hjaoosj7m4g.jpg",
+   "key": "unsplash:Hjaoosj7m4g",
+   "fit": false,
+   "credit": "Photo by Ruhan Shete (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-Hjaoosj7m4g",
+   "type": "still",
+   "motion": "fast_left",
    "ai": false,
-   "f0": 764,
-   "f1": 820
+   "f0": 883,
+   "f1": 922
   },
   {
-   "start": 27.334,
-   "end": 28.302,
-   "beat": 2,
-   "energy": "high",
-   "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 820,
-   "f1": 849
-  },
-  {
-   "start": 28.302,
-   "end": 30.174,
-   "beat": 2,
-   "energy": "high",
-   "role": "payoff",
-   "type": "card",
-   "ghost": "29 दिसंबर: नारकंडा",
-   "key": "card",
-   "motion": "in",
-   "credit": null,
-   "ai": false,
-   "f0": 849,
-   "f1": 905
-  },
-  {
-   "start": 30.174,
-   "end": 31.698,
-   "beat": 3,
-   "energy": "mid",
-   "role": "tension",
-   "type": "card",
-   "ghost": "भारी बर्फ = हाईवे बंद",
-   "key": "card",
-   "motion": "right",
-   "credit": null,
-   "ai": false,
-   "f0": 905,
-   "f1": 951
-  },
-  {
-   "start": 31.698,
-   "end": 33.396,
-   "beat": 3,
-   "energy": "mid",
-   "role": "tension",
-   "type": "card",
-   "ghost": "भारी बर्फ = हाईवे बंद",
-   "key": "card",
-   "motion": "out",
-   "credit": null,
-   "ai": false,
-   "f0": 951,
-   "f1": 1002
-  },
-  {
-   "start": 33.396,
-   "end": 35.094,
-   "beat": 3,
-   "energy": "mid",
-   "role": "tension",
-   "type": "card",
-   "ghost": "भारी बर्फ = हाईवे बंद",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 1002,
-   "f1": 1053
-  },
-  {
-   "start": 35.094,
-   "end": 36.985,
+   "start": 30.732,
+   "end": 32.389,
    "beat": 3,
    "energy": "mid",
    "role": "tension",
@@ -429,12 +381,28 @@
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 1053,
-   "f1": 1110
+   "f0": 922,
+   "f1": 972
   },
   {
-   "start": 36.985,
-   "end": 39.443,
+   "start": 32.389,
+   "end": 33.962,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_5g_OYxtkzaQ.jpg",
+   "key": "unsplash:5g_OYxtkzaQ",
+   "fit": false,
+   "credit": "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-river-running-through-a-lush-green-forest-5g_OYxtkzaQ",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 972,
+   "f1": 1019
+  },
+  {
+   "start": 33.962,
+   "end": 35.446,
    "beat": 3,
    "energy": "mid",
    "role": "tension",
@@ -443,14 +411,46 @@
    "fit": false,
    "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-sign-in-the-foreground--dO0UxRZ3pU",
    "type": "still",
-   "motion": "right",
+   "motion": "out",
    "ai": false,
-   "f0": 1110,
-   "f1": 1183
+   "f0": 1019,
+   "f1": 1063
   },
   {
-   "start": 39.443,
-   "end": 41.053,
+   "start": 35.446,
+   "end": 37.137,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_DVvbalD6Rwo.jpg",
+   "key": "unsplash:DVvbalD6Rwo",
+   "fit": false,
+   "credit": "Photo by Garv Chaplot (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-bridge-leading-to-a-parking-lot-DVvbalD6Rwo",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1063,
+   "f1": 1114
+  },
+  {
+   "start": 37.137,
+   "end": 39.49,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_FK3H1cWYAow.jpg",
+   "key": "unsplash:FK3H1cWYAow",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-tractor-covered-in-a-blanket-in-the-snow-FK3H1cWYAow",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1114,
+   "f1": 1185
+  },
+  {
+   "start": 39.49,
+   "end": 40.755,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -459,14 +459,14 @@
    "fit": true,
    "credit": null,
    "type": "still",
-   "motion": "out",
+   "motion": "right",
    "ai": false,
-   "f0": 1183,
-   "f1": 1232
+   "f0": 1185,
+   "f1": 1223
   },
   {
-   "start": 41.053,
-   "end": 43.526,
+   "start": 40.755,
+   "end": 43.329,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -475,14 +475,14 @@
    "fit": false,
    "credit": "Photo by Naresh Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-dirt-road-in-the-middle-of-a-forest-z_IGyf5-0eI",
    "type": "still",
-   "motion": "left",
+   "motion": "out",
    "ai": false,
-   "f0": 1232,
-   "f1": 1306
+   "f0": 1223,
+   "f1": 1300
   },
   {
-   "start": 43.526,
-   "end": 44.717,
+   "start": 43.329,
+   "end": 45.106,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -491,14 +491,14 @@
    "fit": false,
    "credit": "Photo by Bharat Singh (Unsplash, Unsplash License) https://unsplash.com/photos/a-curved-road-with-a-bridge-in-the-background-7VqHU-RfibE",
    "type": "still",
-   "motion": "in",
+   "motion": "left",
    "ai": false,
-   "f0": 1306,
-   "f1": 1342
+   "f0": 1300,
+   "f1": 1353
   },
   {
-   "start": 44.717,
-   "end": 46.204,
+   "start": 45.106,
+   "end": 46.297,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -507,48 +507,49 @@
    "fit": false,
    "credit": "Photo by Aryan Nikhil (Unsplash, Unsplash License) https://unsplash.com/photos/a-scenic-view-of-a-valley-with-mountains-in-the-background-IEQlOxlNhIc",
    "type": "still",
-   "motion": "right",
+   "motion": "in",
    "ai": false,
-   "f0": 1342,
-   "f1": 1386
+   "f0": 1353,
+   "f1": 1389
   },
   {
-   "start": 46.204,
-   "end": 48.34,
+   "start": 46.297,
+   "end": 48.383,
    "beat": 5,
    "energy": "mid",
    "role": "cta",
-   "path": "media/cache/stock/unsplash_XyobrxDeSR0.jpg",
-   "key": "unsplash:XyobrxDeSR0",
+   "path": "media/cache/stock/openverse_aba57375-c021-469d-bb02-f26f199d0b50.jpg",
+   "key": "openverse:aba57375-c021-469d-bb02-f26f199d0b50",
    "fit": false,
-   "credit": "Photo by Kunal Goswami (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-with-houses-in-the-foreground-XyobrxDeSR0",
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35250573",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1389,
+   "f1": 1451
+  },
+  {
+   "start": 48.383,
+   "end": 49.89766439909296,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/openverse_2448b33a-3e78-4840-b103-f2e57621472d.jpg",
+   "key": "openverse:2448b33a-3e78-4840-b103-f2e57621472d",
+   "fit": false,
+   "credit": "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35248765",
    "type": "still",
    "motion": "out",
    "ai": false,
-   "f0": 1386,
-   "f1": 1450
-  },
-  {
-   "start": 48.34,
-   "end": 49.85122448979592,
-   "beat": 5,
-   "energy": "mid",
-   "role": "cta",
-   "type": "card",
-   "ghost": "कुफरी या नारकंडा?",
-   "key": "card",
-   "motion": "left",
-   "credit": null,
-   "ai": false,
-   "f0": 1450,
-   "f1": 1496
+   "f0": 1451,
+   "f1": 1497
   }
  ],
  "overlays": [
   {
    "type": "frame",
    "start": 0.0,
-   "end": 5.692789115646258,
+   "end": 5.321269841269841,
    "tag": null,
    "onscreen": "शिमला में बर्फ नहीं मिली?",
    "progress": 17
@@ -575,7 +576,7 @@
   {
    "type": "caption",
    "start": 1.149,
-   "end": 2.577,
+   "end": 2.322,
    "words": [
     [
      "गए",
@@ -593,8 +594,8 @@
   },
   {
    "type": "caption",
-   "start": 2.577,
-   "end": 3.947,
+   "start": 2.322,
+   "end": 3.599,
    "words": [
     [
      "नहीं",
@@ -608,8 +609,8 @@
   },
   {
    "type": "caption",
-   "start": 3.947,
-   "end": 5.027,
+   "start": 3.599,
+   "end": 4.679,
    "words": [
     [
      "गलती",
@@ -627,8 +628,8 @@
   },
   {
    "type": "caption",
-   "start": 5.027,
-   "end": 5.652,
+   "start": 4.679,
+   "end": 5.321,
    "words": [
     [
      "है।",
@@ -638,16 +639,16 @@
   },
   {
    "type": "frame",
-   "start": 5.692789115646258,
-   "end": 17.654965986394558,
+   "start": 5.321269841269841,
+   "end": 17.88716553287982,
    "tag": "रास्ता",
    "onscreen": "कुफरी 2,510 मी · नारकंडा 2,708 मी",
    "progress": 33
   },
   {
    "type": "caption",
-   "start": 5.751,
-   "end": 6.703,
+   "start": 5.391,
+   "end": 6.389,
    "words": [
     [
      "शिमला",
@@ -665,8 +666,8 @@
   },
   {
    "type": "caption",
-   "start": 6.703,
-   "end": 7.922,
+   "start": 6.389,
+   "end": 7.597,
    "words": [
     [
      "20",
@@ -684,8 +685,8 @@
   },
   {
    "type": "caption",
-   "start": 7.922,
-   "end": 9.06,
+   "start": 7.597,
+   "end": 8.665,
    "words": [
     [
      "कुफरी",
@@ -699,8 +700,8 @@
   },
   {
    "type": "caption",
-   "start": 9.06,
-   "end": 12.357,
+   "start": 8.665,
+   "end": 11.695,
    "words": [
     [
      "2,510",
@@ -718,8 +719,8 @@
   },
   {
    "type": "caption",
-   "start": 12.357,
-   "end": 13.669,
+   "start": 11.695,
+   "end": 12.937,
    "words": [
     [
      "और",
@@ -737,8 +738,8 @@
   },
   {
    "type": "caption",
-   "start": 13.669,
-   "end": 15.167,
+   "start": 12.937,
+   "end": 15.05,
    "words": [
     [
      "पर",
@@ -752,8 +753,8 @@
   },
   {
    "type": "caption",
-   "start": 15.167,
-   "end": 17.615,
+   "start": 15.05,
+   "end": 17.823,
    "words": [
     [
      "2,708",
@@ -767,16 +768,16 @@
   },
   {
    "type": "frame",
-   "start": 17.654965986394558,
-   "end": 30.174421768707486,
+   "start": 17.887165532879816,
+   "end": 30.73170068027211,
    "tag": null,
    "onscreen": "29 दिसंबर: नारकंडा में ताज़ा बर्फ",
    "progress": 50
   },
   {
    "type": "caption",
-   "start": 17.713,
-   "end": 19.153,
+   "start": 17.922,
+   "end": 19.385,
    "words": [
     [
      "जितना",
@@ -790,8 +791,8 @@
   },
   {
    "type": "caption",
-   "start": 19.153,
-   "end": 20.174,
+   "start": 19.385,
+   "end": 20.464,
    "words": [
     [
      "बर्फ",
@@ -809,8 +810,8 @@
   },
   {
    "type": "caption",
-   "start": 20.174,
-   "end": 22.287,
+   "start": 20.464,
+   "end": 23.274,
    "words": [
     [
      "उतने",
@@ -828,8 +829,8 @@
   },
   {
    "type": "caption",
-   "start": 22.287,
-   "end": 24.075,
+   "start": 23.274,
+   "end": 24.876,
    "words": [
     [
      "29",
@@ -847,8 +848,8 @@
   },
   {
    "type": "caption",
-   "start": 24.075,
-   "end": 25.527,
+   "start": 24.876,
+   "end": 26.304,
    "words": [
     [
      "नारकंडा",
@@ -866,8 +867,8 @@
   },
   {
    "type": "caption",
-   "start": 25.527,
-   "end": 27.082,
+   "start": 26.304,
+   "end": 27.477,
    "words": [
     [
      "बर्फ",
@@ -881,8 +882,8 @@
   },
   {
    "type": "caption",
-   "start": 27.082,
-   "end": 28.325,
+   "start": 27.477,
+   "end": 28.44,
    "words": [
     [
      "पर",
@@ -900,8 +901,8 @@
   },
   {
    "type": "caption",
-   "start": 28.325,
-   "end": 29.346,
+   "start": 28.44,
+   "end": 29.81,
    "words": [
     [
      "बस",
@@ -919,8 +920,8 @@
   },
   {
    "type": "caption",
-   "start": 29.346,
-   "end": 30.174,
+   "start": 29.81,
+   "end": 30.726,
    "words": [
     [
      "ओले।",
@@ -930,16 +931,16 @@
   },
   {
    "type": "frame",
-   "start": 30.174421768707482,
-   "end": 39.44308390022675,
+   "start": 30.731700680272105,
+   "end": 39.4895238095238,
    "tag": null,
    "onscreen": "भारी बर्फ = हाईवे बंद",
    "progress": 67
   },
   {
    "type": "caption",
-   "start": 30.244,
-   "end": 31.161,
+   "start": 30.813,
+   "end": 31.858,
    "words": [
     [
      "पर",
@@ -957,8 +958,8 @@
   },
   {
    "type": "caption",
-   "start": 31.161,
-   "end": 32.775,
+   "start": 31.858,
+   "end": 33.228,
    "words": [
     [
      "के",
@@ -976,8 +977,8 @@
   },
   {
    "type": "caption",
-   "start": 32.775,
-   "end": 34.179,
+   "start": 33.228,
+   "end": 34.842,
    "words": [
     [
      "फागू",
@@ -995,8 +996,8 @@
   },
   {
    "type": "caption",
-   "start": 34.179,
-   "end": 35.538,
+   "start": 34.842,
+   "end": 35.724,
    "words": [
     [
      "पर",
@@ -1014,8 +1015,8 @@
   },
   {
    "type": "caption",
-   "start": 35.538,
-   "end": 37.035,
+   "start": 35.724,
+   "end": 37.187,
    "words": [
     [
      "हो",
@@ -1033,8 +1034,8 @@
   },
   {
    "type": "caption",
-   "start": 37.035,
-   "end": 38.046,
+   "start": 37.187,
+   "end": 38.162,
    "words": [
     [
      "जब",
@@ -1052,8 +1053,8 @@
   },
   {
    "type": "caption",
-   "start": 38.046,
-   "end": 39.356,
+   "start": 38.162,
+   "end": 39.426,
    "words": [
     [
      "हटाई",
@@ -1071,15 +1072,15 @@
   },
   {
    "type": "frame",
-   "start": 39.44308390022675,
-   "end": 46.203990929705206,
+   "start": 39.4895238095238,
+   "end": 46.29687074829931,
    "tag": "टिप",
    "onscreen": "शिमला में रुको, सड़क खुले तब ऊपर",
    "progress": 83
   },
   {
    "type": "caption",
-   "start": 39.524,
+   "start": 39.56,
    "end": 40.198,
    "words": [
     [
@@ -1099,7 +1100,7 @@
   {
    "type": "caption",
    "start": 40.198,
-   "end": 41.103,
+   "end": 40.872,
    "words": [
     [
      "रुको,",
@@ -1109,8 +1110,8 @@
   },
   {
    "type": "caption",
-   "start": 41.103,
-   "end": 42.055,
+   "start": 40.872,
+   "end": 41.824,
    "words": [
     [
      "सुबह",
@@ -1128,8 +1129,8 @@
   },
   {
    "type": "caption",
-   "start": 42.055,
-   "end": 43.263,
+   "start": 41.824,
+   "end": 43.077,
    "words": [
     [
      "हाल",
@@ -1143,8 +1144,8 @@
   },
   {
    "type": "caption",
-   "start": 43.263,
-   "end": 44.331,
+   "start": 43.077,
+   "end": 44.134,
    "words": [
     [
      "और",
@@ -1162,8 +1163,8 @@
   },
   {
    "type": "caption",
-   "start": 44.331,
-   "end": 45.097,
+   "start": 44.134,
+   "end": 45.156,
    "words": [
     [
      "के",
@@ -1181,8 +1182,8 @@
   },
   {
    "type": "caption",
-   "start": 45.097,
-   "end": 46.163,
+   "start": 45.156,
+   "end": 46.245,
    "words": [
     [
      "ऊपर",
@@ -1196,16 +1197,16 @@
   },
   {
    "type": "frame",
-   "start": 46.20399092970521,
-   "end": 49.85122448979592,
+   "start": 46.29687074829931,
+   "end": 49.89766439909297,
    "tag": null,
    "onscreen": "कुफरी या नारकंडा?",
    "progress": 100
   },
   {
    "type": "caption",
-   "start": 46.274,
-   "end": 47.551,
+   "start": 46.367,
+   "end": 47.597,
    "words": [
     [
      "तुम्हारा",
@@ -1223,8 +1224,8 @@
   },
   {
    "type": "caption",
-   "start": 47.551,
-   "end": 48.387,
+   "start": 47.597,
+   "end": 48.433,
    "words": [
     [
      "का",
@@ -1242,8 +1243,8 @@
   },
   {
    "type": "caption",
-   "start": 48.387,
-   "end": 49.499,
+   "start": 48.433,
+   "end": 49.616,
    "words": [
     [
      "नारकंडा",
@@ -1259,18 +1260,34 @@
  "chapters": [],
  "credits": [
   "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-river-running-through-a-lush-green-forest-5g_OYxtkzaQ",
+  "Photo by Aniket Tonpe (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-in-the-middle-of-a-foggy-day-i3sQM35NuCE",
+  "Photo by Anmol Arora (Unsplash, Unsplash License) https://unsplash.com/photos/an-aerial-view-of-a-forested-area-with-a-mountain-in-the-background-70F9M0YdDbc",
   "Photo by Aryan Nikhil (Unsplash, Unsplash License) https://unsplash.com/photos/a-scenic-view-of-a-valley-with-mountains-in-the-background-IEQlOxlNhIc",
   "Photo by Aurora Song (Unsplash, Unsplash License) https://unsplash.com/photos/a-white-stupa-sits-on-a-snowy-hillside-with-trees-UgOvkmSj8Ps",
   "Photo by Bharat Singh (Unsplash, Unsplash License) https://unsplash.com/photos/a-curved-road-with-a-bridge-in-the-background-7VqHU-RfibE",
-  "Photo by Biswarup Ganguly (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Christ_Church_-_Ridge_-_Shimla_2014-05-08_1496.JPG",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35246802",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35248765",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35248799",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35249074",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35249116",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35249525",
+  "Photo by Biswarup Ganguly (Openverse, CC BY 3.0) https://commons.wikimedia.org/w/index.php?curid=35250573",
   "Photo by Calvin Ong (Unsplash, Unsplash License) https://unsplash.com/photos/a-rocky-mountain-with-trees-qAgtDKgN8sE",
-  "Photo by Donat Khachirov (Unsplash, Unsplash License) https://unsplash.com/photos/brown-house-on-snow-covered-ground-during-daytime-fi4SiCZrExw",
+  "Photo by Garv Chaplot (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-bridge-leading-to-a-parking-lot-DVvbalD6Rwo",
   "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-building-on-top-of-it-8VM7D-BDNko",
   "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-sign-in-the-foreground--dO0UxRZ3pU",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-tractor-covered-in-a-blanket-in-the-snow-FK3H1cWYAow",
   "Photo by Kunal Goswami (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-with-houses-in-the-foreground-XyobrxDeSR0",
   "Photo by Naresh Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-dirt-road-in-the-middle-of-a-forest-z_IGyf5-0eI",
+  "Photo by Rama Krushna Behera (Unsplash, Unsplash License) https://unsplash.com/photos/cityscape-nestled-among-trees-and-clouds-NFih26dx42Q",
+  "Photo by Reubx (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-58k6eosQ7sA",
+  "Photo by Rijksmuseum (Openverse, CC CC0 1.0) https://commons.wikimedia.org/w/index.php?curid=85051872",
   "Photo by Rohit Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-forest-filled-with-lots-of-trees-covered-in-snow-WHySWTmq2Cg",
-  "Photo by Sonya Maria (Unsplash, Unsplash License) https://unsplash.com/photos/railings-lamppost-and-bare-trees-during-winter-UgQRKL6-ddk"
+  "Photo by Ruhan Shete (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-Hjaoosj7m4g",
+  "Photo by Shubhankar Sharma (Unsplash, Unsplash License) https://unsplash.com/photos/a-cloudy-sky-with-mountains-in-the-background-NqNNGOB8XYU",
+  "Photo by Upbeat Nomad (Unsplash, Unsplash License) https://unsplash.com/photos/a-scenic-view-of-a-city-with-mountains-in-the-background-6xq63x8JdBc",
+  "Photo by shivam srivastava (Unsplash, Unsplash License) https://unsplash.com/photos/a-city-in-the-fog-pA2PNv2qvXM"
  ],
  "ai_used": false,
  "ai_video_used": false

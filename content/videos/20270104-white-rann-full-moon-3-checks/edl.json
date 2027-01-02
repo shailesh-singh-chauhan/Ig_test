@@ -4,8 +4,8 @@
  "W": 1080,
  "H": 1920,
  "fps": 30,
- "total": 47.018,
- "frames": 1411,
+ "total": 47.947,
+ "frames": 1438,
  "voice": "content/videos/20270104-white-rann-full-moon-3-checks/_build/voice.wav",
  "silent": false,
  "music": "content/videos/20270104-white-rann-full-moon-3-checks/_build/music_upbeat.wav",
@@ -29,7 +29,7 @@
   },
   {
    "start": 0.541,
-   "end": 1.378,
+   "end": 1.448,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -40,11 +40,11 @@
    "credit": null,
    "ai": false,
    "f0": 16,
-   "f1": 41
+   "f1": 43
   },
   {
-   "start": 1.378,
-   "end": 2.562,
+   "start": 1.448,
+   "end": 2.481,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -54,11 +54,11 @@
    "motion": "out",
    "credit": null,
    "ai": false,
-   "f0": 41,
-   "f1": 77
+   "f0": 43,
+   "f1": 74
   },
   {
-   "start": 2.562,
+   "start": 2.481,
    "end": 3.243,
    "beat": 0,
    "energy": "high",
@@ -69,12 +69,12 @@
    "motion": "left",
    "credit": null,
    "ai": false,
-   "f0": 77,
+   "f0": 74,
    "f1": 97
   },
   {
    "start": 3.243,
-   "end": 4.324,
+   "end": 4.176,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -85,10 +85,10 @@
    "credit": null,
    "ai": false,
    "f0": 97,
-   "f1": 130
+   "f1": 125
   },
   {
-   "start": 4.324,
+   "start": 4.176,
    "end": 5.405,
    "beat": 0,
    "energy": "high",
@@ -99,7 +99,7 @@
    "motion": "right",
    "credit": null,
    "ai": false,
-   "f0": 130,
+   "f0": 125,
    "f1": 162
   },
   {
@@ -119,7 +119,7 @@
   },
   {
    "start": 5.946,
-   "end": 6.993,
+   "end": 6.807,
    "beat": 0,
    "energy": "high",
    "role": "hook",
@@ -130,10 +130,10 @@
    "credit": null,
    "ai": false,
    "f0": 178,
-   "f1": 210
+   "f1": 204
   },
   {
-   "start": 6.993,
+   "start": 6.807,
    "end": 8.649,
    "beat": 1,
    "energy": "mid",
@@ -145,12 +145,12 @@
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 210,
+   "f0": 204,
    "f1": 259
   },
   {
    "start": 8.649,
-   "end": 10.798,
+   "end": 10.809,
    "beat": 1,
    "energy": "mid",
    "role": "setup",
@@ -165,8 +165,8 @@
    "f1": 324
   },
   {
-   "start": 10.798,
-   "end": 12.713,
+   "start": 10.809,
+   "end": 12.432,
    "beat": 1,
    "energy": "mid",
    "role": "setup",
@@ -178,43 +178,43 @@
    "motion": "out",
    "ai": false,
    "f0": 324,
-   "f1": 381
+   "f1": 373
   },
   {
-   "start": 12.713,
-   "end": 14.054,
+   "start": 12.432,
+   "end": 13.909,
    "beat": 1,
    "energy": "mid",
    "role": "setup",
-   "path": "media/cache/stock/unsplash_WtOG_DlNsas.jpg",
-   "key": "unsplash:WtOG_DlNsas",
-   "fit": false,
-   "credit": "Photo by Dhruv Jangid (Unsplash, Unsplash License) https://unsplash.com/photos/colorful-tents-against-snowy-mountains-under-a-clear-blue-sky-WtOG_DlNsas",
+   "path": "media/cache/stock/wikimedia_99670058.jpg",
+   "key": "wikimedia:99670058",
+   "fit": true,
+   "credit": "Photo by Rudolph.A.furtado (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG",
    "type": "still",
    "motion": "left",
    "ai": false,
-   "f0": 381,
-   "f1": 422
+   "f0": 373,
+   "f1": 417
   },
   {
-   "start": 14.054,
-   "end": 15.519,
+   "start": 13.909,
+   "end": 15.333,
    "beat": 1,
    "energy": "mid",
    "role": "setup",
-   "path": "media/cache/stock/unsplash_jhVi4yoEhiw.jpg",
-   "key": "unsplash:jhVi4yoEhiw",
-   "fit": false,
-   "credit": "Photo by Shubham Chhokar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-tents-set-up-in-a-field-jhVi4yoEhiw",
+   "path": "media/cache/stock/wikimedia_148797731.jpg",
+   "key": "wikimedia:148797731",
+   "fit": true,
+   "credit": "Photo by MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Indus_River_Delta_and_Rann_of_Kutch_(MODIS_2024-05-28).jpg",
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 422,
-   "f1": 466
+   "f0": 417,
+   "f1": 460
   },
   {
-   "start": 15.519,
-   "end": 16.757,
+   "start": 15.333,
+   "end": 17.297,
    "beat": 2,
    "energy": "mid",
    "role": "tip",
@@ -225,12 +225,12 @@
    "type": "still",
    "motion": "right",
    "ai": false,
-   "f0": 466,
-   "f1": 503
+   "f0": 460,
+   "f1": 519
   },
   {
-   "start": 16.757,
-   "end": 18.662,
+   "start": 17.297,
+   "end": 18.627,
    "beat": 2,
    "energy": "mid",
    "role": "tip",
@@ -241,12 +241,12 @@
    "type": "still",
    "motion": "out",
    "ai": false,
-   "f0": 503,
-   "f1": 560
+   "f0": 519,
+   "f1": 559
   },
   {
-   "start": 18.662,
-   "end": 20.183,
+   "start": 18.627,
+   "end": 20.357,
    "beat": 2,
    "energy": "mid",
    "role": "tip",
@@ -257,12 +257,12 @@
    "type": "still",
    "motion": "left",
    "ai": false,
-   "f0": 560,
-   "f1": 605
+   "f0": 559,
+   "f1": 611
   },
   {
-   "start": 20.183,
-   "end": 22.156,
+   "start": 20.357,
+   "end": 22.795,
    "beat": 2,
    "energy": "mid",
    "role": "tip",
@@ -272,18 +272,18 @@
    "motion": "in",
    "credit": null,
    "ai": false,
-   "f0": 605,
-   "f1": 665
+   "f0": 611,
+   "f1": 684
   },
   {
-   "start": 22.156,
-   "end": 25.438,
+   "start": 22.795,
+   "end": 26.32,
    "beat": 2,
    "energy": "mid",
    "role": "tip",
    "type": "video",
-   "path": "media/cache/maps/route_aa3b1be5f3d464.mp4",
-   "key": "map:route_aa3b1be5f3d464.mp4",
+   "path": "media/cache/maps/route_a798524b474ce0.mp4",
+   "key": "map:route_a798524b474ce0.mp4",
    "fit": false,
    "in": 0.0,
    "speed": 1.0,
@@ -300,17 +300,17 @@
      "kind": "tick"
     },
     {
-     "t": 2.3,
+     "t": 2.465,
      "kind": "tick"
     }
    ],
    "ai": false,
-   "f0": 665,
-   "f1": 763
+   "f0": 684,
+   "f1": 790
   },
   {
-   "start": 25.438,
-   "end": 26.642,
+   "start": 26.32,
+   "end": 27.568,
    "beat": 3,
    "energy": "high",
    "role": "tension",
@@ -321,12 +321,12 @@
    "type": "still",
    "motion": "fast_right",
    "ai": false,
-   "f0": 763,
-   "f1": 799
+   "f0": 790,
+   "f1": 827
   },
   {
-   "start": 26.642,
-   "end": 28.108,
+   "start": 27.568,
+   "end": 29.189,
    "beat": 3,
    "energy": "high",
    "role": "tension",
@@ -337,12 +337,12 @@
    "type": "still",
    "motion": "fast_out",
    "ai": false,
-   "f0": 799,
-   "f1": 843
+   "f0": 827,
+   "f1": 876
   },
   {
-   "start": 28.108,
-   "end": 29.189,
+   "start": 29.189,
+   "end": 30.27,
    "beat": 3,
    "energy": "high",
    "role": "tension",
@@ -353,12 +353,12 @@
    "type": "still",
    "motion": "fast_left",
    "ai": false,
-   "f0": 843,
-   "f1": 876
+   "f0": 876,
+   "f1": 908
   },
   {
-   "start": 29.189,
-   "end": 30.531,
+   "start": 30.27,
+   "end": 31.611,
    "beat": 3,
    "energy": "high",
    "role": "tension",
@@ -369,12 +369,12 @@
    "type": "still",
    "motion": "fast_in",
    "ai": false,
-   "f0": 876,
-   "f1": 916
+   "f0": 908,
+   "f1": 948
   },
   {
-   "start": 30.531,
-   "end": 32.029,
+   "start": 31.611,
+   "end": 33.12,
    "beat": 3,
    "energy": "high",
    "role": "tension",
@@ -385,12 +385,12 @@
    "type": "still",
    "motion": "fast_right",
    "ai": false,
-   "f0": 916,
-   "f1": 961
+   "f0": 948,
+   "f1": 994
   },
   {
-   "start": 32.029,
-   "end": 33.22,
+   "start": 33.12,
+   "end": 34.381,
    "beat": 3,
    "energy": "high",
    "role": "tension",
@@ -401,12 +401,27 @@
    "type": "still",
    "motion": "fast_out",
    "ai": false,
-   "f0": 961,
-   "f1": 997
+   "f0": 994,
+   "f1": 1031
   },
   {
-   "start": 33.22,
-   "end": 35.676,
+   "start": 34.381,
+   "end": 36.216,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "3 · टाइम",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1031,
+   "f1": 1086
+  },
+  {
+   "start": 36.216,
+   "end": 38.174,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -415,14 +430,14 @@
    "fit": false,
    "credit": "Photo by Damien Schneider (Unsplash, Unsplash License) https://unsplash.com/photos/a-city-on-the-water-E4zwU1iLHFc",
    "type": "still",
-   "motion": "left",
+   "motion": "in",
    "ai": false,
-   "f0": 997,
-   "f1": 1070
+   "f0": 1086,
+   "f1": 1145
   },
   {
-   "start": 35.676,
-   "end": 37.477,
+   "start": 38.174,
+   "end": 39.857,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -431,14 +446,14 @@
    "fit": false,
    "credit": "Photo by Kiran CK (Unsplash, Unsplash License) https://unsplash.com/photos/silhouette-of-trees-during-golden-hour-CmPyNfz6CYU",
    "type": "still",
-   "motion": "in",
+   "motion": "right",
    "ai": false,
-   "f0": 1070,
-   "f1": 1124
+   "f0": 1145,
+   "f1": 1196
   },
   {
-   "start": 37.477,
-   "end": 38.919,
+   "start": 39.857,
+   "end": 41.309,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -447,14 +462,14 @@
    "fit": false,
    "credit": "Photo by Madeline Pere (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-riding-a-snowboard-down-a-snow-covered-slope-r6nL8K2jzGs",
    "type": "still",
-   "motion": "right",
+   "motion": "out",
    "ai": false,
-   "f0": 1124,
-   "f1": 1168
+   "f0": 1196,
+   "f1": 1239
   },
   {
-   "start": 38.919,
-   "end": 40.577,
+   "start": 41.309,
+   "end": 43.278,
    "beat": 4,
    "energy": "mid",
    "role": "tip",
@@ -463,29 +478,13 @@
    "fit": false,
    "credit": "Photo by Hrishikesh Ghule (Unsplash, Unsplash License) https://unsplash.com/photos/the-sun-is-setting-over-the-ocean-on-a-clear-day-WVkrZQW5zRE",
    "type": "still",
-   "motion": "out",
-   "ai": false,
-   "f0": 1168,
-   "f1": 1217
-  },
-  {
-   "start": 40.577,
-   "end": 42.442,
-   "beat": 4,
-   "energy": "mid",
-   "role": "tip",
-   "path": "media/cache/stock/unsplash_Mmv-UljKuBI.jpg",
-   "key": "unsplash:Mmv-UljKuBI",
-   "fit": false,
-   "credit": "Photo by Anton Ryazanov (Unsplash, Unsplash License) https://unsplash.com/photos/sunset-over-a-partially-frozen-body-of-water-Mmv-UljKuBI",
-   "type": "still",
    "motion": "left",
    "ai": false,
-   "f0": 1217,
-   "f1": 1273
+   "f0": 1239,
+   "f1": 1298
   },
   {
-   "start": 42.442,
+   "start": 43.278,
    "end": 45.405,
    "beat": 5,
    "energy": "mid",
@@ -497,12 +496,12 @@
    "type": "still",
    "motion": "in",
    "ai": false,
-   "f0": 1273,
+   "f0": 1298,
    "f1": 1362
   },
   {
    "start": 45.405,
-   "end": 47.01839002267573,
+   "end": 47.94718820861677,
    "beat": 5,
    "energy": "mid",
    "role": "cta",
@@ -514,22 +513,22 @@
    "motion": "right",
    "ai": false,
    "f0": 1362,
-   "f1": 1411
+   "f1": 1438
   }
  ],
  "overlays": [
   {
    "type": "frame",
    "start": 0.0,
-   "end": 6.9931065759637185,
+   "end": 6.807346938775511,
    "tag": null,
    "onscreen": "22 जनवरी: रण पर पूरा चाँद",
    "progress": 17
   },
   {
    "type": "caption",
-   "start": 0.209,
-   "end": 1.428,
+   "start": 0.325,
+   "end": 1.498,
    "words": [
     [
      "22",
@@ -547,8 +546,8 @@
   },
   {
    "type": "caption",
-   "start": 1.428,
-   "end": 2.612,
+   "start": 1.498,
+   "end": 2.531,
    "words": [
     [
      "पूरा",
@@ -562,8 +561,8 @@
   },
   {
    "type": "caption",
-   "start": 2.612,
-   "end": 4.272,
+   "start": 2.531,
+   "end": 4.226,
    "words": [
     [
      "सफ़ेद",
@@ -581,8 +580,8 @@
   },
   {
    "type": "caption",
-   "start": 4.272,
-   "end": 5.55,
+   "start": 4.226,
+   "end": 5.445,
    "words": [
     [
      "बुकिंग",
@@ -600,8 +599,8 @@
   },
   {
    "type": "caption",
-   "start": 5.55,
-   "end": 6.929,
+   "start": 5.445,
+   "end": 6.744,
    "words": [
     [
      "ये",
@@ -619,16 +618,16 @@
   },
   {
    "type": "frame",
-   "start": 6.9931065759637185,
-   "end": 15.518730158730158,
+   "start": 6.807346938775511,
+   "end": 15.33297052154195,
    "tag": null,
    "onscreen": "टेंट सिटी 7 मार्च तक",
    "progress": 33
   },
   {
    "type": "caption",
-   "start": 7.063,
-   "end": 8.003,
+   "start": 6.9,
+   "end": 7.782,
    "words": [
     [
      "धोरडो",
@@ -646,8 +645,8 @@
   },
   {
    "type": "caption",
-   "start": 8.003,
-   "end": 9.025,
+   "start": 7.782,
+   "end": 8.966,
    "words": [
     [
      "सिटी",
@@ -665,8 +664,8 @@
   },
   {
    "type": "caption",
-   "start": 9.025,
-   "end": 9.64,
+   "start": 8.966,
+   "end": 9.617,
    "words": [
     [
      "तक",
@@ -684,8 +683,8 @@
   },
   {
    "type": "caption",
-   "start": 9.64,
-   "end": 10.488,
+   "start": 9.617,
+   "end": 10.499,
    "words": [
     [
      "है,",
@@ -695,8 +694,8 @@
   },
   {
    "type": "caption",
-   "start": 10.488,
-   "end": 11.463,
+   "start": 10.499,
+   "end": 11.567,
    "words": [
     [
      "और",
@@ -714,8 +713,8 @@
   },
   {
    "type": "caption",
-   "start": 11.463,
-   "end": 13.146,
+   "start": 11.567,
+   "end": 12.879,
    "words": [
     [
      "23",
@@ -733,8 +732,8 @@
   },
   {
    "type": "caption",
-   "start": 13.146,
-   "end": 14.168,
+   "start": 12.879,
+   "end": 13.959,
    "words": [
     [
      "मून",
@@ -752,8 +751,8 @@
   },
   {
    "type": "caption",
-   "start": 14.168,
-   "end": 15.42,
+   "start": 13.959,
+   "end": 15.234,
    "words": [
     [
      "पॉपुलर",
@@ -771,16 +770,16 @@
   },
   {
    "type": "frame",
-   "start": 15.518730158730158,
-   "end": 25.43755102040816,
+   "start": 15.332970521541949,
+   "end": 26.319909297052153,
    "tag": "1 · परमिट",
    "onscreen": "परमिट ऑनलाइन, आईडी साथ",
    "progress": 50
   },
   {
    "type": "caption",
-   "start": 15.6,
-   "end": 16.761,
+   "start": 15.414,
+   "end": 16.32,
    "words": [
     [
      "पहली",
@@ -794,8 +793,8 @@
   },
   {
    "type": "caption",
-   "start": 16.761,
-   "end": 18.712,
+   "start": 16.32,
+   "end": 18.677,
    "words": [
     [
      "परमिट",
@@ -813,8 +812,8 @@
   },
   {
    "type": "caption",
-   "start": 18.712,
-   "end": 20.233,
+   "start": 18.677,
+   "end": 20.407,
    "words": [
     [
      "oNनलाइन",
@@ -832,8 +831,8 @@
   },
   {
    "type": "caption",
-   "start": 20.233,
-   "end": 22.206,
+   "start": 20.407,
+   "end": 22.845,
    "words": [
     [
      "आईडी",
@@ -851,8 +850,8 @@
   },
   {
    "type": "caption",
-   "start": 22.206,
-   "end": 23.449,
+   "start": 22.845,
+   "end": 24.296,
    "words": [
     [
      "भुज",
@@ -870,8 +869,8 @@
   },
   {
    "type": "caption",
-   "start": 23.449,
-   "end": 25.409,
+   "start": 24.296,
+   "end": 26.32,
    "words": [
     [
      "करीब",
@@ -889,16 +888,16 @@
   },
   {
    "type": "frame",
-   "start": 25.43755102040816,
-   "end": 33.220136054421765,
+   "start": 26.319909297052153,
+   "end": 34.38113378684807,
    "tag": "2 · रात",
    "onscreen": "रात की एंट्री पक्की नहीं",
    "progress": 67
   },
   {
    "type": "caption",
-   "start": 25.473,
-   "end": 26.692,
+   "start": 26.378,
+   "end": 27.736,
    "words": [
     [
      "दूसरी,",
@@ -908,8 +907,8 @@
   },
   {
    "type": "caption",
-   "start": 26.692,
-   "end": 27.992,
+   "start": 27.736,
+   "end": 28.99,
    "words": [
     [
      "पूरा",
@@ -927,8 +926,8 @@
   },
   {
    "type": "caption",
-   "start": 27.992,
-   "end": 28.793,
+   "start": 28.99,
+   "end": 29.803,
    "words": [
     [
      "तो",
@@ -946,8 +945,8 @@
   },
   {
    "type": "caption",
-   "start": 28.793,
-   "end": 30.581,
+   "start": 29.803,
+   "end": 31.661,
    "words": [
     [
      "एंट्री",
@@ -965,8 +964,8 @@
   },
   {
    "type": "caption",
-   "start": 30.581,
-   "end": 32.079,
+   "start": 31.661,
+   "end": 33.17,
    "words": [
     [
      "टाइमिंग",
@@ -984,8 +983,8 @@
   },
   {
    "type": "caption",
-   "start": 32.079,
-   "end": 33.22,
+   "start": 33.17,
+   "end": 34.381,
    "words": [
     [
      "पर",
@@ -1003,16 +1002,16 @@
   },
   {
    "type": "frame",
-   "start": 33.220136054421765,
-   "end": 42.442358276643986,
+   "start": 34.38113378684807,
+   "end": 43.27827664399092,
    "tag": "3 · टाइम",
    "onscreen": "12 से 4 नहीं, सूर्यास्त पर जाओ",
    "progress": 83
   },
   {
    "type": "caption",
-   "start": 33.29,
-   "end": 34.404,
+   "start": 34.462,
+   "end": 35.496,
    "words": [
     [
      "तीसरी,",
@@ -1022,8 +1021,8 @@
   },
   {
    "type": "caption",
-   "start": 34.404,
-   "end": 35.716,
+   "start": 35.496,
+   "end": 36.633,
    "words": [
     [
      "दोपहर",
@@ -1041,8 +1040,8 @@
   },
   {
    "type": "caption",
-   "start": 35.716,
-   "end": 37.527,
+   "start": 36.633,
+   "end": 38.224,
    "words": [
     [
      "4",
@@ -1060,8 +1059,8 @@
   },
   {
    "type": "caption",
-   "start": 37.527,
-   "end": 38.619,
+   "start": 38.224,
+   "end": 39.28,
    "words": [
     [
      "नमक",
@@ -1079,8 +1078,8 @@
   },
   {
    "type": "caption",
-   "start": 38.619,
-   "end": 39.698,
+   "start": 39.28,
+   "end": 40.383,
    "words": [
     [
      "आँखों",
@@ -1098,8 +1097,8 @@
   },
   {
    "type": "caption",
-   "start": 39.698,
-   "end": 41.556,
+   "start": 40.383,
+   "end": 42.334,
    "words": [
     [
      "है।",
@@ -1117,8 +1116,8 @@
   },
   {
    "type": "caption",
-   "start": 41.556,
-   "end": 42.378,
+   "start": 42.334,
+   "end": 43.18,
    "words": [
     [
      "पहुँचो।",
@@ -1128,16 +1127,16 @@
   },
   {
    "type": "frame",
-   "start": 42.442358276643986,
-   "end": 47.01839002267573,
+   "start": 43.27827664399092,
+   "end": 47.94718820861677,
    "tag": null,
    "onscreen": "टेंट या भुज से डे ट्रिप?",
    "progress": 100
   },
   {
    "type": "caption",
-   "start": 42.535,
-   "end": 43.673,
+   "start": 43.348,
+   "end": 44.462,
    "words": [
     [
      "टेंट",
@@ -1155,8 +1154,8 @@
   },
   {
    "type": "caption",
-   "start": 43.673,
-   "end": 44.427,
+   "start": 44.462,
+   "end": 45.194,
    "words": [
     [
      "या",
@@ -1174,8 +1173,8 @@
   },
   {
    "type": "caption",
-   "start": 44.427,
-   "end": 45.403,
+   "start": 45.194,
+   "end": 46.297,
    "words": [
     [
      "डे",
@@ -1189,8 +1188,8 @@
   },
   {
    "type": "caption",
-   "start": 45.403,
-   "end": 46.724,
+   "start": 46.297,
+   "end": 47.641,
    "words": [
     [
      "कमेंट",
@@ -1212,20 +1211,19 @@
   "Map data © OpenStreetMap contributors (ODbL)",
   "Photo by Abhishek Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-sitting-and-standing-under-a-canopy-covered-in-lights-STqhtm3owak",
   "Photo by Andrés Gómez (Unsplash, Unsplash License) https://unsplash.com/photos/low-angle-photography-of-moon-KBXkv3ZNAGE",
-  "Photo by Anton Ryazanov (Unsplash, Unsplash License) https://unsplash.com/photos/sunset-over-a-partially-frozen-body-of-water-Mmv-UljKuBI",
   "Photo by Damien Schneider (Unsplash, Unsplash License) https://unsplash.com/photos/a-city-on-the-water-E4zwU1iLHFc",
-  "Photo by Dhruv Jangid (Unsplash, Unsplash License) https://unsplash.com/photos/colorful-tents-against-snowy-mountains-under-a-clear-blue-sky-WtOG_DlNsas",
   "Photo by Guzmán Barquín (Unsplash, Unsplash License) https://unsplash.com/photos/sea-under-full-moon-Qd688l1yDOI",
   "Photo by Hrishikesh Ghule (Unsplash, Unsplash License) https://unsplash.com/photos/the-sun-is-setting-over-the-ocean-on-a-clear-day-WVkrZQW5zRE",
   "Photo by Kiran CK (Unsplash, Unsplash License) https://unsplash.com/photos/silhouette-of-trees-during-golden-hour-CmPyNfz6CYU",
   "Photo by Krunal Lakhatariya (Unsplash, Unsplash License) https://unsplash.com/photos/brown-camel-on-white-sand-during-daytime-_x0u6sxc704",
   "Photo by Luke Stackpoole (Unsplash, Unsplash License) https://unsplash.com/photos/closeup-photography-of-crescent-moon-TRXSkmJb40c",
   "Photo by MChe Lee (Unsplash, Unsplash License) https://unsplash.com/photos/people-on-beach-under-canopy-tents-kEMkeNq2ZVM",
+  "Photo by MODIS Land Rapid Response Team, NASA GSFC (Wikimedia, Public domain) https://commons.wikimedia.org/wiki/File:Indus_River_Delta_and_Rann_of_Kutch_(MODIS_2024-05-28).jpg",
   "Photo by Madeline Pere (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-riding-a-snowboard-down-a-snow-covered-slope-r6nL8K2jzGs",
   "Photo by Patrick Schöpflin (Unsplash, Unsplash License) https://unsplash.com/photos/gray-full-moon-over-the-sea-N_NFolZUgZY",
+  "Photo by Rudolph.A.furtado (Wikimedia, CC0) https://commons.wikimedia.org/wiki/File:%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG",
   "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-a-camel-on-a-beach-sCmIcunk_XY",
   "Photo by Sander Dewerte (Unsplash, Unsplash License) https://unsplash.com/photos/moon-behind-dark-night-clouds--jcP3xbN88w",
-  "Photo by Shubham Chhokar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-tents-set-up-in-a-field-jhVi4yoEhiw",
   "Photo by Sora Sagano (Unsplash, Unsplash License) https://unsplash.com/photos/full-moon-1T6IoZ9ZmQ8",
   "Photo by Thương Đặng (Unsplash, Unsplash License) https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-mDix-5HQbD0",
   "Photo by Vedant Agrawal (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-riding-a-horse-down-a-dirt-road-next-to-the-ocean-ahwRYpPJ448",
