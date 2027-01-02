@@ -19,7 +19,7 @@ concurrency: content-render
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240   # Hindi voice + stock retries can take >2 h; a timeout loses every finished render
     env:
       GH_TOKEN: ${{ github.token }}                 # fetch your own video originals from the media-library release
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
