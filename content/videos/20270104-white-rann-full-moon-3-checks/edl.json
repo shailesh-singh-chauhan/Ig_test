@@ -1,0 +1,1238 @@
+{
+ "id": "20270104-white-rann-full-moon-3-checks",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 47.018,
+ "frames": 1411,
+ "voice": "content/videos/20270104-white-rann-full-moon-3-checks/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20270104-white-rann-full-moon-3-checks/_build/music_upbeat.wav",
+ "bpm": 111.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.541,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_sCmIcunk_XY.jpg",
+   "key": "unsplash:sCmIcunk_XY",
+   "fit": false,
+   "credit": "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-a-camel-on-a-beach-sCmIcunk_XY",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 16
+  },
+  {
+   "start": 0.541,
+   "end": 1.378,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 16,
+   "f1": 41
+  },
+  {
+   "start": 1.378,
+   "end": 2.562,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 41,
+   "f1": 77
+  },
+  {
+   "start": 2.562,
+   "end": 3.243,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 77,
+   "f1": 97
+  },
+  {
+   "start": 3.243,
+   "end": 4.324,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 97,
+   "f1": 130
+  },
+  {
+   "start": 4.324,
+   "end": 5.405,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 130,
+   "f1": 162
+  },
+  {
+   "start": 5.405,
+   "end": 5.946,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 162,
+   "f1": 178
+  },
+  {
+   "start": 5.946,
+   "end": 6.993,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "22 जनवरी: रण पर पूरा",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 178,
+   "f1": 210
+  },
+  {
+   "start": 6.993,
+   "end": 8.649,
+   "beat": 1,
+   "energy": "mid",
+   "role": "setup",
+   "path": "media/cache/stock/unsplash_ADKiS6V2Za8.jpg",
+   "key": "unsplash:ADKiS6V2Za8",
+   "fit": false,
+   "credit": "Photo by Vivek (Unsplash, Unsplash License) https://unsplash.com/photos/green-and-yellow-tent-near-green-trees-and-mountain-under-white-clouds-and-blue-sky-during-ADKiS6V2Za8",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 210,
+   "f1": 259
+  },
+  {
+   "start": 8.649,
+   "end": 10.798,
+   "beat": 1,
+   "energy": "mid",
+   "role": "setup",
+   "path": "media/cache/stock/unsplash_STqhtm3owak.jpg",
+   "key": "unsplash:STqhtm3owak",
+   "fit": false,
+   "credit": "Photo by Abhishek Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-sitting-and-standing-under-a-canopy-covered-in-lights-STqhtm3owak",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 259,
+   "f1": 324
+  },
+  {
+   "start": 10.798,
+   "end": 12.713,
+   "beat": 1,
+   "energy": "mid",
+   "role": "setup",
+   "path": "media/cache/stock/unsplash_ahwRYpPJ448.jpg",
+   "key": "unsplash:ahwRYpPJ448",
+   "fit": false,
+   "credit": "Photo by Vedant Agrawal (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-riding-a-horse-down-a-dirt-road-next-to-the-ocean-ahwRYpPJ448",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 324,
+   "f1": 381
+  },
+  {
+   "start": 12.713,
+   "end": 14.054,
+   "beat": 1,
+   "energy": "mid",
+   "role": "setup",
+   "path": "media/cache/stock/unsplash_WtOG_DlNsas.jpg",
+   "key": "unsplash:WtOG_DlNsas",
+   "fit": false,
+   "credit": "Photo by Dhruv Jangid (Unsplash, Unsplash License) https://unsplash.com/photos/colorful-tents-against-snowy-mountains-under-a-clear-blue-sky-WtOG_DlNsas",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 381,
+   "f1": 422
+  },
+  {
+   "start": 14.054,
+   "end": 15.519,
+   "beat": 1,
+   "energy": "mid",
+   "role": "setup",
+   "path": "media/cache/stock/unsplash_jhVi4yoEhiw.jpg",
+   "key": "unsplash:jhVi4yoEhiw",
+   "fit": false,
+   "credit": "Photo by Shubham Chhokar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-tents-set-up-in-a-field-jhVi4yoEhiw",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 422,
+   "f1": 466
+  },
+  {
+   "start": 15.519,
+   "end": 16.757,
+   "beat": 2,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_84_ZJmrrQoo.jpg",
+   "key": "unsplash:84_ZJmrrQoo",
+   "fit": false,
+   "credit": "Photo by Yash Gundaraniya (Unsplash, Unsplash License) https://unsplash.com/photos/a-sign-that-is-on-the-side-of-a-building-84_ZJmrrQoo",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 466,
+   "f1": 503
+  },
+  {
+   "start": 16.757,
+   "end": 18.662,
+   "beat": 2,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash__x0u6sxc704.jpg",
+   "key": "unsplash:_x0u6sxc704",
+   "fit": false,
+   "credit": "Photo by Krunal Lakhatariya (Unsplash, Unsplash License) https://unsplash.com/photos/brown-camel-on-white-sand-during-daytime-_x0u6sxc704",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 503,
+   "f1": 560
+  },
+  {
+   "start": 18.662,
+   "end": 20.183,
+   "beat": 2,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_DGApEql6FH8.jpg",
+   "key": "unsplash:DGApEql6FH8",
+   "fit": false,
+   "credit": "Photo by Yash Gundaraniya (Unsplash, Unsplash License) https://unsplash.com/photos/a-sign-that-is-on-the-side-of-a-road-DGApEql6FH8",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 560,
+   "f1": 605
+  },
+  {
+   "start": 20.183,
+   "end": 22.156,
+   "beat": 2,
+   "energy": "mid",
+   "role": "tip",
+   "type": "card",
+   "ghost": "1 · परमिट",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 605,
+   "f1": 665
+  },
+  {
+   "start": 22.156,
+   "end": 25.438,
+   "beat": 2,
+   "energy": "mid",
+   "role": "tip",
+   "type": "video",
+   "path": "media/cache/maps/route_aa3b1be5f3d464.mp4",
+   "key": "map:route_aa3b1be5f3d464.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 2.3,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 665,
+   "f1": 763
+  },
+  {
+   "start": 25.438,
+   "end": 26.642,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_-jcP3xbN88w.jpg",
+   "key": "unsplash:-jcP3xbN88w",
+   "fit": false,
+   "credit": "Photo by Sander Dewerte (Unsplash, Unsplash License) https://unsplash.com/photos/moon-behind-dark-night-clouds--jcP3xbN88w",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 763,
+   "f1": 799
+  },
+  {
+   "start": 26.642,
+   "end": 28.108,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_KBXkv3ZNAGE.jpg",
+   "key": "unsplash:KBXkv3ZNAGE",
+   "fit": false,
+   "credit": "Photo by Andrés Gómez (Unsplash, Unsplash License) https://unsplash.com/photos/low-angle-photography-of-moon-KBXkv3ZNAGE",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 799,
+   "f1": 843
+  },
+  {
+   "start": 28.108,
+   "end": 29.189,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_TRXSkmJb40c.jpg",
+   "key": "unsplash:TRXSkmJb40c",
+   "fit": false,
+   "credit": "Photo by Luke Stackpoole (Unsplash, Unsplash License) https://unsplash.com/photos/closeup-photography-of-crescent-moon-TRXSkmJb40c",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 843,
+   "f1": 876
+  },
+  {
+   "start": 29.189,
+   "end": 30.531,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_Qd688l1yDOI.jpg",
+   "key": "unsplash:Qd688l1yDOI",
+   "fit": false,
+   "credit": "Photo by Guzmán Barquín (Unsplash, Unsplash License) https://unsplash.com/photos/sea-under-full-moon-Qd688l1yDOI",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 876,
+   "f1": 916
+  },
+  {
+   "start": 30.531,
+   "end": 32.029,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_1T6IoZ9ZmQ8.jpg",
+   "key": "unsplash:1T6IoZ9ZmQ8",
+   "fit": false,
+   "credit": "Photo by Sora Sagano (Unsplash, Unsplash License) https://unsplash.com/photos/full-moon-1T6IoZ9ZmQ8",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 916,
+   "f1": 961
+  },
+  {
+   "start": 32.029,
+   "end": 33.22,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_N_NFolZUgZY.jpg",
+   "key": "unsplash:N_NFolZUgZY",
+   "fit": false,
+   "credit": "Photo by Patrick Schöpflin (Unsplash, Unsplash License) https://unsplash.com/photos/gray-full-moon-over-the-sea-N_NFolZUgZY",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 961,
+   "f1": 997
+  },
+  {
+   "start": 33.22,
+   "end": 35.676,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_E4zwU1iLHFc.jpg",
+   "key": "unsplash:E4zwU1iLHFc",
+   "fit": false,
+   "credit": "Photo by Damien Schneider (Unsplash, Unsplash License) https://unsplash.com/photos/a-city-on-the-water-E4zwU1iLHFc",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 997,
+   "f1": 1070
+  },
+  {
+   "start": 35.676,
+   "end": 37.477,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_CmPyNfz6CYU.jpg",
+   "key": "unsplash:CmPyNfz6CYU",
+   "fit": false,
+   "credit": "Photo by Kiran CK (Unsplash, Unsplash License) https://unsplash.com/photos/silhouette-of-trees-during-golden-hour-CmPyNfz6CYU",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1070,
+   "f1": 1124
+  },
+  {
+   "start": 37.477,
+   "end": 38.919,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_r6nL8K2jzGs.jpg",
+   "key": "unsplash:r6nL8K2jzGs",
+   "fit": false,
+   "credit": "Photo by Madeline Pere (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-riding-a-snowboard-down-a-snow-covered-slope-r6nL8K2jzGs",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1124,
+   "f1": 1168
+  },
+  {
+   "start": 38.919,
+   "end": 40.577,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_WVkrZQW5zRE.jpg",
+   "key": "unsplash:WVkrZQW5zRE",
+   "fit": false,
+   "credit": "Photo by Hrishikesh Ghule (Unsplash, Unsplash License) https://unsplash.com/photos/the-sun-is-setting-over-the-ocean-on-a-clear-day-WVkrZQW5zRE",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1168,
+   "f1": 1217
+  },
+  {
+   "start": 40.577,
+   "end": 42.442,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_Mmv-UljKuBI.jpg",
+   "key": "unsplash:Mmv-UljKuBI",
+   "fit": false,
+   "credit": "Photo by Anton Ryazanov (Unsplash, Unsplash License) https://unsplash.com/photos/sunset-over-a-partially-frozen-body-of-water-Mmv-UljKuBI",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1217,
+   "f1": 1273
+  },
+  {
+   "start": 42.442,
+   "end": 45.405,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/unsplash_kEMkeNq2ZVM.jpg",
+   "key": "unsplash:kEMkeNq2ZVM",
+   "fit": false,
+   "credit": "Photo by MChe Lee (Unsplash, Unsplash License) https://unsplash.com/photos/people-on-beach-under-canopy-tents-kEMkeNq2ZVM",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1273,
+   "f1": 1362
+  },
+  {
+   "start": 45.405,
+   "end": 47.01839002267573,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/unsplash_mDix-5HQbD0.jpg",
+   "key": "unsplash:mDix-5HQbD0",
+   "fit": false,
+   "credit": "Photo by Thương Đặng (Unsplash, Unsplash License) https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-mDix-5HQbD0",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1362,
+   "f1": 1411
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 6.9931065759637185,
+   "tag": null,
+   "onscreen": "22 जनवरी: रण पर पूरा चाँद",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.209,
+   "end": 1.428,
+   "words": [
+    [
+     "22",
+     true
+    ],
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "को",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.428,
+   "end": 2.612,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "चाँद,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.612,
+   "end": 4.272,
+   "words": [
+    [
+     "सफ़ेद",
+     false
+    ],
+    [
+     "रण",
+     false
+    ],
+    [
+     "पर।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.272,
+   "end": 5.55,
+   "words": [
+    [
+     "बुकिंग",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "पहले",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.55,
+   "end": 6.929,
+   "words": [
+    [
+     "ये",
+     false
+    ],
+    [
+     "3",
+     true
+    ],
+    [
+     "बातें।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 6.9931065759637185,
+   "end": 15.518730158730158,
+   "tag": null,
+   "onscreen": "टेंट सिटी 7 मार्च तक",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 7.063,
+   "end": 8.003,
+   "words": [
+    [
+     "धोरडो",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "टेंट",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 8.003,
+   "end": 9.025,
+   "words": [
+    [
+     "सिटी",
+     false
+    ],
+    [
+     "7",
+     true
+    ],
+    [
+     "मार्च",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.025,
+   "end": 9.64,
+   "words": [
+    [
+     "तक",
+     false
+    ],
+    [
+     "चल",
+     false
+    ],
+    [
+     "रही",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.64,
+   "end": 10.488,
+   "words": [
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.488,
+   "end": 11.463,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "21",
+     true
+    ],
+    [
+     "से",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.463,
+   "end": 13.146,
+   "words": [
+    [
+     "23",
+     true
+    ],
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "फुल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.146,
+   "end": 14.168,
+   "words": [
+    [
+     "मून",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "सबसे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.168,
+   "end": 15.42,
+   "words": [
+    [
+     "पॉपुलर",
+     false
+    ],
+    [
+     "दिन",
+     false
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 15.518730158730158,
+   "end": 25.43755102040816,
+   "tag": "1 · परमिट",
+   "onscreen": "परमिट ऑनलाइन, आईडी साथ",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 15.6,
+   "end": 16.761,
+   "words": [
+    [
+     "पहली",
+     false
+    ],
+    [
+     "बात,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.761,
+   "end": 18.712,
+   "words": [
+    [
+     "परमिट",
+     true
+    ],
+    [
+     "ज़रूरी",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.712,
+   "end": 20.233,
+   "words": [
+    [
+     "oNनलाइन",
+     false
+    ],
+    [
+     "बनता",
+     false
+    ],
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.233,
+   "end": 22.206,
+   "words": [
+    [
+     "आईडी",
+     false
+    ],
+    [
+     "साथ",
+     false
+    ],
+    [
+     "रखो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.206,
+   "end": 23.449,
+   "words": [
+    [
+     "भुज",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "धोरडो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.449,
+   "end": 25.409,
+   "words": [
+    [
+     "करीब",
+     false
+    ],
+    [
+     "80",
+     true
+    ],
+    [
+     "किलोमीटर।",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 25.43755102040816,
+   "end": 33.220136054421765,
+   "tag": "2 · रात",
+   "onscreen": "रात की एंट्री पक्की नहीं",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 25.473,
+   "end": 26.692,
+   "words": [
+    [
+     "दूसरी,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.692,
+   "end": 27.992,
+   "words": [
+    [
+     "पूरा",
+     false
+    ],
+    [
+     "चाँद",
+     false
+    ],
+    [
+     "है",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.992,
+   "end": 28.793,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "रात",
+     true
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.793,
+   "end": 30.581,
+   "words": [
+    [
+     "एंट्री",
+     false
+    ],
+    [
+     "पक्की",
+     false
+    ],
+    [
+     "नहीं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 30.581,
+   "end": 32.079,
+   "words": [
+    [
+     "टाइमिंग",
+     true
+    ],
+    [
+     "परमिट",
+     false
+    ],
+    [
+     "पोर्टल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.079,
+   "end": 33.22,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "चेक",
+     false
+    ],
+    [
+     "करो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 33.220136054421765,
+   "end": 42.442358276643986,
+   "tag": "3 · टाइम",
+   "onscreen": "12 से 4 नहीं, सूर्यास्त पर जाओ",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 33.29,
+   "end": 34.404,
+   "words": [
+    [
+     "तीसरी,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.404,
+   "end": 35.716,
+   "words": [
+    [
+     "दोपहर",
+     false
+    ],
+    [
+     "12",
+     true
+    ],
+    [
+     "से",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.716,
+   "end": 37.527,
+   "words": [
+    [
+     "4",
+     true
+    ],
+    [
+     "मत",
+     false
+    ],
+    [
+     "जाओ,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 37.527,
+   "end": 38.619,
+   "words": [
+    [
+     "नमक",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "चमक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.619,
+   "end": 39.698,
+   "words": [
+    [
+     "आँखों",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "चुभती",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.698,
+   "end": 41.556,
+   "words": [
+    [
+     "है।",
+     false
+    ],
+    [
+     "सूर्यास्त",
+     true
+    ],
+    [
+     "पर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.556,
+   "end": 42.378,
+   "words": [
+    [
+     "पहुँचो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 42.442358276643986,
+   "end": 47.01839002267573,
+   "tag": null,
+   "onscreen": "टेंट या भुज से डे ट्रिप?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 42.535,
+   "end": 43.673,
+   "words": [
+    [
+     "टेंट",
+     true
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "रुकोगे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 43.673,
+   "end": 44.427,
+   "words": [
+    [
+     "या",
+     false
+    ],
+    [
+     "भुज",
+     false
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.427,
+   "end": 45.403,
+   "words": [
+    [
+     "डे",
+     true
+    ],
+    [
+     "ट्रिप?",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.403,
+   "end": 46.724,
+   "words": [
+    [
+     "कमेंट",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "बताओ।",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Abhishek Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-sitting-and-standing-under-a-canopy-covered-in-lights-STqhtm3owak",
+  "Photo by Andrés Gómez (Unsplash, Unsplash License) https://unsplash.com/photos/low-angle-photography-of-moon-KBXkv3ZNAGE",
+  "Photo by Anton Ryazanov (Unsplash, Unsplash License) https://unsplash.com/photos/sunset-over-a-partially-frozen-body-of-water-Mmv-UljKuBI",
+  "Photo by Damien Schneider (Unsplash, Unsplash License) https://unsplash.com/photos/a-city-on-the-water-E4zwU1iLHFc",
+  "Photo by Dhruv Jangid (Unsplash, Unsplash License) https://unsplash.com/photos/colorful-tents-against-snowy-mountains-under-a-clear-blue-sky-WtOG_DlNsas",
+  "Photo by Guzmán Barquín (Unsplash, Unsplash License) https://unsplash.com/photos/sea-under-full-moon-Qd688l1yDOI",
+  "Photo by Hrishikesh Ghule (Unsplash, Unsplash License) https://unsplash.com/photos/the-sun-is-setting-over-the-ocean-on-a-clear-day-WVkrZQW5zRE",
+  "Photo by Kiran CK (Unsplash, Unsplash License) https://unsplash.com/photos/silhouette-of-trees-during-golden-hour-CmPyNfz6CYU",
+  "Photo by Krunal Lakhatariya (Unsplash, Unsplash License) https://unsplash.com/photos/brown-camel-on-white-sand-during-daytime-_x0u6sxc704",
+  "Photo by Luke Stackpoole (Unsplash, Unsplash License) https://unsplash.com/photos/closeup-photography-of-crescent-moon-TRXSkmJb40c",
+  "Photo by MChe Lee (Unsplash, Unsplash License) https://unsplash.com/photos/people-on-beach-under-canopy-tents-kEMkeNq2ZVM",
+  "Photo by Madeline Pere (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-riding-a-snowboard-down-a-snow-covered-slope-r6nL8K2jzGs",
+  "Photo by Patrick Schöpflin (Unsplash, Unsplash License) https://unsplash.com/photos/gray-full-moon-over-the-sea-N_NFolZUgZY",
+  "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-a-camel-on-a-beach-sCmIcunk_XY",
+  "Photo by Sander Dewerte (Unsplash, Unsplash License) https://unsplash.com/photos/moon-behind-dark-night-clouds--jcP3xbN88w",
+  "Photo by Shubham Chhokar (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-tents-set-up-in-a-field-jhVi4yoEhiw",
+  "Photo by Sora Sagano (Unsplash, Unsplash License) https://unsplash.com/photos/full-moon-1T6IoZ9ZmQ8",
+  "Photo by Thương Đặng (Unsplash, Unsplash License) https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-mDix-5HQbD0",
+  "Photo by Vedant Agrawal (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-riding-a-horse-down-a-dirt-road-next-to-the-ocean-ahwRYpPJ448",
+  "Photo by Vivek (Unsplash, Unsplash License) https://unsplash.com/photos/green-and-yellow-tent-near-green-trees-and-mountain-under-white-clouds-and-blue-sky-during-ADKiS6V2Za8",
+  "Photo by Yash Gundaraniya (Unsplash, Unsplash License) https://unsplash.com/photos/a-sign-that-is-on-the-side-of-a-building-84_ZJmrrQoo",
+  "Photo by Yash Gundaraniya (Unsplash, Unsplash License) https://unsplash.com/photos/a-sign-that-is-on-the-side-of-a-road-DGApEql6FH8"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

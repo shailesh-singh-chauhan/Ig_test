@@ -1,0 +1,1233 @@
+{
+ "id": "20270105-tungnath-january-kapat-band-trek",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 49.944,
+ "frames": 1498,
+ "voice": "content/videos/20270105-tungnath-january-kapat-band-trek/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20270105-tungnath-january-kapat-band-trek/_build/music_upbeat.wav",
+ "bpm": 100.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_O48GozwMzxo.jpg",
+   "key": "unsplash:O48GozwMzxo",
+   "fit": false,
+   "credit": "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-stone-path-leading-up-a-mountain-covered-in-snow-O48GozwMzxo",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 18
+  },
+  {
+   "start": 0.6,
+   "end": 1.591,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_V4NeJLNkkZ0.jpg",
+   "key": "unsplash:V4NeJLNkkZ0",
+   "fit": false,
+   "credit": "Photo by Ankit Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-covered-in-snow-V4NeJLNkkZ0",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 18,
+   "f1": 48
+  },
+  {
+   "start": 1.591,
+   "end": 3.247,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_0XNU5B9zwYY.jpg",
+   "key": "unsplash:0XNU5B9zwYY",
+   "fit": false,
+   "credit": "Photo by Ashwini Chaudhary(Monty) (Unsplash, Unsplash License) https://unsplash.com/photos/black-and-silver-pendant-lamp-0XNU5B9zwYY",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 48,
+   "f1": 97
+  },
+  {
+   "start": 3.247,
+   "end": 4.478,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_uAM3_Kd2h58.jpg",
+   "key": "unsplash:uAM3_Kd2h58",
+   "fit": false,
+   "credit": "Photo by Ankit Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-standing-on-top-of-a-snow-covered-mountain-uAM3_Kd2h58",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 97,
+   "f1": 134
+  },
+  {
+   "start": 4.478,
+   "end": 5.4,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_GOFSTSCF24E.jpg",
+   "key": "unsplash:GOFSTSCF24E",
+   "fit": false,
+   "credit": "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-building-with-a-yellow-door-and-a-striped-door-GOFSTSCF24E",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 134,
+   "f1": 162
+  },
+  {
+   "start": 5.4,
+   "end": 6.436,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_Q-9XeV209Aw.jpg",
+   "key": "unsplash:Q-9XeV209Aw",
+   "fit": false,
+   "credit": "Photo by Rishu Bhosale (Unsplash, Unsplash License) https://unsplash.com/photos/people-walking-on-snow-covered-ground-under-blue-sky-during-daytime-Q-9XeV209Aw",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 162,
+   "f1": 193
+  },
+  {
+   "start": 6.436,
+   "end": 7.8,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_nHuqnNHwO3I.jpg",
+   "key": "unsplash:nHuqnNHwO3I",
+   "fit": false,
+   "credit": "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-stone-structure-on-top-of-a-mountain-nHuqnNHwO3I",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 193,
+   "f1": 234
+  },
+  {
+   "start": 7.8,
+   "end": 9.219,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_H-v-qCGRBZI.jpg",
+   "key": "unsplash:H-v-qCGRBZI",
+   "fit": false,
+   "credit": "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-black-and-white-photo-of-a-stone-structure-H-v-qCGRBZI",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 234,
+   "f1": 277
+  },
+  {
+   "start": 9.219,
+   "end": 11.4,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_zf05O5_pr20.jpg",
+   "key": "unsplash:zf05O5_pr20",
+   "fit": false,
+   "credit": "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-stack-of-rocks-sitting-on-top-of-a-rocky-hillside-zf05O5_pr20",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 277,
+   "f1": 342
+  },
+  {
+   "start": 11.4,
+   "end": 13.661,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_17ymAoopMwM.jpg",
+   "key": "unsplash:17ymAoopMwM",
+   "fit": false,
+   "credit": "Photo by Aayush(gop) Rawat (Unsplash, Unsplash License) https://unsplash.com/photos/person-in-black-jacket-on-snow-covered-mountain-during-daytime-17ymAoopMwM",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 342,
+   "f1": 410
+  },
+  {
+   "start": 13.661,
+   "end": 15.6,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_M2Xi3vrEfo4.jpg",
+   "key": "unsplash:M2Xi3vrEfo4",
+   "fit": false,
+   "credit": "Photo by Aayush(gop) Rawat (Unsplash, Unsplash License) https://unsplash.com/photos/woman-in-black-jacket-sitting-on-gray-concrete-wall-during-daytime-M2Xi3vrEfo4",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 410,
+   "f1": 468
+  },
+  {
+   "start": 15.6,
+   "end": 17.4,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_ZDKJrv5IXaI.jpg",
+   "key": "unsplash:ZDKJrv5IXaI",
+   "fit": false,
+   "credit": "Photo by Prashant bamnawat (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-sitting-on-top-of-a-lush-green-hillside-ZDKJrv5IXaI",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 468,
+   "f1": 522
+  },
+  {
+   "start": 17.4,
+   "end": 19.95,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_8P6tPL-lPxE.jpg",
+   "key": "unsplash:8P6tPL-lPxE",
+   "fit": false,
+   "credit": "Photo by Ashish Kumar Senapati (Unsplash, Unsplash License) https://unsplash.com/photos/a-grassy-field-with-mountains-in-the-background-8P6tPL-lPxE",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 522,
+   "f1": 598
+  },
+  {
+   "start": 19.95,
+   "end": 22.051,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_m-hvTj3gPzQ.jpg",
+   "key": "unsplash:m-hvTj3gPzQ",
+   "fit": false,
+   "credit": "Photo by Nikhil Bhat (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-at-sunset-m-hvTj3gPzQ",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 598,
+   "f1": 662
+  },
+  {
+   "start": 22.051,
+   "end": 23.584,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_I7KiOd8FiOw.jpg",
+   "key": "unsplash:I7KiOd8FiOw",
+   "fit": false,
+   "credit": "Photo by Palak Pitroda (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-sitting-on-top-of-a-rock-on-top-of-a-mountain-I7KiOd8FiOw",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 662,
+   "f1": 708
+  },
+  {
+   "start": 23.584,
+   "end": 25.2,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_LBUTDih2Ymw.jpg",
+   "key": "unsplash:LBUTDih2Ymw",
+   "fit": false,
+   "credit": "Photo by Ankit Oscar Xalxo (Unsplash, Unsplash License) https://unsplash.com/photos/a-stacked-stone-cairn-sits-atop-a-mountain-LBUTDih2Ymw",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 708,
+   "f1": 756
+  },
+  {
+   "start": 25.2,
+   "end": 26.552,
+   "beat": 2,
+   "energy": "mid",
+   "role": "journey",
+   "type": "card",
+   "ghost": "ट्रेक",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 756,
+   "f1": 797
+  },
+  {
+   "start": 26.552,
+   "end": 27.6,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_GpT9U_J53gw.jpg",
+   "key": "unsplash:GpT9U_J53gw",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-sitting-in-a-car-in-front-of-a-snowy-mountain-GpT9U_J53gw",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 797,
+   "f1": 828
+  },
+  {
+   "start": 27.6,
+   "end": 28.8,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_FK3H1cWYAow.jpg",
+   "key": "unsplash:FK3H1cWYAow",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-tractor-covered-in-a-blanket-in-the-snow-FK3H1cWYAow",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 828,
+   "f1": 864
+  },
+  {
+   "start": 28.8,
+   "end": 31.2,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_ODPIQjhWsjM.jpg",
+   "key": "unsplash:ODPIQjhWsjM",
+   "fit": false,
+   "credit": "Photo by rohan shah (Unsplash, Unsplash License) https://unsplash.com/photos/street-view-of-a-mountain-town-with-buildings-ODPIQjhWsjM",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 864,
+   "f1": 936
+  },
+  {
+   "start": 31.2,
+   "end": 32.679,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_sdPZr1xRXT4.jpg",
+   "key": "unsplash:sdPZr1xRXT4",
+   "fit": false,
+   "credit": "Photo by rohan shah (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-street-with-cars-parked-on-the-side-sdPZr1xRXT4",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 936,
+   "f1": 980
+  },
+  {
+   "start": 32.679,
+   "end": 33.6,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_aBHfbx8r0nA.jpg",
+   "key": "unsplash:aBHfbx8r0nA",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-car-driving-down-a-road-next-to-a-forest-aBHfbx8r0nA",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 980,
+   "f1": 1008
+  },
+  {
+   "start": 33.6,
+   "end": 35.024,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_-dO0UxRZ3pU.jpg",
+   "key": "unsplash:-dO0UxRZ3pU",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-sign-in-the-foreground--dO0UxRZ3pU",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 1008,
+   "f1": 1051
+  },
+  {
+   "start": 35.024,
+   "end": 36.61,
+   "beat": 3,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_sSz0Hk5rjsw.jpg",
+   "key": "unsplash:sSz0Hk5rjsw",
+   "fit": false,
+   "credit": "Photo by Vivek (Unsplash, Unsplash License) https://unsplash.com/photos/aerial-view-of-city-buildings-and-trees-covered-with-snow-during-daytime-sSz0Hk5rjsw",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 1051,
+   "f1": 1098
+  },
+  {
+   "start": 36.61,
+   "end": 38.243,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_yJfRmG5b6hQ.jpg",
+   "key": "unsplash:yJfRmG5b6hQ",
+   "fit": false,
+   "credit": "Photo by madan gc (Unsplash, Unsplash License) https://unsplash.com/photos/hikers-trek-across-a-snowy-mountain-ridge-yJfRmG5b6hQ",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1098,
+   "f1": 1147
+  },
+  {
+   "start": 38.243,
+   "end": 39.939,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_-HTIfYpUlRk.jpg",
+   "key": "unsplash:-HTIfYpUlRk",
+   "fit": false,
+   "credit": "Photo by Ayush Jain (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-walking-up-a-snow-covered-path--HTIfYpUlRk",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1147,
+   "f1": 1198
+  },
+  {
+   "start": 39.939,
+   "end": 42.0,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_oUcH0dcBiNs.jpg",
+   "key": "unsplash:oUcH0dcBiNs",
+   "fit": false,
+   "credit": "Photo by Arpit Agrawal (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-grass-covered-hillside-oUcH0dcBiNs",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1198,
+   "f1": 1260
+  },
+  {
+   "start": 42.0,
+   "end": 44.4,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_h-I_CLtmuDA.jpg",
+   "key": "unsplash:h-I_CLtmuDA",
+   "fit": false,
+   "credit": "Photo by Thủy Vũ (Unsplash, Unsplash License) https://unsplash.com/photos/people-walking-on-snowy-forest-path-h-I_CLtmuDA",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1260,
+   "f1": 1332
+  },
+  {
+   "start": 44.4,
+   "end": 45.879,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_p7vVkclFj8Q.jpg",
+   "key": "unsplash:p7vVkclFj8Q",
+   "fit": false,
+   "credit": "Photo by Thủy Vũ (Unsplash, Unsplash License) https://unsplash.com/photos/hikers-on-dirt-path-near-pines-p7vVkclFj8Q",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1332,
+   "f1": 1376
+  },
+  {
+   "start": 45.879,
+   "end": 47.733,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "बर्फ का ट्रेक या कपाट",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1376,
+   "f1": 1432
+  },
+  {
+   "start": 47.733,
+   "end": 49.94410430839002,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/library/photos/m_60ed93a7b3.jpg",
+   "key": "own:m_60ed93a7b3",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1432,
+   "f1": 1498
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 6.435827664399093,
+   "tag": null,
+   "onscreen": "जनवरी में तुंगनाथ: कपाट बंद",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.058,
+   "end": 1.265,
+   "words": [
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "तुंगनाथ",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.265,
+   "end": 3.297,
+   "words": [
+    [
+     "जा",
+     false
+    ],
+    [
+     "रहे",
+     false
+    ],
+    [
+     "हो?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.297,
+   "end": 4.528,
+   "words": [
+    [
+     "पहले",
+     false
+    ],
+    [
+     "जान",
+     false
+    ],
+    [
+     "लो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.528,
+   "end": 5.515,
+   "words": [
+    [
+     "मंदिर",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "कपाट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.515,
+   "end": 6.436,
+   "words": [
+    [
+     "बंद",
+     true
+    ],
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 6.435827664399093,
+   "end": 13.66113378684807,
+   "tag": "मंदिर",
+   "onscreen": "सर्दी की पूजा: मक्कूमठ",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 6.517,
+   "end": 7.69,
+   "words": [
+    [
+     "कपाट",
+     false
+    ],
+    [
+     "6",
+     true
+    ],
+    [
+     "नवंबर",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 7.69,
+   "end": 9.269,
+   "words": [
+    [
+     "को",
+     false
+    ],
+    [
+     "बंद",
+     false
+    ],
+    [
+     "हुए।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.269,
+   "end": 10.581,
+   "words": [
+    [
+     "सर्दियों",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "पूजा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.581,
+   "end": 12.229,
+   "words": [
+    [
+     "मक्कूमठ",
+     true
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "मार्कंडेश्वर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.229,
+   "end": 13.042,
+   "words": [
+    [
+     "मंदिर",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "होती",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.042,
+   "end": 13.574,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 13.661133786848072,
+   "end": 26.552108843537415,
+   "tag": "ट्रेक",
+   "onscreen": "चोपता > तुंगनाथ 3.5 किमी > चंद्रशिला",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 13.742,
+   "end": 14.416,
+   "words": [
+    [
+     "ट्रेक",
+     false
+    ],
+    [
+     "फिर",
+     false
+    ],
+    [
+     "भी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 14.416,
+   "end": 16.18,
+   "words": [
+    [
+     "होता",
+     false
+    ],
+    [
+     "है।",
+     false
+    ],
+    [
+     "चोपता",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 16.18,
+   "end": 18.56,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "तुंगनाथ",
+     false
+    ],
+    [
+     "3.5",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.56,
+   "end": 19.547,
+   "words": [
+    [
+     "किलोमीटर,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.547,
+   "end": 22.101,
+   "words": [
+    [
+     "फिर",
+     false
+    ],
+    [
+     "1.5",
+     true
+    ],
+    [
+     "किलोमीटर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.101,
+   "end": 24.656,
+   "words": [
+    [
+     "चंद्रशिला।",
+     true
+    ],
+    [
+     "रास्ते",
+     false
+    ],
+    [
+     "पर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.656,
+   "end": 26.465,
+   "words": [
+    [
+     "बर्फ",
+     false
+    ],
+    [
+     "और",
+     false
+    ],
+    [
+     "फिसलन।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 26.552108843537415,
+   "end": 36.610249433106574,
+   "tag": "सड़क",
+   "onscreen": "भारी बर्फ = सड़क बंद",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 26.622,
+   "end": 27.632,
+   "words": [
+    [
+     "भारी",
+     false
+    ],
+    [
+     "बर्फ",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.632,
+   "end": 28.793,
+   "words": [
+    [
+     "चोपता",
+     false
+    ],
+    [
+     "वाली",
+     false
+    ],
+    [
+     "सड़क",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.793,
+   "end": 29.605,
+   "words": [
+    [
+     "बंद",
+     true
+    ],
+    [
+     "हो",
+     false
+    ],
+    [
+     "सकती",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 29.605,
+   "end": 32.067,
+   "words": [
+    [
+     "है।",
+     false
+    ],
+    [
+     "पिछले",
+     false
+    ],
+    [
+     "साल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.067,
+   "end": 33.727,
+   "words": [
+    [
+     "24",
+     true
+    ],
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "को",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 33.727,
+   "end": 35.376,
+   "words": [
+    [
+     "मंडल-चोपता",
+     false
+    ],
+    [
+     "रोड",
+     false
+    ],
+    [
+     "बंद",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.376,
+   "end": 36.581,
+   "words": [
+    [
+     "करनी",
+     false
+    ],
+    [
+     "पड़ी",
+     false
+    ],
+    [
+     "थी।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 36.610249433106574,
+   "end": 45.878911564625845,
+   "tag": "सेफ़्टी",
+   "onscreen": "माइक्रोस्पाइक्स, जल्दी शुरू",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 36.656,
+   "end": 38.015,
+   "words": [
+    [
+     "ग्रिप",
+     false
+    ],
+    [
+     "वाले",
+     false
+    ],
+    [
+     "जूते",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.015,
+   "end": 39.989,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "माइक्रोस्पाइक्स",
+     true
+    ],
+    [
+     "रखो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.989,
+   "end": 41.695,
+   "words": [
+    [
+     "सुबह",
+     false
+    ],
+    [
+     "जल्दी",
+     false
+    ],
+    [
+     "निकलो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.695,
+   "end": 42.81,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "शाम",
+     true
+    ],
+    [
+     "6",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.81,
+   "end": 44.122,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "बाद",
+     false
+    ],
+    [
+     "उखीमठ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.122,
+   "end": 44.865,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "आगे",
+     false
+    ],
+    [
+     "गाड़ी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.865,
+   "end": 45.838,
+   "words": [
+    [
+     "मत",
+     false
+    ],
+    [
+     "चलाओ।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 45.878911564625845,
+   "end": 49.94410430839002,
+   "tag": null,
+   "onscreen": "बर्फ का ट्रेक या कपाट खुलने तक?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 45.96,
+   "end": 46.831,
+   "words": [
+    [
+     "बर्फ",
+     true
+    ],
+    [
+     "वाला",
+     false
+    ],
+    [
+     "ट्रेक",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.831,
+   "end": 48.259,
+   "words": [
+    [
+     "करोगे",
+     false
+    ],
+    [
+     "या",
+     false
+    ],
+    [
+     "कपाट",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 48.259,
+   "end": 49.616,
+   "words": [
+    [
+     "खुलने",
+     true
+    ],
+    [
+     "का",
+     false
+    ],
+    [
+     "इंतज़ार?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Photo by Aayush(gop) Rawat (Unsplash, Unsplash License) https://unsplash.com/photos/person-in-black-jacket-on-snow-covered-mountain-during-daytime-17ymAoopMwM",
+  "Photo by Aayush(gop) Rawat (Unsplash, Unsplash License) https://unsplash.com/photos/woman-in-black-jacket-sitting-on-gray-concrete-wall-during-daytime-M2Xi3vrEfo4",
+  "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-black-and-white-photo-of-a-stone-structure-H-v-qCGRBZI",
+  "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-stack-of-rocks-sitting-on-top-of-a-rocky-hillside-zf05O5_pr20",
+  "Photo by Akshay syal (Unsplash, Unsplash License) https://unsplash.com/photos/a-stone-structure-on-top-of-a-mountain-nHuqnNHwO3I",
+  "Photo by Ankit Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-standing-on-top-of-a-snow-covered-mountain-uAM3_Kd2h58",
+  "Photo by Ankit Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-covered-in-snow-V4NeJLNkkZ0",
+  "Photo by Ankit Oscar Xalxo (Unsplash, Unsplash License) https://unsplash.com/photos/a-stacked-stone-cairn-sits-atop-a-mountain-LBUTDih2Ymw",
+  "Photo by Arpit Agrawal (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-grass-covered-hillside-oUcH0dcBiNs",
+  "Photo by Ashish Kumar Senapati (Unsplash, Unsplash License) https://unsplash.com/photos/a-grassy-field-with-mountains-in-the-background-8P6tPL-lPxE",
+  "Photo by Ashwini Chaudhary(Monty) (Unsplash, Unsplash License) https://unsplash.com/photos/black-and-silver-pendant-lamp-0XNU5B9zwYY",
+  "Photo by Ayush Jain (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-walking-up-a-snow-covered-path--HTIfYpUlRk",
+  "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-building-with-a-yellow-door-and-a-striped-door-GOFSTSCF24E",
+  "Photo by Devang Saklani (Unsplash, Unsplash License) https://unsplash.com/photos/a-stone-path-leading-up-a-mountain-covered-in-snow-O48GozwMzxo",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-car-driving-down-a-road-next-to-a-forest-aBHfbx8r0nA",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-sitting-in-a-car-in-front-of-a-snowy-mountain-GpT9U_J53gw",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-sign-in-the-foreground--dO0UxRZ3pU",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-tractor-covered-in-a-blanket-in-the-snow-FK3H1cWYAow",
+  "Photo by Nikhil Bhat (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-at-sunset-m-hvTj3gPzQ",
+  "Photo by Palak Pitroda (Unsplash, Unsplash License) https://unsplash.com/photos/a-person-sitting-on-top-of-a-rock-on-top-of-a-mountain-I7KiOd8FiOw",
+  "Photo by Prashant bamnawat (Unsplash, Unsplash License) https://unsplash.com/photos/a-man-sitting-on-top-of-a-lush-green-hillside-ZDKJrv5IXaI",
+  "Photo by Rishu Bhosale (Unsplash, Unsplash License) https://unsplash.com/photos/people-walking-on-snow-covered-ground-under-blue-sky-during-daytime-Q-9XeV209Aw",
+  "Photo by Thủy Vũ (Unsplash, Unsplash License) https://unsplash.com/photos/hikers-on-dirt-path-near-pines-p7vVkclFj8Q",
+  "Photo by Thủy Vũ (Unsplash, Unsplash License) https://unsplash.com/photos/people-walking-on-snowy-forest-path-h-I_CLtmuDA",
+  "Photo by Vivek (Unsplash, Unsplash License) https://unsplash.com/photos/aerial-view-of-city-buildings-and-trees-covered-with-snow-during-daytime-sSz0Hk5rjsw",
+  "Photo by madan gc (Unsplash, Unsplash License) https://unsplash.com/photos/hikers-trek-across-a-snowy-mountain-ridge-yJfRmG5b6hQ",
+  "Photo by rohan shah (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-street-with-cars-parked-on-the-side-sdPZr1xRXT4",
+  "Photo by rohan shah (Unsplash, Unsplash License) https://unsplash.com/photos/street-view-of-a-mountain-town-with-buildings-ODPIQjhWsjM"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

@@ -1,0 +1,1277 @@
+{
+ "id": "20270103-shimla-kufri-narkanda-snow-kahan",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 49.851,
+ "frames": 1496,
+ "voice": "content/videos/20270103-shimla-kufri-narkanda-snow-kahan/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20270103-shimla-kufri-narkanda-snow-kahan/_build/music_upbeat.wav",
+ "bpm": 106.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.693,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/library/photos/m_9a988ee65e.jpg",
+   "key": "own:m_9a988ee65e",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 21
+  },
+  {
+   "start": 0.693,
+   "end": 1.854,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/wikimedia_35249021.jpg",
+   "key": "wikimedia:35249021",
+   "fit": false,
+   "credit": "Photo by Biswarup Ganguly (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Christ_Church_-_Ridge_-_Shimla_2014-05-08_1496.JPG",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 21,
+   "f1": 56
+  },
+  {
+   "start": 1.854,
+   "end": 2.694,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "शिमला में बर्फ नहीं",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 56,
+   "f1": 81
+  },
+  {
+   "start": 2.694,
+   "end": 3.962,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "शिमला में बर्फ नहीं",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 81,
+   "f1": 119
+  },
+  {
+   "start": 3.962,
+   "end": 5.094,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "शिमला में बर्फ नहीं",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 119,
+   "f1": 153
+  },
+  {
+   "start": 5.094,
+   "end": 5.693,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "type": "card",
+   "ghost": "शिमला में बर्फ नहीं",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 153,
+   "f1": 171
+  },
+  {
+   "start": 5.693,
+   "end": 7.876,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "type": "video",
+   "path": "media/cache/maps/route_44d46f287a382b.mp4",
+   "key": "map:route_44d46f287a382b.mp4",
+   "fit": false,
+   "in": 0.0,
+   "speed": 1.0,
+   "loop": false,
+   "graphic": true,
+   "credit": "Map data © OpenStreetMap contributors (ODbL)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "kind": "whoosh"
+    },
+    {
+     "t": 0.15,
+     "kind": "tick"
+    },
+    {
+     "t": 0.632,
+     "kind": "tick"
+    },
+    {
+     "t": 1.552,
+     "kind": "tick"
+    }
+   ],
+   "ai": false,
+   "f0": 171,
+   "f1": 236
+  },
+  {
+   "start": 7.876,
+   "end": 9.057,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/library/photos/m_0c800081b4.jpg",
+   "key": "own:m_0c800081b4",
+   "fit": false,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 236,
+   "f1": 272
+  },
+  {
+   "start": 9.057,
+   "end": 11.321,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_WHySWTmq2Cg.jpg",
+   "key": "unsplash:WHySWTmq2Cg",
+   "fit": false,
+   "credit": "Photo by Rohit Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-forest-filled-with-lots-of-trees-covered-in-snow-WHySWTmq2Cg",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 272,
+   "f1": 340
+  },
+  {
+   "start": 11.321,
+   "end": 12.574,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_qAgtDKgN8sE.jpg",
+   "key": "unsplash:qAgtDKgN8sE",
+   "fit": false,
+   "credit": "Photo by Calvin Ong (Unsplash, Unsplash License) https://unsplash.com/photos/a-rocky-mountain-with-trees-qAgtDKgN8sE",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 340,
+   "f1": 377
+  },
+  {
+   "start": 12.574,
+   "end": 13.921,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_UgOvkmSj8Ps.jpg",
+   "key": "unsplash:UgOvkmSj8Ps",
+   "fit": false,
+   "credit": "Photo by Aurora Song (Unsplash, Unsplash License) https://unsplash.com/photos/a-white-stupa-sits-on-a-snowy-hillside-with-trees-UgOvkmSj8Ps",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 377,
+   "f1": 418
+  },
+  {
+   "start": 13.921,
+   "end": 15.117,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_UgQRKL6-ddk.jpg",
+   "key": "unsplash:UgQRKL6-ddk",
+   "fit": false,
+   "credit": "Photo by Sonya Maria (Unsplash, Unsplash License) https://unsplash.com/photos/railings-lamppost-and-bare-trees-during-winter-UgQRKL6-ddk",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 418,
+   "f1": 454
+  },
+  {
+   "start": 15.117,
+   "end": 17.655,
+   "beat": 1,
+   "energy": "mid",
+   "role": "journey",
+   "path": "media/cache/stock/unsplash_fi4SiCZrExw.jpg",
+   "key": "unsplash:fi4SiCZrExw",
+   "fit": false,
+   "credit": "Photo by Donat Khachirov (Unsplash, Unsplash License) https://unsplash.com/photos/brown-house-on-snow-covered-ground-during-daytime-fi4SiCZrExw",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 454,
+   "f1": 530
+  },
+  {
+   "start": 17.655,
+   "end": 19.103,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 530,
+   "f1": 573
+  },
+  {
+   "start": 19.103,
+   "end": 20.554,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 573,
+   "f1": 617
+  },
+  {
+   "start": 20.554,
+   "end": 21.831,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 617,
+   "f1": 655
+  },
+  {
+   "start": 21.831,
+   "end": 22.899,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 655,
+   "f1": 687
+  },
+  {
+   "start": 22.899,
+   "end": 24.025,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 687,
+   "f1": 721
+  },
+  {
+   "start": 24.025,
+   "end": 25.472,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 721,
+   "f1": 764
+  },
+  {
+   "start": 25.472,
+   "end": 27.334,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 764,
+   "f1": 820
+  },
+  {
+   "start": 27.334,
+   "end": 28.302,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 820,
+   "f1": 849
+  },
+  {
+   "start": 28.302,
+   "end": 30.174,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "type": "card",
+   "ghost": "29 दिसंबर: नारकंडा",
+   "key": "card",
+   "motion": "in",
+   "credit": null,
+   "ai": false,
+   "f0": 849,
+   "f1": 905
+  },
+  {
+   "start": 30.174,
+   "end": 31.698,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "type": "card",
+   "ghost": "भारी बर्फ = हाईवे बंद",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 905,
+   "f1": 951
+  },
+  {
+   "start": 31.698,
+   "end": 33.396,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "type": "card",
+   "ghost": "भारी बर्फ = हाईवे बंद",
+   "key": "card",
+   "motion": "out",
+   "credit": null,
+   "ai": false,
+   "f0": 951,
+   "f1": 1002
+  },
+  {
+   "start": 33.396,
+   "end": 35.094,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "type": "card",
+   "ghost": "भारी बर्फ = हाईवे बंद",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1002,
+   "f1": 1053
+  },
+  {
+   "start": 35.094,
+   "end": 36.985,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_8VM7D-BDNko.jpg",
+   "key": "unsplash:8VM7D-BDNko",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-building-on-top-of-it-8VM7D-BDNko",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1053,
+   "f1": 1110
+  },
+  {
+   "start": 36.985,
+   "end": 39.443,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_-dO0UxRZ3pU.jpg",
+   "key": "unsplash:-dO0UxRZ3pU",
+   "fit": false,
+   "credit": "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-sign-in-the-foreground--dO0UxRZ3pU",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1110,
+   "f1": 1183
+  },
+  {
+   "start": 39.443,
+   "end": 41.053,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/library/photos/m_b0929e47bd.jpg",
+   "key": "own:m_b0929e47bd",
+   "fit": true,
+   "credit": null,
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1183,
+   "f1": 1232
+  },
+  {
+   "start": 41.053,
+   "end": 43.526,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_z_IGyf5-0eI.jpg",
+   "key": "unsplash:z_IGyf5-0eI",
+   "fit": false,
+   "credit": "Photo by Naresh Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-dirt-road-in-the-middle-of-a-forest-z_IGyf5-0eI",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1232,
+   "f1": 1306
+  },
+  {
+   "start": 43.526,
+   "end": 44.717,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_7VqHU-RfibE.jpg",
+   "key": "unsplash:7VqHU-RfibE",
+   "fit": false,
+   "credit": "Photo by Bharat Singh (Unsplash, Unsplash License) https://unsplash.com/photos/a-curved-road-with-a-bridge-in-the-background-7VqHU-RfibE",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1306,
+   "f1": 1342
+  },
+  {
+   "start": 44.717,
+   "end": 46.204,
+   "beat": 4,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_IEQlOxlNhIc.jpg",
+   "key": "unsplash:IEQlOxlNhIc",
+   "fit": false,
+   "credit": "Photo by Aryan Nikhil (Unsplash, Unsplash License) https://unsplash.com/photos/a-scenic-view-of-a-valley-with-mountains-in-the-background-IEQlOxlNhIc",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1342,
+   "f1": 1386
+  },
+  {
+   "start": 46.204,
+   "end": 48.34,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/unsplash_XyobrxDeSR0.jpg",
+   "key": "unsplash:XyobrxDeSR0",
+   "fit": false,
+   "credit": "Photo by Kunal Goswami (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-with-houses-in-the-foreground-XyobrxDeSR0",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 1386,
+   "f1": 1450
+  },
+  {
+   "start": 48.34,
+   "end": 49.85122448979592,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "कुफरी या नारकंडा?",
+   "key": "card",
+   "motion": "left",
+   "credit": null,
+   "ai": false,
+   "f0": 1450,
+   "f1": 1496
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 5.692789115646258,
+   "tag": null,
+   "onscreen": "शिमला में बर्फ नहीं मिली?",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.058,
+   "end": 1.149,
+   "words": [
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "शिमला",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.149,
+   "end": 2.577,
+   "words": [
+    [
+     "गए",
+     false
+    ],
+    [
+     "और",
+     false
+    ],
+    [
+     "बर्फ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.577,
+   "end": 3.947,
+   "words": [
+    [
+     "नहीं",
+     false
+    ],
+    [
+     "मिली?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.947,
+   "end": 5.027,
+   "words": [
+    [
+     "गलती",
+     false
+    ],
+    [
+     "ऊँचाई",
+     true
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 5.027,
+   "end": 5.652,
+   "words": [
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 5.692789115646258,
+   "end": 17.654965986394558,
+   "tag": "रास्ता",
+   "onscreen": "कुफरी 2,510 मी · नारकंडा 2,708 मी",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 5.751,
+   "end": 6.703,
+   "words": [
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "करीब",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 6.703,
+   "end": 7.922,
+   "words": [
+    [
+     "20",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ],
+    [
+     "आगे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 7.922,
+   "end": 9.06,
+   "words": [
+    [
+     "कुफरी",
+     false
+    ],
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 9.06,
+   "end": 12.357,
+   "words": [
+    [
+     "2,510",
+     true
+    ],
+    [
+     "मीटर",
+     false
+    ],
+    [
+     "पर।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.357,
+   "end": 13.669,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "60",
+     true
+    ],
+    [
+     "किलोमीटर",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.669,
+   "end": 15.167,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "नारकंडा,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.167,
+   "end": 17.615,
+   "words": [
+    [
+     "2,708",
+     true
+    ],
+    [
+     "मीटर।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 17.654965986394558,
+   "end": 30.174421768707486,
+   "tag": null,
+   "onscreen": "29 दिसंबर: नारकंडा में ताज़ा बर्फ",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 17.713,
+   "end": 19.153,
+   "words": [
+    [
+     "जितना",
+     false
+    ],
+    [
+     "ऊपर,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.153,
+   "end": 20.174,
+   "words": [
+    [
+     "बर्फ",
+     false
+    ],
+    [
+     "के",
+     false
+    ],
+    [
+     "चांस",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.174,
+   "end": 22.287,
+   "words": [
+    [
+     "उतने",
+     false
+    ],
+    [
+     "ज़्यादा।",
+     false
+    ],
+    [
+     "अभी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 22.287,
+   "end": 24.075,
+   "words": [
+    [
+     "29",
+     true
+    ],
+    [
+     "दिसंबर",
+     true
+    ],
+    [
+     "को",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 24.075,
+   "end": 25.527,
+   "words": [
+    [
+     "नारकंडा",
+     true
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "ताज़ा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 25.527,
+   "end": 27.082,
+   "words": [
+    [
+     "बर्फ",
+     false
+    ],
+    [
+     "गिरी,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.082,
+   "end": 28.325,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 28.325,
+   "end": 29.346,
+   "words": [
+    [
+     "बस",
+     false
+    ],
+    [
+     "बारिश",
+     false
+    ],
+    [
+     "और",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 29.346,
+   "end": 30.174,
+   "words": [
+    [
+     "ओले।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 30.174421768707482,
+   "end": 39.44308390022675,
+   "tag": null,
+   "onscreen": "भारी बर्फ = हाईवे बंद",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 30.244,
+   "end": 31.161,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "भारी",
+     false
+    ],
+    [
+     "बर्फ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.161,
+   "end": 32.775,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "बाद",
+     false
+    ],
+    [
+     "कुफरी,",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 32.775,
+   "end": 34.179,
+   "words": [
+    [
+     "फागू",
+     true
+    ],
+    [
+     "और",
+     false
+    ],
+    [
+     "नारकंडा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 34.179,
+   "end": 35.538,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "हाईवे",
+     false
+    ],
+    [
+     "बंद",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.538,
+   "end": 37.035,
+   "words": [
+    [
+     "हो",
+     false
+    ],
+    [
+     "सकता",
+     false
+    ],
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 37.035,
+   "end": 38.046,
+   "words": [
+    [
+     "जब",
+     false
+    ],
+    [
+     "तक",
+     false
+    ],
+    [
+     "बर्फ",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 38.046,
+   "end": 39.356,
+   "words": [
+    [
+     "हटाई",
+     false
+    ],
+    [
+     "न",
+     false
+    ],
+    [
+     "जाए।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 39.44308390022675,
+   "end": 46.203990929705206,
+   "tag": "टिप",
+   "onscreen": "शिमला में रुको, सड़क खुले तब ऊपर",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 39.524,
+   "end": 40.198,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "शिमला",
+     false
+    ],
+    [
+     "में",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.198,
+   "end": 41.103,
+   "words": [
+    [
+     "रुको,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.103,
+   "end": 42.055,
+   "words": [
+    [
+     "सुबह",
+     true
+    ],
+    [
+     "रास्ते",
+     false
+    ],
+    [
+     "का",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.055,
+   "end": 43.263,
+   "words": [
+    [
+     "हाल",
+     false
+    ],
+    [
+     "पूछो,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 43.263,
+   "end": 44.331,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "सड़क",
+     true
+    ],
+    [
+     "खुलने",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.331,
+   "end": 45.097,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "बाद",
+     false
+    ],
+    [
+     "ही",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.097,
+   "end": 46.163,
+   "words": [
+    [
+     "ऊपर",
+     false
+    ],
+    [
+     "जाओ।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 46.20399092970521,
+   "end": 49.85122448979592,
+   "tag": null,
+   "onscreen": "कुफरी या नारकंडा?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 46.274,
+   "end": 47.551,
+   "words": [
+    [
+     "तुम्हारा",
+     false
+    ],
+    [
+     "प्लान",
+     false
+    ],
+    [
+     "कुफरी",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 47.551,
+   "end": 48.387,
+   "words": [
+    [
+     "का",
+     false
+    ],
+    [
+     "है",
+     false
+    ],
+    [
+     "या",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 48.387,
+   "end": 49.499,
+   "words": [
+    [
+     "नारकंडा",
+     true
+    ],
+    [
+     "का?",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Map data © OpenStreetMap contributors (ODbL)",
+  "Photo by Aryan Nikhil (Unsplash, Unsplash License) https://unsplash.com/photos/a-scenic-view-of-a-valley-with-mountains-in-the-background-IEQlOxlNhIc",
+  "Photo by Aurora Song (Unsplash, Unsplash License) https://unsplash.com/photos/a-white-stupa-sits-on-a-snowy-hillside-with-trees-UgOvkmSj8Ps",
+  "Photo by Bharat Singh (Unsplash, Unsplash License) https://unsplash.com/photos/a-curved-road-with-a-bridge-in-the-background-7VqHU-RfibE",
+  "Photo by Biswarup Ganguly (Wikimedia, CC BY 3.0) https://commons.wikimedia.org/wiki/File:Christ_Church_-_Ridge_-_Shimla_2014-05-08_1496.JPG",
+  "Photo by Calvin Ong (Unsplash, Unsplash License) https://unsplash.com/photos/a-rocky-mountain-with-trees-qAgtDKgN8sE",
+  "Photo by Donat Khachirov (Unsplash, Unsplash License) https://unsplash.com/photos/brown-house-on-snow-covered-ground-during-daytime-fi4SiCZrExw",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-building-on-top-of-it-8VM7D-BDNko",
+  "Photo by Garvit (Unsplash, Unsplash License) https://unsplash.com/photos/a-snow-covered-mountain-with-a-sign-in-the-foreground--dO0UxRZ3pU",
+  "Photo by Kunal Goswami (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-mountain-range-with-houses-in-the-foreground-XyobrxDeSR0",
+  "Photo by Naresh Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-dirt-road-in-the-middle-of-a-forest-z_IGyf5-0eI",
+  "Photo by Rohit Kumar (Unsplash, Unsplash License) https://unsplash.com/photos/a-forest-filled-with-lots-of-trees-covered-in-snow-WHySWTmq2Cg",
+  "Photo by Sonya Maria (Unsplash, Unsplash License) https://unsplash.com/photos/railings-lamppost-and-bare-trees-during-winter-UgQRKL6-ddk"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}

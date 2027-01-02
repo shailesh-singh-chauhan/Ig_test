@@ -1,0 +1,1312 @@
+{
+ "id": "20270102-uttarayan-2027-kite-dates-ahmedabad",
+ "format": "short",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "total": 48.551,
+ "frames": 1457,
+ "voice": "content/videos/20270102-uttarayan-2027-kite-dates-ahmedabad/_build/voice.wav",
+ "silent": false,
+ "music": "content/videos/20270102-uttarayan-2027-kite-dates-ahmedabad/_build/music_upbeat.wav",
+ "bpm": 97.0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.619,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_PcGmX4pVOeQ.jpg",
+   "key": "unsplash:PcGmX4pVOeQ",
+   "fit": false,
+   "credit": "Photo by Karan Suthar (Unsplash, Unsplash License) https://unsplash.com/photos/a-colorful-kite-flying-through-a-white-sky-PcGmX4pVOeQ",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 0,
+   "f1": 19
+  },
+  {
+   "start": 0.619,
+   "end": 1.68,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_CY34_h9fUW8.jpg",
+   "key": "unsplash:CY34_h9fUW8",
+   "fit": false,
+   "credit": "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/a-red-umbrella-with-a-black-umbrella-CY34_h9fUW8",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 19,
+   "f1": 50
+  },
+  {
+   "start": 1.68,
+   "end": 2.474,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_iDgxw5pkSuc.jpg",
+   "key": "unsplash:iDgxw5pkSuc",
+   "fit": false,
+   "credit": "Photo by Shweta L (Unsplash, Unsplash License) https://unsplash.com/photos/a-plane-flying-over-a-wall-iDgxw5pkSuc",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 50,
+   "f1": 74
+  },
+  {
+   "start": 2.474,
+   "end": 3.093,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_sCmIcunk_XY.jpg",
+   "key": "unsplash:sCmIcunk_XY",
+   "fit": false,
+   "credit": "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-a-camel-on-a-beach-sCmIcunk_XY",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 74,
+   "f1": 93
+  },
+  {
+   "start": 3.093,
+   "end": 3.711,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_A-eextadHps.jpg",
+   "key": "unsplash:A-eextadHps",
+   "fit": false,
+   "credit": "Photo by Raghaf (Unsplash, Unsplash License) https://unsplash.com/photos/people-walking-on-street-during-nighttime-A-eextadHps",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 93,
+   "f1": 111
+  },
+  {
+   "start": 3.711,
+   "end": 4.501,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_41zGENf-nd0.jpg",
+   "key": "unsplash:41zGENf-nd0",
+   "fit": false,
+   "credit": "Photo by Tirth Jivani (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-standing-around-a-tent-at-night-41zGENf-nd0",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 111,
+   "f1": 135
+  },
+  {
+   "start": 4.501,
+   "end": 5.407,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_Kvle8HQCbiE.jpg",
+   "key": "unsplash:Kvle8HQCbiE",
+   "fit": false,
+   "credit": "Photo by shubham dodiya (Unsplash, Unsplash License) https://unsplash.com/photos/city-buildings-near-body-of-water-during-daytime-Kvle8HQCbiE",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 135,
+   "f1": 162
+  },
+  {
+   "start": 5.407,
+   "end": 6.111,
+   "beat": 0,
+   "energy": "high",
+   "role": "hook",
+   "path": "media/cache/stock/unsplash_DX15tiT_-ys.jpg",
+   "key": "unsplash:DX15tiT_-ys",
+   "fit": false,
+   "credit": "Photo by Om Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-plane-flying-in-the-sky-with-a-moon-in-the-background-DX15tiT_-ys",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 162,
+   "f1": 183
+  },
+  {
+   "start": 6.111,
+   "end": 7.594,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_IYyL_fVN_Cg.jpg",
+   "key": "unsplash:IYyL_fVN_Cg",
+   "fit": false,
+   "credit": "Photo by Tarul Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-bridge-over-water-IYyL_fVN_Cg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 183,
+   "f1": 228
+  },
+  {
+   "start": 7.594,
+   "end": 8.836,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_iRgSn4KjizY.jpg",
+   "key": "unsplash:iRgSn4KjizY",
+   "fit": false,
+   "credit": "Photo by Dishant Pankhania (Unsplash, Unsplash License) https://unsplash.com/photos/a-body-of-water-with-a-walkway-and-a-city-in-the-background-iRgSn4KjizY",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 228,
+   "f1": 265
+  },
+  {
+   "start": 8.836,
+   "end": 10.515,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_ElOTjQ5sjRM.jpg",
+   "key": "unsplash:ElOTjQ5sjRM",
+   "fit": false,
+   "credit": "Photo by Maitree Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-full-moon-is-seen-over-a-city-at-night-ElOTjQ5sjRM",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 265,
+   "f1": 315
+  },
+  {
+   "start": 10.515,
+   "end": 12.371,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_TActjPe7RdY.jpg",
+   "key": "unsplash:TActjPe7RdY",
+   "fit": false,
+   "credit": "Photo by Socialplay (Unsplash, Unsplash License) https://unsplash.com/photos/illuminated-pedestrian-bridge-over-dark-river-TActjPe7RdY",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 315,
+   "f1": 371
+  },
+  {
+   "start": 12.371,
+   "end": 14.543,
+   "beat": 1,
+   "energy": "mid",
+   "role": "detail",
+   "path": "media/cache/stock/unsplash_6NsYGSLqOzE.jpg",
+   "key": "unsplash:6NsYGSLqOzE",
+   "fit": false,
+   "credit": "Photo by Sagar Chauhan (Unsplash, Unsplash License) https://unsplash.com/photos/a-white-car-driving-under-an-archway-on-a-road-6NsYGSLqOzE",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 371,
+   "f1": 436
+  },
+  {
+   "start": 14.543,
+   "end": 15.863,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/wikimedia_39954260.jpg",
+   "key": "wikimedia:39954260",
+   "fit": true,
+   "credit": "Photo by Bhavishya Goel from Gothenburg, Sweden (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:A_night_lit_up_on_Makar_Sankranti_Uttarayana_Festival_with_Kites_and_Lights_India.jpg",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 436,
+   "f1": 476
+  },
+  {
+   "start": 15.863,
+   "end": 16.701,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_SCGFRntE43c.jpg",
+   "key": "unsplash:SCGFRntE43c",
+   "fit": false,
+   "credit": "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-building-with-a-spiral-stair-case-SCGFRntE43c",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 476,
+   "f1": 501
+  },
+  {
+   "start": 16.701,
+   "end": 17.938,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/openverse_940a4070-7581-4d87-b9b7-ec9b9e98bf81.jpg",
+   "key": "openverse:940a4070-7581-4d87-b9b7-ec9b9e98bf81",
+   "fit": false,
+   "credit": "Photo by Riyas16 (Openverse, CC BY 4.0) https://commons.wikimedia.org/w/index.php?curid=195961095",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 501,
+   "f1": 538
+  },
+  {
+   "start": 17.938,
+   "end": 19.175,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_pA31ESi3mGA.jpg",
+   "key": "unsplash:pA31ESi3mGA",
+   "fit": false,
+   "credit": "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-run-down-building-with-a-blue-sign-on-it-pA31ESi3mGA",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 538,
+   "f1": 575
+  },
+  {
+   "start": 19.175,
+   "end": 20.321,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_jyLb6nkndTc.jpg",
+   "key": "unsplash:jyLb6nkndTc",
+   "fit": false,
+   "credit": "Photo by Avinash Narnaware (Unsplash, Unsplash License) https://unsplash.com/photos/a-beautiful-ornate-building-with-balconies-and-windows-jyLb6nkndTc",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 575,
+   "f1": 610
+  },
+  {
+   "start": 20.321,
+   "end": 22.388,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/openverse_dc5c4b2d-6bb2-4c89-8c30-22a24b5a5cf5.jpg",
+   "key": "openverse:dc5c4b2d-6bb2-4c89-8c30-22a24b5a5cf5",
+   "fit": false,
+   "credit": "Photo by Riyas16 (Openverse, CC BY 4.0) https://commons.wikimedia.org/w/index.php?curid=195961059",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 610,
+   "f1": 672
+  },
+  {
+   "start": 22.388,
+   "end": 23.862,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_dc6wmU7tjfI.jpg",
+   "key": "unsplash:dc6wmU7tjfI",
+   "fit": false,
+   "credit": "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-building-with-a-sign-on-the-door-dc6wmU7tjfI",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 672,
+   "f1": 716
+  },
+  {
+   "start": 23.862,
+   "end": 25.112,
+   "beat": 2,
+   "energy": "high",
+   "role": "payoff",
+   "path": "media/cache/stock/unsplash_somS3DKwlIw.jpg",
+   "key": "unsplash:somS3DKwlIw",
+   "fit": false,
+   "credit": "Photo by Himanshu Kiradiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-building-with-a-clock-tower-on-top-somS3DKwlIw",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 716,
+   "f1": 753
+  },
+  {
+   "start": 25.112,
+   "end": 27.216,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_3Xux92wAQpc.jpg",
+   "key": "unsplash:3Xux92wAQpc",
+   "fit": false,
+   "credit": "Photo by Himanshu Kiradiya (Unsplash, Unsplash License) https://unsplash.com/photos/a-monkey-is-sitting-on-a-ledge-of-a-building-3Xux92wAQpc",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 753,
+   "f1": 816
+  },
+  {
+   "start": 27.216,
+   "end": 29.691,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_OxO_sIRP3QA.jpg",
+   "key": "unsplash:OxO_sIRP3QA",
+   "fit": false,
+   "credit": "Photo by Abhijeet (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-from-a-high-rise-building-OxO_sIRP3QA",
+   "type": "still",
+   "motion": "out",
+   "ai": false,
+   "f0": 816,
+   "f1": 891
+  },
+  {
+   "start": 29.691,
+   "end": 31.691,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_ZpF57lqkaPs.jpg",
+   "key": "unsplash:ZpF57lqkaPs",
+   "fit": false,
+   "credit": "Photo by Pranav Panchal (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-motorcycles-are-parked-on-the-side-of-a-street-ZpF57lqkaPs",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 891,
+   "f1": 951
+  },
+  {
+   "start": 31.691,
+   "end": 33.781,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_NFYu35-dBew.jpg",
+   "key": "unsplash:NFYu35-dBew",
+   "fit": false,
+   "credit": "Photo by Harshil Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-walking-around-a-busy-street-NFYu35-dBew",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 951,
+   "f1": 1013
+  },
+  {
+   "start": 33.781,
+   "end": 35.96,
+   "beat": 3,
+   "energy": "mid",
+   "role": "tip",
+   "path": "media/cache/stock/unsplash_LP-iUrOi5T0.jpg",
+   "key": "unsplash:LP-iUrOi5T0",
+   "fit": false,
+   "credit": "Photo by Mrugesh Shah (Unsplash, Unsplash License) https://unsplash.com/photos/a-walkway-that-has-a-large-orange-structure-on-top-of-it-LP-iUrOi5T0",
+   "type": "still",
+   "motion": "right",
+   "ai": false,
+   "f0": 1013,
+   "f1": 1079
+  },
+  {
+   "start": 35.96,
+   "end": 37.57,
+   "beat": 4,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_8xJLzGKcprs.jpg",
+   "key": "unsplash:8xJLzGKcprs",
+   "fit": false,
+   "credit": "Photo by Emmanuel Phaeton (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-an-orange-rope-hanging-from-a-hook-8xJLzGKcprs",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 1079,
+   "f1": 1127
+  },
+  {
+   "start": 37.57,
+   "end": 38.969,
+   "beat": 4,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_RuaNNdoR73M.jpg",
+   "key": "unsplash:RuaNNdoR73M",
+   "fit": false,
+   "credit": "Photo by Eyestetix Studio (Unsplash, Unsplash License) https://unsplash.com/photos/white-thread-passes-through-a-golden-spool-RuaNNdoR73M",
+   "type": "still",
+   "motion": "fast_left",
+   "ai": false,
+   "f0": 1127,
+   "f1": 1169
+  },
+  {
+   "start": 38.969,
+   "end": 40.345,
+   "beat": 4,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_SIFxGyMCH40.jpg",
+   "key": "unsplash:SIFxGyMCH40",
+   "fit": false,
+   "credit": "Photo by Marco J Haenssgen (Unsplash, Unsplash License) https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-with-a-stick-in-its-mouth-SIFxGyMCH40",
+   "type": "still",
+   "motion": "fast_in",
+   "ai": false,
+   "f0": 1169,
+   "f1": 1210
+  },
+  {
+   "start": 40.345,
+   "end": 41.443,
+   "beat": 4,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_RykRueh1jOo.jpg",
+   "key": "unsplash:RykRueh1jOo",
+   "fit": false,
+   "credit": "Photo by Harshil Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-riding-motorcycles-down-a-street-RykRueh1jOo",
+   "type": "still",
+   "motion": "fast_right",
+   "ai": false,
+   "f0": 1210,
+   "f1": 1243
+  },
+  {
+   "start": 41.443,
+   "end": 43.139,
+   "beat": 4,
+   "energy": "high",
+   "role": "tension",
+   "path": "media/cache/stock/unsplash_MvFx5a1qkdw.jpg",
+   "key": "unsplash:MvFx5a1qkdw",
+   "fit": false,
+   "credit": "Photo by Rohan Vyas (Unsplash, Unsplash License) https://unsplash.com/photos/cars-parked-in-a-parking-lot-under-a-cloudy-sky-MvFx5a1qkdw",
+   "type": "still",
+   "motion": "fast_out",
+   "ai": false,
+   "f0": 1243,
+   "f1": 1294
+  },
+  {
+   "start": 43.139,
+   "end": 45.492,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/unsplash_c8PG7QGrXC8.jpg",
+   "key": "unsplash:c8PG7QGrXC8",
+   "fit": false,
+   "credit": "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-crowd-of-people-walking-down-a-street-next-to-tall-buildings-c8PG7QGrXC8",
+   "type": "still",
+   "motion": "left",
+   "ai": false,
+   "f0": 1294,
+   "f1": 1365
+  },
+  {
+   "start": 45.492,
+   "end": 47.01,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "path": "media/cache/stock/unsplash_SN-_AQCyBPg.jpg",
+   "key": "unsplash:SN-_AQCyBPg",
+   "fit": false,
+   "credit": "Photo by Om Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-plane-flying-in-the-sky-at-sunset-SN-_AQCyBPg",
+   "type": "still",
+   "motion": "in",
+   "ai": false,
+   "f0": 1365,
+   "f1": 1410
+  },
+  {
+   "start": 47.01,
+   "end": 48.55090702947846,
+   "beat": 5,
+   "energy": "mid",
+   "role": "cta",
+   "type": "card",
+   "ghost": "रिवरफ्रंट या पोल की",
+   "key": "card",
+   "motion": "right",
+   "credit": null,
+   "ai": false,
+   "f0": 1410,
+   "f1": 1457
+  }
+ ],
+ "overlays": [
+  {
+   "type": "frame",
+   "start": 0.0,
+   "end": 6.110748299319728,
+   "tag": null,
+   "onscreen": "उत्तरायण 2027: 3 बातें",
+   "progress": 17
+  },
+  {
+   "type": "caption",
+   "start": 0.07,
+   "end": 1.347,
+   "words": [
+    [
+     "अहमदाबाद",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "पतंगबाज़ी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 1.347,
+   "end": 2.566,
+   "words": [
+    [
+     "देखनी",
+     false
+    ],
+    [
+     "है?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 2.566,
+   "end": 3.669,
+   "words": [
+    [
+     "14",
+     true
+    ],
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 3.669,
+   "end": 4.841,
+   "words": [
+    [
+     "पहले",
+     false
+    ],
+    [
+     "ये",
+     false
+    ],
+    [
+     "3",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 4.841,
+   "end": 6.024,
+   "words": [
+    [
+     "बातें",
+     true
+    ],
+    [
+     "जान",
+     false
+    ],
+    [
+     "लो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 6.110748299319728,
+   "end": 14.543492063492062,
+   "tag": "1 · तारीख़",
+   "onscreen": "10 जनवरी से, साबरमती रिवरफ्रंट",
+   "progress": 33
+  },
+  {
+   "type": "caption",
+   "start": 6.146,
+   "end": 7.644,
+   "words": [
+    [
+     "इंटरनेशनल",
+     false
+    ],
+    [
+     "काइट",
+     false
+    ],
+    [
+     "फेस्टिवल",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 7.644,
+   "end": 8.886,
+   "words": [
+    [
+     "10",
+     true
+    ],
+    [
+     "जनवरी",
+     true
+    ],
+    [
+     "से",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 8.886,
+   "end": 10.511,
+   "words": [
+    [
+     "साबरमती",
+     true
+    ],
+    [
+     "रिवरफ्रंट",
+     false
+    ],
+    [
+     "पर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 10.511,
+   "end": 11.115,
+   "words": [
+    [
+     "शुरू",
+     false
+    ],
+    [
+     "हो",
+     false
+    ],
+    [
+     "रहा",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 11.115,
+   "end": 12.88,
+   "words": [
+    [
+     "है।",
+     false
+    ],
+    [
+     "कई",
+     false
+    ],
+    [
+     "देशों",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 12.88,
+   "end": 13.925,
+   "words": [
+    [
+     "से",
+     false
+    ],
+    [
+     "पतंगबाज़",
+     false
+    ],
+    [
+     "आते",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 13.925,
+   "end": 14.503,
+   "words": [
+    [
+     "हैं।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 14.543492063492064,
+   "end": 25.1124716553288,
+   "tag": "2 · जगह",
+   "onscreen": "असली उत्तरायण: 14-15 जनवरी",
+   "progress": 50
+  },
+  {
+   "type": "caption",
+   "start": 14.624,
+   "end": 15.913,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "असली",
+     false
+    ],
+    [
+     "उत्तरायण",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 15.913,
+   "end": 17.341,
+   "words": [
+    [
+     "14",
+     true
+    ],
+    [
+     "और",
+     true
+    ],
+    [
+     "15",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 17.341,
+   "end": 18.305,
+   "words": [
+    [
+     "जनवरी",
+     false
+    ],
+    [
+     "को",
+     false
+    ],
+    [
+     "होता",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 18.305,
+   "end": 19.315,
+   "words": [
+    [
+     "है,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 19.315,
+   "end": 20.371,
+   "words": [
+    [
+     "पुराने",
+     false
+    ],
+    [
+     "शहर",
+     false
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 20.371,
+   "end": 21.23,
+   "words": [
+    [
+     "पोल",
+     true
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "छतों",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 21.23,
+   "end": 23.158,
+   "words": [
+    [
+     "पर।",
+     false
+    ],
+    [
+     "खाडिया,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.158,
+   "end": 23.912,
+   "words": [
+    [
+     "रायपुर,",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 23.912,
+   "end": 25.095,
+   "words": [
+    [
+     "अस्टोडिया।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 25.112471655328797,
+   "end": 35.960090702947845,
+   "tag": "खर्च",
+   "onscreen": "छत का किराया: ₹10,000-80,000 (2026)",
+   "progress": 67
+  },
+  {
+   "type": "caption",
+   "start": 25.193,
+   "end": 26.076,
+   "words": [
+    [
+     "पोल",
+     false
+    ],
+    [
+     "की",
+     false
+    ],
+    [
+     "पूरी",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 26.076,
+   "end": 27.248,
+   "words": [
+    [
+     "छत",
+     false
+    ],
+    [
+     "एक",
+     false
+    ],
+    [
+     "दिन",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.248,
+   "end": 27.968,
+   "words": [
+    [
+     "के",
+     false
+    ],
+    [
+     "लिए",
+     false
+    ],
+    [
+     "किराए",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 27.968,
+   "end": 29.849,
+   "words": [
+    [
+     "पर",
+     false
+    ],
+    [
+     "मिलती",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 29.849,
+   "end": 31.741,
+   "words": [
+    [
+     "2026",
+     true
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "रेट",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 31.741,
+   "end": 35.062,
+   "words": [
+    [
+     "Rs10,000",
+     true
+    ],
+    [
+     "से",
+     false
+    ],
+    [
+     "Rs80,000",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 35.062,
+   "end": 35.896,
+   "words": [
+    [
+     "तक",
+     false
+    ],
+    [
+     "था।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 35.960090702947845,
+   "end": 43.13895691609977,
+   "tag": "3 · सेफ़्टी",
+   "onscreen": "चाइनीज़ मांझा बैन, गला ढको",
+   "progress": 83
+  },
+  {
+   "type": "caption",
+   "start": 35.995,
+   "end": 37.62,
+   "words": [
+    [
+     "और",
+     false
+    ],
+    [
+     "एक",
+     false
+    ],
+    [
+     "नियम:",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 37.62,
+   "end": 39.037,
+   "words": [
+    [
+     "चाइनीज़",
+     true
+    ],
+    [
+     "मांझा",
+     true
+    ],
+    [
+     "गुजरात",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 39.037,
+   "end": 40.395,
+   "words": [
+    [
+     "में",
+     false
+    ],
+    [
+     "बैन",
+     false
+    ],
+    [
+     "है।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 40.395,
+   "end": 41.324,
+   "words": [
+    [
+     "बाइक",
+     false
+    ],
+    [
+     "पर",
+     false
+    ],
+    [
+     "हो",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 41.324,
+   "end": 42.322,
+   "words": [
+    [
+     "तो",
+     false
+    ],
+    [
+     "गला",
+     true
+    ],
+    [
+     "ढककर",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 42.322,
+   "end": 43.075,
+   "words": [
+    [
+     "चलो।",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "frame",
+   "start": 43.13895691609977,
+   "end": 48.55090702947846,
+   "tag": null,
+   "onscreen": "रिवरफ्रंट या पोल की छत?",
+   "progress": 100
+  },
+  {
+   "type": "caption",
+   "start": 43.197,
+   "end": 44.822,
+   "words": [
+    [
+     "तुम",
+     false
+    ],
+    [
+     "रिवरफ्रंट",
+     true
+    ],
+    [
+     "जाओगे",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 44.822,
+   "end": 45.542,
+   "words": [
+    [
+     "या",
+     false
+    ],
+    [
+     "पोल",
+     false
+    ],
+    [
+     "की",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 45.542,
+   "end": 46.959,
+   "words": [
+    [
+     "छत",
+     true
+    ],
+    [
+     "पर?",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "caption",
+   "start": 46.959,
+   "end": 48.292,
+   "words": [
+    [
+     "कमेंट",
+     false
+    ],
+    [
+     "में",
+     false
+    ],
+    [
+     "बताओ।",
+     false
+    ]
+   ]
+  }
+ ],
+ "chapters": [],
+ "credits": [
+  "Photo by Abhijeet (Unsplash, Unsplash License) https://unsplash.com/photos/a-view-of-a-city-from-a-high-rise-building-OxO_sIRP3QA",
+  "Photo by Avinash Narnaware (Unsplash, Unsplash License) https://unsplash.com/photos/a-beautiful-ornate-building-with-balconies-and-windows-jyLb6nkndTc",
+  "Photo by Bhavishya Goel from Gothenburg, Sweden (Wikimedia, CC BY 2.0) https://commons.wikimedia.org/wiki/File:A_night_lit_up_on_Makar_Sankranti_Uttarayana_Festival_with_Kites_and_Lights_India.jpg",
+  "Photo by Dishant Pankhania (Unsplash, Unsplash License) https://unsplash.com/photos/a-body-of-water-with-a-walkway-and-a-city-in-the-background-iRgSn4KjizY",
+  "Photo by Emmanuel Phaeton (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-an-orange-rope-hanging-from-a-hook-8xJLzGKcprs",
+  "Photo by Eyestetix Studio (Unsplash, Unsplash License) https://unsplash.com/photos/white-thread-passes-through-a-golden-spool-RuaNNdoR73M",
+  "Photo by Harshil Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-riding-motorcycles-down-a-street-RykRueh1jOo",
+  "Photo by Harshil Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-walking-around-a-busy-street-NFYu35-dBew",
+  "Photo by Himanshu Kiradiya (Unsplash, Unsplash License) https://unsplash.com/photos/a-monkey-is-sitting-on-a-ledge-of-a-building-3Xux92wAQpc",
+  "Photo by Himanshu Kiradiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-building-with-a-clock-tower-on-top-somS3DKwlIw",
+  "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/a-red-umbrella-with-a-black-umbrella-CY34_h9fUW8",
+  "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-building-with-a-sign-on-the-door-dc6wmU7tjfI",
+  "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-building-with-a-spiral-stair-case-SCGFRntE43c",
+  "Photo by Kalpit Visavadiya (Unsplash, Unsplash License) https://unsplash.com/photos/an-old-run-down-building-with-a-blue-sign-on-it-pA31ESi3mGA",
+  "Photo by Karan Suthar (Unsplash, Unsplash License) https://unsplash.com/photos/a-colorful-kite-flying-through-a-white-sky-PcGmX4pVOeQ",
+  "Photo by Maitree Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-full-moon-is-seen-over-a-city-at-night-ElOTjQ5sjRM",
+  "Photo by Marco J Haenssgen (Unsplash, Unsplash License) https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-with-a-stick-in-its-mouth-SIFxGyMCH40",
+  "Photo by Mrugesh Shah (Unsplash, Unsplash License) https://unsplash.com/photos/a-walkway-that-has-a-large-orange-structure-on-top-of-it-LP-iUrOi5T0",
+  "Photo by Om Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-plane-flying-in-the-sky-at-sunset-SN-_AQCyBPg",
+  "Photo by Om Mishra (Unsplash, Unsplash License) https://unsplash.com/photos/a-plane-flying-in-the-sky-with-a-moon-in-the-background-DX15tiT_-ys",
+  "Photo by Pranav Panchal (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-motorcycles-are-parked-on-the-side-of-a-street-ZpF57lqkaPs",
+  "Photo by Raghaf (Unsplash, Unsplash License) https://unsplash.com/photos/people-walking-on-street-during-nighttime-A-eextadHps",
+  "Photo by Riyas16 (Openverse, CC BY 4.0) https://commons.wikimedia.org/w/index.php?curid=195961059",
+  "Photo by Riyas16 (Openverse, CC BY 4.0) https://commons.wikimedia.org/w/index.php?curid=195961095",
+  "Photo by Rohan Vyas (Unsplash, Unsplash License) https://unsplash.com/photos/cars-parked-in-a-parking-lot-under-a-cloudy-sky-MvFx5a1qkdw",
+  "Photo by Sagar Chauhan (Unsplash, Unsplash License) https://unsplash.com/photos/a-white-car-driving-under-an-archway-on-a-road-6NsYGSLqOzE",
+  "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-close-up-of-a-camel-on-a-beach-sCmIcunk_XY",
+  "Photo by Samir Arora (Unsplash, Unsplash License) https://unsplash.com/photos/a-crowd-of-people-walking-down-a-street-next-to-tall-buildings-c8PG7QGrXC8",
+  "Photo by Shweta L (Unsplash, Unsplash License) https://unsplash.com/photos/a-plane-flying-over-a-wall-iDgxw5pkSuc",
+  "Photo by Socialplay (Unsplash, Unsplash License) https://unsplash.com/photos/illuminated-pedestrian-bridge-over-dark-river-TActjPe7RdY",
+  "Photo by Tarul Patel (Unsplash, Unsplash License) https://unsplash.com/photos/a-bridge-over-water-IYyL_fVN_Cg",
+  "Photo by Tirth Jivani (Unsplash, Unsplash License) https://unsplash.com/photos/a-group-of-people-standing-around-a-tent-at-night-41zGENf-nd0",
+  "Photo by shubham dodiya (Unsplash, Unsplash License) https://unsplash.com/photos/city-buildings-near-body-of-water-during-daytime-Kvle8HQCbiE"
+ ],
+ "ai_used": false,
+ "ai_video_used": false
+}
